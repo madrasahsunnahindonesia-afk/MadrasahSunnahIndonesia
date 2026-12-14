@@ -3,8 +3,7 @@ import { UnitSyllabus } from "@/types/curriculum";
 /**
  * Complete 14-Unit Syllabus for Section 2 (Level A2 · Harian · Units 15–28)
  * with Checkpoint 3 (after Unit 21) and Checkpoint 4 (after Unit 28).
- * Units 15–21 have full 7-node playable content (Tahap 4).
- * Units 22–28 display syllabus preview cards (ready for Tahap 5 JSON addition).
+ * All 14 Units (15–28) have full 7-node playable content (Tahap 4 + Tahap 5).
  */
 export const SECTION_2_UNITS: UnitSyllabus[] = [
   {
@@ -145,132 +144,139 @@ export const SECTION_2_UNITS: UnitSyllabus[] = [
       unlocksUnitId: "u22",
     },
   },
-  // UNITS 22–28: SYLLABUS PREVIEW (READY FOR TAHAP 5)
+  // UNITS 22–28: FULL PLAYABLE CONTENT (TAHAP 5)
   {
     id: "u22",
     unitNumber: 22,
     sectionId: 2,
     level: "A2",
-    arabicTitle: "الْأَخْبَارُ وَالْإِعْلَامُ",
-    indonesianTitle: "Berita & Media",
+    arabicTitle: "النَّظَافَةُ وَالْبِيئَةُ",
+    indonesianTitle: "Kebersihan & Lingkungan",
     themeSummary:
-      "Membaca tajuk berita ringan harian dan menyimak laporan cuaca/peristiwa menggunakan Fi'il Majhul dasar (kalimat pasif).",
+      "Berpartisipasi dalam kerja bakti sekolah, memahami nilai kebersihan dalam Islam, dan menyatakan tujuan kegiatan dengan Fi'il Mudhari' Manshub (أَنْ، لَنْ، كَيْ، لِـ berfathah akhir).",
     videoTopics: [
-      "Dialog AI #1: Menyimak berita pagi & kabar kota",
-      "Video Kaidah #2: Pengantar Kalimat Pasif (Fi'il Majhul Dasar)",
+      "Dialog AI #1: Kerja bakti membersihkan halaman & taman sekolah",
+      "Video Kaidah #2: Bedah Fi'il Mudhari' Manshub (أَنْ، لَنْ، كَيْ، لِـ + Fathah)",
     ],
-    microGrammar: "Fi'il Majhul Dasar (كُتِبَ / يُقْرَأُ) & Na'ibul Fa'il",
-    kitabahTarget: "Imla' ringkas tajuk berita pendek dengan Keyboard Arab A2",
-    hasFullContent: false,
+    microGrammar: "Fi'il Mudhari' Manshub (أَنْ، لَنْ، كَيْ، لِـ dengan fathah akhir)",
+    kitabahTarget:
+      "Imla' A2: Ketik kalimat tujuan memakai كَيْ / لِـ / أَنْ + Fi'il Mudhari' Manshub",
+    hasFullContent: true,
   },
   {
     id: "u23",
     unitNumber: 23,
     sectionId: 2,
     level: "A2",
-    arabicTitle: "التِّقْنِيَةُ وَالْإِنْتَرْنِت",
-    indonesianTitle: "Teknologi & Internet",
+    arabicTitle: "الصَّدَاقَةُ وَالتَّعَاوُنُ",
+    indonesianTitle: "Persahabatan & Ta'awun",
     themeSummary:
-      "Kosakata gawai, belajar daring, dan etika digital memakai Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ) untuk menyambung klausa penjelas.",
+      "Saling menolong teman dalam belajar, menyampaikan larangan halus (لَا تَكْسَلْ) dan sangkal lampau (لَمْ يَتَأَخَّرْ) menggunakan Fi'il Mudhari' Majzum bertanda sukun.",
     videoTopics: [
-      "Dialog AI #1: Belajar Bahasa Arab melalui aplikasi & perpustakaan digital",
-      "Video Kaidah #2: Isim Maushul (الَّذِي / الَّتِي / الَّذِينَ)",
+      "Dialog AI #1: Menolong sahabat belajar & menyiapkan tugas kelompok",
+      "Video Kaidah #2: Bedah Fi'il Mudhari' Majzum (لَمْ & لَا النَّاهِيَةُ + Sukun)",
     ],
-    microGrammar: "Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ)",
-    kitabahTarget: "Mengetik kalimat majemuk dengan kata sambung الَّذِي / الَّتِي",
-    hasFullContent: false,
+    microGrammar: "Fi'il Mudhari' Majzum (لَمْ & لَا النَّاهِيَةُ bertanda sukun)",
+    kitabahTarget:
+      "Imla' A2: Ketik kalimat larangan halus (لَا النَّاهِيَةُ) & sangkal lampau (لَمْ)",
+    hasFullContent: true,
   },
   {
     id: "u24",
     unitNumber: 24,
     sectionId: 2,
     level: "A2",
-    arabicTitle: "الطَّبِيعَةُ وَالْبِيئَةُ",
-    indonesianTitle: "Alam & Lingkungan",
+    arabicTitle: "الْأَخْلَاقُ فِي الْإِسْلَامِ",
+    indonesianTitle: "Akhlak & Hadits",
     themeSummary:
-      "Membandingkan bentang alam (gunung, sungai, hutan) dan kepedulian lingkungan menggunakan Isim Tafdhil (أَكْبَرُ، أَجْمَلُ، أَنْظَفُ).",
+      "Menyimak kisah teladan kejujuran dan hadits pendek akhlak mulia sambil menguasai Fi'il Amr untuk semua dhamir (أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ) serta aturan Hamzah Amr.",
     videoTopics: [
-      "Dialog AI #1: Membandingkan keindahan gunung dan pantai",
-      "Video Kaidah #2: Isim Tafdhil (Pola أَفْعَلُ untuk Perbandingan)",
+      "Dialog AI #1: Kisah teladan kejujuran & amanah di madrasah",
+      "Video Kaidah #2: Bedah Fi'il Amr Semua Dhamir & Aturan Hamzah Washal/Qatha' Amr",
     ],
-    microGrammar: "Isim Tafdhil (أَكْبَرُ مِنْ / أَجْمَلُ مَدِينَةٍ)",
-    kitabahTarget: "Ta'bir 3 kalimat perbandingan alam memakai pola أَفْعَلُ",
-    hasFullContent: false,
+    microGrammar: "Fi'il Amr Semua Dhamir (اصْدُقْ، اصْدُقِي، اصْدُقُوا، أَكْرِمْ) & Hamzah Amr",
+    kitabahTarget:
+      "Ta'bir A2: Menulis 3 kalimat nasihat akhlak memakai Fi'il Amr & ejaan Hamzah via TabirEditor",
+    hasFullContent: true,
   },
   {
     id: "u25",
     unitNumber: 25,
     sectionId: 2,
     level: "A2",
-    arabicTitle: "الْحَفَلَاتُ وَالْأَعْيَادُ",
-    indonesianTitle: "Hari Raya & Perayaan",
+    arabicTitle: "الْمَكْتَبَةُ وَالْمُطَالَعَةُ",
+    indonesianTitle: "Perpustakaan & Membaca",
     themeSummary:
-      "Mengucapkan selamat hari raya, undangan keluarga, dan tradisi silaturahmi dengan pola Nida' (يَا + Munada) dan ungkapan doa.",
+      "Meminjam buku sejarah di perpustakaan, mendeskripsikan buku atau penulis, dan menggabungkan klausa penjelas memakai Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ).",
     videoTopics: [
-      "Dialog AI #1: Suasana Idul Fitri & kunjungan silaturahmi",
-      "Video Kaidah #2: Kaidah Nida' (يَا أَخِي / يَا طَالِبَ الْعِلْمِ)",
+      "Dialog AI #1: Meminjam buku sejarah & biografi ulama di perpustakaan",
+      "Video Kaidah #2: Bedah Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ)",
     ],
-    microGrammar: "Uslub Nida' (يَا + Munada) & Ungkapan Tahni'ah",
-    kitabahTarget: "Menulis kartu ucapan hari raya 3 kalimat via TabirEditor",
-    hasFullContent: false,
+    microGrammar: "Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ) untuk Menyambung Klausa",
+    kitabahTarget:
+      "Imla' A2: Gabungkan 2 kalimat pendek menjadi kalimat majemuk memakai الَّذِي / الَّتِي / الَّذِينَ",
+    hasFullContent: true,
   },
   {
     id: "u26",
     unitNumber: 26,
     sectionId: 2,
     level: "A2",
-    arabicTitle: "الْمَطْعَمُ وَالْمَأْكُولَاتُ",
-    indonesianTitle: "Restoran & Kuliner",
+    arabicTitle: "الْمَدِينَةُ وَالْقَرْيَةُ",
+    indonesianTitle: "Kota & Desa",
     themeSummary:
-      "Memesan menu lengkap di restoran, menyatakan alasan dan tujuan memakai Lam Ta'lil (لِـ) dan كَيْ + Fi'il Mudhari' Manshub.",
+      "Membandingkan suasana desa dan kota dengan kosakata Jamak Taksir (مُدُنٌ، قُرًى، شَوَارِعُ، بُيُوتٌ) serta pola perbandingan Isim Tafdhil (أَفْعَلُ مِنْ).",
     videoTopics: [
-      "Dialog AI #1: Memesan hidangan tradisional bersama rekan",
-      "Video Kaidah #2: Lam Ta'lil (لِأَتَنَاوَلَ) & Huruf Nashb (أَنْ / كَيْ / لَنْ)",
+      "Dialog AI #1: Perbandingan ketenangan desa vs fasilitas kota besar",
+      "Video Kaidah #2: Bedah Isim Tafdhil (أَفْعَلُ مِنْ) & Jamak Taksir",
     ],
-    microGrammar: "Huruf Nashb Lengkap (أَنْ، لَنْ، كَيْ، لِـ التَّعْلِيل)",
-    kitabahTarget: "Imla' kalimat sebab-akibat dengan لِـ / كَيْ",
-    hasFullContent: false,
+    microGrammar: "Isim Tafdhil (أَكْبَرُ مِنْ، أَجْمَلُ مِنْ، أَهْدَأُ مِنْ) & Jamak Taksir",
+    kitabahTarget:
+      "Ta'bir A2: Menulis 3 kalimat perbandingan desa & kota memakai Isim Tafdhil via TabirEditor",
+    hasFullContent: true,
   },
   {
     id: "u27",
     unitNumber: 27,
     sectionId: 2,
     level: "A2",
-    arabicTitle: "الْمُشْكِلَاتُ وَالْحُلُولُ",
-    indonesianTitle: "Masalah & Solusi Harian",
+    arabicTitle: "الْأَعْيَادُ وَالْمُنَاسَبَاتُ",
+    indonesianTitle: "Hari Raya & Tradisi",
     themeSummary:
-      "Memberikan nasihat dan larangan santun dalam kehidupan sehari-hari memakai La Nahiyah (لَا تَفْعَلْ) dan Lam Amr (لِـ + Majzum).",
+      "Menceritakan suasana Idul Fitri, silaturahmi, dan tradisi hari raya Islam menggunakan Al-Af'al al-Khamsah serta aturan pembuangan huruf ن + Alif Fariqah saat nashab/jazm.",
     videoTopics: [
-      "Dialog AI #1: Saling memberi solusi ketika terlambat & kehilangan barang",
-      "Video Kaidah #2: Jazm Fi'il Mudhari' (لَمْ & لَا النَّاهِيَة)",
+      "Dialog AI #1: Suasana pagi Idul Fitri & tradisi silaturahmi keluarga",
+      "Video Kaidah #2: Bedah Al-Af'al al-Khamsah, Buang Nun (ن) & Alif Fariqah (وا)",
     ],
-    microGrammar: "Huruf Jazm (لَمْ lampau & لَا النَّاهِيَة larangan)",
-    kitabahTarget: "Imla' kalimat larangan dan sangkal lampau dengan لَمْ",
-    hasFullContent: false,
+    microGrammar: "Al-Af'al al-Khamsah (يَذْهَبُونَ ← لَمْ يَذْهَبُوا) & Alif Fariqah",
+    kitabahTarget:
+      "Imla' A2: Ketik kalimat jamak dengan لَمْ / لَنْ + detektor otomatis Alif Fariqah (وا) & buang ن",
+    hasFullContent: true,
   },
   {
     id: "u28",
     unitNumber: 28,
     sectionId: 2,
     level: "A2",
-    arabicTitle: "الْمُسْتَقْبَلُ وَالطُّمُوحُ",
-    indonesianTitle: "Masa Depan & Cita-Cita",
+    arabicTitle: "قِصَصٌ قَصِيرَةٌ وَحِكَمٌ",
+    indonesianTitle: "Cerita Pendek & Hikmah",
     themeSummary:
-      "Merangkum seluruh pola Section 2 dalam cerita cita-cita, rencana studi, dan kalimat syarat dasar (إِذَا / إِنْ) sebagai jembatan menuju Level B1.",
+      "Membaca cerita hikmah berharakat parsial dengan popover akar 3 huruf (Jadzr), memahami Tashrif Istilahi dasar Tsulatsi Mujarrad, dan menulis ringkasan cerita 4–5 kalimat sebagai jembatan ke Level B1.",
     videoTopics: [
-      "Dialog AI #1: Berbagi cita-cita studi & pengabdian masyarakat",
-      "Video Kaidah #2: Sintesis A2 & Pengantar Kalimat Syarat (إِذَا)",
+      "Dialog AI #1: Kisah hikmah pedagang jujur & penuntut ilmu",
+      "Video Kaidah #2: Bedah Tashrif Istilahi Tsulatsi Mujarrad (Akar 3 Huruf · Jadzr)",
     ],
-    microGrammar: "Sintesis A2 (Inna, Kana, Nafi, Dhamir) & Syarat إِذَا",
-    kitabahTarget: "Ta'bir 4 kalimat tentang cita-cita masa depan via TabirEditor",
-    hasFullContent: false,
+    microGrammar: "Tashrif Istilahi Dasar Tsulatsi Mujarrad (Madhi–Mudhari'–Mashdar–Fa'il–Maf'ul–Amr)",
+    kitabahTarget:
+      "Ta'bir A2: Menulis ringkasan cerita hikmah 4–5 kalimat terkoreksi AI via TabirEditor",
+    hasFullContent: true,
     checkpointAfter: {
       id: "cp04",
       checkpointNumber: 4,
       title: "Checkpoint 4 · Ujian Kenaikan ke Section 3 (Level B1)",
       arabicTitle: "الِاخْتِبَارُ النِّهَائِيُّ لِلْمُسْتَوَى الثَّانِي (A2)",
       description:
-        "Ujian komprehensif lintas Unit 15–28 (4 maharah tanpa hint). Lulus ≥80% menganugerahkan lencana Dasar A2 & membuka Section 3 (Level B1 · Narasi).",
+        "12 soal komprehensif lintas Unit 15–28 mencakup 4 maharah (termasuk imla' audio & ta'bir 4 kalimat via TabirEditor) tanpa hint. Lulus ≥80% menganugerahkan lencana Dasar A2 & membuka Section 3 (Level B1).",
       unitsCovered: "Unit 15 – Unit 28 (Seluruh Section 2 · Level A2)",
       badgeId: "dasar-a2",
       badgeTitle: "Dasar A2",

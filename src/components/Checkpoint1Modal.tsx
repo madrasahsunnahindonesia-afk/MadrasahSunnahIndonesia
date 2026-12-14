@@ -33,6 +33,7 @@ import {
   evaluateArabicImla,
 } from "@/lib/arabic-validator";
 import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
+import { TabirEditor } from "@/components/lesson/TabirEditor";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
 
 const ALL_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS];
@@ -40,6 +41,9 @@ const ALL_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS];
 function getSpellingBadgeLabel(
   cat?: ArabicSpellingErrorCategory
 ): string | undefined {
+  if (cat === "alif_fariqah") return "Detektor Ejaan: Alif Fariqah (وا)";
+  if (cat === "nun_afal_khamsah")
+    return "Detektor Ejaan: Al-Af'al al-Khamsah (Buang ن)";
   if (cat === "hamzah") return "Detektor Ejaan: Hamzah (أ / إ / آ / ا)";
   if (cat === "ta_marbuthah") return "Detektor Ejaan: ة vs ت";
   if (cat === "madd") return "Detektor Ejaan: Huruf Mad (ا / و / ي)";
@@ -50,6 +54,7 @@ interface CheckpointExamModalProps {
   exam: CheckpointExamContent;
   onClose: () => void;
   onOpenSection2?: () => void;
+  onOpenSection3?: () => void;
 }
 
 function deterministicShuffle<T>(items: T[], seedStr: string): T[] {
@@ -72,6 +77,7 @@ export function CheckpointExamModal({
   exam,
   onClose,
   onOpenSection2,
+  onOpenSection3,
 }: CheckpointExamModalProps) {
   const { progress, isUnitCompleted, completeCheckpoint, recordMistake } =
     useProgress();
@@ -80,6 +86,9 @@ export function CheckpointExamModal({
   const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
   const [selectedWordIndices, setSelectedWordIndices] = useState<number[]>([]);
   const [keyboardInput, setKeyboardInput] = useState("");
+  const [tabirReviewed, setTabirReviewed] = useState(false);
+  const [tabirPassed, setTabirPassed] = useState(false);
+  const [tabirScore, setTabirScore] = useState(0);
   const [speechPassed, setSpeechPassed] = useState(false);
   const [speechSkipped, setSpeechSkipped] = useState(false);
 
@@ -113,6 +122,11 @@ export function CheckpointExamModal({
     [isUnitCompleted]
   );
 
+  const completedSection2Units = useMemo(
+    () => SECTION_2_UNITS.filter((u) => isUnitCompleted(u.id)).length,
+    [isUnitCompleted]
+  );
+
   const unlockedUnitMeta = useMemo(
     () =>
       exam.unlocksUnitId
@@ -126,6 +140,9 @@ export function CheckpointExamModal({
     setSelectedOptionId(null);
     setSelectedWordIndices([]);
     setKeyboardInput("");
+    setTabirReviewed(false);
+    setTabirPassed(false);
+    setTabirScore(0);
     setSpeechPassed(false);
     setSpeechSkipped(false);
     setFeedback({ status: "idle", note: "" });
@@ -142,6 +159,8 @@ export function CheckpointExamModal({
       case "typing-imla":
       case "arabic_keyboard":
         return keyboardInput.trim().length > 0;
+      case "tabir_editor":
+        return tabirReviewed;
       case "voice_shadowing":
         return speechPassed;
       default:
@@ -152,6 +171,7 @@ export function CheckpointExamModal({
     selectedOptionId,
     selectedWordIndices,
     keyboardInput,
+    tabirReviewed,
     speechPassed,
   ]);
 
@@ -210,6 +230,13 @@ export function CheckpointExamModal({
         spellingBadge = getSpellingBadgeLabel(evalRes.errorCategory);
         correctDisplay = currentStep.expectedArabic;
         isArabic = true;
+        break;
+      }
+      case "tabir_editor": {
+        isCorrect = tabirPassed;
+        note = tabirPassed
+          ? `Skor Ta'bir: ${tabirScore}/100 (Lulus ≥70). ${currentStep.grammarNote}`
+          : `Skor Ta'bir Anda ${tabirScore}/100 (belum mencapai 70). Perkaya kalimat Arab sesuai kaidah Section 2.`;
         break;
       }
       case "voice_shadowing": {
@@ -289,10 +316,15 @@ export function CheckpointExamModal({
       );
 
   const isGraduationCelebration = Boolean(exam.isSectionGraduation && passed);
-  const displayUnitsMastered = Math.max(
-    completedSection1Units,
-    exam.isSectionGraduation ? 14 : completedSection1Units
-  );
+  const isA2Graduation =
+    exam.graduationLevel === "A2" || exam.unlocksSectionId === 3;
+
+  const displayUnitsMastered = isA2Graduation
+    ? Math.max(completedSection1Units + completedSection2Units, 28)
+    : Math.max(completedSection1Units, 14);
+  const displayUnitsDenominator = isA2Graduation ? 28 : 14;
+  const displayVocabText =
+    exam.estimatedVocabLabel ?? `~${exam.estimatedVocabMastered ?? 210}+`;
 
   return (
     <div
@@ -344,10 +376,14 @@ export function CheckpointExamModal({
         <div className="flex-1 overflow-y-auto p-4 sm:p-6">
           {finished ? (
             isGraduationCelebration ? (
-              /* SECTION 1 (LEVEL A1) GRADUATION CELEBRATION & PRINTABLE SUMMARY */
+              /* SECTION 1 (A1) OR SECTION 2 (A2) GRADUATION CELEBRATION & PRINTABLE SUMMARY */
               <div className="py-2 max-w-xl mx-auto space-y-5 animate-editorial-enter">
                 <div
-                  id="section-1-graduation-sheet"
+                  id={
+                    isA2Graduation
+                      ? "section-2-graduation-sheet"
+                      : "section-1-graduation-sheet"
+                  }
                   className="print-certificate-sheet editorial-card p-6 sm:p-8 bg-[#ffffff] border-2 border-[#1b4332] text-center space-y-5"
                 >
                   <div className="flex items-center justify-between border-b border-[#e6dfd0] pb-3 text-left">
@@ -360,7 +396,9 @@ export function CheckpointExamModal({
                           Lisan · Pembelajaran Arab Mandiri
                         </p>
                         <p className="text-[10px] text-[#5c6660] uppercase tracking-wider">
-                          Ringkasan Kelulusan Level A1
+                          {isA2Graduation
+                            ? "Ringkasan Kelulusan Level A2"
+                            : "Ringkasan Kelulusan Level A1"}
                         </p>
                       </div>
                     </div>
@@ -378,19 +416,41 @@ export function CheckpointExamModal({
                       className="font-arabic-compact text-3xl sm:text-4xl font-bold text-[#1b4332]"
                       dir="rtl"
                     >
-                      مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الْأَوَّلَ
+                      {isA2Graduation
+                        ? "مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الثَّانِي"
+                        : "مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الْأَوَّلَ"}
                     </p>
                     <h2 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-2">
-                      Lulus Section 1 (Level A1)!
+                      {isA2Graduation
+                        ? "Lulus Section 2 (Level A2)!"
+                        : "Lulus Section 1 (Level A1)!"}
                     </h2>
                     <p className="text-xs sm:text-sm text-[#5c6660] mt-1.5 leading-relaxed">
-                      Anda telah menuntaskan seluruh kompetensi fondasi Bahasa
-                      Arab Fusha (Istima&apos;, Qira&apos;ah, Kitabah, dan
-                      Kalam) lintas Unit 1 hingga Unit 14 dengan hasil{" "}
-                      <strong>
-                        {correctCount}/{exam.steps.length} benar ({scorePct}%)
-                      </strong>
-                      .
+                      {isA2Graduation ? (
+                        <>
+                          Anda telah menuntaskan seluruh 28 Unit A1–A2 (Istima&apos;,
+                          Qira&apos;ah ber-Jadzr, Kitabah Imla&apos; &amp;
+                          Ta&apos;bir, serta Kalam) lintas Unit 15 hingga Unit 28
+                          dengan hasil{" "}
+                          <strong>
+                            {correctCount}/{exam.steps.length} benar ({scorePct}
+                            %)
+                          </strong>
+                          .
+                        </>
+                      ) : (
+                        <>
+                          Anda telah menuntaskan seluruh kompetensi fondasi
+                          Bahasa Arab Fusha (Istima&apos;, Qira&apos;ah,
+                          Kitabah, dan Kalam) lintas Unit 1 hingga Unit 14
+                          dengan hasil{" "}
+                          <strong>
+                            {correctCount}/{exam.steps.length} benar ({scorePct}
+                            %)
+                          </strong>
+                          .
+                        </>
+                      )}
                     </p>
                   </div>
 
@@ -431,10 +491,12 @@ export function CheckpointExamModal({
                     <div className="p-3.5 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8]">
                       <div className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-[#1b4332]">
                         <CheckCircle2 className="w-3 h-3" />
-                        <span>Unit Tuntas</span>
+                        <span>
+                          {isA2Graduation ? "Unit A1–A2" : "Unit Tuntas"}
+                        </span>
                       </div>
                       <p className="text-xl font-bold text-[#1b4332] mt-1 tabular-nums">
-                        {displayUnitsMastered}/14
+                        {displayUnitsMastered}/{displayUnitsDenominator}
                       </p>
                     </div>
                     <div className="p-3.5 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8]">
@@ -442,13 +504,13 @@ export function CheckpointExamModal({
                         <BookOpen className="w-3 h-3" />
                         <span>Kosakata</span>
                       </div>
-                      <p className="text-xl font-bold text-[#1f2421] mt-1 tabular-nums">
-                        ~{exam.estimatedVocabMastered ?? 210}+
+                      <p className="text-lg sm:text-xl font-bold text-[#1f2421] mt-1 tabular-nums">
+                        {displayVocabText}
                       </p>
                     </div>
                   </div>
 
-                  {/* Section 2 Unlocked Confirmation */}
+                  {/* Next Section Unlocked Confirmation */}
                   <div className="p-4 rounded-2xl bg-[#1b4332] text-[#fcfaf5] text-left flex items-center gap-3.5">
                     <div className="w-11 h-11 rounded-xl bg-[#122e22] flex items-center justify-center shrink-0">
                       <Unlock className="w-5 h-5" />
@@ -458,8 +520,9 @@ export function CheckpointExamModal({
                         Kenaikan Level Terbuka Otomatis
                       </p>
                       <p className="text-sm font-bold">
-                        Section 2 (Level A2 · Harian) kini berstatus
-                        &ldquo;Terbuka · Siap Dimulai&rdquo;!
+                        {isA2Graduation
+                          ? 'Section 3 (Level B1 · Narasi) kini berstatus "Terbuka · Siap Dimulai"!'
+                          : 'Section 2 (Level A2 · Harian) kini berstatus "Terbuka · Siap Dimulai"!'}
                       </p>
                     </div>
                   </div>
@@ -478,7 +541,11 @@ export function CheckpointExamModal({
                 {/* Action Buttons (Hidden in print) */}
                 <div className="no-print flex flex-col sm:flex-row gap-2.5">
                   <button
-                    id="print-a1-certificate-btn"
+                    id={
+                      isA2Graduation
+                        ? "print-a2-certificate-btn"
+                        : "print-a1-certificate-btn"
+                    }
                     type="button"
                     onClick={handlePrintSummary}
                     className="flex-1 btn-secondary py-3 text-sm inline-flex items-center justify-center gap-2"
@@ -486,7 +553,19 @@ export function CheckpointExamModal({
                     <Printer className="w-4 h-4 text-[#1b4332]" />
                     <span>Cetak / Simpan Ringkasan</span>
                   </button>
-                  {onOpenSection2 ? (
+                  {isA2Graduation && onOpenSection3 ? (
+                    <button
+                      id="graduation-open-section3-btn"
+                      type="button"
+                      onClick={() => {
+                        onClose();
+                        onOpenSection3();
+                      }}
+                      className="flex-1 btn-primary py-3 text-sm"
+                    >
+                      Lihat Section 3 (Level B1)
+                    </button>
+                  ) : !isA2Graduation && onOpenSection2 ? (
                     <button
                       id="graduation-open-section2-btn"
                       type="button"
@@ -510,7 +589,7 @@ export function CheckpointExamModal({
                 </div>
               </div>
             ) : (
-              /* STANDARD CHECKPOINT 1 PASS OR FAIL SCREEN */
+              /* STANDARD CHECKPOINT PASS OR FAIL SCREEN */
               <div className="py-4 max-w-lg mx-auto text-center space-y-5 animate-editorial-enter">
                 <div
                   className={`w-20 h-20 mx-auto rounded-2xl border-2 flex items-center justify-center ${
@@ -815,6 +894,28 @@ export function CheckpointExamModal({
                   </>
                 )}
 
+                {/* Ta'bir Editor (e.g., Checkpoint 4 A2 Graduation) */}
+                {currentStep.kind === "tabir_editor" && (
+                  <TabirEditor
+                    topicArabic={currentStep.topicArabic}
+                    prompt={currentStep.prompt}
+                    guidelines={currentStep.guidelines}
+                    badge={currentStep.badge}
+                    minWords={currentStep.minWords}
+                    minSentences={currentStep.minSentences}
+                    promptHints={currentStep.promptHints}
+                    targetKeywords={currentStep.targetKeywords}
+                    sampleReference={currentStep.sampleReference}
+                    level={currentStep.level ?? "A2"}
+                    audioMuted={progress.audioMuted}
+                    onReviewed={(score, ok) => {
+                      setTabirReviewed(score > 0);
+                      setTabirScore(score);
+                      setTabirPassed(ok);
+                    }}
+                  />
+                )}
+
                 {/* Word Bank RTL */}
                 {currentStep.kind === "word_bank" && (
                   <>
@@ -953,7 +1054,10 @@ export function CheckpointExamModal({
                           : "Kurang Tepat"}
                       </p>
                       {feedback.status === "wrong" && feedback.spellingBadge && (
-                        <span className="px-2 py-0.5 rounded-full bg-[#ffffff] border border-[#eab7b2] text-[10px] font-bold text-[#9a4e1c]">
+                        <span
+                          id="cp-spelling-detector-badge"
+                          className="px-2 py-0.5 rounded-full bg-[#ffffff] border border-[#eab7b2] text-[10px] font-bold text-[#9a4e1c]"
+                        >
                           {feedback.spellingBadge}
                         </span>
                       )}

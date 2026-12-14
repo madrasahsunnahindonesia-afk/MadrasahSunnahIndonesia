@@ -101,67 +101,107 @@ export function InteractiveStoryView({
         }`}
       >
         {inspectedWord ? (
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-2.5">
-              <button
-                type="button"
-                onClick={() =>
-                  playArabicAudio({
-                    text: inspectedWord.arabic,
-                    slow: false,
-                    muted: audioMuted,
-                  })
-                }
-                aria-label="Putar kata kecepatan normal 1x"
-                title="Normal (1x)"
-                className="px-2.5 h-9 rounded-xl bg-[#9a4e1c] border border-[#723813] text-[#fcfaf5] flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0"
-              >
-                <Volume2 className="w-4 h-4" />
-                <span>1x</span>
-              </button>
-              <button
-                type="button"
-                onClick={() =>
-                  playArabicAudio({
-                    text: inspectedWord.arabic,
-                    slow: true,
-                    muted: audioMuted,
-                  })
-                }
-                aria-label="Putar kata kecepatan lambat 0.75x"
-                title="Lambat (0.75x)"
-                className="px-2.5 h-9 rounded-xl bg-[#ffffff] border border-[#dfbfa6] text-[#9a4e1c] flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0 hover:border-[#9a4e1c]"
-              >
-                <Turtle className="w-4 h-4" />
-                <span>0.75x</span>
-              </button>
-              <div>
-                <div className="flex items-center gap-2 flex-wrap">
-                  <span className="text-sm sm:text-base font-bold text-[#1f2421]">
-                    {inspectedWord.meaning}
-                  </span>
-                  {inspectedWord.grammarTag && (
-                    <span className="px-2 py-0.5 rounded-full bg-[#ffffff] border border-[#dfbfa6] text-[11px] font-semibold text-[#9a4e1c]">
-                      {inspectedWord.grammarTag}
+          <div className="space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() =>
+                    playArabicAudio({
+                      text: inspectedWord.arabic,
+                      slow: false,
+                      muted: audioMuted,
+                    })
+                  }
+                  aria-label="Putar kata kecepatan normal 1x"
+                  title="Normal (1x)"
+                  className="px-2.5 h-9 rounded-xl bg-[#9a4e1c] border border-[#723813] text-[#fcfaf5] flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0"
+                >
+                  <Volume2 className="w-4 h-4" />
+                  <span>1x</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    playArabicAudio({
+                      text: inspectedWord.arabic,
+                      slow: true,
+                      muted: audioMuted,
+                    })
+                  }
+                  aria-label="Putar kata kecepatan lambat 0.75x"
+                  title="Lambat (0.75x)"
+                  className="px-2.5 h-9 rounded-xl bg-[#ffffff] border border-[#dfbfa6] text-[#9a4e1c] flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0 hover:border-[#9a4e1c]"
+                >
+                  <Turtle className="w-4 h-4" />
+                  <span>0.75x</span>
+                </button>
+                <div>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="text-sm sm:text-base font-bold text-[#1f2421]">
+                      {inspectedWord.meaning}
                     </span>
-                  )}
+                    {inspectedWord.grammarTag && (
+                      <span className="px-2 py-0.5 rounded-full bg-[#ffffff] border border-[#dfbfa6] text-[11px] font-semibold text-[#9a4e1c]">
+                        {inspectedWord.grammarTag}
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-xs text-[#5c6660]">
+                    Pelafalan: {inspectedWord.transliteration}
+                  </p>
                 </div>
-                <p className="text-xs text-[#5c6660]">
-                  Pelafalan: {inspectedWord.transliteration}
-                </p>
               </div>
+              <span
+                className="font-arabic-compact text-2xl sm:text-3xl font-bold text-[#1b4332]"
+                dir="rtl"
+              >
+                {inspectedWord.arabic}
+              </span>
             </div>
-            <span
-              className="font-arabic-compact text-2xl sm:text-3xl font-bold text-[#1b4332]"
-              dir="rtl"
-            >
-              {inspectedWord.arabic}
-            </span>
+
+            {(inspectedWord.root || inspectedWord.pos) && (
+              <div
+                id="story-word-morphology-row"
+                className="pt-2.5 border-t border-[#e7cbb4] flex flex-wrap items-center gap-2"
+              >
+                {inspectedWord.root && (
+                  <span
+                    id="story-word-root"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-[#eaf3ee] border border-[#1b4332] text-xs font-bold text-[#122e22]"
+                  >
+                    <span className="text-[10px] uppercase tracking-wider text-[#1b4332]">
+                      Akar Kata (Jadzr):
+                    </span>
+                    <span
+                      className="font-arabic-compact text-base font-bold text-[#1b4332]"
+                      dir="rtl"
+                    >
+                      {inspectedWord.root}
+                    </span>
+                  </span>
+                )}
+                {inspectedWord.pos && (
+                  <span
+                    id="story-word-pos"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-[#ffffff] border border-[#d6ccb8] text-xs font-semibold text-[#1f2421]"
+                  >
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#5c6660]">
+                      Jenis Kata:
+                    </span>
+                    <span className="text-[#9a4e1c] font-bold">
+                      {inspectedWord.pos}
+                    </span>
+                  </span>
+                )}
+              </div>
+            )}
           </div>
         ) : (
           <p className="text-xs sm:text-sm text-[#5c6660] text-center">
-            Sentuh atau klik kata Arab mana saja di bawah untuk melihat arti,
-            kaidah, dan mendengarkan audionya (1x / 0.75x).
+            {step.paragraphs.some((p) => p.words.some((w) => w.root || w.pos))
+              ? "Sentuh atau klik kata Arab mana saja di bawah untuk melihat arti, akar 3 huruf (Jadzr), jenis kata, dan audio (1x / 0.75x)."
+              : "Sentuh atau klik kata Arab mana saja di bawah untuk melihat arti, kaidah, dan mendengarkan audionya (1x / 0.75x)."}
           </p>
         )}
       </div>

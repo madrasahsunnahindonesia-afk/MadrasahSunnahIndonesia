@@ -52,6 +52,10 @@ function getSpellingErrorLabel(
   category?: ArabicSpellingErrorCategory
 ): string | undefined {
   switch (category) {
+    case "alif_fariqah":
+      return "Detektor Ejaan: Alif Fariqah (وا)";
+    case "nun_afal_khamsah":
+      return "Detektor Ejaan: Al-Af'al al-Khamsah (Buang ن)";
     case "hamzah":
       return "Detektor Ejaan: Hamzah (أ / إ / آ / ا)";
     case "ta_marbuthah":
@@ -386,11 +390,14 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
 
   // Next unit metadata when passing Unit Test:
   // Unit 1..6 -> Unit 2..7; Unit 7 -> CP1; Unit 8..13 -> Unit 9..14; Unit 14 -> CP2;
-  // Unit 15..20 -> Unit 16..21; Unit 21 -> CP3 (which unlocks Unit 22).
+  // Unit 15..20 -> Unit 16..21; Unit 21 -> CP3; Unit 22..27 -> Unit 23..28; Unit 28 -> CP4.
   const isCheckpointGateUnit =
-    unit.unitNumber === 7 || unit.unitNumber === 14 || unit.unitNumber === 21;
+    unit.unitNumber === 7 ||
+    unit.unitNumber === 14 ||
+    unit.unitNumber === 21 ||
+    unit.unitNumber === 28;
   const nextUnitMeta =
-    unit.unitNumber >= 1 && unit.unitNumber <= 20 && !isCheckpointGateUnit
+    unit.unitNumber >= 1 && unit.unitNumber <= 27 && !isCheckpointGateUnit
       ? ALL_CURRICULUM_UNITS.find((u) => u.unitNumber === unit.unitNumber + 1) ??
         null
       : null;
@@ -500,6 +507,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     const unlocksCheckpoint1 = isUnitTest && unit.unitNumber === 7;
     const unlocksCheckpoint2 = isUnitTest && unit.unitNumber === 14;
     const unlocksCheckpoint3 = isUnitTest && unit.unitNumber === 21;
+    const unlocksCheckpoint4 = isUnitTest && unit.unitNumber === 28;
 
     return (
       <div className="min-h-screen bg-[#fcfaf5] flex items-center justify-center p-5">
@@ -623,6 +631,23 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 <p className="text-sm font-bold mt-0.5">
                   Checkpoint 3 (Ujian Paruh Section 2 · 10 Soal 4 Maharah) kini
                   terbuka di Peta Jalur Belajar!
+                </p>
+              </div>
+            </div>
+          )}
+
+          {testPassed && unlocksCheckpoint4 && (
+            <div className="p-4 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] text-left flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#723813] flex items-center justify-center shrink-0">
+                <Flag className="w-5 h-5 text-[#fcfaf5]" />
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-[#f9efe6]">
+                  Seluruh 14 Unit Section 2 (A2) Tuntas!
+                </p>
+                <p className="text-sm font-bold mt-0.5">
+                  Checkpoint 4 (Ujian Kenaikan ke Section 3 Level B1 · 12 Soal +
+                  Ta&apos;bir) kini terbuka di Peta Jalur Belajar!
                 </p>
               </div>
             </div>

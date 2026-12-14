@@ -254,6 +254,10 @@ export interface StoryWordToken {
   transliteration: string;
   meaning: string;
   grammarTag?: string;
+  /** Optional 3-letter Arabic root (Jadzr), e.g. "ك-ت-ب" (introduced in Unit 28 & B1–B2) */
+  root?: string;
+  /** Optional grammatical part of speech (Jenis Kata), e.g. "Fi'il Madhi", "Isim Fa'il" */
+  pos?: string;
 }
 
 export interface StoryParagraph {
@@ -377,7 +381,9 @@ export interface CheckpointExamContent {
   unlocksUnitId?: string;
   unlocksSectionId?: number;
   isSectionGraduation?: boolean;
+  graduationLevel?: CefrLevel;
   estimatedVocabMastered?: number;
+  estimatedVocabLabel?: string;
   steps: LessonStep[];
 }
 

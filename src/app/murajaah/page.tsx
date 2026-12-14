@@ -102,10 +102,10 @@ export default function MurajaahPage() {
         id: "all",
         label:
           sectionScope === "all"
-            ? "Semua Unit (1–21)"
+            ? "Semua Unit (1–28)"
             : sectionScope === 1
               ? "Semua Unit A1 (1–14)"
-              : "Semua Unit A2 (15–21)",
+              : "Semua Unit A2 (15–28)",
       },
       ...scopedPlayableUnits.map((u) => ({
         id: u.id,
@@ -543,7 +543,7 @@ export default function MurajaahPage() {
                 },
                 {
                   id: 2 as const,
-                  label: "Section 2 · A2 (Unit 15–21)",
+                  label: "Section 2 · A2 (Unit 15–28)",
                   count: countBySection.s2,
                 },
               ].map((tab) => {
@@ -809,10 +809,10 @@ export default function MurajaahPage() {
                   {selectedUnitFilter !== "all"
                     ? getUnitLabel(selectedUnitFilter)
                     : sectionScope === "all"
-                      ? "Section 1 & 2 (Unit 1–21)"
+                      ? "Section 1 & 2 (Unit 1–28)"
                       : sectionScope === 1
                         ? "Section 1 · A1 (Unit 1–14)"
-                        : "Section 2 · A2 (Unit 15–21)"}{" "}
+                        : "Section 2 · A2 (Unit 15–28)"}{" "}
                   ({filteredGlossary.length})
                 </h2>
                 {searchQuery.trim() && (
@@ -826,8 +826,9 @@ export default function MurajaahPage() {
                 <div className="editorial-card p-6 text-center text-sm text-[#5c6660]">
                   Tidak ada kosakata yang cocok dengan kata kunci &ldquo;
                   {searchQuery}&rdquo;. Coba kata lain seperti{" "}
-                  <strong>apartemen</strong>, <strong>kesehatan</strong>,{" "}
-                  <strong>شفاء</strong>, atau <strong>وعد</strong>.
+                  <strong>apartemen</strong>, <strong>kebersihan</strong>,{" "}
+                  <strong>perpustakaan</strong>, <strong>صادق</strong>, atau{" "}
+                  <strong>تاجر</strong>.
                 </div>
               ) : (
                 <>

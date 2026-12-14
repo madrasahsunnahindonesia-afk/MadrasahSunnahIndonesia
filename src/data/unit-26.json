@@ -1,0 +1,699 @@
+{
+  "unitId": "u26",
+  "unitNumber": 26,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الْمَدِينَةُ وَالْقَرْيَةُ",
+  "indonesianTitle": "Kota & Desa",
+  "guidebook": {
+    "unitId": "u26",
+    "arabicTitle": "الْمَدِينَةُ وَالْقَرْيَةُ",
+    "indonesianTitle": "Panduan Unit 26 · Kota & Desa",
+    "overview": "Unit 26 melatih cara membandingkan suasana desa dan kota (الْقَرْيَةُ وَالْمَدِينَةُ) memakai Isim Tafdhil berpola أَفْعَلُ مِنْ ('lebih ... daripada': أَكْبَرُ مِنْ، أَجْمَلُ مِنْ، أَهْدَأُ مِنْ، أَنْظَفُ مِنْ) serta memperkaya kosakata Jamak Taksir (jamak tidak beraturan: مُدُنٌ، قُرًى، شَوَارِعُ، بُيُوتٌ، مَسَاجِدُ).",
+    "phrases": [
+      {
+        "arabic": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ وَأَكْثَرُ ازْدِحَامًا",
+        "transliteration": "Al-madīnatu akbaru minal-qaryati wa aktsaruz-diḥāman",
+        "indonesian": "Kota lebih besar daripada desa dan lebih ramai",
+        "usage": "أَكْبَرُ مِنْ = lebih besar daripada (pola Isim Tafdhil أَفْعَلُ مِنْ)"
+      },
+      {
+        "arabic": "الْقَرْيَةُ أَهْدَأُ مِنَ الْمَدِينَةِ وَهَوَاؤُهَا أَنْظَفُ",
+        "transliteration": "Al-qaryatu ahda'u minal-madīnati wa hawā'uhā anẓafu",
+        "indonesian": "Desa lebih tenang daripada kota dan udaranya lebih bersih",
+        "usage": "أَهْدَأُ مِنْ = lebih tenang daripada; أَنْظَفُ = lebih bersih"
+      },
+      {
+        "arabic": "فِي الْمُدُنِ شَوَارِعُ وَاسِعَةٌ وَمَسَاجِدُ كَبِيرَةٌ",
+        "transliteration": "Fil-muduni syawāri'u wāsi'atun wa masājidu kabīratun",
+        "indonesian": "Di kota-kota terdapat jalan-jalan yang luas dan masjid-masjid yang besar",
+        "usage": "مُدُنٌ (jamak مَدِينَةٌ), شَوَارِعُ (jamak شَارِعٌ), مَسَاجِدُ (jamak مَسْجِدٌ) — semua Jamak Taksir!"
+      },
+      {
+        "arabic": "مَنَاظِرُ الْقُرَى أَجْمَلُ مِنْ مَنَاظِرِ الْمَبَانِي الْعَالِيَةِ",
+        "transliteration": "Manāẓirul-qurā ajmalu min manāẓiril-mabānil-'āliyati",
+        "indonesian": "Pemandangan desa-desa lebih indah daripada pemandangan gedung-gedung tinggi",
+        "usage": "أَجْمَلُ مِنْ = lebih indah daripada; قُرًى = jamak taksir dari قَرْيَةٌ"
+      },
+      {
+        "arabic": "الْحَيَاةُ فِي الْقَرْيَةِ أَبْسَطُ، وَلٰكِنَّ الْمَرَافِقَ فِي الْمَدِينَةِ أَكْثَرُ",
+        "transliteration": "Al-ḥayātu fil-qaryati absaṭu, wa lākinnal-marāfiqa fil-madīnati aktsaru",
+        "indonesian": "Kehidupan di desa lebih sederhana, tetapi fasilitas di kota lebih banyak",
+        "usage": "أَبْسَطُ (lebih sederhana), الْمَرَافِقُ (fasilitas umum), أَكْثَرُ (lebih banyak)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Isim Tafdhil (أَفْعَلُ مِنْ) & Jamak Taksir",
+      "explanation": "Untuk membuat perbandingan ('lebih ... daripada'), ubah kata sifat 3 huruf ke pola أَفْعَلُ + مِنْ (tanpa tanwin!): كَبِيرٌ ← أَكْبَرُ مِنْ, جَمِيلٌ ← أَجْمَلُ مِنْ, هَادِئٌ ← أَهْدَأُ مِنْ, نَظِيفٌ ← أَنْظَفُ مِنْ. Uniknya, saat diikuti مِنْ, bentuk أَفْعَلُ selalu tetap sama untuk mudzakkar maupun mu'annats (الْمَدِينَةُ أَكْبَرُ مِنْ — bukan أَكْبَرَةُ!). Sementara Jamak Taksir adalah bentuk jamak yang berubah pola hurufnya (بَيْتٌ ← بُيُوتٌ، شَارِعٌ ← شَوَارِعُ) dan sifatnya selalu tunggal mu'annats (شَوَارِعُ وَاسِعَةٌ).",
+      "colLeftHeader": "Kata Sifat / Tunggal",
+      "colRightHeader": "Isim Tafdhil (أَفْعَلُ مِنْ) / Jamak Taksir",
+      "rows": [
+        {
+          "label": "كَبِيرٌ / جَمِيلٌ",
+          "masculine": "أَكْبَرُ مِنْ / أَجْمَلُ مِنْ",
+          "masculineMeaning": "lebih besar / lebih indah daripada",
+          "feminine": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ",
+          "feminineMeaning": "tetap أَكْبَرُ meski الْْمَدِينَةُ mu'annats!"
+        },
+        {
+          "label": "هَادِئٌ / نَظِيفٌ",
+          "masculine": "أَهْدَأُ مِنْ / أَنْظَفُ مِنْ",
+          "masculineMeaning": "lebih tenang / lebih bersih daripada",
+          "feminine": "الْقَرْيَةُ أَهْدَأُ وَأَنْظَفُ",
+          "feminineMeaning": "Isim Tafdhil TIDAK ditanwin (ـُ bukan ـٌ)"
+        },
+        {
+          "label": "Jamak Taksir Tempat",
+          "masculine": "مَدِينَةٌ · قَرْيَةٌ · بَيْتٌ",
+          "masculineMeaning": "kota · desa · rumah",
+          "feminine": "مُدُنٌ · قُرًى · بُيُوتٌ",
+          "feminineMeaning": "kota-kota · desa-desa · rumah-rumah"
+        },
+        {
+          "label": "Jamak Taksir Fasilitas",
+          "masculine": "شَارِعٌ · مَسْجِدٌ · حَقْلٌ",
+          "masculineMeaning": "jalan · masjid · sawah/ladang",
+          "feminine": "شَوَارِعُ · مَسَاجِدُ · حُقُولٌ",
+          "feminineMeaning": "jalan-jalan · masjid-masjid · ladang-ladang"
+        }
+      ],
+      "memoryTip": "Dua aturan emas Unit 26: (1) Pola أَفْعَلُ (أَكْبَرُ، أَجْمَلُ، أَهْدَأُ) tidak pernah bertanwin dan tidak ditambah ة saat diikuti مِنْ; (2) Jamak Taksir benda (شَوَارِعُ، بُيُوتٌ، مُدُنٌ) dipasangkan dengan sifat tunggal mu'annats (بُيُوتٌ جَمِيلَةٌ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 26 (Ta'bir A2 · Perbandingan Desa & Kota)",
+      "letters": ["أَكْبَرُ مِنْ", "أَجْمَلُ مِنْ", "أَهْدَأُ مِنْ", "شَوَارِعُ"],
+      "joinExample": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ. الْقَرْيَةُ أَهْدَأُ مِنَ الْمَدِينَةِ وَهَوَاؤُهَا أَنْظَفُ.",
+      "note": "Tulis 3 kalimat perbandingan desa dan kota memakai pola Isim Tafdhil (أَفْعَلُ مِنْ) serta Jamak Taksir melalui TabirEditor."
+    },
+    "culturalNote": "Dalam sastra Arab modern, perbandingan antara ketenangan desa (هُدُوءُ الرِّيفِ) dan dinamika kota (حَيَوِيَّةُ الْمَدِينَةِ) merupakan tema favorit karangan deskriptif (الْوَصْفُ)."
+  },
+  "nodes": [
+    {
+      "id": "u26-n1",
+      "unitId": "u26",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Perbandingan Desa vs Kota",
+      "arabicTitle": "الِاسْتِمَاعُ: بَيْنَ الْمَدِينَةِ وَالْقَرْيَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan membandingkan desa dan kota dengan pola أَكْبَرُ مِنْ / أَهْدَأُ مِنْ + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u26-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Membandingkan Suasana Desa dan Kota",
+          "subtitle": "Perhatikan pola Isim Tafdhil (أَكْبَرُ، أَهْدَأُ، أَنْظَفُ، أَجْمَلُ) dan Jamak Taksir (شَوَارِعُ، حُقُولٌ).",
+          "posterImage": "/images/unit26-madinah.svg",
+          "durationLabel": "1:04",
+          "dialogLines": [
+            {
+              "id": "u26d1",
+              "speaker": "Hasan (حَسَن)",
+              "speakerRole": "male",
+              "arabic": "أَيَّهُمَا تُفَضِّلُ لِلسَّكَنِ يَا رَيَّانُ: الْمَدِينَةَ أَمِ الْقَرْيَةَ؟",
+              "transliteration": "Ayyahumā tufaḍḍilu lis-sakani yā Rayyānu: al-madīnata amil-qaryata?",
+              "indonesian": "Manakah yang lebih kamu sukai untuk tempat tinggal wahai Rayyan: kota atau desa?",
+              "durationSec": 5,
+              "highlightToken": "تُفَضِّلُ"
+            },
+            {
+              "id": "u26d2",
+              "speaker": "Rayyan (رَيَّان)",
+              "speakerRole": "male",
+              "arabic": "أُفَضِّلُ الْقَرْيَةَ؛ لِأَنَّهَا أَهْدَأُ مِنَ الْمَدِينَةِ، وَهَوَاؤُهَا أَنْظَفُ وَحُقُولُهَا خَضْرَاءُ.",
+              "transliteration": "Ufaḍḍilul-qaryata; li'annahā ahda'u minal-madīnati, wa hawā'uhā anẓafu wa ḥuqūluhā khaḍrā'u.",
+              "indonesian": "Saya lebih suka desa; karena desa lebih tenang daripada kota, udaranya lebih bersih, dan ladang-ladangnya hijau.",
+              "durationSec": 6,
+              "highlightToken": "أَهْدَأُ مِنْ"
+            },
+            {
+              "id": "u26d3",
+              "speaker": "Hasan (حَسَن)",
+              "speakerRole": "male",
+              "arabic": "صَحِيحٌ، وَلٰكِنَّ الْمَدِينَةَ أَكْبَرُ مِنَ الْقَرْيَةِ وَفِيهَا جَامِعَاتٌ وَمُسْتَشْفَيَاتٌ وَشَوَارِعُ وَاسِعَةٌ.",
+              "transliteration": "Ṣaḥīḥun, wa lākinnal-madīnata akbaru minal-qaryati wa fīhā jāmi'ātun wa mustasyfayātun wa syawāri'u wāsi'atun.",
+              "indonesian": "Benar, tetapi kota lebih besar daripada desa dan di dalamnya ada universitas, rumah sakit, serta jalan-jalan yang luas.",
+              "durationSec": 6,
+              "highlightToken": "أَكْبَرُ مِنْ"
+            },
+            {
+              "id": "u26d4",
+              "speaker": "Rayyan (رَيَّان)",
+              "speakerRole": "male",
+              "arabic": "إِذَنْ نَعْمَلُ فِي الْمَدِينَةِ وَنَزُورُ الْقَرْيَةَ فِي الْعُطْلَةِ؛ فَمَنَاظِرُهَا أَجْمَلُ مِنْ كُلِّ مَكَانٍ!",
+              "transliteration": "Idzan na'malu fil-madīnati wa nazūrul-qaryata fil-'uṭlati; famanāẓiruhā ajmalu min kulli makānin!",
+              "indonesian": "Kalau begitu kita bekerja di kota dan mengunjungi desa saat liburan; pemandangannya lebih indah daripada tempat mana pun!",
+              "durationSec": 6,
+              "highlightToken": "أَجْمَلُ مِنْ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Mengapa Rayyan lebih menyukai tinggal di desa menurut dialog?",
+          "arabicPrompt": "لِأَنَّهَا أَهْدَأُ مِنَ الْمَدِينَةِ، وَهَوَاؤُهَا أَنْظَفُ",
+          "audioText": "أُفَضِّلُ الْقَرْيَةَ لِأَنَّهَا أَهْدَأُ مِنَ الْمَدِينَةِ وَهَوَاؤُهَا أَنْظَفُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Karena desa lebih tenang daripada kota dan udaranya lebih bersih" },
+            { "id": "b", "label": "Karena di desa terdapat banyak bandara dan gedung tinggi" },
+            { "id": "c", "label": "Karena di desa tidak ada sawah maupun pepohonan" },
+            { "id": "d", "label": "Karena di desa jalanannya lebih macet daripada kota" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَهْدَأُ مِنْ (lebih tenang daripada) + أَنْظَفُ (lebih bersih).",
+          "weakWordRef": {
+            "id": "ww-u26-ahda",
+            "unitId": "u26",
+            "arabic": "أَهْدَأُ مِنَ الْمَدِينَةِ",
+            "transliteration": "ahda'u minal-madīnati",
+            "meaning": "lebih tenang daripada kota",
+            "grammarNote": "أَهْدَأُ mengikuti pola أَفْعَلُ (tanpa tanwin, hamzah أ di awal & akhir).",
+            "distractorMeanings": [
+              "lebih ramai daripada pasar",
+              "lebih jauh daripada stasiun",
+              "lebih kecil daripada kelas"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa keunggulan kota yang disebutkan Hasan?",
+          "arabicPrompt": "الْمَدِينَةَ أَكْبَرُ مِنَ الْقَرْيَةِ وَفِيهَا جَامِعَاتٌ وَمُسْتَشْفَيَاتٌ",
+          "audioText": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ وَفِيهَا جَامِعَاتٌ وَمُسْتَشْفَيَاتٌ وَشَوَارِعُ وَاسِعَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Lebih besar dan memiliki universitas, rumah sakit, serta jalan-jalan yang luas" },
+            { "id": "b", "label": "Lebih kecil dan memiliki banyak ladang hijau" },
+            { "id": "c", "label": "Lebih sunyi karena tidak ada kendaraan" },
+            { "id": "d", "label": "Lebih murah biaya sewanya daripada semua desa" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "شَوَارِعُ (Jamak Taksir dari شَارِعٌ) + وَاسِعَةٌ (na'at mu'annats tunggal).",
+          "weakWordRef": {
+            "id": "ww-u26-syawari",
+            "unitId": "u26",
+            "arabic": "شَوَارِعُ وَاسِعَةٌ",
+            "transliteration": "syawāri'u wāsi'atun",
+            "meaning": "jalan-jalan yang luas",
+            "grammarNote": "شَوَارِعُ adalah Jamak Taksir (jamak benda) → sifatnya tunggal mu'annats (وَاسِعَةٌ).",
+            "distractorMeanings": [
+              "rumah-rumah yang kecil",
+              "ladang-ladang yang jauh",
+              "buku-buku yang tebal"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u26-n2",
+      "unitId": "u26",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Kota-Desa & Susun Perbandingan",
+      "arabicTitle": "الْمُفْرَدَاتُ وَجُمَلُ التَّفْضِيلِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata Jamak Taksir & Isim Tafdhil lalu susun kalimat perbandingan RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "بُيُوتُ الْقَرْيَةِ بَسِيطَةٌ وَحُقُولُهَا وَاسِعَةٌ",
+          "audioText": "بُيُوتُ الْقَرْيَةِ بَسِيطَةٌ وَحُقُولُهَا وَاسِعَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Rumah-rumah desa sederhana dan ladang-ladangnya luas" },
+            { "id": "b", "label": "Gedung-gedung kota tinggi dan pasarnya padat" },
+            { "id": "c", "label": "Buku-buku perpustakaan rapi dan raknya baru" },
+            { "id": "d", "label": "Kereta kota cepat dan tiketnya murah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بُيُوتٌ (jamak بَيْتٌ) dan حُقُولٌ (jamak حَقْلٌ) keduanya Jamak Taksir.",
+          "weakWordRef": {
+            "id": "ww-u26-mudun",
+            "unitId": "u26",
+            "arabic": "الْمُدُنُ وَالْقُرَى",
+            "transliteration": "al-mudunu wal-qurā",
+            "meaning": "kota-kota dan desa-desa",
+            "grammarNote": "مَدِينَةٌ ← مُدُنٌ; قَرْيَةٌ ← قُرًى (dua Jamak Taksir pokok).",
+            "distractorMeanings": [
+              "gunung-gunung dan laut",
+              "kamar-kamar dan jendela",
+              "guru-guru dan siswa"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ",
+          "audioText": "الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kereta api lebih cepat daripada bus" },
+            { "id": "b", "label": "Bus lebih besar daripada pesawat" },
+            { "id": "c", "label": "Desa lebih dekat daripada bandara" },
+            { "id": "d", "label": "Rumah lebih dingin daripada taman" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَرِيعٌ ← أَسْرَعُ مِنْ (lebih cepat daripada).",
+          "weakWordRef": {
+            "id": "ww-u26-asra",
+            "unitId": "u26",
+            "arabic": "أَسْرَعُ مِنْ / أَكْبَرُ مِنْ",
+            "transliteration": "asra'u min / akbaru min",
+            "meaning": "lebih cepat dari / lebih besar dari",
+            "grammarNote": "Isim Tafdhil mengikuti pola أَفْعَلُ (dhammah tunggal tanpa tanwin).",
+            "distractorMeanings": [
+              "lebih lambat dari / lebih jauh dari",
+              "lebih murah dari / lebih dekat dari",
+              "lebih lama dari / lebih sedikit dari"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u26-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · RTL",
+          "prompt": "Susun kalimat perbandingan berikut:",
+          "sourceSentence": "Kota lebih besar daripada desa.",
+          "audioText": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ",
+          "correctTokens": ["الْمَدِينَةُ", "أَكْبَرُ", "مِنَ", "الْقَرْيَةِ"],
+          "distractorTokens": ["أَكْبَرَةٌ", "كَبِيرَةٌ"],
+          "grammarNote": "Tetap pakai أَكْبَرُ meski subjeknya mu'annats (الْمَدِينَةُ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u26-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · RTL",
+          "prompt": "Susun kalimat perbandingan suasana desa berikut:",
+          "sourceSentence": "Udara desa lebih bersih daripada udara kota.",
+          "audioText": "هَوَاءُ الْقَرْيَةِ أَنْظَفُ مِنْ هَوَاءِ الْمَدِينَةِ",
+          "correctTokens": ["هَوَاءُ", "الْقَرْيَةِ", "أَنْظَفُ", "مِنْ", "هَوَاءِ", "الْمَدِينَةِ"],
+          "distractorTokens": ["نَظِيفٌ", "أَنْظَفٌ"],
+          "grammarNote": "أَنْظَفُ (tanpa tanwin) dari نَظِيفٌ."
+        }
+      ]
+    },
+    {
+      "id": "u26-n3",
+      "unitId": "u26",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Isim Tafdhil & Jamak Taksir",
+      "arabicTitle": "الْقَوَاعِدُ: اسْمُ التَّفْضِيلِ وَجَمْعُ التَّكْسِيرِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Bedah rumus pola أَفْعَلُ مِنْ untuk perbandingan dan pola Jamak Taksir benda tempat.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u26-n3-s1",
+          "badge": "Kaidah Mikro #26 · Sharf & Nahwu A2",
+          "title": "Isim Tafdhil (أَفْعَلُ مِنْ) & Jamak Taksir",
+          "arabicTitle": "اسْمُ التَّفْضِيلِ عَلَى وَزْنِ أَفْعَلَ وَجَمْعُ التَّكْسِيرِ",
+          "posterImage": "/images/unit26-madinah.svg",
+          "videoLines": [
+            {
+              "id": "u26g1",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "لِلْمُقَارَنَةِ بَيْنَ شَيْئَيْنِ نَسْتَعْمِلُ وَزْنَ «أَفْعَلُ مِنْ»: كَبِيرٌ ← أَكْبَرُ مِنْ، جَمِيلٌ ← أَجْمَلُ مِنْ.",
+              "transliteration": "Lil-muqāranati baina syai'aini nasta'milu wazna 'af'alu min': kabīrun → akbaru min, jamīlun → ajmalu min.",
+              "indonesian": "Untuk membandingkan dua hal, kita memakai pola «أَفْعَلُ مِنْ»: كَبِيرٌ → أَكْبَرُ مِنْ (lebih besar dari), جَمِيلٌ → أَجْمَلُ مِنْ (lebih indah dari).",
+              "durationSec": 6
+            },
+            {
+              "id": "u26g2",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "انْتَبِهْ! وَزْنُ «أَفْعَلُ» مَمْنُوعٌ مِنَ الصَّرْفِ فَلَا يَقْبَلُ التَّنْوِينَ، وَيَبْقَى مُفْرَدًا مُذَكَّرًا مَعَ «مِنْ».",
+              "transliteration": "Intabih! Waznu 'af'alu' mamnū'un minaṣ-ṣarfi falā yaqbalut-tanwīna, wa yabqā mufradan mudzakkaran ma'a 'min'.",
+              "indonesian": "Perhatikan! Pola «أَفْعَلُ» tidak menerima tanwin (أَكْبَرُ bukan أَكْبَرٌ), dan tetap berbentuk tunggal mudzakkar bila diikuti «مِنْ».",
+              "durationSec": 6
+            },
+            {
+              "id": "u26g3",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "وَأَمَّا جَمْعُ التَّكْسِيرِ فَتَتَغَيَّرُ صُورَةُ مُفْرَدِهِ: مَدِينَةٌ ← مُدُنٌ، قَرْيَةٌ ← قُرًى، شَارِعٌ ← شَوَارِعُ، مَسْجِدٌ ← مَسَاجِدُ.",
+              "transliteration": "Wa ammā jam'ut-taksīri fatataghayyaru ṣūratu mufradihi: madīnatun → mudunun, qaryatun → quran, syāri'un → syawāri'u, masjidun → masājidu.",
+              "indonesian": "Adapun Jamak Taksir berubah struktur huruf dari bentuk tunggalnya: مَدِينَةٌ → مُدُنٌ, قَرْيَةٌ → قُرًى, شَارِعٌ → شَوَارِعُ, مَسْجِدٌ → مَسَاجِدُ.",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Rumus Perbandingan أَفْعَلُ مِنْ & Jamak Taksir",
+          "ruleSummary": "Ambil 3 huruf akar kata sifat lalu masukkan ke cetakan «أَفْعَلُ» + «مِنْ». Untuk Jamak Taksir benda tak berakal, selalu gunakan kata sifat atau kata tunjuk tunggal mu'annats (هٰذِهِ الْمُدُنُ كَبِيرَةٌ).",
+          "colLeftHeader": "Bentuk Asal / Tunggal",
+          "colRightHeader": "Tafdhil (أَفْعَلُ) / Jamak Taksir",
+          "comparisons": [
+            {
+              "label": "كَبِيرٌ · صَغِيرٌ",
+              "masculine": "أَكْبَرُ مِنْ · أَصْغَرُ مِنْ",
+              "masculineMeaning": "lebih besar / lebih kecil dari",
+              "feminine": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ",
+              "feminineMeaning": "Kota lebih besar daripada desa"
+            },
+            {
+              "label": "جَمِيلٌ · هَادِئٌ",
+              "masculine": "أَجْمَلُ مِنْ · أَهْدَأُ مِنْ",
+              "masculineMeaning": "lebih indah / lebih tenang dari",
+              "feminine": "الْقَرْيَةُ أَهْدَأُ وَأَجْمَلُ",
+              "feminineMeaning": "Desa lebih tenang & lebih indah"
+            },
+            {
+              "label": "مَدِينَةٌ · قَرْيَةٌ",
+              "masculine": "مُدُنٌ · قُرًى",
+              "masculineMeaning": "kota-kota · desa-desa",
+              "feminine": "هٰذِهِ مُدُنٌ جَمِيلَةٌ",
+              "feminineMeaning": "Jamak benda → هٰذِهِ + جَمِيلَةٌ"
+            },
+            {
+              "label": "شَارِعٌ · مَسْجِدٌ",
+              "masculine": "شَوَارِعُ · مَسَاجِدُ",
+              "masculineMeaning": "jalan-jalan · masjid-masjid",
+              "feminine": "فِي الْمَدِينَةِ مَسَاجِدُ كَثِيرَةٌ",
+              "feminineMeaning": "Di kota ada masjid-masjid yang banyak"
+            }
+          ],
+          "keyTakeaway": "Kunci hafalan: «أَفْعَلُ» tak bertanwin (أَكْبَرُ، أَجْمَلُ، أَهْدَأُ، أَنْظَفُ) + «مِنْ» = perbandingan paling alami dalam Bahasa Arab Fusha!"
+        }
+      ]
+    },
+    {
+      "id": "u26-n4",
+      "unitId": "u26",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Tafdhil & Jamak Taksir",
+      "arabicTitle": "تَدْرِيبَاتُ التَّفْضِيلِ وَجَمْعِ التَّكْسِيرِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Latih bentuk Isim Tafdhil tanpa tanwin dan kesesuaian Jamak Taksir dalam kalimat.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk Isim Tafdhil yang benar untuk melengkapi kalimat berikut:",
+          "arabicPrompt": "الْحَدِيقَةُ فِي الْقَرْيَةِ ___ مِنَ الْحَدِيقَةِ فِي الْمَدِينَةِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أَجْمَلُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَجْمَلَةٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "جَمِيلَةٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَجْمَلُونَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Dengan مِنْ, Isim Tafdhil selalu tetap berbentuk أَفْعَلُ tanpa tanwin: أَجْمَلُ مِنْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Manakah pasangan Tunggal → Jamak Taksir yang 100% BENAR?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَدِينَةٌ ← مُدُنٌ · شَارِعٌ ← شَوَارِعُ · مَسْجِدٌ ← مَسَاجِدُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَدِينَةٌ ← مَدِينُونَ · شَارِعٌ ← شَارِعَاتٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "قَرْيَةٌ ← قَرْيُونَ · بَيْتٌ ← بَيْتُونَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَسْجِدٌ ← مَسْجِدُونَ · حَقْلٌ ← حَقْلَاتٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُدُنٌ، شَوَارِعُ، مَسَاجِدُ، قُرًى، بُيُوتٌ، حُقُولٌ semuanya termasuk Jamak Taksir."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Pilih kalimat dengan Jamak Taksir + sifat yang tepat:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "فِي الْمُدُنِ الْكَبِيرَةِ شَوَارِعُ وَاسِعَةٌ وَبُيُوتٌ عَالِيَةٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "فِي الْمُدُنِ الْكَبِيرُونَ شَوَارِعُ وَاسِعُونَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "هٰؤُلَاءِ بُيُوتٌ كَبِيرٌ فِي الْقَرْيَةِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "هٰذَا مَسَاجِدُ جَمِيلٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Jamak benda tak berakal (الْمُدُنِ، شَوَارِعُ، بُيُوتٌ) selalu disifati tunggal mu'annats (الْكَبِيرَةِ، وَاسِعَةٌ، عَالِيَةٌ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u26-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat perbandingan berikut:",
+          "sourceSentence": "Desa lebih tenang daripada kota.",
+          "audioText": "الْقَرْيَةُ أَهْدَأُ مِنَ الْمَدِينَةِ",
+          "correctTokens": ["الْقَرْيَةُ", "أَهْدَأُ", "مِنَ", "الْمَدِينَةِ"],
+          "distractorTokens": ["هَادِئَةٌ", "أَهْدَأٌ"],
+          "grammarNote": "أَهْدَأُ (Isim Tafdhil tanpa tanwin) + مِنَ الْمَدِينَةِ."
+        }
+      ]
+    },
+    {
+      "id": "u26-n5",
+      "unitId": "u26",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir · 3 Kalimat Perbandingan",
+      "arabicTitle": "الْكِتَابَةُ: تَعْبِيرُ الْمُقَارَنَةِ بَيْنَ الْمَدِينَةِ وَالْقَرْيَةِ",
+      "maharahLabel": "Kitabah (Ta'bir A2)",
+      "shortDescription": "Tulis 3 kalimat perbandingan desa & kota memakai pola Isim Tafdhil (أَكْبَرُ مِنْ، أَهْدَأُ مِنْ، أَجْمَلُ مِنْ) via TabirEditor.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u26-n5-s1",
+          "badge": "Kitabah A2 · Ta'bir Perbandingan (Unit 26)",
+          "level": "A2",
+          "prompt": "Tulislah 3 kalimat pendek yang membandingkan kota (الْمَدِينَةُ) dan desa (الْقَرْيَةُ) menggunakan pola Isim Tafdhil (أَكْبَرُ مِنْ / أَهْدَأُ مِنْ / أَنْظَفُ مِنْ / أَجْمَلُ مِنْ) serta Jamak Taksir!",
+          "topicArabic": "الْمُقَارَنَةُ بَيْنَ الْمَدِينَةِ وَالْقَرْيَةِ",
+          "guidelines": [
+            "Tulis minimal 3 kalimat lengkap berbahasa Arab Fusha.",
+            "Gunakan minimal 2 bentuk Isim Tafdhil (أَكْبَرُ مِنْ، أَهْدَأُ مِنْ، أَجْمَلُ مِنْ، أَنْظَفُ مِنْ).",
+            "Sertakan minimal 1 Jamak Taksir (مُدُنٌ، قُرًى، شَوَارِعُ، بُيُوتٌ، حُقُولٌ)."
+          ],
+          "minWords": 12,
+          "minSentences": 3,
+          "promptHints": [
+            { "arabic": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ", "meaning": "kota lebih besar dari desa" },
+            { "arabic": "الْقَرْيَةُ أَهْدَأُ مِنَ الْمَدِينَةِ", "meaning": "desa lebih tenang dari kota" },
+            { "arabic": "هَوَاءُ الْقَرْيَةِ أَنْظَفُ", "meaning": "udara desa lebih bersih" },
+            { "arabic": "فِي الْمَدِينَةِ شَوَارِعُ وَاسِعَةٌ", "meaning": "di kota ada jalan-jalan luas" }
+          ],
+          "targetKeywords": ["اكبر", "اهدا", "اجمل", "انظف", "المدينة", "القرية"],
+          "sampleReference": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ وَفِيهَا شَوَارِعُ وَاسِعَةٌ. أَمَّا الْقَرْيَةُ فَهِيَ أَهْدَأُ مِنَ الْمَدِينَةِ وَهَوَاؤُهَا أَنْظَفُ. مَنَاظِرُ الْحُقُولِ فِي الْقَرْيَةِ أَجْمَلُ مِنْ مَنَاظِرِ الْمَبَانِي.",
+          "grammarNote": "Mumtaz! Anda berhasil menulis karangan perbandingan desa & kota dengan Isim Tafdhil dan Jamak Taksir."
+        }
+      ]
+    },
+    {
+      "id": "u26-n6",
+      "unitId": "u26",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story & Kalam · Pesona Desa dan Kota",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: بَيْنَ الرِّيفِ وَالْمَدِينَةِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca teks deskriptif kota & desa (klik arti & audio) lalu latih Kalam membandingkan 2 tempat memakai أَفْعَلُ مِنْ.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u26-n6-s1",
+          "title": "Dua Wajah Kehidupan: Desa dan Kota",
+          "arabicTitle": "الْحَيَاةُ بَيْنَ الْقَرْيَةِ وَالْمَدِينَةِ",
+          "posterImage": "/images/unit26-madinah.svg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u26p1",
+              "speaker": "Deskripsi Kota",
+              "fullArabic": "تَتَمَيَّزُ الْمُدُنُ الْكَبِيرَةُ بِالشَّوَارِعِ الْوَاسِعَةِ وَالْجَامِعَاتِ وَالْمَكْتَبَاتِ الْعَامَّةِ، فَالْحَيَاةُ فِيهَا أَسْرَعُ.",
+              "fullIndonesian": "Kota-kota besar memiliki keistimewaan berupa jalan-jalan luas, universitas, dan perpustakaan umum, sehingga kehidupan di sana lebih cepat.",
+              "words": [
+                { "arabic": "تَتَمَيَّزُ", "transliteration": "tatamayyazu", "meaning": "memiliki keistimewaan", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْمُدُنُ", "transliteration": "al-mudunu", "meaning": "kota-kota", "grammarTag": "Jamak Taksir" },
+                { "arabic": "الْكَبِيرَةُ", "transliteration": "al-kabīratu", "meaning": "yang besar", "grammarTag": "Na'at Mu'annats" },
+                { "arabic": "بِالشَّوَارِعِ", "transliteration": "bisy-syawāri'i", "meaning": "dengan jalan-jalan", "grammarTag": "Jamak Taksir" },
+                { "arabic": "الْوَاسِعَةِ", "transliteration": "al-wāsi'ati", "meaning": "yang luas", "grammarTag": "Na'at" },
+                { "arabic": "وَالْجَامِعَاتِ", "transliteration": "wal-jāmi'āti", "meaning": "dan universitas", "grammarTag": "Jamak Mu'annats" },
+                { "arabic": "وَالْمَكْتَبَاتِ", "transliteration": "wal-maktabāti", "meaning": "dan perpustakaan", "grammarTag": "Jamak Mu'annats" },
+                { "arabic": "فَالْحَيَاةُ", "transliteration": "fal-ḥayātu", "meaning": "maka kehidupan", "grammarTag": "Mubtada'" },
+                { "arabic": "فِيهَا", "transliteration": "fīhā", "meaning": "di dalamnya", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "أَسْرَعُ.", "transliteration": "asra'u", "meaning": "lebih cepat", "grammarTag": "Isim Tafdhil" }
+              ]
+            },
+            {
+              "id": "u26p2",
+              "speaker": "Deskripsi Desa",
+              "fullArabic": "أَمَّا الْقُرَى فَهِيَ أَهْدَأُ مِنَ الْمُدُنِ؛ حَيْثُ تَمْتَدُّ الْحُقُولُ الْخَضْرَاءُ وَالْبُيُوتُ الْبَسِيطَةُ وَالْهَوَاءُ النَّقِيُّ.",
+              "fullIndonesian": "Adapun desa-desa lebih tenang daripada kota-kota; di mana terhampar ladang-ladang hijau, rumah-rumah sederhana, dan udara yang murni.",
+              "words": [
+                { "arabic": "أَمَّا", "transliteration": "ammā", "meaning": "adapun", "grammarTag": "Huruf Tafshil" },
+                { "arabic": "الْقُرَى", "transliteration": "al-qurā", "meaning": "desa-desa", "grammarTag": "Jamak Taksir" },
+                { "arabic": "فَهِيَ", "transliteration": "fahiya", "meaning": "maka ia", "grammarTag": "Dhamir" },
+                { "arabic": "أَهْدَأُ", "transliteration": "ahda'u", "meaning": "lebih tenang", "grammarTag": "Isim Tafdhil" },
+                { "arabic": "مِنَ", "transliteration": "mina", "meaning": "daripada", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمُدُنِ؛", "transliteration": "al-muduni", "meaning": "kota-kota", "grammarTag": "Jamak Taksir" },
+                { "arabic": "تَمْتَدُّ", "transliteration": "tamtaddu", "meaning": "terhampar", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْحُقُولُ", "transliteration": "al-ḥuqūlu", "meaning": "ladang-ladang", "grammarTag": "Jamak Taksir" },
+                { "arabic": "الْخَضْرَاءُ", "transliteration": "al-khaḍrā'u", "meaning": "yang hijau", "grammarTag": "Na'at" },
+                { "arabic": "وَالْبُيُوتُ", "transliteration": "wal-buyūtu", "meaning": "dan rumah-rumah", "grammarTag": "Jamak Taksir" },
+                { "arabic": "الْبَسِيطَةُ", "transliteration": "al-basīṭatu", "meaning": "yang sederhana", "grammarTag": "Na'at" },
+                { "arabic": "وَالْهَوَاءُ النَّقِيُّ.", "transliteration": "wal-hawā'un-naqiyyu", "meaning": "dan udara yang bersih", "grammarTag": "Na'at-Man'ut" }
+              ]
+            },
+            {
+              "id": "u26p3",
+              "speaker": "Kesimpulan",
+              "fullArabic": "وَلِكُلِّ مَكَانٍ جَمَالُهُ الْخَاصُّ: الْقَرْيَةُ أَجْمَلُ لِلرَّاحَةِ، وَالْمَدِينَةُ أَكْثَرُ فُرَصًا لِلْعَمَلِ وَالدِّرَاسَةِ.",
+              "fullIndonesian": "Dan setiap tempat memiliki keindahannya sendiri: desa lebih indah untuk beristirahat, sedangkan kota lebih banyak peluang untuk bekerja dan belajar.",
+              "words": [
+                { "arabic": "وَلِكُلِّ", "transliteration": "wa likulli", "meaning": "dan bagi setiap", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "مَكَانٍ", "transliteration": "makānin", "meaning": "tempat", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "جَمَالُهُ", "transliteration": "jamāluhu", "meaning": "keindahannya", "grammarTag": "Mubtada'" },
+                { "arabic": "الْقَرْيَةُ", "transliteration": "al-qaryatu", "meaning": "desa", "grammarTag": "Mubtada'" },
+                { "arabic": "أَجْمَلُ", "transliteration": "ajmalu", "meaning": "lebih indah", "grammarTag": "Isim Tafdhil" },
+                { "arabic": "لِلرَّاحَةِ،", "transliteration": "lir-rāḥati", "meaning": "untuk istirahat", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "وَالْمَدِينَةُ", "transliteration": "wal-madīnatu", "meaning": "dan kota", "grammarTag": "Mubtada'" },
+                { "arabic": "أَكْثَرُ", "transliteration": "aktsaru", "meaning": "lebih banyak", "grammarTag": "Isim Tafdhil" },
+                { "arabic": "فُرَصًا", "transliteration": "furaṣan", "meaning": "peluangnya", "grammarTag": "Tamyiz" },
+                { "arabic": "لِلْعَمَلِ وَالدِّرَاسَةِ.", "transliteration": "lil-'amali wad-dirāsati", "meaning": "untuk kerja dan studi", "grammarTag": "Jarr-Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa kesimpulan bacaan tentang perbandingan desa dan kota?",
+            "options": [
+              { "id": "a", "label": "Desa lebih indah untuk istirahat, sementara kota lebih banyak peluang kerja & studi" },
+              { "id": "b", "label": "Desa tidak memiliki udara bersih maupun rumah sederhana" },
+              { "id": "c", "label": "Kota tidak memiliki universitas maupun perpustakaan umum" },
+              { "id": "d", "label": "Kehidupan di desa jauh lebih cepat daripada di kota" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "الْقَرْيَةُ أَجْمَلُ لِلرَّاحَةِ، وَالْمَدِينَةُ أَكْثَرُ فُرَصًا لِلْعَمَلِ وَالدِّرَاسَةِ."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u26-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Bandingkan kota dan desa memakai أَكْبَرُ مِنْ dan أَهْدَأُ مِنْ:",
+          "arabicPhrase": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ، وَلٰكِنَّ الْقَرْيَةَ أَهْدَأُ وَأَجْمَلُ",
+          "transliteration": "Al-madīnatu akbaru minal-qaryati, wa lākinnal-qaryata ahda'u wa ajmalu",
+          "indonesianMeaning": "Kota lebih besar daripada desa, tetapi desa lebih tenang dan lebih indah",
+          "acceptableNormalized": ["المدينة اكبر من القرية", "ولكن القرية اهدا واجمل", "اكبر من القرية"],
+          "grammarNote": "Perpaduan indah Isim Tafdhil (أَكْبَرُ، أَهْدَأُ، أَجْمَلُ) dan لٰكِنَّ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u26-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ucapkan kalimat perbandingan udara desa dengan lantang:",
+          "arabicPhrase": "هَوَاءُ الْقَرْيَةِ أَنْظَفُ مِنْ هَوَاءِ الْمَدِينَةِ",
+          "transliteration": "Hawā'ul-qaryati anẓafu min hawā'il-madīnati",
+          "indonesianMeaning": "Udara desa lebih bersih daripada udara kota",
+          "acceptableNormalized": ["هواء القرية انظف", "من هواء المدينة", "انظف من"],
+          "grammarNote": "Ucapkan أَنْظَفُ tanpa tanwin (anẓafu, bukan anẓafun)."
+        }
+      ]
+    },
+    {
+      "id": "u26-n7",
+      "unitId": "u26",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 26 · 4 Maharah",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٦",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian campuran 4 maharah Unit 26 tanpa hint. Skor ≥80% membuka Unit 27 (Hari Raya & Tradisi).",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "الْقَرْيَةُ أَهْدَأُ مِنَ الْمَدِينَةِ وَفِيهَا حُقُولٌ خَضْرَاءُ وَبُيُوتٌ بَسِيطَةٌ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Desa lebih tenang daripada kota dan di dalamnya ada ladang hijau dan rumah sederhana" },
+            { "id": "b", "label": "Kota lebih sepi daripada desa dan memiliki banyak sawah" },
+            { "id": "c", "label": "Perpustakaan desa lebih luas daripada perpustakaan nasional" },
+            { "id": "d", "label": "Jalanan desa lebih ramai daripada pasar utama" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَهْدَأُ مِنْ + Jamak Taksir حُقُولٌ dan بُيُوتٌ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u26-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Tafdhil & Jamak Taksir",
+          "prompt": "Pilih kalimat perbandingan & Jamak Taksir yang 100% benar:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ، وَفِي الْمُدُنِ مَسَاجِدُ كَبِيرَةٌ وَشَوَارِعُ وَاسِعَةٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "الْمَدِينَةُ أَكْبَرَةٌ مِنَ الْقَرْيَةِ، وَفِي الْمُدُنِ مَسَاجِدُ كَبِيرُونَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الْقَرْيَةُ أَجْمَلٌ مِنَ الْمَدِينَةِ، وَهٰؤُلَاءِ بُيُوتٌ جَمِيلٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "الْمَدِينَةُ كَبِيرُ مِنَ الْقَرْيَةِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَكْبَرُ (tanpa ة/tanwin) + مَسَاجِدُ كَبِيرَةٌ + شَوَارِعُ وَاسِعَةٌ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u26-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Kitabah Imla'",
+          "prompt": "Dengarkan audio lalu ketik kalimat perbandingan berikut tanpa petunjuk:",
+          "audioText": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ",
+          "acceptableAnswers": ["المدينة أكبر من القرية", "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ"],
+          "grammarNote": "أَكْبَرُ (hamzah أ) + الْمَدِينَةُ dan الْقَرْيَةِ (ta' marbuthah ة)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u26-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat perbandingan keindahan desa berikut:",
+          "arabicPhrase": "مَنَاظِرُ الْقَرْيَةِ أَجْمَلُ مِنْ مَنَاظِرِ الْمَدِينَةِ",
+          "transliteration": "Manāẓirul-qaryati ajmalu min manāẓiril-madīnati",
+          "indonesianMeaning": "Pemandangan desa lebih indah daripada pemandangan kota",
+          "hideHints": true,
+          "acceptableNormalized": ["مناظر القرية اجمل", "من مناظر المدينة", "اجمل من"],
+          "grammarNote": "Mumtaz! Unit 26 tuntas dan Unit 27 (Hari Raya & Tradisi) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

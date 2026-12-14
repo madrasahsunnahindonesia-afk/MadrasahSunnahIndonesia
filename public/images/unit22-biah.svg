@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="360" width="960" height="180" fill="#efe6d3"/>
+  <line x1="0" y1="360" x2="960" y2="360" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Courtyard arched wall -->
+  <rect x="60" y="90" width="840" height="270" rx="16" fill="#f6f1e6" stroke="#d6ccb8" stroke-width="2.5"/>
+  <path d="M360 360 V190 C360 128 412 96 480 96 C548 96 600 128 600 190 V360 Z" fill="#eaf3ee" stroke="#1b4332" stroke-width="3.5"/>
+  <path d="M382 360 V195 C382 146 424 120 480 120 C536 120 578 146 578 195 V360 Z" fill="#fcfaf5" stroke="#a8c9b8" stroke-width="2"/>
+  <!-- Sun disc -->
+  <circle cx="480" cy="176" r="28" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2.5"/>
+  <!-- Young olive & green trees -->
+  <rect x="172" y="255" width="18" height="105" rx="6" fill="#9a4e1c"/>
+  <circle cx="181" cy="222" r="56" fill="#1b4332"/>
+  <circle cx="148" cy="240" r="34" fill="#2d5e49"/>
+  <circle cx="212" cy="244" r="32" fill="#2d5e49"/>
+  <rect x="770" y="255" width="18" height="105" rx="6" fill="#9a4e1c"/>
+  <circle cx="779" cy="222" r="56" fill="#1b4332"/>
+  <circle cx="748" cy="244" r="32" fill="#2d5e49"/>
+  <circle cx="812" cy="240" r="34" fill="#2d5e49"/>
+  <!-- Clean garden path -->
+  <path d="M405 360 L325 540 H635 L555 360 Z" fill="#fcfaf5" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Recycling bins (Terracotta & Forest Green) -->
+  <rect x="242" y="346" width="66" height="92" rx="10" fill="#1b4332" stroke="#122e22" stroke-width="3"/>
+  <rect x="234" y="334" width="82" height="16" rx="6" fill="#122e22"/>
+  <circle cx="275" cy="392" r="14" stroke="#fcfaf5" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <rect x="318" y="354" width="60" height="84" rx="10" fill="#9a4e1c" stroke="#723813" stroke-width="3"/>
+  <rect x="310" y="342" width="76" height="15" rx="6" fill="#723813"/>
+  <path d="M338 396 L348 384 L358 396" stroke="#fcfaf5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Watering can & newly planted sapling -->
+  <ellipse cx="640" cy="432" rx="44" ry="12" fill="#d6ccb8"/>
+  <rect x="636" y="366" width="8" height="62" rx="4" fill="#9a4e1c"/>
+  <ellipse cx="622" cy="382" rx="20" ry="10" transform="rotate(-25 622 382)" fill="#1b4332"/>
+  <ellipse cx="658" cy="376" rx="20" ry="10" transform="rotate(25 658 376)" fill="#1b4332"/>
+  <rect x="692" y="374" width="64" height="52" rx="10" fill="#f9efe6" stroke="#9a4e1c" stroke-width="3"/>
+  <path d="M692 396 L656 376" stroke="#9a4e1c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M756 382 C776 382 776 416 756 416" stroke="#9a4e1c" stroke-width="4" fill="none"/>
+  <!-- Sparkles of cleanliness -->
+  <path d="M480 280 L486 296 L502 302 L486 308 L480 324 L474 308 L458 302 L474 296 Z" fill="#9a4e1c" opacity="0.45"/>
+</svg>

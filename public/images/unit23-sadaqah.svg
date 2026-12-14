@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="365" width="960" height="175" fill="#f1e8d6"/>
+  <line x1="0" y1="365" x2="960" y2="365" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Sunlit study room window -->
+  <rect x="330" y="64" width="300" height="220" rx="18" fill="#f6f1e6" stroke="#1b4332" stroke-width="3.5"/>
+  <line x1="480" y1="64" x2="480" y2="284" stroke="#d6ccb8" stroke-width="2.5"/>
+  <line x1="330" y1="174" x2="630" y2="174" stroke="#d6ccb8" stroke-width="2.5"/>
+  <circle cx="556" cy="118" r="24" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <!-- Collaborative study table -->
+  <rect x="170" y="330" width="620" height="26" rx="8" fill="#9a4e1c" stroke="#723813" stroke-width="3"/>
+  <rect x="215" y="356" width="24" height="120" rx="5" fill="#723813"/>
+  <rect x="721" y="356" width="24" height="120" rx="5" fill="#723813"/>
+  <!-- Two open shared notebooks side by side -->
+  <path d="M265 326 L345 316 V246 L265 256 Z" fill="#ffffff" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M345 316 L425 326 V256 L345 246 Z" fill="#fcfaf5" stroke="#1b4332" stroke-width="2.5"/>
+  <line x1="282" y1="274" x2="332" y2="268" stroke="#9a4e1c" stroke-width="2.5"/>
+  <line x1="282" y1="292" x2="332" y2="286" stroke="#d6ccb8" stroke-width="2.5"/>
+  <line x1="358" y1="268" x2="408" y2="274" stroke="#1b4332" stroke-width="2.5"/>
+  <line x1="358" y1="286" x2="408" y2="292" stroke="#d6ccb8" stroke-width="2.5"/>
+  <!-- Second notebook & shared pen -->
+  <path d="M475 326 L555 316 V246 L475 256 Z" fill="#ffffff" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M555 316 L635 326 V256 L555 246 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2.5"/>
+  <line x1="492" y1="274" x2="542" y2="268" stroke="#1b4332" stroke-width="2.5"/>
+  <line x1="568" y1="268" x2="618" y2="274" stroke="#9a4e1c" stroke-width="2.5"/>
+  <!-- Book stack on left -->
+  <rect x="190" y="294" width="64" height="16" rx="4" fill="#1b4332" stroke="#122e22" stroke-width="2"/>
+  <rect x="196" y="278" width="56" height="16" rx="4" fill="#9a4e1c" stroke="#723813" stroke-width="2"/>
+  <rect x="200" y="262" width="50" height="16" rx="4" fill="#eaf3ee" stroke="#1b4332" stroke-width="2"/>
+  <!-- Two warm tea mugs (symbolizing friendship) -->
+  <rect x="668" y="286" width="38" height="42" rx="8" fill="#ffffff" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M706 296 C718 296 718 318 706 318" stroke="#1b4332" stroke-width="3" fill="none"/>
+  <rect x="724" y="292" width="36" height="36" rx="8" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M760 300 C770 300 770 320 760 320" stroke="#9a4e1c" stroke-width="3" fill="none"/>
+  <!-- Hanging warm brass lamp -->
+  <line x1="480" y1="0" x2="480" y2="54" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M446 72 L480 50 L514 72 Z" fill="#9a4e1c" stroke="#723813" stroke-width="2.5"/>
+</svg>

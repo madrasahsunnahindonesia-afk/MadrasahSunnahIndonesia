@@ -23,14 +23,14 @@ export const SECTIONS: SectionMeta[] = [
     title: "Section 2 · Harian",
     shortLabel: "A2 Harian",
     arabicTitle: "الْحَيَاةُ الْيَوْمِيَّةُ",
-    subtitle: "Sewa Rumah, Kesehatan, Transportasi, Inna/Kana, Mashdar & Nafi",
+    subtitle: "Inna/Kana, Manshub/Majzum, Fi'il Amr, Maushul, Tafdhil, Af'al Khamsah & Jadzr",
     description:
-      "Mengembangkan kemandirian percakapan sehari-hari: menyewa tempat tinggal, konsultasi kesehatan, transportasi, hobi, transaksi pasar, surat-menyurat, dan adab bertamu dilengkapi keyboard Arab A2 & detektor ejaan hamzah/ta' marbuthah.",
+      "Menuntaskan seluruh 14 Unit Level A2: sewa tempat tinggal, kesehatan, transportasi, hobi, pasar, komunikasi, adab, kebersihan, ta'awun, akhlak, perpustakaan, kota-desa, hari raya, hingga cerita hikmah ber-akar kata (Jadzr) dilengkapi detektor Hamzah, ة/ت & Alif Fariqah.",
     unitCount: 14,
     checkpointCount: 2,
     kitabahTier: "A2_KEYBOARD",
     kitabahSummary:
-      "Keyboard Arab A2 (Hamzah & ة/ت), Detektor Ejaan Imla' & Ta'bir Awal",
+      "Keyboard Arab A2 (Hamzah, ة/ت, Alif Fariqah) & Ta'bir 3–5 Kalimat AI",
     status: "active",
     previewUnits: [],
   },

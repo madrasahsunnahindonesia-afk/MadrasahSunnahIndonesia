@@ -1,0 +1,212 @@
+{
+  "id": "cp04",
+  "checkpointNumber": 4,
+  "title": "Checkpoint 4 · Ujian Kenaikan ke Section 3 (Level B1)",
+  "arabicTitle": "الِاخْتِبَارُ النِّهَائِيُّ لِلْمُسْتَوَى الثَّانِي (A2)",
+  "subtitle": "12 soal komprehensif lintas Unit 15–28 mencakup 4 maharah (termasuk imla' audio Alif Fariqah & ta'bir 4 kalimat via TabirEditor) tanpa hint. Skor ≥80% menganugerahkan lencana Dasar A2 & membuka Section 3 (Level B1).",
+  "unitsCovered": "Unit 15 – Unit 28 (Seluruh Section 2 · Level A2)",
+  "passThresholdPercent": 80,
+  "xpReward": 200,
+  "badgeId": "dasar-a2",
+  "badgeTitle": "Dasar A2",
+  "badgeArabic": "إِتْقَانُ الْمُسْتَوَى الثَّانِي (A2)",
+  "unlocksSectionId": 3,
+  "isSectionGraduation": true,
+  "graduationLevel": "A2",
+  "estimatedVocabMastered": 880,
+  "estimatedVocabLabel": "~850–900",
+  "steps": [
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s1",
+      "maharah": "istima",
+      "badge": "Soal 1/12 · Istima' (Unit 15 & 16)",
+      "prompt": "Dengarkan audio percakapan berikut tanpa teks lalu pilih pernyataan yang tepat:",
+      "audioText": "إِنَّ الشَّقَّةَ نَظِيفَةٌ، وَفِيهَا غُرْفَتَانِ وَاسِعَتَانِ، لٰكِنَّ الْإِيجَارَ مُرْتَفِعٌ قَلِيلًا",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Apartemen itu bersih dan memiliki 2 kamar luas, tetapi biaya sewanya sedikit tinggi" },
+        { "id": "b", "label": "Rumah sakit memiliki 2 dokter dan biaya obatnya sangat murah" },
+        { "id": "c", "label": "Perpustakaan baru buka dua jam setiap hari Ahad" },
+        { "id": "d", "label": "Kereta pagi terlambat dua jam karena hujan lebat" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "إِنَّ الشَّقَّةَ نَظِيفَةٌ (Inna A–U) + غُرْفَتَانِ وَاسِعَتَانِ (Mutsanna) + لٰكِنَّ الْإِيجَارَ مُرْتَفِعٌ."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s2",
+      "maharah": "istima",
+      "badge": "Soal 2/12 · Istima' (Unit 22 & 23)",
+      "prompt": "Dengarkan audio nasihat berikut tanpa teks lalu pilih arti yang benar:",
+      "audioText": "لَا تَكْسَلْ فِي الدِّرَاسَةِ، وَاعْمَلْ بِجِدٍّ كَيْ تَنْجَحَ، فَلَمْ يَتَأَخَّرْ زَمِيلُكَ عَنْ مُسَاعَدَتِكَ",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Jangan malas belajar dan bekerjalah sungguh-sungguh agar berhasil, temanmu tidak terlambat membantumu" },
+        { "id": "b", "label": "Jangan lupa menyapu taman desa sebelum berangkat ke bandara" },
+        { "id": "c", "label": "Jangan makan makanan pedas sebelum mengunjungi nenek di hari raya" },
+        { "id": "d", "label": "Jangan membeli buku lama sebelum bertanya kepada pustakawan" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "لَا تَكْسَلْ & لَمْ يَتَأَخَّرْ (Majzum sukun) + كَيْ تَنْجَحَ (Manshub fathah)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s3",
+      "maharah": "qiraah",
+      "badge": "Soal 3/12 · Kana & Tashrif Madhi (Unit 17 & 19)",
+      "prompt": "Pilih kalimat dengan i'rab كَانَ/لَيْسَ dan ejaan Fi'il Madhi (ت vs ة) yang 100% tepat:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "كَانَ السَّفَرُ سَهْلًا، وَذَهَبْنَا إِلَى السُّوقِ فَاشْتَرَتْ أُمِّي هَدِيَّةً" },
+        { "id": "b", "label": "Opsi B", "arabic": "كَانَ السَّفَرَ سَهْلٌ، وَذَهَبْنَا إِلَى السُّوقِ فَاشْتَرَةْ أُمِّي هَدِيَّتً" },
+        { "id": "c", "label": "Opsi C", "arabic": "لَيْسَ الْقِطَارَ سَرِيعٌ، وَدَفَعَةُ الْفَاتُورَتَ أَمْسِ" },
+        { "id": "d", "label": "Opsi D", "arabic": "أَصْبَحَ الْجَوَّ بَارِدٌ، وَبَاعَتْ التَّاجِرُ الْقُمَاشَ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "كَانَ = U–A (السَّفَرُ سَهْلًا); fi'il madhi mu'annats اشْتَرَتْ memakai ت maftuhah, isim هَدِيَّةً memakai ة."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s4",
+      "maharah": "qiraah",
+      "badge": "Soal 4/12 · Fi'il Amr & Hamzah (Unit 24)",
+      "prompt": "Pilih pasangan kalimat perintah (Fi'il Amr) dengan dhamir & Hamzah Washal/Qatha' yang 100% BENAR:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "يَا طُلَّابُ، اصْدُقُوا وَأَكْرِمُوا الضَّيْفَ؛ وَيَا طَالِبَاتُ، احْفَظْنَ الْأَمَانَةَ" },
+        { "id": "b", "label": "Opsi B", "arabic": "يَا طُلَّابُ، أَصْدُقُوا وَاكْرِمُوا الضَّيْفَ؛ وَيَا طَالِبَاتُ، إِحْفَظُوا الْأَمَانَةَ" },
+        { "id": "c", "label": "Opsi C", "arabic": "يَا طُلَّابُ، اصْدُقْ وَأَكْرِمِي الضَّيْفَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "يَا طَالِبَاتُ، أُصْدُقُوا وَاحْفَظِي الْأَمَانَةَ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "اصْدُقُوا & احْفَظْنَ (Tsulatsi → Hamzah Washal ا); أَكْرِمُوا (Ruba'i أَفْعَلَ → Hamzah Qatha' أ)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s5",
+      "maharah": "qiraah",
+      "badge": "Soal 5/12 · Isim Maushul (Unit 25)",
+      "prompt": "Pilih kalimat dengan penggunaan الَّذِي، الَّتِي، dan الَّذِينَ yang 100% tepat:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "قَرَأْتُ الْكُتُبَ الَّتِي أَلَّفَهَا الْعُلَمَاءُ الَّذِينَ خَدَمُوا الْعِلْمَ" },
+        { "id": "b", "label": "Opsi B", "arabic": "قَرَأْتُ الْكُتُبَ الَّذِينَ أَلَّفَهَا الْعُلَمَاءُ الَّتِي خَدَمُوا الْعِلْمَ" },
+        { "id": "c", "label": "Opsi C", "arabic": "هٰذِهِ هِيَ الْمَكْتَبَةُ الَّذِي اسْتَعَرْتُ مِنْهَا الْكِتَابَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "هٰذَا هُوَ الْمُؤَلِّفُ الَّتِي كَتَبَ الْقِصَّةَ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "الْكُتُبَ (jamak benda) → الَّتِي; الْعُلَمَاءُ (jamak berakal lk) → الَّذِينَ."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s6",
+      "maharah": "qiraah",
+      "badge": "Soal 6/12 · Isim Tafdhil & Jamak Taksir (Unit 26)",
+      "prompt": "Manakah kalimat perbandingan desa & kota yang benar kaidah Tafdhil & Jamak Taksirnya?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "الْمَدِينَةُ أَكْبَرُ مِنَ الْقَرْيَةِ، وَلٰكِنَّ الْقُرَى أَهْدَأُ وَفِيهَا حُقُولٌ خَضْرَاءُ" },
+        { "id": "b", "label": "Opsi B", "arabic": "الْمَدِينَةُ أَكْبَرَةٌ مِنَ الْقَرْيَةِ، وَفِيهَا شَوَارِعُ وَاسِعُونَ" },
+        { "id": "c", "label": "Opsi C", "arabic": "الْقَرْيَةُ أَجْمَلٌ مِنَ الْمَدِينَةِ، وَهٰؤُلَاءِ بُيُوتٌ بَسِيطٌ" },
+        { "id": "d", "label": "Opsi D", "arabic": "الْمُدُنُ أَكْبَرُونَ مِنَ الْقُرَى" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "أَكْبَرُ & أَهْدَأُ tanpa tanwin/ta' marbuthah; الْقُرَى & حُقُولٌ adalah Jamak Taksir."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s7",
+      "maharah": "qiraah",
+      "badge": "Soal 7/12 · Af'al Khamsah & Alif Fariqah (Unit 27)",
+      "prompt": "Pilih kalimat hari raya dengan aturan pembuangan ن dan Alif Fariqah (وا) yang 100% BENAR:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "الْأَقَارِبُ يَتَبَادَلُونَ التَّهَانِيَ، وَلَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ، وَلَمْ يَذْهَبُوا إِلَى السُّوقِ" },
+        { "id": "b", "label": "Opsi B", "arabic": "الْأَقَارِبُ يَتَبَادَلُوا التَّهَانِيَ، وَلَنْ يَتْرُكُونَ صِلَةَ الرَّحِمِ، وَلَمْ يَذْهَبُو" },
+        { "id": "c", "label": "Opsi C", "arabic": "اجْتَمَعُو كَيْ يَفْرَحُونَ بِالْعِيدِ وَيُقَدِّمُوا الْهَدَايَا" },
+        { "id": "d", "label": "Opsi D", "arabic": "يَا طُلَّابُ، لَا تَتْرُكُونَ الصَّلَاةَ وَالْأَمَانَةَ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "Marfu' tetap ن (يَتَبَادَلُونَ); setelah لَنْ/لَمْ buang ن + Alif Fariqah (يَتْرُكُوا / يَذْهَبُوا)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp04-s8",
+      "maharah": "qiraah",
+      "badge": "Soal 8/12 · Tashrif Istilahi & Jadzr (Unit 28)",
+      "prompt": "Manakah analisis akar 3 huruf (Jadzr) dan pola Isim Fa'il / Maf'ul yang 100% tepat?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "ع-ل-م: عَالِمٌ (Isim Fa'il) · مَعْلُومٌ (Isim Maf'ul) · اعْلَمْ (Fi'il Amr)" },
+        { "id": "b", "label": "Opsi B", "arabic": "ك-ت-ب: مَكْتُوبٌ (Isim Fa'il) · كَاتِبٌ (Isim Maf'ul)" },
+        { "id": "c", "label": "Opsi C", "arabic": "ف-ت-ح: مَفْتُوحٌ akarnya adalah م-ف-ت" },
+        { "id": "d", "label": "Opsi D", "arabic": "ح-ف-ظ: احْفَظْ adalah Isim Maf'ul" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "فَاعِلٌ (عَالِمٌ) = pelaku; مَفْعُولٌ (مَعْلُومٌ) = objek yang diketahui; اعْلَمْ = Fi'il Amr."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp04-s9",
+      "maharah": "kitabah",
+      "badge": "Soal 9/12 · Kitabah Imla' Alif Fariqah (Unit 27)",
+      "prompt": "Dengarkan audio lalu ketik kalimat jamak dengan لَمْ tanpa petunjuk (perhatikan buang ن & Alif Fariqah وا!):",
+      "audioText": "لَمْ يَذْهَبُوا إِلَى السُّوقِ",
+      "hideHints": true,
+      "strictSpelling": true,
+      "expectedArabic": "لَمْ يَذْهَبُوا إِلَى السُّوقِ",
+      "acceptableAnswers": ["لم يذهبوا إلى السوق", "لَمْ يَذْهَبُوا إِلَى السُّوقِ"],
+      "grammarNote": "لَمْ يَذْهَبُوا (buang ن + Alif Fariqah وا) + إِلَى (hamzah bawah إ)."
+    },
+    {
+      "kind": "word_bank",
+      "id": "cp04-s10",
+      "maharah": "kitabah",
+      "badge": "Soal 10/12 · Susun Kalimat RTL (Unit 22 & 25)",
+      "prompt": "Susun kalimat majemuk (Mudhari' Manshub + Isim Maushul) berikut tanpa petunjuk:",
+      "sourceSentence": "Saya ingin membaca buku yang ada di perpustakaan.",
+      "hideHints": true,
+      "correctTokens": ["أُرِيدُ", "أَنْ", "أَقْرَأَ", "الْكِتَابَ", "الَّذِي", "فِي", "الْمَكْتَبَةِ"],
+      "distractorTokens": ["أَقْرَأُ", "الَّتِي", "الَّذِينَ"],
+      "grammarNote": "أَنْ أَقْرَأَ (Manshub fathah) + الْكِتَابَ الَّذِي (Isim Maushul mudzakkar)."
+    },
+    {
+      "kind": "tabir_editor",
+      "id": "cp04-s11",
+      "badge": "Soal 11/12 · Kitabah Ta'bir A2 (4 Kalimat)",
+      "level": "A2",
+      "prompt": "Tulislah karangan singkat minimal 4 kalimat berbahasa Arab Fusha tentang kebiasaan membaca, kebersihan, atau kejujuran dengan memadukan kaidah Section 2 (إِنَّ / كَانَ / الَّذِي / كَيْ / أَفْعَلُ مِنْ)!",
+      "topicArabic": "تَعْبِيرُ التَّخَرُّجِ مِنَ الْمُسْتَوَى الثَّانِي (A2)",
+      "guidelines": [
+        "Tulis minimal 4 kalimat padu (minimal 16 kata Arab).",
+        "Padukan minimal 2 kaidah Section 2 (misalnya إِنَّ، كَانَ، كَيْ، لَمْ، الَّذِي، أَفْعَلُ مِنْ).",
+        "Klik «Koreksi Tulisan (AI)» dan raih skor kelayakan ≥70 sebelum menekan PERIKSA."
+      ],
+      "minWords": 16,
+      "minSentences": 4,
+      "promptHints": [
+        { "arabic": "إِنَّ الْمُطَالَعَةَ وَالصِّدْقَ مِفْتَاحُ النَّجَاحِ", "meaning": "sesungguhnya membaca dan jujur kunci sukses" },
+        { "arabic": "أَذْهَبُ إِلَى الْمَكْتَبَةِ كَيْ أَقْرَأَ الْكُتُبَ الْمُفِيدَةَ", "meaning": "saya ke perpustakaan agar membaca buku bermanfaat" },
+        { "arabic": "لَمْ أَتَأَخَّرْ عَنْ مُسَاعَدَةِ صَدِيقِي", "meaning": "saya tidak terlambat membantu temanku" },
+        { "arabic": "الْقَرْيَةُ أَهْدَأُ مِنَ الْمَدِينَةِ وَأَجْمَلُ", "meaning": "desa lebih tenang daripada kota dan lebih indah" }
+      ],
+      "targetKeywords": ["ان", "كي", "المكتبة", "الصدق", "الذي", "لم", "اجمل", "اهدا", "النظافة", "القراءة"],
+      "sampleReference": "إِنَّ الصِّدْقَ وَطَلَبَ الْعِلْمِ مِفْتَاحُ النَّجَاحِ فِي الْحَيَاةِ. أَذْهَبُ إِلَى الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ كَيْ أَقْرَأَ الْكُتُبَ الَّتِي تُوَسِّعُ ثَقَافَتِي. لَمْ أَتَأَخَّرْ عَنْ مُسَاعَدَةِ أَصْدِقَائِي فِي الدِّرَاسَةِ وَالنَّظَافَةِ. وَأُحِبُّ زِيَارَةَ الْقَرْيَةِ لِأَنَّهَا أَهْدَأُ مِنَ الْمَدِينَةِ وَهَوَاؤُهَا أَنْظَفُ.",
+      "grammarNote": "Mumtaz! Karangan 4 kalimat Anda membuktikan kesiapan penuh menuju Level B1 (Narasi)!"
+    },
+    {
+      "kind": "voice_shadowing",
+      "id": "cp04-s12",
+      "prompt": "Soal 12/12 · Kalam Penutup A2: Ucapkan kalimat tekad kenaikan menuju Level B1 berikut dengan lantang:",
+      "arabicPhrase": "مَنْ جَدَّ وَجَدَ، فَلَا تَكْسَلْ كَيْ تَنْجَحَ وَتَصِلَ إِلَى الْمُسْتَوَى الثَّالِثِ",
+      "transliteration": "Man jadda wajada, falā taksal kai tanjaḥa wa taṣila ilal-mustawats-tsālitsi",
+      "indonesianMeaning": "Siapa bersungguh-sungguh pasti berhasil, maka jangan malas agar engkau sukses dan mencapai Level Ketiga (B1)",
+      "hideHints": true,
+      "acceptableNormalized": ["من جد وجد", "فلا تكسل كي تنجح", "المستوى الثالث", "كي تنجح"],
+      "grammarNote": "Mabruk! Anda menuntaskan 12 soal Checkpoint 4 dan meraih lencana kelulusan Dasar A2!"
+    }
+  ]
+}

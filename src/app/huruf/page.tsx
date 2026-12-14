@@ -49,6 +49,14 @@ const IMLA_DICTATION_PROMPTS = [
     note: "أُخْلِفَ memakai hamzah qatha' atas (أ) dan berfathah setelah لَنْ.",
   },
   {
+    id: "imla-a2-u27",
+    label: "A2 U27 · لَمْ يَذْهَبُوا",
+    arabic: "لَمْ يَذْهَبُوا",
+    meaning: "Mereka tidak pergi (Af'al Khamsah buang ن + Alif Fariqah وا)",
+    strictSpelling: true,
+    note: "Setelah لَمْ (jazm), huruf ن pada يَذْهَبُونَ dibuang dan wajib diberi Alif Fariqah (ا): لَمْ يَذْهَبُوا.",
+  },
+  {
     id: "imla-u7-1",
     label: "A1 U7 · أَذْهَبُ",
     arabic: "أَذْهَبُ",

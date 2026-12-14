@@ -64,6 +64,43 @@ export default function ProfilPage() {
 
   const totalScopedNodes = scopedUnits.length * 7;
 
+  // Separate Section 1 (A1: X/14) & Section 2 (A2: Y/14) progress bars
+  const section1Stats = useMemo(() => {
+    const unitsDone = ACTIVE_SECTION_1_UNITS.filter((u) =>
+      isUnitCompleted(u.id)
+    ).length;
+    const nodesDone = ACTIVE_SECTION_1_UNITS.reduce(
+      (sum, u) => sum + getCompletedNodeCount(u.id),
+      0
+    );
+    const totalNodes = ACTIVE_SECTION_1_UNITS.length * 7;
+    return {
+      unitsDone,
+      totalUnits: ACTIVE_SECTION_1_UNITS.length,
+      nodesDone,
+      totalNodes,
+      pct: Math.round((nodesDone / Math.max(1, totalNodes)) * 100),
+    };
+  }, [getCompletedNodeCount, isUnitCompleted]);
+
+  const section2Stats = useMemo(() => {
+    const unitsDone = ACTIVE_SECTION_2_UNITS.filter((u) =>
+      isUnitCompleted(u.id)
+    ).length;
+    const nodesDone = ACTIVE_SECTION_2_UNITS.reduce(
+      (sum, u) => sum + getCompletedNodeCount(u.id),
+      0
+    );
+    const totalNodes = ACTIVE_SECTION_2_UNITS.length * 7;
+    return {
+      unitsDone,
+      totalUnits: ACTIVE_SECTION_2_UNITS.length,
+      nodesDone,
+      totalNodes,
+      pct: Math.round((nodesDone / Math.max(1, totalNodes)) * 100),
+    };
+  }, [getCompletedNodeCount, isUnitCompleted]);
+
   const { completedUnitsCount, completedScopedNodes, maharahMetrics } =
     useMemo(() => {
       let totalNodes = 0;
@@ -131,7 +168,7 @@ export default function ProfilPage() {
           {
             id: "qiraah",
             label: "Qira'ah",
-            subtitle: "Kaidah, Pola & Story",
+            subtitle: "Kaidah, Pola, Story & Jadzr",
             arabic: "الْقِرَاءَةُ",
             done: qiraahDone,
             total: qiraahMax,
@@ -167,10 +204,10 @@ export default function ProfilPage() {
 
   const scopeTitle =
     sectionScope === "all"
-      ? "Semua Section Aktif (A1 + A2 · Unit 1–21)"
+      ? "Semua Section Aktif (A1 + A2 · Unit 1–28)"
       : sectionScope === 1
         ? "Section 1 · Level A1 (Unit 1–14)"
-        : "Section 2 · Level A2 Paruh 1 (Unit 15–21)";
+        : "Section 2 · Level A2 Lengkap (Unit 15–28)";
 
   const cp1Badge = progress.earnedBadges.find(
     (b) => b.id === "fondasi-paruh-1"
@@ -179,7 +216,9 @@ export default function ProfilPage() {
   const cp3Badge = progress.earnedBadges.find(
     (b) => b.id === "dasar-a2-paruh-1"
   );
+  const cp4Badge = progress.earnedBadges.find((b) => b.id === "dasar-a2");
   const section2Unlocked = isSectionUnlocked(2);
+  const section3Unlocked = isSectionUnlocked(3);
 
   const handleExportProgress = () => {
     try {
@@ -187,7 +226,7 @@ export default function ProfilPage() {
         {
           app: "lisan-arab-mandiri",
           exportedAt: new Date().toISOString(),
-          version: 4,
+          version: 5,
           progress,
         },
         null,
@@ -278,9 +317,9 @@ export default function ProfilPage() {
         {/* Multi-Section Scope Selector */}
         <div className="no-print flex flex-wrap items-center gap-2">
           {[
-            { id: "all" as const, label: "Semua (A1 + A2 · 21 Unit)" },
+            { id: "all" as const, label: "Semua (A1 + A2 · 28 Unit)" },
             { id: 1 as const, label: "Section 1 · A1 (Unit 1–14)" },
-            { id: 2 as const, label: "Section 2 · A2 (Unit 15–21)" },
+            { id: 2 as const, label: "Section 2 · A2 (Unit 15–28)" },
           ].map((tab) => {
             const active = sectionScope === tab.id;
             return (
@@ -349,47 +388,109 @@ export default function ProfilPage() {
           </div>
         </div>
 
-        {/* Overall Scoped Progress Bar */}
+        {/* Separate Section 1 (A1: X/14) & Section 2 (A2: Y/14) Progress Bars */}
         <section
-          id="section-1-overall-progress"
-          className="print-certificate-sheet editorial-card p-5 sm:p-6 space-y-4 bg-[#ffffff]"
+          id="section-breakdown-bars"
+          className="print-certificate-sheet editorial-card p-5 sm:p-6 space-y-5 bg-[#ffffff]"
         >
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-                Kemajuan · {scopeTitle}
+                Ringkasan Kemajuan Per Section (A1 &amp; A2)
               </p>
               <h2 className="text-lg sm:text-xl font-bold text-[#1f2421] mt-0.5">
-                {completedUnitsCount} / {scopedUnits.length} Unit Tuntas ·{" "}
-                {completedScopedNodes} / {totalScopedNodes} Node
+                {section1Stats.unitsDone + section2Stats.unitsDone} / 28 Unit
+                Tuntas · {section1Stats.nodesDone + section2Stats.nodesDone} /
+                196 Node
               </h2>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {section2Unlocked && (
                 <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#eaf3ee] border border-[#1b4332] text-xs font-bold text-[#1b4332]">
                   <Unlock className="w-3.5 h-3.5" />
                   Section 2 (A2) Aktif
                 </span>
               )}
-              <span className="px-3 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums">
-                {scopePct}%
-              </span>
+              {section3Unlocked && (
+                <span
+                  id="profil-section3-unlocked-pill"
+                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold"
+                >
+                  <Award className="w-3.5 h-3.5" />
+                  Section 3 (B1) Siap Dimulai
+                </span>
+              )}
             </div>
           </div>
 
-          <div className="h-3.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
+          <div className="grid sm:grid-cols-2 gap-4">
+            {/* Section 1 (A1) Bar */}
             <div
-              className="h-full bg-[#1b4332] rounded-full transition-all duration-300"
-              style={{ width: `${Math.max(2, scopePct)}%` }}
-            />
+              id="progress-bar-section-1"
+              className="p-4 rounded-2xl bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] space-y-2.5"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#1b4332]">
+                    Section 1 · Level A1 (Fondasi)
+                  </span>
+                  <p className="text-sm font-bold text-[#1f2421] mt-0.5 tabular-nums">
+                    {section1Stats.unitsDone} / {section1Stats.totalUnits} Unit
+                    · {section1Stats.nodesDone}/{section1Stats.totalNodes} Node
+                  </p>
+                </div>
+                <span className="px-2.5 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
+                  {section1Stats.pct}%
+                </span>
+              </div>
+              <div className="h-3 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
+                <div
+                  className="h-full bg-[#1b4332] rounded-full transition-all duration-300"
+                  style={{ width: `${Math.max(2, section1Stats.pct)}%` }}
+                />
+              </div>
+              <p className="text-[11px] text-[#5c6660]">
+                Unit 1–14 · {cp2Badge ? "Lulus Fondasi A1 ✓" : "Target: Checkpoint 2"}
+              </p>
+            </div>
+
+            {/* Section 2 (A2) Bar */}
+            <div
+              id="progress-bar-section-2"
+              className="p-4 rounded-2xl bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] space-y-2.5"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#9a4e1c]">
+                    Section 2 · Level A2 (Harian)
+                  </span>
+                  <p className="text-sm font-bold text-[#1f2421] mt-0.5 tabular-nums">
+                    {section2Stats.unitsDone} / {section2Stats.totalUnits} Unit
+                    · {section2Stats.nodesDone}/{section2Stats.totalNodes} Node
+                  </p>
+                </div>
+                <span className="px-2.5 py-1 rounded-full bg-[#9a4e1c] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
+                  {section2Stats.pct}%
+                </span>
+              </div>
+              <div className="h-3 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
+                <div
+                  className="h-full bg-[#9a4e1c] rounded-full transition-all duration-300"
+                  style={{ width: `${Math.max(2, section2Stats.pct)}%` }}
+                />
+              </div>
+              <p className="text-[11px] text-[#5c6660]">
+                Unit 15–28 · {cp4Badge ? "Lulus Dasar A2 ✓" : "Target: Checkpoint 4"}
+              </p>
+            </div>
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5c6660]">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5c6660] pt-1 border-t border-[#e6dfd0]">
             <span>
               Total kurikulum penuh: {TOTAL_CURRICULUM_STATS.totalUnits} Unit (4
-              Section A1–B2) · Aktif sekarang: 21 Unit (147 Node)
+              Section A1–B2) · Aktif sekarang: 28 Unit (196 Node)
             </span>
-            {cp2Badge && (
+            {(cp2Badge || cp4Badge) && (
               <button
                 type="button"
                 onClick={() => window.print()}
@@ -418,7 +519,7 @@ export default function ProfilPage() {
               </p>
             </div>
             <span className="text-xs font-bold text-[#1b4332]">
-              Data Real-time
+              Akurasi Cakupan: {scopePct}%
             </span>
           </div>
 
@@ -479,19 +580,20 @@ export default function ProfilPage() {
           </div>
         </section>
 
-        {/* Lencana Pencapaian Checkpoint (CP1, CP2, CP3 & CP4 Preview) */}
+        {/* Lencana Pencapaian Checkpoint (CP1, CP2, CP3 & CP4 Aktif Penuh) */}
         <section className="editorial-card p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-bold text-[#1f2421]">
               Lencana Pencapaian Checkpoint (A1 &amp; A2)
             </h2>
             <span className="text-xs font-bold text-[#9a4e1c]">
-              {progress.earnedBadges.length} / 3 Aktif Diraih
+              {progress.earnedBadges.length} / 4 Aktif Diraih
             </span>
           </div>
           <div className="grid sm:grid-cols-2 gap-3">
             {/* CP1 */}
             <div
+              id="badge-card-cp1"
               className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
                 hasBadge("fondasi-paruh-1")
                   ? "bg-[#f9efe6] border-[#9a4e1c]"
@@ -531,6 +633,7 @@ export default function ProfilPage() {
 
             {/* CP2 */}
             <div
+              id="badge-card-cp2"
               className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
                 hasBadge("fondasi-a1")
                   ? "bg-[#eaf3ee] border-[#1b4332]"
@@ -608,23 +711,42 @@ export default function ProfilPage() {
               </div>
             </div>
 
-            {/* CP4 Preview */}
-            <div className="p-4 rounded-2xl border-[1.5px] bg-[#fcfaf5] border-[#d6ccb8] flex items-center gap-3.5 opacity-80">
-              <div className="w-12 h-12 rounded-xl bg-[#f6f1e6] text-[#7c857f] flex items-center justify-center shrink-0">
-                <Lock className="w-5 h-5" />
+            {/* CP4 Active Graduation Badge */}
+            <div
+              id="badge-card-cp4"
+              className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
+                hasBadge("dasar-a2")
+                  ? "bg-[#eaf3ee] border-[#1b4332]"
+                  : "bg-[#fcfaf5] border-[#d6ccb8]"
+              }`}
+            >
+              <div
+                className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${
+                  hasBadge("dasar-a2")
+                    ? "bg-[#1b4332] text-[#fcfaf5]"
+                    : "bg-[#f6f1e6] text-[#7c857f]"
+                }`}
+              >
+                {hasBadge("dasar-a2") ? (
+                  <Award className="w-6 h-6" />
+                ) : (
+                  <Lock className="w-5 h-5" />
+                )}
               </div>
               <div className="min-w-0">
                 <p className="text-sm font-bold text-[#1f2421]">
-                  Dasar A2 Penuh (CP 4)
+                  Dasar A2 (CP 4)
                 </p>
                 <p
-                  className="font-arabic-compact text-sm font-bold text-[#5c6660]"
+                  className="font-arabic-compact text-sm font-bold text-[#1b4332]"
                   dir="rtl"
                 >
                   إِتْقَانُ الْمُسْتَوَى الثَّانِي (A2)
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5">
-                  Lulus Checkpoint 4 setelah Unit 28 (Tahap 5)
+                  {cp4Badge
+                    ? `Lulus Checkpoint 4 (${cp4Badge.scorePercent}%) · Section 3 (B1) Siap Dimulai!`
+                    : "Lulus Checkpoint 4 (≥80%) setelah Unit 28"}
                 </p>
               </div>
             </div>
@@ -691,8 +813,8 @@ export default function ProfilPage() {
                   Mode Pratinjau Admin
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Membuka seluruh Section 1 &amp; Section 2 (Unit 1–21 · 147
-                  Node), Checkpoint 1–3, serta nyawa tak terbatas untuk
+                  Membuka seluruh Section 1 &amp; Section 2 (Unit 1–28 · 196
+                  Node), Checkpoint 1–4, serta nyawa tak terbatas untuk
                   pengujian langsung.
                 </p>
               </div>
@@ -728,9 +850,9 @@ export default function ProfilPage() {
                   Backup &amp; Pulihkan Progres (JSON)
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Unduh seluruh XP, streak, 147 Node A1–A2, lencana, dan Weak
-                  Words ke file JSON sebelum migrasi cloud Supabase, atau
-                  pulihkan dari backup sebelumnya.
+                  Unduh seluruh XP, streak, 196 Node A1–A2, lencana, dan Weak
+                  Words ke file JSON (tetap kompatibel dengan backup tahap
+                  sebelumnya).
                 </p>
               </div>
             </div>
@@ -799,9 +921,9 @@ export default function ProfilPage() {
             <button
               type="button"
               onClick={toggleAudioMute}
-              className="btn-secondary px-4 py-2 text-xs"
+              className="btn-secondary px-3.5 py-2 text-xs"
             >
-              {progress.audioMuted ? "Aktifkan Suara" : "Bisukan Suara"}
+              {progress.audioMuted ? "Aktifkan Suara" : "Bisukan"}
             </button>
           </div>
 
@@ -814,37 +936,39 @@ export default function ProfilPage() {
                   Nyawa Latihan ({progress.hearts}/{progress.maxHearts})
                 </p>
                 <p className="text-xs text-[#5c6660]">
-                  Pulihkan nyawa penuh kapan saja untuk sesi belajar mandiri.
+                  Pulihkan nyawa penuh kapan saja secara mandiri.
                 </p>
               </div>
             </div>
             <button
               type="button"
-              disabled={progress.hearts >= progress.maxHearts}
               onClick={refillHearts}
-              className="btn-secondary px-4 py-2 text-xs disabled:opacity-50"
+              className="btn-secondary px-3.5 py-2 text-xs"
             >
-              Pulihkan Penuh
+              Isi Penuh (5 ♥)
             </button>
           </div>
 
           {/* Reset Progress */}
-          <div className="pt-2 flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <p className="text-sm font-semibold text-[#b42318]">
-                Reset Seluruh Progres
-              </p>
-              <p className="text-xs text-[#5c6660]">
-                Mengembalikan XP, streak, node selesai, lencana, dan kata lemah
-                ke awal.
-              </p>
+          <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
+            <div className="flex items-center gap-3">
+              <RotateCcw className="w-5 h-5 text-[#b42318]" />
+              <div>
+                <p className="text-sm font-semibold text-[#1f2421]">
+                  Reset Progres Lokal
+                </p>
+                <p className="text-xs text-[#5c6660]">
+                  Menghapus XP, streak, node selesai, lencana, dan daftar Weak
+                  Words.
+                </p>
+              </div>
             </div>
             {confirmReset ? (
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setConfirmReset(false)}
-                  className="btn-secondary px-3.5 py-2 text-xs"
+                  className="btn-secondary px-3 py-1.5 text-xs"
                 >
                   Batal
                 </button>
@@ -853,21 +977,19 @@ export default function ProfilPage() {
                   onClick={() => {
                     resetProgress();
                     setConfirmReset(false);
-                    setBackupNotice(null);
                   }}
-                  className="btn-danger px-4 py-2 text-xs"
+                  className="btn-danger px-3.5 py-1.5 text-xs"
                 >
-                  Ya, Reset Sekarang
+                  Ya, Hapus Semua
                 </button>
               </div>
             ) : (
               <button
                 type="button"
                 onClick={() => setConfirmReset(true)}
-                className="btn-secondary px-4 py-2 text-xs text-[#b42318] inline-flex items-center gap-1.5"
+                className="px-3.5 py-2 rounded-xl border border-[#eab7b2] bg-[#fdf2f1] text-xs font-bold text-[#b42318] hover:bg-[#fbe5e3] cursor-pointer"
               >
-                <RotateCcw className="w-3.5 h-3.5" />
-                <span>Reset Progres</span>
+                Reset Progres
               </button>
             )}
           </div>

@@ -25,9 +25,17 @@ import unit18Raw from "@/data/unit-18.json";
 import unit19Raw from "@/data/unit-19.json";
 import unit20Raw from "@/data/unit-20.json";
 import unit21Raw from "@/data/unit-21.json";
+import unit22Raw from "@/data/unit-22.json";
+import unit23Raw from "@/data/unit-23.json";
+import unit24Raw from "@/data/unit-24.json";
+import unit25Raw from "@/data/unit-25.json";
+import unit26Raw from "@/data/unit-26.json";
+import unit27Raw from "@/data/unit-27.json";
+import unit28Raw from "@/data/unit-28.json";
 import checkpoint01Raw from "@/data/checkpoint-01.json";
 import checkpoint02Raw from "@/data/checkpoint-02.json";
 import checkpoint03Raw from "@/data/checkpoint-03.json";
+import checkpoint04Raw from "@/data/checkpoint-04.json";
 
 export interface GlossaryEntry {
   id: string;
@@ -44,8 +52,8 @@ export interface GlossaryEntry {
 /**
  * Modular Unit & Checkpoint Content Loader.
  * Section 1 (A1): unit-01.json .. unit-14.json + cp01, cp02
- * Section 2 (A2 Paruh 1): unit-15.json .. unit-21.json + cp03
- * Adding Units 22–56 requires only adding `unit-XX.json` and registering it here.
+ * Section 2 (A2): unit-15.json .. unit-28.json + cp03, cp04
+ * Adding Units 29–56 requires only adding `unit-XX.json` and registering it here.
  */
 const UNIT_CONTENT_REGISTRY: Record<string, UnitContent> = {
   u01: unit01Raw as unknown as UnitContent,
@@ -69,12 +77,20 @@ const UNIT_CONTENT_REGISTRY: Record<string, UnitContent> = {
   u19: unit19Raw as unknown as UnitContent,
   u20: unit20Raw as unknown as UnitContent,
   u21: unit21Raw as unknown as UnitContent,
+  u22: unit22Raw as unknown as UnitContent,
+  u23: unit23Raw as unknown as UnitContent,
+  u24: unit24Raw as unknown as UnitContent,
+  u25: unit25Raw as unknown as UnitContent,
+  u26: unit26Raw as unknown as UnitContent,
+  u27: unit27Raw as unknown as UnitContent,
+  u28: unit28Raw as unknown as UnitContent,
 };
 
 const CHECKPOINT_REGISTRY: Record<string, CheckpointExamContent> = {
   cp01: checkpoint01Raw as unknown as CheckpointExamContent,
   cp02: checkpoint02Raw as unknown as CheckpointExamContent,
   cp03: checkpoint03Raw as unknown as CheckpointExamContent,
+  cp04: checkpoint04Raw as unknown as CheckpointExamContent,
 };
 
 export function getUnitContent(unitId: string): UnitContent | null {
@@ -159,7 +175,7 @@ export function getUnitWeakWordSeeds(
 }
 
 /**
- * Collects all guidebook phrases across registered units (Units 1–21)
+ * Collects all guidebook phrases across registered units (Units 1–28)
  * optionally filtered by unitId and/or sectionId for live search in Muraja'ah.
  */
 export function getAllGlossaryEntries(

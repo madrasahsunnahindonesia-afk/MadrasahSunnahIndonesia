@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="370" width="960" height="170" fill="#f1e8d6"/>
+  <line x1="0" y1="370" x2="960" y2="370" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Classical niche arch -->
+  <path d="M290 370 V172 C290 96 376 52 480 52 C584 52 670 96 670 172 V370 Z" fill="#f6f1e6" stroke="#1b4332" stroke-width="4"/>
+  <path d="M316 370 V178 C316 116 388 78 480 78 C572 78 644 116 644 178 V370 Z" fill="#fcfaf5" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Framed calligraphy medallion -->
+  <circle cx="480" cy="170" r="56" fill="#eaf3ee" stroke="#1b4332" stroke-width="3"/>
+  <circle cx="480" cy="170" r="44" fill="none" stroke="#9a4e1c" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <path d="M454 172 Q480 148 506 172 Q480 194 454 172 Z" fill="#1b4332" opacity="0.22"/>
+  <circle cx="480" cy="170" r="10" fill="#9a4e1c"/>
+  <!-- Carved wooden Rehal (bookstand) & open Hadith manuscript -->
+  <path d="M370 398 L480 330 L590 398" stroke="#723813" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M398 440 L480 382 L562 440" stroke="#9a4e1c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M362 326 L480 356 L598 326 L582 264 L480 294 L378 264 Z" fill="#ffffff" stroke="#1b4332" stroke-width="3"/>
+  <line x1="480" y1="294" x2="480" y2="356" stroke="#9a4e1c" stroke-width="2.5"/>
+  <line x1="396" y1="292" x2="462" y2="310" stroke="#d6ccb8" stroke-width="3"/>
+  <line x1="392" y1="310" x2="462" y2="328" stroke="#d6ccb8" stroke-width="3"/>
+  <line x1="498" y1="310" x2="564" y2="292" stroke="#d6ccb8" stroke-width="3"/>
+  <line x1="498" y1="328" x2="568" y2="310" stroke="#d6ccb8" stroke-width="3"/>
+  <!-- Brass balance scale of honesty on left -->
+  <rect x="130" y="346" width="90" height="22" rx="6" fill="#9a4e1c"/>
+  <rect x="171" y="220" width="8" height="126" fill="#723813"/>
+  <line x1="114" y1="244" x2="236" y2="244" stroke="#9a4e1c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M114 244 L98 296 H130 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <path d="M236 244 L220 296 H252 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <!-- Lantern on right -->
+  <line x1="785" y1="0" x2="785" y2="160" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M758 186 L785 156 L812 186 L804 248 H766 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="3"/>
+  <circle cx="785" cy="216" r="12" fill="#9a4e1c" opacity="0.35"/>
+</svg>

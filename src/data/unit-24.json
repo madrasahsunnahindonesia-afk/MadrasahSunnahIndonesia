@@ -1,0 +1,713 @@
+{
+  "unitId": "u24",
+  "unitNumber": 24,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الْأَخْلَاقُ فِي الْإِسْلَامِ",
+  "indonesianTitle": "Akhlak & Hadits",
+  "guidebook": {
+    "unitId": "u24",
+    "arabicTitle": "الْأَخْلَاقُ فِي الْإِسْلَامِ",
+    "indonesianTitle": "Panduan Unit 24 · Akhlak & Hadits",
+    "overview": "Unit 24 menyajikan kisah teladan kejujuran dan hadits pendek akhlak mulia sambil membedah Fi'il Amr (kata kerja perintah) untuk seluruh dhamir lawan bicara (أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ) serta aturan penulisan Hamzah Washal (ا tanpa tanda ء pada tsulatsi seperti اصْدُقْ، احْفَظْ) vs Hamzah Qatha' (أ pada ruba'i pola أَفْعَلَ seperti أَكْرِمْ، أَحْسِنْ).",
+    "phrases": [
+      {
+        "arabic": "اصْدُقْ فِي قَوْلِكَ وَاحْفَظِ الْأَمَانَةَ",
+        "transliteration": "Uṣduq fī qaulika waḥfaẓil-amānata",
+        "indonesian": "Jujurlah dalam ucapanmu dan jagalah amanah",
+        "usage": "اصْدُقْ dan احْفَظْ memakai Hamzah Washal (ا polos tanpa ء) karena berasal dari fi'il tsulatsi 3 huruf"
+      },
+      {
+        "arabic": "أَكْرِمْ جَارَكَ وَأَحْسِنْ إِلَى وَالِدَيْكَ",
+        "transliteration": "Akrim jāraka wa aḥsin ilā wālidaika",
+        "indonesian": "Muliakanlah tetanggamu dan berbuat baiklah kepada kedua orang tuamu",
+        "usage": "أَكْرِمْ (dari أَكْرَمَ) & أَحْسِنْ (dari أَحْسَنَ) wajib memakai Hamzah Qatha' (أ) karena ruba'i 4 huruf"
+      },
+      {
+        "arabic": "اصْدُقُوا فِي أَقْوَالِكُمْ وَتَعَاوَنُوا عَلَى الْخَيْرِ",
+        "transliteration": "Uṣduqū fī aqwālikum wa ta'āwanū 'alal-khairi",
+        "indonesian": "Jujurlah kalian dalam ucapan kalian dan tolong-menolonglah dalam kebaikan",
+        "usage": "Fi'il Amr jamak mudzakkar (أَنْتُمْ) berakhiran wawu jamak + Alif Fariqah (وا)"
+      },
+      {
+        "arabic": "احْتَرِمِي الْمُعَلِّمَةَ وَاسْمَعِي النَّصِيحَةَ",
+        "transliteration": "Iḥtarimil-mu'allimata wasma'in-naṣīḥata",
+        "indonesian": "Hormatilah (wahai saudari) ibu guru dan dengarkanlah nasihat",
+        "usage": "Fi'il Amr mu'annats tunggal (أَنْتِ) berakhiran ya' mukhathabah (ـِي)"
+      },
+      {
+        "arabic": "عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+        "transliteration": "'Alaikum biṣ-ṣidqi, fa'innaṣ-ṣidqa yahdī ilal-birri",
+        "indonesian": "Hendaklah kalian berlaku jujur, karena sesungguhnya kejujuran membimbing kepada kebaikan",
+        "usage": "Potongan hadits shahih tentang keutamaan jujur (الصِّدْقُ) dan kebaikan (الْبِرُّ)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Amr Semua Dhamir & Aturan Hamzah Amr",
+      "explanation": "Fi'il Amr (perintah) berubah akhirannya mengikuti 5 lawan bicara: أَنْتَ (sukun: اصْدُقْ), أَنْتِ (ـِي: اصْدُقِي), أَنْتُمَا (ـَا: اصْدُقَا), أَنْتُمْ (ـُوا dengan Alif Fariqah: اصْدُقُوا), dan أَنْتُنَّ (ـْنَ: اصْدُقْنَ). Untuk penulisan hamzah awal: Amr dari fi'il 3 huruf (tsulatsi: كَتَبَ ← اكْتُبْ، صَدَقَ ← اصْدُقْ، حَفِظَ ← احْفَظْ) SELALU Hamzah Washal (ا polos); sedangkan Amr dari pola 4 huruf أَفْعَلَ (أَكْرَمَ ← أَكْرِمْ، أَحْسَنَ ← أَحْسِنْ، أَسْرِعْ) WAJIB Hamzah Qatha' (أ).",
+      "colLeftHeader": "Dhamir / Pola",
+      "colRightHeader": "Bentuk Fi'il Amr & Ejaan Hamzah",
+      "rows": [
+        {
+          "label": "أَنْتَ / أَنْتِ (Tsulatsi · Washal)",
+          "masculine": "اصْدُقْ / احْفَظْ",
+          "masculineMeaning": "jujurlah / jagalah (lk) · ا polos",
+          "feminine": "اصْدُقِي / احْفَظِي",
+          "feminineMeaning": "jujurlah / jagalah (pr) · ـِي"
+        },
+        {
+          "label": "أَنْتُمَا (Mutsanna · 2 Orang)",
+          "masculine": "اصْدُقَا فِي الْقَوْلِ",
+          "masculineMeaning": "jujurlah kalian berdua (ـَا)",
+          "feminine": "أَكْرِمَا الضَّيْفَ",
+          "feminineMeaning": "muliakanlah oleh kalian berdua (أ)"
+        },
+        {
+          "label": "أَنْتُمْ / أَنْتُنَّ (Jamak)",
+          "masculine": "اصْدُقُوا / أَكْرِمُوا",
+          "masculineMeaning": "jamak lk: ـُوا (wajib Alif Fariqah!)",
+          "feminine": "اصْدُقْنَ / أَكْرِمْنَ",
+          "feminineMeaning": "jamak pr: ـْنَ (nun niswah)"
+        },
+        {
+          "label": "Washal vs Qatha' Amr",
+          "masculine": "اكْتُبْ، اصْدُقْ، اسْمَعْ",
+          "masculineMeaning": "Tsulatsi (3 huruf) → ا polos (Washal)",
+          "feminine": "أَكْرِمْ، أَحْسِنْ، أَخْبِرْ",
+          "feminineMeaning": "Ruba'i أَفْعَلَ (4 huruf) → wajib أ (Qatha')"
+        }
+      ],
+      "memoryTip": "Ingat rumus kilat Hamzah Amr: 3 huruf (صَدَقَ، حَفِظَ، كَتَبَ) → ا polos tanpa hamzah (اصْدُقْ، احْفَظْ، اكْتُبْ). 4 huruf pola أَفْعَلَ (أَكْرَمَ، أَحْسَنَ) → wajib tanda hamzah أ (أَكْرِمْ، أَحْسِنْ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 24 (Imla' Hamzah Amr & Ta'bir Nasihat A2)",
+      "letters": ["اصْدُقْ", "أَكْرِمْ", "اصْدُقُوا", "أَحْسِنْ"],
+      "joinExample": "اصْدُقُوا فِي أَقْوَالِكُمْ، وَأَكْرِمُوا جِيرَانَكُمْ، وَاحْفَظُوا الْأَمَانَةَ.",
+      "note": "Latih pembedaan hamzah washal (اصْدُقْ) vs qatha' (أَكْرِمْ) pada imla' singkat, lalu tulis 3 kalimat nasihat akhlak via TabirEditor."
+    },
+    "culturalNote": "Hadits Nabi ﷺ «إِنَّمَا بُعِثْتُ لِأُتَمِّمَ صَالِحَ الْأَخْلَاقِ» menegaskan bahwa puncak keindahan ilmu dan bahasa adalah keluhuran akhlak."
+  },
+  "nodes": [
+    {
+      "id": "u24-n1",
+      "unitId": "u24",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Kisah Teladan Kejujuran",
+      "arabicTitle": "الِاسْتِمَاعُ: قِصَّةُ الصِّدْقِ وَالْأَمَانَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak kisah teladan kejujuran dan nasihat guru memakai Fi'il Amr semua dhamir + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u24-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Nasihat Kejujuran & Amanah di Madrasah",
+          "subtitle": "Perhatikan bentuk Fi'il Amr untuk tunggal (اصْدُقْ / أَكْرِمْ) dan jamak (احْفَظُوا / تَعَاوَنُوا).",
+          "posterImage": "/images/unit24-akhlaq.svg",
+          "durationLabel": "1:06",
+          "dialogLines": [
+            {
+              "id": "u24d1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "يَا أَبْنَائِي الطُّلَّابَ، اسْمَعُوا هٰذِهِ الْقِصَّةَ وَتَأَمَّلُوا فِيهَا جَيِّدًا.",
+              "transliteration": "Yā abnā'iṭ-ṭullāba, isma'ū hādzihil-qiṣṣata wa ta'ammalū fīhā jayyidan.",
+              "indonesian": "Wahai anak-anakku para pelajar, dengarkanlah kisah ini dan renungkanlah dengan baik.",
+              "durationSec": 5,
+              "highlightToken": "اسْمَعُوا"
+            },
+            {
+              "id": "u24d2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَجَدَ فَتًى صَغِيرٌ مِحْفَظَةَ نُقُودٍ فِي السُّوقِ، فَلَمْ يَأْخُذْهَا لِنَفْسِهِ بَلْ رَدَّهَا إِلَى صَاحِبِهَا.",
+              "transliteration": "Wajada fatan ṣaghīrun miḥfaẓata nuqūdin fis-sūqi, falam ya'khudzhā linafsihi bal raddahā ilā ṣāḥibihā.",
+              "indonesian": "Seorang anak muda menemukan dompet uang di pasar, ia tidak mengambilnya untuk dirinya sendiri melainkan mengembalikannya kepada pemiliknya.",
+              "durationSec": 6,
+              "highlightToken": "رَدَّهَا"
+            },
+            {
+              "id": "u24d3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "يَا طُلَّابُ، اصْدُقُوا فِي أَقْوَالِكُمْ، وَاحْفَظُوا الْأَمَانَةَ، وَأَكْرِمُوا كُلَّ إِنْسَانٍ!",
+              "transliteration": "Yā ṭullābu, uṣduqū fī aqwālikum, waḥfaẓul-amānata, wa akrimū kulla insānin!",
+              "indonesian": "Wahai para siswa, jujurlah kalian dalam ucapan kalian, jagalah amanah, dan muliakanlah setiap manusia!",
+              "durationSec": 6,
+              "highlightToken": "اصْدُقُوا"
+            },
+            {
+              "id": "u24d4",
+              "speaker": "Maryam (مَرْيَم)",
+              "speakerRole": "female",
+              "arabic": "مَا أَجْمَلَ هٰذِهِ الْقِصَّةَ! سَنُطَبِّقُ الصِّدْقَ وَالْأَمَانَةَ فِي حَيَاتِنَا الْيَوْمِيَّةِ.",
+              "transliteration": "Mā ajmala hādzihil-qiṣṣata! Sanuṭabbiquṣ-ṣidqa wal-amānata fī ḥayātinal-yaumiyyati.",
+              "indonesian": "Alangkah indahnya kisah ini! Kami akan mengamalkan kejujuran dan amanah dalam kehidupan sehari-hari.",
+              "durationSec": 5,
+              "highlightToken": "الصِّدْقَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa yang dilakukan anak muda dalam kisah Ustadz ketika menemukan dompet di pasar?",
+          "arabicPrompt": "رَدَّهَا إِلَى صَاحِبِهَا",
+          "audioText": "وَجَدَ فَتًى مِحْفَظَةَ نُقُودٍ فَرَدَّهَا إِلَى صَاحِبِهَا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Mengembalikannya kepada pemiliknya dengan amanah" },
+            { "id": "b", "label": "Membeli buku cerita dengan uang tersebut" },
+            { "id": "c", "label": "Meninggalkannya di tengah jalan" },
+            { "id": "d", "label": "Membawanya pulang untuk disimpan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "رَدَّهَا إِلَى صَاحِبِهَا = ia mengembalikannya kepada pemiliknya (رَدَّ + هَا).",
+          "weakWordRef": {
+            "id": "ww-u24-amanah",
+            "unitId": "u24",
+            "arabic": "احْفَظُوا الْأَمَانَةَ",
+            "transliteration": "iḥfaẓul-amānata",
+            "meaning": "jagalah (kalian) amanah",
+            "grammarNote": "احْفَظُوا = Fi'il Amr jamak mudzakkar (Hamzah Washal ا + Alif Fariqah وا).",
+            "distractorMeanings": [
+              "tulislah surat resmi",
+              "bersihkanlah meja makan",
+              "pinjamlah buku sejarah"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa tiga nasihat perintah (Fi'il Amr jamak) yang disampaikan Ustadz?",
+          "arabicPrompt": "اصْدُقُوا، وَاحْفَظُوا الْأَمَانَةَ، وَأَكْرِمُوا كُلَّ إِنْسَانٍ",
+          "audioText": "اصْدُقُوا فِي أَقْوَالِكُمْ وَاحْفَظُوا الْأَمَانَةَ وَأَكْرِمُوا كُلَّ إِنْسَانٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jujurlah, jagalah amanah, dan muliakanlah setiap manusia" },
+            { "id": "b", "label": "Duduklah, bukalah jendela, dan bacalah jadwal kereta" },
+            { "id": "c", "label": "Pergilah ke pasar, belilah buah, dan bayarlah tagihan" },
+            { "id": "d", "label": "Tidurlah lebih cepat, minumlah obat, dan istirahatlah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اصْدُقُوا & احْفَظُوا (Washal ا) vs أَكْرِمُوا (Qatha' أ).",
+          "weakWordRef": {
+            "id": "ww-u24-usduqu",
+            "unitId": "u24",
+            "arabic": "اصْدُقُوا فِي أَقْوَالِكُمْ",
+            "transliteration": "uṣduqū fī aqwālikum",
+            "meaning": "jujurlah kalian dalam ucapan kalian",
+            "grammarNote": "اصْدُقُوا memakai Hamzah Washal (ا) dan diakhiri wawu jamak + alif fariqah (وا).",
+            "distractorMeanings": [
+              "diamlah kalian di perpustakaan",
+              "duduklah kalian di kursi depan",
+              "pulanglah kalian sebelum sore"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u24-n2",
+      "unitId": "u24",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Akhlak & Susun Kalimat Amr",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ جُمَلِ الْأَمْرِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata akhlak mulia lalu susun kalimat nasihat memakai Fi'il Amr tunggal & jamak.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "أَحْسِنْ إِلَى وَالِدَيْكَ بِاللُّطْفِ وَالِاحْتِرَامِ",
+          "audioText": "أَحْسِنْ إِلَى وَالِدَيْكَ بِاللُّطْفِ وَالِاحْتِرَامِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Berbuat baiklah kepada kedua orang tuamu dengan kelembutan dan rasa hormat" },
+            { "id": "b", "label": "Kirimlah surat pendek kepada tetanggamu di kota" },
+            { "id": "c", "label": "Minumlah air hangat sebelum tidur malam" },
+            { "id": "d", "label": "Tanamlah dua pohon zaitun di depan rumah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَحْسِنْ = berbuat baiklah (Fi'il Amr ruba'i dari أَحْسَنَ → wajib Hamzah Qatha' أ).",
+          "weakWordRef": {
+            "id": "ww-u24-ahsin",
+            "unitId": "u24",
+            "arabic": "أَحْسِنْ إِلَى وَالِدَيْكَ",
+            "transliteration": "aḥsin ilā wālidaika",
+            "meaning": "berbuat baiklah kepada kedua orang tuamu",
+            "grammarNote": "أَحْسِنْ wajib hamzah qatha' (أ); وَالِدَيْكَ = mutsanna majrur (ـَيْ).",
+            "distractorMeanings": [
+              "tanyalah kepada gurumu",
+              "berjalanlah menuju masjid",
+              "tutuplah pintu kamarmu"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio hadits pendek berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "التَّبَسُّمُ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+          "audioText": "التَّبَسُّمُ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Senyummu di hadapan saudaramu adalah sedekah" },
+            { "id": "b", "label": "Membaca buku sejarah menambah ketenangan" },
+            { "id": "c", "label": "Menghormati jadwal kereta adalah adab perjalanan" },
+            { "id": "d", "label": "Menyapu halaman rumah adalah tugas bersama" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "التَّبَسُّمُ = tersenyum (Mashdar); صَدَقَةٌ = sedekah.",
+          "weakWordRef": {
+            "id": "ww-u24-tabassum",
+            "unitId": "u24",
+            "arabic": "التَّبَسُّمُ وَالْأَمَانَةُ",
+            "transliteration": "at-tabassumu wal-amānatu",
+            "meaning": "senyuman dan sifat amanah",
+            "grammarNote": "Dua kosakata kunci akhlak Islami.",
+            "distractorMeanings": [
+              "liburan dan perjalanan",
+              "kebersihan dan tanaman",
+              "perpustakaan dan majalah"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u24-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · RTL",
+          "prompt": "Susun kalimat nasihat dengan Fi'il Amr berikut:",
+          "sourceSentence": "Jujurlah dalam ucapanmu dan muliakanlah tetanggamu!",
+          "audioText": "اصْدُقْ فِي قَوْلِكَ وَأَكْرِمْ جَارَكَ",
+          "correctTokens": ["اصْدُقْ", "فِي", "قَوْلِكَ", "وَأَكْرِمْ", "جَارَكَ"],
+          "distractorTokens": ["أَصْدُقْ", "اِكْرِمْ"],
+          "grammarNote": "اصْدُقْ (Washal ا) + أَكْرِمْ (Qatha' أ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u24-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · RTL",
+          "prompt": "Susun kalimat perintah jamak (أَنْتُمْ) berikut:",
+          "sourceSentence": "Tolong-menolonglah kalian dalam kebaikan dan jagalah amanah!",
+          "audioText": "تَعَاوَنُوا عَلَى الْبِرِّ وَاحْفَظُوا الْأَمَانَةَ",
+          "correctTokens": ["تَعَاوَنُوا", "عَلَى", "الْبِرِّ", "وَاحْفَظُوا", "الْأَمَانَةَ"],
+          "distractorTokens": ["تَعَاوَنُ", "احْفَظْ"],
+          "grammarNote": "Fi'il Amr jamak أَنْتُمْ selalu memakai akhiran وا (Alif Fariqah)."
+        }
+      ]
+    },
+    {
+      "id": "u24-n3",
+      "unitId": "u24",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Fi'il Amr & Hamzah Amr",
+      "arabicTitle": "الْقَوَاعِدُ: فِعْلُ الْأَمْرِ وَهَمْزَتُهُ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Kuasai tashrif Fi'il Amr untuk أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ dan aturan Hamzah Washal vs Qatha'.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u24-n3-s1",
+          "badge": "Kaidah Mikro #24 · Sharf & Imla' A2",
+          "title": "Fi'il Amr Semua Dhamir & Aturan Hamzah Amr",
+          "arabicTitle": "تَصْرِيفُ فِعْلِ الْأَمْرِ وَهَمْزَةُ الْوَصْلِ وَالْقَطْعِ",
+          "posterImage": "/images/unit24-akhlaq.svg",
+          "videoLines": [
+            {
+              "id": "u24g1",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "فِعْلُ الْأَمْرِ لِلْمُخَاطَبِ خَمْسُ صِيَغٍ: اصْدُقْ (أَنْتَ)، اصْدُقِي (أَنْتِ)، اصْدُقَا (أَنْتُمَا)، اصْدُقُوا (أَنْتُمْ)، اصْدُقْنَ (أَنْتُنَّ).",
+              "transliteration": "Fi'lul-amri lil-mukhāṭabi khamsu ṣiyaghin: uṣduq, uṣduqī, uṣduqā, uṣduqū, uṣduqna.",
+              "indonesian": "Fi'il Amr bagi lawan bicara memiliki 5 bentuk: اصْدُقْ (kamu lk), اصْدُقِي (kamu pr), اصْدُقَا (kalian berdua), اصْدُقُوا (kalian lk), اصْدُقْنَ (kalian pr).",
+              "durationSec": 6
+            },
+            {
+              "id": "u24g2",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "أَمْرُ الْفِعْلِ الثُّلَاثِيِّ هَمْزَتُهُ هَمْزَةُ وَصْلٍ دَائِمًا بِلَا هَمْزَةٍ: اصْدُقْ، احْفَظْ، اسْمَعْ، اكْتُبْ.",
+              "transliteration": "Amrul-fi'lits-tsulātsiyyi hamzatuhu hamzatu waṣlin dā'iman bilā hamzatin: uṣduq, iḥfaẓ, isma', uktub.",
+              "indonesian": "Perintah dari kata kerja 3 huruf (tsulatsi) selalu memakai Hamzah Washal polos tanpa tanda ء: اصْدُقْ, احْفَظْ, اسْمَعْ, اكْتُبْ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u24g3",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "أَمَّا أَمْرُ الْفِعْلِ الرُّبَاعِيِّ عَلَى وَزْنِ «أَفْعَلَ» فَهَمْزَتُهُ هَمْزَةُ قَطْعٍ مَفْتُوحَةٌ: أَكْرِمْ، أَحْسِنْ، أَخْبِرْ، أَرْسِلْ.",
+              "transliteration": "Ammā amrul-fi'lir-rubā'iyyi 'alā wazni 'af'ala' fahamzatuhu hamzatu qaṭ'in maftūḥatun: akrim, aḥsin, akhbir, arsil.",
+              "indonesian": "Adapun perintah dari kata kerja 4 huruf pola «أَفْعَلَ» wajib memakai Hamzah Qatha' berfathah (أ): أَكْرِمْ, أَحْسِنْ, أَخْبِرْ, أَرْسِلْ.",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "5 Bentuk Fi'il Amr & Kaidah Hamzah Washal (ا) vs Qatha' (أ)",
+          "ruleSummary": "Sesuaikan akhiran Fi'il Amr dengan jumlah & gender lawan bicara, lalu perhatikan asal jumlah hurufnya: 3 huruf → ا polos (Washal); 4 huruf أَفْعَلَ → wajib أ (Qatha').",
+          "colLeftHeader": "Tsulatsi (3 Huruf · Washal ا)",
+          "colRightHeader": "Ruba'i أَفْعَلَ (4 Huruf · Qatha' أ)",
+          "comparisons": [
+            {
+              "label": "أَنْتَ (Kamu Lk)",
+              "masculine": "اصْدُقْ / احْفَظْ",
+              "masculineMeaning": "jujurlah / jagalah (ا polos)",
+              "feminine": "أَكْرِمْ / أَحْسِنْ",
+              "feminineMeaning": "muliakanlah / berbuat baiklah (أ)"
+            },
+            {
+              "label": "أَنْتِ (Kamu Pr)",
+              "masculine": "اصْدُقِي / احْفَظِي",
+              "masculineMeaning": "akhiran ـِي (ya' mukhathabah)",
+              "feminine": "أَكْرِمِي / أَحْسِنِي",
+              "feminineMeaning": "akhiran ـِي + wajib أ"
+            },
+            {
+              "label": "أَنْتُمَا (Berdua)",
+              "masculine": "اصْدُقَا / احْفَظَا",
+              "masculineMeaning": "akhiran ـَا (alif mutsanna)",
+              "feminine": "أَكْرِمَا / أَحْسِنَا",
+              "feminineMeaning": "akhiran ـَا + wajib أ"
+            },
+            {
+              "label": "أَنْتُمْ / أَنْتُنَّ (Jamak)",
+              "masculine": "اصْدُقُوا / اصْدُقْنَ",
+              "masculineMeaning": "ـُوا (Alif Fariqah) / ـْنَ",
+              "feminine": "أَكْرِمُوا / أَكْرِمْنَ",
+              "feminineMeaning": "ـُوا / ـْنَ + wajib أ"
+            }
+          ],
+          "keyTakeaway": "Jangan tertukar! «اصْدُقْ، احْفَظْ، اسْمَعْ» tidak memakai tanda hamzah di atas alif, sedangkan «أَكْرِمْ، أَحْسِنْ، أَرْسِلْ» WAJIB memakai tanda hamzah (أ)!"
+        }
+      ]
+    },
+    {
+      "id": "u24-n4",
+      "unitId": "u24",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Fi'il Amr & Hamzah",
+      "arabicTitle": "تَدْرِيبَاتُ فِعْلِ الْأَمْرِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Pilih bentuk Fi'il Amr yang tepat sesuai dhamir lawan bicara serta ketelitian Hamzah Washal/Qatha'.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk Fi'il Amr yang tepat untuk jamak perempuan (أَنْتُنَّ):",
+          "arabicPrompt": "يَا طَالِبَاتُ، ___ الْأَمَانَةَ وَالْأَخْلَاقَ الْحَسَنَةَ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "احْفَظْنَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "احْفَظُوا" },
+            { "id": "c", "label": "Opsi C", "arabic": "احْفَظِي" },
+            { "id": "d", "label": "Opsi D", "arabic": "احْفَظْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَا طَالِبَاتُ (jamak perempuan = أَنْتُنَّ) memakai akhiran nun niswah: احْفَظْنَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Manakah pasangan Fi'il Amr dengan ejaan Hamzah Washal & Qatha' yang 100% BENAR?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "اصْدُقْ (Washal) · أَكْرِمْ (Qatha')" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَصْدُقْ (Qatha') · اِكْرِمْ (Washal)" },
+            { "id": "c", "label": "Opsi C", "arabic": "إِحْفَظْ (Qatha') · اَحْسِنْ (Washal)" },
+            { "id": "d", "label": "Opsi D", "arabic": "أُكْتُبْ (Qatha') · إِرْسِلْ (Qatha')" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صَدَقَ (3 huruf) → اصْدُقْ (Washal ا); أَكْرَمَ (4 huruf) → أَكْرِمْ (Qatha' أ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Pilih bentuk Fi'il Amr yang tepat untuk dua orang siswa (أَنْتُمَا):",
+          "arabicPrompt": "يَا خَالِدُ وَيَا عُمَرُ، ___ إِلَى الْجِيرَانِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أَحْسِنَا" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَحْسِنْ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أَحْسِنُوا" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَحْسِنِي" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Untuk 2 orang (أَنْتُمَا), tambahkan alif mutsanna (ـَا): أَحْسِنَا."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u24-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat perintah untuk saudari (أَنْتِ) berikut:",
+          "sourceSentence": "Wahai Fatimah, dengarkanlah nasihat dan berbuat baiklah kepada manusia!",
+          "audioText": "يَا فَاطِمَةُ اسْمَعِي النَّصِيحَةَ وَأَحْسِنِي إِلَى النَّاسِ",
+          "correctTokens": ["يَا", "فَاطِمَةُ", "اسْمَعِي", "النَّصِيحَةَ", "وَأَحْسِنِي", "إِلَى", "النَّاسِ"],
+          "distractorTokens": ["اسْمَعْ", "أَحْسِنُوا"],
+          "grammarNote": "اسْمَعِي (Washal ا + ـِي) dan أَحْسِنِي (Qatha' أ + ـِي) khusus lawan bicara perempuan tunggal."
+        }
+      ]
+    },
+    {
+      "id": "u24-n5",
+      "unitId": "u24",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah · Imla' Hamzah Amr & Ta'bir Nasihat",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ الْهَمْزَةِ وَتَعْبِيرُ النَّصِيحَةِ",
+      "maharahLabel": "Kitabah (Imla' & Ta'bir A2)",
+      "shortDescription": "Latih ketelitian ejaan Hamzah Washal vs Qatha' pada Fi'il Amr lalu tulis 3 kalimat nasihat akhlak via TabirEditor.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u24-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 1/2 (Imla' Hamzah Amr)",
+          "prompt": "Dengarkan audio lalu ketik kalimat perintah berikut (teliti: اصْدُقْ tanpa hamzah vs وَأَكْرِمْ dengan أ!):",
+          "audioText": "اصْدُقْ فِي قَوْلِكَ وَأَكْرِمْ جَارَكَ",
+          "indonesianHint": "Jujurlah dalam ucapanmu dan muliakanlah tetanggamu",
+          "strictSpelling": true,
+          "expectedArabic": "اصْدُقْ فِي قَوْلِكَ وَأَكْرِمْ جَارَكَ",
+          "acceptableAnswers": ["اصدق في قولك وأكرم جارك", "اصْدُقْ فِي قَوْلِكَ وَأَكْرِمْ جَارَكَ"],
+          "grammarNote": "اصْدُقْ memakai Hamzah Washal (ا polos), sedangkan أَكْرِمْ wajib memakai Hamzah Qatha' (أ)."
+        },
+        {
+          "kind": "tabir_editor",
+          "id": "u24-n5-s2",
+          "badge": "Kitabah A2 · 2/2 (Ta'bir 3 Kalimat Nasihat)",
+          "level": "A2",
+          "prompt": "Tulislah 3 kalimat pendek berisi nasihat akhlak kepada teman-temanmu menggunakan Fi'il Amr (اصْدُقُوا / احْفَظُوا / أَكْرِمُوا / أَحْسِنُوا) dengan ejaan Hamzah yang tepat!",
+          "topicArabic": "ثَلَاثُ نَصَائِحَ فِي الْأَخْلَاقِ الْحَسَنَةِ",
+          "guidelines": [
+            "Tulis minimal 3 kalimat perintah nasihat akhlak memakai Fi'il Amr.",
+            "Gunakan minimal 1 Amr Washal (اصْدُقْ / اصْدُقُوا / احْفَظُوا) dan 1 Amr Qatha' (أَكْرِمْ / أَكْرِمُوا / أَحْسِنُوا).",
+            "Perhatikan Alif Fariqah (وا) jika memakai perintah jamak (أَنْتُمْ)."
+          ],
+          "minWords": 10,
+          "minSentences": 3,
+          "promptHints": [
+            { "arabic": "اصْدُقُوا فِي أَقْوَالِكُمْ", "meaning": "jujurlah dalam ucapan kalian" },
+            { "arabic": "احْفَظُوا الْأَمَانَةَ", "meaning": "jagalah amanah" },
+            { "arabic": "أَكْرِمُوا الْجَارَ وَالضَّيْفَ", "meaning": "muliakanlah tetangga dan tamu" },
+            { "arabic": "أَحْسِنُوا إِلَى الْوَالِدَيْنِ", "meaning": "berbuat baiklah kepada orang tua" }
+          ],
+          "targetKeywords": ["اصدق", "احفظ", "اكرم", "احسن", "الامانة", "الصدق"],
+          "sampleReference": "يَا أَصْدِقَائِي، اصْدُقُوا فِي أَقْوَالِكُمْ كُلَّ يَوْمٍ. احْفَظُوا الْأَمَانَةَ فِي الْمَدْرَسَةِ وَالْبَيْتِ. وَأَكْرِمُوا الْجَارَ وَأَحْسِنُوا إِلَى وَالِدَيْكُمْ.",
+          "grammarNote": "Mumtaz! Anda berhasil merangkai 3 kalimat nasihat akhlak dengan Fi'il Amr jamak & ejaan Hamzah yang benar."
+        }
+      ]
+    },
+    {
+      "id": "u24-n6",
+      "unitId": "u24",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story & Kalam · Akhlak Mulia & Hadits",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: حُسْنُ الْخُلُقِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca kisah akhlak & hadits pendek (klik arti & audio) lalu ucapkan 3 nasihat memakai Fi'il Amr jamak.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u24-n6-s1",
+          "title": "Keutamaan Kejujuran dan Akhlak Mulia",
+          "arabicTitle": "فَضْلُ الصِّدْقِ وَحُسْنِ الْخُلُقِ",
+          "posterImage": "/images/unit24-akhlaq.svg",
+          "contextNote": "Klik setiap kata Arab untuk melihat arti, kaidah, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u24p1",
+              "speaker": "Bacaan Akhlak",
+              "fullArabic": "قَالَ رَسُولُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ: عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ.",
+              "fullIndonesian": "Rasulullah ﷺ bersabda: Hendaklah kalian berlaku jujur, karena sesungguhnya kejujuran membimbing menuju kebaikan.",
+              "words": [
+                { "arabic": "قَالَ", "transliteration": "qāla", "meaning": "bersabda / berkata", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "رَسُولُ", "transliteration": "rasūlu", "meaning": "utusan / Rasul", "grammarTag": "Mudhaf" },
+                { "arabic": "اللّٰهِ", "transliteration": "Allāhi", "meaning": "Allah", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "عَلَيْكُمْ", "transliteration": "'alaikum", "meaning": "hendaklah kalian", "grammarTag": "Isim Fi'il Amr" },
+                { "arabic": "بِالصِّدْقِ،", "transliteration": "biṣ-ṣidqi", "meaning": "berlaku jujur", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "فَإِنَّ", "transliteration": "fa'inna", "meaning": "maka sesungguhnya", "grammarTag": "Inna" },
+                { "arabic": "الصِّدْقَ", "transliteration": "aṣ-ṣidqa", "meaning": "kejujuran", "grammarTag": "Isim Inna" },
+                { "arabic": "يَهْدِي", "transliteration": "yahdī", "meaning": "membimbing / menunjukkan", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "menuju", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْبِرِّ.", "transliteration": "al-birri", "meaning": "kebaikan", "grammarTag": "Majrur" }
+              ]
+            },
+            {
+              "id": "u24p2",
+              "speaker": "Bacaan Akhlak",
+              "fullArabic": "يُوصِي الْمُعَلِّمُ طُلَّابَهُ كُلَّ صَبَاحٍ: اصْدُقُوا فِي حَدِيثِكُمْ، وَأَدُّوا الْأَمَانَةَ، وَتَبَسَّمُوا فِي وُجُوهِ النَّاسِ.",
+              "fullIndonesian": "Guru menasihati para siswanya setiap pagi: Jujurlah dalam pembicaraan kalian, tunaikanlah amanah, dan tersenyumlah di hadapan orang lain.",
+              "words": [
+                { "arabic": "يُوصِي", "transliteration": "yūṣī", "meaning": "menasihati / berpesan", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْمُعَلِّمُ", "transliteration": "al-mu'allimu", "meaning": "guru", "grammarTag": "Fa'il" },
+                { "arabic": "طُلَّابَهُ", "transliteration": "ṭullābahu", "meaning": "para siswanya", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "اصْدُقُوا", "transliteration": "uṣduqū", "meaning": "jujurlah kalian", "grammarTag": "Amr Washal + وا" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "dalam", "grammarTag": "Huruf Jarr" },
+                { "arabic": "حَدِيثِكُمْ،", "transliteration": "ḥadītsikum", "meaning": "pembicaraan kalian", "grammarTag": "Majrur" },
+                { "arabic": "وَأَدُّوا", "transliteration": "wa addū", "meaning": "dan tunaikanlah", "grammarTag": "Amr Qatha' أ + وا" },
+                { "arabic": "الْأَمَانَةَ،", "transliteration": "al-amānata", "meaning": "amanah", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "وَتَبَسَّمُوا", "transliteration": "wa tabassamū", "meaning": "dan tersenyumlah", "grammarTag": "Amr Jamak + وا" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "وُجُوهِ", "transliteration": "wujūhi", "meaning": "wajah-wajah", "grammarTag": "Jamak Taksir" },
+                { "arabic": "النَّاسِ.", "transliteration": "an-nāsi", "meaning": "manusia", "grammarTag": "Mudhaf Ilaih" }
+              ]
+            },
+            {
+              "id": "u24p3",
+              "speaker": "Bacaan Akhlak",
+              "fullArabic": "فَمَنْ حَسُنَ خُلُقُهُ أَحَبَّهُ اللّٰهُ وَأَحَبَّهُ النَّاسُ فِي كُلِّ مَكَانٍ.",
+              "fullIndonesian": "Maka barang siapa yang baik akhlaknya, Allah mencintainya dan manusia pun mencintainya di setiap tempat.",
+              "words": [
+                { "arabic": "فَمَنْ", "transliteration": "faman", "meaning": "maka barang siapa", "grammarTag": "Isim Syarat" },
+                { "arabic": "حَسُنَ", "transliteration": "ḥasuna", "meaning": "baik / elok", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "خُلُقُهُ", "transliteration": "khuluquhu", "meaning": "akhlaknya", "grammarTag": "Fa'il" },
+                { "arabic": "أَحَبَّهُ", "transliteration": "aḥabbahu", "meaning": "mencintainya", "grammarTag": "Madhi + Dhamir" },
+                { "arabic": "اللّٰهُ", "transliteration": "Allāhu", "meaning": "Allah", "grammarTag": "Fa'il" },
+                { "arabic": "وَأَحَبَّهُ", "transliteration": "wa aḥabbahu", "meaning": "dan mencintainya", "grammarTag": "Madhi + Dhamir" },
+                { "arabic": "النَّاسُ", "transliteration": "an-nāsu", "meaning": "manusia", "grammarTag": "Fa'il" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "كُلِّ", "transliteration": "kulli", "meaning": "setiap", "grammarTag": "Mudhaf" },
+                { "arabic": "مَكَانٍ.", "transliteration": "makānin", "meaning": "tempat", "grammarTag": "Mudhaf Ilaih" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Berdasarkan hadits pendek dalam bacaan, ke manakah kejujuran (الصِّدْقُ) membimbing pelakunya?",
+            "options": [
+              { "id": "a", "label": "Menuju kebaikan (الْبِرِّ)" },
+              { "id": "b", "label": "Menuju pasar yang ramai" },
+              { "id": "c", "label": "Menuju perjalanan jauh" },
+              { "id": "d", "label": "Menuju gedung yang tinggi" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ (kejujuran membimbing menuju kebaikan)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u24-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Berikan 3 nasihat memakai Fi'il Amr jamak (أَنْتُمْ) dengan lantang:",
+          "arabicPhrase": "اصْدُقُوا فِي أَقْوَالِكُمْ، وَاحْفَظُوا الْأَمَانَةَ، وَأَكْرِمُوا جِيرَانَكُمْ",
+          "transliteration": "Uṣduqū fī aqwālikum, waḥfaẓul-amānata, wa akrimū jīrānakum",
+          "indonesianMeaning": "Jujurlah dalam ucapan kalian, jagalah amanah, dan muliakanlah tetangga kalian",
+          "acceptableNormalized": ["اصدقوا في اقوالكم", "واحفظوا الامانة", "واكرموا جيرانكم", "اصدقوا"],
+          "grammarNote": "Tiga Fi'il Amr jamak berturut-turut: اصْدُقُوا، احْفَظُوا، أَكْرِمُوا."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u24-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ucapkan potongan hadits pendek kejujuran berikut:",
+          "arabicPhrase": "عَلَيْكُمْ بِالصِّدْقِ فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+          "transliteration": "'Alaikum biṣ-ṣidqi fa'innaṣ-ṣidqa yahdī ilal-birri",
+          "indonesianMeaning": "Hendaklah kalian berlaku jujur karena kejujuran membimbing kepada kebaikan",
+          "acceptableNormalized": ["عليكم بالصدق", "فان الصدق يهدي الى البر", "الصدق يهدي"],
+          "grammarNote": "Perhatikan idgham syamsiyyah pada بِالصِّدْقِ dan الصِّدْقَ."
+        }
+      ]
+    },
+    {
+      "id": "u24-n7",
+      "unitId": "u24",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 24 · 4 Maharah",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٤",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian campuran 4 maharah Unit 24 tanpa hint. Skor ≥80% membuka Unit 25 (Perpustakaan & Membaca).",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio nasihat tanpa teks lalu pilih artinya:",
+          "audioText": "أَحْسِنُوا إِلَى وَالِدَيْكُمْ وَاحْفَظُوا الْأَمَانَةَ فِي كُلِّ مَكَانٍ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Berbuat baiklah kepada kedua orang tua kalian dan jagalah amanah di setiap tempat" },
+            { "id": "b", "label": "Bersihkanlah ruang kelas sebelum bel istirahat berbunyi" },
+            { "id": "c", "label": "Bacalah dua buku sejarah sebelum pekan ujian tiba" },
+            { "id": "d", "label": "Sewalah kamar dekat stasiun kereta api" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَحْسِنُوا (Amr Qatha' jamak) + احْفَظُوا (Amr Washal jamak)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u24-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Fi'il Amr & Hamzah",
+          "prompt": "Pilih kalimat dengan bentuk Fi'il Amr dan ejaan Hamzah yang 100% tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "يَا طُلَّابُ، اصْدُقُوا وَأَكْرِمُوا الضَّيْفَ؛ وَيَا طَالِبَاتُ، احْفَظْنَ الْأَمَانَةَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "يَا طُلَّابُ، أَصْدُقُوا وَاكْرِمُوا الضَّيْفَ؛ وَيَا طَالِبَاتُ، إِحْفَظُوا الْأَمَانَةَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "يَا طُلَّابُ، اصْدُقْ وَأَكْرِمْ الضَّيْفَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "يَا طَالِبَاتُ، اصْدُقَا وَأَحْسِنُوا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "طُلَّابُ → اصْدُقُوا (Washal) & أَكْرِمُوا (Qatha'); طَالِبَاتُ → احْفَظْنَ (nun niswah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u24-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Kitabah Imla'",
+          "prompt": "Dengarkan audio lalu ketik perintah akhlak berikut tanpa petunjuk (perhatikan Washal vs Qatha'!):",
+          "audioText": "احْفَظُوا الْأَمَانَةَ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "احْفَظُوا الْأَمَانَةَ",
+          "acceptableAnswers": ["احفظوا الأمانة", "احْفَظُوا الْأَمَانَةَ"],
+          "grammarNote": "احْفَظُوا (Hamzah Washal ا + Alif Fariqah وا) + الْأَمَانَةَ (أ + ة)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u24-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan nasihat akhlak berikut dengan jelas:",
+          "arabicPhrase": "اصْدُقْ فِي قَوْلِكَ وَأَحْسِنْ إِلَى وَالِدَيْكَ",
+          "transliteration": "Uṣduq fī qaulika wa aḥsin ilā wālidaika",
+          "indonesianMeaning": "Jujurlah dalam ucapanmu dan berbuat baiklah kepada kedua orang tuamu",
+          "hideHints": true,
+          "acceptableNormalized": ["اصدق في قولك", "واحسن الى والديك", "اصدق"],
+          "grammarNote": "Mumtaz! Unit 24 tuntas dan Unit 25 (Perpustakaan & Membaca) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

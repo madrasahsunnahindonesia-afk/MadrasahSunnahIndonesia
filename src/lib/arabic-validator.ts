@@ -1,6 +1,8 @@
 import { hasArabicHarakat, normalizeArabic } from "@/lib/audio";
 
 export type ArabicSpellingErrorCategory =
+  | "alif_fariqah"
+  | "nun_afal_khamsah"
   | "hamzah"
   | "ta_marbuthah"
   | "madd"
@@ -17,6 +19,7 @@ export interface ImlaEvaluationResult {
  * while PRESERVING exact letter orthography:
  * - Hamzah forms (أ / إ / آ / ء / ؤ / ئ / ا)
  * - Ta' marbuthah (ة) vs Ta' maftuhah (ت) vs Ha' (ه)
+ * - Alif Fariqah (وا vs و) and Af'al Khamsah nun (وا vs ون)
  * - Long vowels / mad letters (ا / و / ي)
  */
 export function stripArabicHarakat(input: string): string {
@@ -51,16 +54,21 @@ function stripMaddSkeleton(s: string): string {
     .join(" ");
 }
 
+function splitCleanWords(str: string): string[] {
+  return str
+    .replace(/[؟?!.,،؛:"'«»\-]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .split(" ")
+    .filter(Boolean);
+}
+
 function findDifferingWordPair(
   inputStr: string,
   expectedOriginal: string
 ): { inputWord: string; expectedWord: string; expectedStripped: string } {
   const inWords = inputStr.split(" ");
-  const expOriginalWords = expectedOriginal
-    .replace(/[؟?!.,،؛:"'«»\-]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim()
-    .split(" ");
+  const expOriginalWords = splitCleanWords(expectedOriginal);
   const expStrippedWords = stripArabicHarakat(expectedOriginal).split(" ");
 
   for (let i = 0; i < Math.max(inWords.length, expStrippedWords.length); i++) {
@@ -79,6 +87,91 @@ function findDifferingWordPair(
     expectedWord: expectedOriginal,
     expectedStripped: stripArabicHarakat(expectedOriginal),
   };
+}
+
+/**
+ * Detects two critical A2→B1 Arabic orthography & morphology mistakes:
+ * 1) `nun_afal_khamsah`: leaving trailing `ن` on Al-Af'al al-Khamsah after nashab/jazm
+ *    (e.g., typing `لم يذهبون` instead of `لم يذهبوا`, or `لن يلعبون` instead of `لن يلعبوا`).
+ * 2) `alif_fariqah`: omitting the silent `Alif Fariqah (ا)` after `Wawu Jamak (و)`
+ *    (e.g., typing `ذهبو` instead of `ذهبوا`, or `لم يذهبو` instead of `لم يذهبوا`).
+ */
+function detectAlifFariqahAndAfalKhamsahIssue(
+  strippedInput: string,
+  strippedExpected: string,
+  expectedOriginal: string
+): { category: "alif_fariqah" | "nun_afal_khamsah"; message: string } | null {
+  const inWords = strippedInput.split(" ").filter(Boolean);
+  const expWords = strippedExpected.split(" ").filter(Boolean);
+  const expOrigWords = splitCleanWords(expectedOriginal);
+
+  if (inWords.length !== expWords.length) return null;
+
+  let detectedNun: { inputWord: string; expectedWord: string } | null = null;
+  let detectedFariqah: { inputWord: string; expectedWord: string } | null =
+    null;
+
+  for (let i = 0; i < expWords.length; i++) {
+    const iw = collapseHamzah(inWords[i]);
+    const ew = collapseHamzah(expWords[i]);
+    if (iw === ew) continue;
+
+    // Case 1: Expected plural verb ending with وا (len >= 4), student typed ون (leftover ن on Af'al Khamsah)
+    if (
+      ew.length >= 4 &&
+      ew.endsWith("وا") &&
+      iw === `${ew.slice(0, -1)}ن`
+    ) {
+      detectedNun = {
+        inputWord: inWords[i],
+        expectedWord: expOrigWords[i] ?? expWords[i],
+      };
+      continue;
+    }
+
+    // Case 1b: Expected dual/anti Af'al Khamsah ending with ا or ي after nashab/jazm, student kept trailing ن
+    if (
+      ew.length >= 4 &&
+      (ew.endsWith("ا") || ew.endsWith("ي")) &&
+      iw === `${ew}ن` &&
+      i > 0 &&
+      /^(لم|لن|كي|ان|لا|ل)/.test(collapseHamzah(expWords[i - 1]))
+    ) {
+      detectedNun = {
+        inputWord: inWords[i],
+        expectedWord: expOrigWords[i] ?? expWords[i],
+      };
+      continue;
+    }
+
+    // Case 2: Expected plural verb ending with وا (Alif Fariqah), student omitted trailing ا (wrote و only)
+    if (ew.length >= 4 && ew.endsWith("وا") && iw === ew.slice(0, -1)) {
+      detectedFariqah = {
+        inputWord: inWords[i],
+        expectedWord: expOrigWords[i] ?? expWords[i],
+      };
+      continue;
+    }
+
+    // Another unrelated word mismatch exists; avoid false positive if words diverge completely
+    return null;
+  }
+
+  if (detectedNun) {
+    return {
+      category: "nun_afal_khamsah",
+      message: `Pada Al-Af'al al-Khamsah setelah huruf nashab/jazm (لَمْ / لَنْ / كَيْ / أَنْ / لَا), huruf nun (ن) wajib dibuang! Tulis «${detectedNun.expectedWord}» dengan Alif Fariqah (وا), bukan «${detectedNun.inputWord}».`,
+    };
+  }
+
+  if (detectedFariqah) {
+    return {
+      category: "alif_fariqah",
+      message: `Lupa Alif Fariqah (ا) setelah wawu jamak! Pada kata kerja jamak mudzakkar wajib diakhiri «وا» («${detectedFariqah.expectedWord}»), bukan «${detectedFariqah.inputWord}» tanpa alif.`,
+    };
+  }
+
+  return null;
 }
 
 function detectTaMarbuthahIssue(
@@ -182,7 +275,8 @@ function detectMaddIssue(
 
 /**
  * Evaluates a learner's Arabic `typing-imla` answer with specific Arabic spelling diagnostics
- * for Hamzah (أ/إ/آ/ا/ء/ؤ/ئ), Ta' Marbuthah vs Maftuhah (ة vs ت), and Mad letters (ا/و/ي).
+ * for Alif Fariqah (وا vs و), Af'al Khamsah nun omission (وا vs ون),
+ * Hamzah (أ/إ/آ/ا/ء/ؤ/ئ), Ta' Marbuthah vs Maftuhah (ة vs ت), and Mad letters (ا/و/ي).
  */
 export function evaluateArabicImla({
   input,
@@ -219,7 +313,7 @@ export function evaluateArabicImla({
         isCorrect: true,
         feedbackNote: typedWithHarakat
           ? grammarNote
-          : `Ejaan huruf, hamzah, dan ta' sudah tepat! Penulisan berharakat lengkap: ${expectedArabic}. ${grammarNote}`,
+          : `Ejaan huruf, hamzah, dan akhiran sudah tepat! Penulisan berharakat lengkap: ${expectedArabic}. ${grammarNote}`,
       };
     }
   } else {
@@ -235,7 +329,21 @@ export function evaluateArabicImla({
     }
   }
 
-  // 2. Run Specific Arabic Spelling Detectors (Priority: Ta' -> Hamzah -> Combined -> Mad)
+  // 2. Run Specific Arabic Spelling Detectors
+  // Priority: Alif Fariqah / Af'al Khamsah -> Ta' Marbuthah -> Hamzah -> Combined -> Mad
+  const fariqahRes = detectAlifFariqahAndAfalKhamsahIssue(
+    strippedInput,
+    strippedExpected,
+    expectedArabic
+  );
+  if (fariqahRes) {
+    return {
+      isCorrect: false,
+      feedbackNote: `${fariqahRes.message} ${grammarNote}`,
+      errorCategory: fariqahRes.category,
+    };
+  }
+
   const taMsg = detectTaMarbuthahIssue(
     strippedInput,
     strippedExpected,

@@ -1,0 +1,717 @@
+{
+  "unitId": "u22",
+  "unitNumber": 22,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "النَّظَافَةُ وَالْبِيئَةُ",
+  "indonesianTitle": "Kebersihan & Lingkungan",
+  "guidebook": {
+    "unitId": "u22",
+    "arabicTitle": "النَّظَافَةُ وَالْبِيئَةُ",
+    "indonesianTitle": "Panduan Unit 22 · Kebersihan & Lingkungan",
+    "overview": "Unit pembuka Paruh 2 Section 2 membahas kerja bakti sekolah, pelestarian lingkungan, dan nilai kebersihan dalam Islam melalui kaidah Fi'il Mudhari' Manshub setelah huruf nashab (أَنْ، لَنْ، كَيْ، لِـ التَّعْلِيلِ) yang mengubah harakat akhir kata kerja dari dhammah (ـُ) menjadi fathah (ـَ).",
+    "phrases": [
+      {
+        "arabic": "أُرِيدُ أَنْ أُنَظِّفَ سَاحَةَ الْمَدْرَسَةِ",
+        "transliteration": "Urīdu an unaẓẓifa sāḥatal-madrasati",
+        "indonesian": "Saya ingin membersihkan halaman sekolah",
+        "usage": "أَنْ + أُنَظِّفَ (fathah akhir karena didahului huruf nashab أَنْ)"
+      },
+      {
+        "arabic": "نَزْرَعُ الْأَشْجَارَ كَيْ تَصِيرَ الْبِيئَةُ جَمِيلَةً",
+        "transliteration": "Nazra'ul-asyjāra kai taṣīral-bī'atu jamīlatan",
+        "indonesian": "Kami menanam pepohonan agar lingkungan menjadi indah",
+        "usage": "كَيْ = agar/supaya + تَصِيرَ (Fi'il Mudhari' Manshub berfathah)"
+      },
+      {
+        "arabic": "جِئْتُ مُبَكِّرًا لِأُسَاعِدَ فِي الْعَمَلِ التَّطَوُّعِيِّ",
+        "transliteration": "Ji'tu mubakkiran li'usā'ida fil-'amalit-taṭawwu'iyyi",
+        "indonesian": "Saya datang lebih awal untuk membantu dalam kerja bakti",
+        "usage": "لِـ (Lam Ta'lil = untuk/supaya) + أُسَاعِدَ (manshub fathah)"
+      },
+      {
+        "arabic": "لَنْ أَرْمِيَ النُّفَايَاتِ فِي الشَّارِعِ أَبَدًا",
+        "transliteration": "Lan armiyan-nufāyāti fisy-syāri'i abadan",
+        "indonesian": "Saya tidak akan pernah membuang sampah di jalan",
+        "usage": "لَنْ = tidak akan + أَرْمِيَ (manshub fathah tampak jelas pada ي)"
+      },
+      {
+        "arabic": "النَّظَافَةُ مِنَ الْإِيمَانِ وَحِفْظُ الْبِيئَةِ وَاجِبٌ",
+        "transliteration": "An-naẓāfatu minal-īmāni wa ḥifẓul-bī'ati wājibun",
+        "indonesian": "Kebersihan adalah bagian dari iman dan menjaga lingkungan itu wajib",
+        "usage": "النَّظَافَةُ (kebersihan), الْبِيئَةُ (lingkungan), النُّفَايَاتُ (sampah)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Mudhari' Manshub (أَنْ، لَنْ، كَيْ، لِـ)",
+      "explanation": "Asal harakat akhir Fi'il Mudhari' adalah dhammah (marfu': أُنَظِّفُ، يَزْرَعُ، تَحْفَظُ). Apabila didahului oleh 4 huruf nashab utama — أَنْ (bahwa/untuk), لَنْ (tidak akan), كَيْ (agar), dan لِـ التَّعْلِيل (untuk/supaya) — maka harakat akhirnya WAJIB berubah menjadi fathah (manshub: أَنْ أُنَظِّفَ، كَيْ يَزْرَعَ، لِتَحْفَظَ).",
+      "colLeftHeader": "Bentuk Asal (Marfu' · ـُ)",
+      "colRightHeader": "Setelah Huruf Nashab (Manshub · ـَ)",
+      "rows": [
+        {
+          "label": "أَنْ (untuk/agar)",
+          "masculine": "أُنَظِّفُ الْفَصْلَ",
+          "masculineMeaning": "saya membersihkan kelas",
+          "feminine": "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ",
+          "feminineMeaning": "saya ingin membersihkan kelas (ـَ)"
+        },
+        {
+          "label": "كَيْ (supaya)",
+          "masculine": "تَجْمُلُ الْبِيئَةُ",
+          "masculineMeaning": "lingkungan itu indah",
+          "feminine": "نَزْرَعُ الشَّجَرَ كَيْ تَجْمُلَ الْبِيئَةُ",
+          "feminineMeaning": "kami menanam pohon agar lingkungan indah (ـَ)"
+        },
+        {
+          "label": "لِـ التَّعْلِيل (untuk)",
+          "masculine": "أُسَاعِدُ أَصْدِقَائِي",
+          "masculineMeaning": "saya membantu teman-temanku",
+          "feminine": "جِئْتُ لِأُسَاعِدَ أَصْدِقَائِي",
+          "feminineMeaning": "saya datang untuk membantu teman-temanku (ـَ)"
+        },
+        {
+          "label": "لَنْ (tidak akan)",
+          "masculine": "أَتْرُكُ الْقُمَامَةَ",
+          "masculineMeaning": "saya meninggalkan sampah",
+          "feminine": "لَنْ أَتْرُكَ الْقُمَامَةَ هُنَا",
+          "feminineMeaning": "saya tidak akan meninggalkan sampah di sini (ـَ)"
+        }
+      ],
+      "memoryTip": "Hafalkan 4 kunci Fathah Mudhari': «أَنْ – لَنْ – كَيْ – لِـ». Setiap kali salah satu dari empat huruf ini muncul sebelum fi'il mudhari', langsung ubah bunyi ujung -u menjadi -a!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 22 (Imla' A2 · Kalimat Tujuan Manshub)",
+      "letters": ["أَنْ", "كَيْ", "لِأُسَاعِدَ", "النَّظَافَةُ"],
+      "joinExample": "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ · نَزْرَعُ الشَّجَرَ كَيْ تَجْمُلَ الْبِيئَةُ",
+      "note": "Ketik kalimat tujuan menggunakan أَنْ، كَيْ، dan لِـ dengan ketelitian Hamzah Qatha' (أ) dan Ta' Marbuthah (ة)."
+    },
+    "culturalNote": "Dalam fikih Islam, menyingkirkan gangguan dari jalan (إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ) termasuk cabang keimanan dan sedekah harian yang sangat dianjurkan."
+  },
+  "nodes": [
+    {
+      "id": "u22-n1",
+      "unitId": "u22",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Kerja Bakti Sekolah",
+      "arabicTitle": "الِاسْتِمَاعُ: حَمْلَةُ النَّظَافَةِ فِي الْمَدْرَسَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak dialog kerja bakti membersihkan halaman & menanam pohon dengan pola أَنْ، كَيْ، لِـ + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u22-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Kerja Bakti Menjaga Lingkungan Sekolah",
+          "subtitle": "Perhatikan harakat fathah pada kata kerja setelah أَنْ، كَيْ، لِـ، dan لَنْ.",
+          "posterImage": "/images/unit22-biah.svg",
+          "durationLabel": "1:02",
+          "dialogLines": [
+            {
+              "id": "u22d1",
+              "speaker": "Thariq (طَارِق)",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ يَا سَلْمَى! لِمَاذَا جِئْتِ إِلَى الْمَدْرَسَةِ مُبَكِّرَةً الْيَوْمَ؟",
+              "transliteration": "As-salāmu 'alaikum yā Salmā! Limādzā ji'ti ilal-madrasati mubakkiratanil-yauma?",
+              "indonesian": "Assalamu'alaikum wahai Salma! Mengapa kamu datang ke sekolah lebih pagi hari ini?",
+              "durationSec": 5,
+              "highlightToken": "لِمَاذَا"
+            },
+            {
+              "id": "u22d2",
+              "speaker": "Salma (سَلْمَى)",
+              "speakerRole": "female",
+              "arabic": "وَعَلَيْكُمُ السَّلَامُ! جِئْتُ لِأُشَارِكَ فِي حَمْلَةِ النَّظَافَةِ وَأَنْ أُنَظِّفَ الْحَدِيقَةَ.",
+              "transliteration": "Wa 'alaikumus-salām! Ji'tu li'usyārika fī ḥamlatin-naẓāfati wa an unaẓẓifal-ḥadīqata.",
+              "indonesian": "Wa'alaikumussalam! Saya datang untuk ikut serta dalam kerja bakti kebersihan dan membersihkan taman.",
+              "durationSec": 6,
+              "highlightToken": "لِأُشَارِكَ"
+            },
+            {
+              "id": "u22d3",
+              "speaker": "Thariq (طَارِق)",
+              "speakerRole": "male",
+              "arabic": "مُمْتَازٌ! سَنَجْمَعُ النُّفَايَاتِ وَنَزْرَعُ الْأَشْجَارَ كَيْ تَصِيرَ الْبِيئَةُ نَظِيفَةً وَصِحِّيَّةً.",
+              "transliteration": "Mumtāzun! Sanajma'un-nufāyāti wa nazra'ul-asyjāra kai taṣīral-bī'atu naẓīfatan wa ṣiḥḥiyyatan.",
+              "indonesian": "Luar biasa! Kita akan mengumpulkan sampah dan menanam pepohonan agar lingkungan menjadi bersih dan sehat.",
+              "durationSec": 6,
+              "highlightToken": "كَيْ تَصِيرَ"
+            },
+            {
+              "id": "u22d4",
+              "speaker": "Salma (سَلْمَى)",
+              "speakerRole": "female",
+              "arabic": "نَعَمْ، وَلَنْ نَرْمِيَ الْقُمَامَةَ إِلَّا فِي السَّلَّةِ الْمُخَصَّصَةِ لَهَا.",
+              "transliteration": "Na'am, wa lan narmiyal-qumāmata illā fis-sallatil-mukhaṣṣaṣati lahā.",
+              "indonesian": "Benar, dan kita tidak akan membuang sampah kecuali di tempat sampah yang disediakan.",
+              "durationSec": 5,
+              "highlightToken": "لَنْ نَرْمِيَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Mengapa Salma datang lebih pagi ke sekolah menurut dialog?",
+          "arabicPrompt": "جِئْتُ لِأُشَارِكَ فِي حَمْلَةِ النَّظَافَةِ",
+          "audioText": "جِئْتُ لِأُشَارِكَ فِي حَمْلَةِ النَّظَافَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Untuk ikut serta dalam kerja bakti kebersihan" },
+            { "id": "b", "label": "Untuk meminjam kamus di perpustakaan" },
+            { "id": "c", "label": "Untuk mengikuti ujian renang" },
+            { "id": "d", "label": "Untuk menunggu kedatangan kereta" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لِأُشَارِكَ = untuk ikut serta (لِـ Ta'lil menashabkan أُشَارِكَ dengan fathah).",
+          "weakWordRef": {
+            "id": "ww-u22-liusharika",
+            "unitId": "u22",
+            "arabic": "لِأُشَارِكَ فِي حَمْلَةِ النَّظَافَةِ",
+            "transliteration": "li'usyārika fī ḥamlatin-naẓāfati",
+            "meaning": "untuk ikut serta dalam kerja bakti kebersihan",
+            "grammarNote": "لِـ Ta'lil + Fi'il Mudhari' Manshub fathah (لِأُشَارِكَ).",
+            "distractorMeanings": [
+              "untuk membeli tiket di bandara",
+              "untuk tidur setelah pulang sekolah",
+              "untuk membayar tagihan listrik"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa tujuan menanam pepohonan yang disampaikan Thariq?",
+          "arabicPrompt": "كَيْ تَصِيرَ الْبِيئَةُ نَظِيفَةً وَصِحِّيَّةً",
+          "audioText": "كَيْ تَصِيرَ الْبِيئَةُ نَظِيفَةً وَصِحِّيَّةً",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Agar lingkungan menjadi bersih dan sehat" },
+            { "id": "b", "label": "Agar jalanan menjadi ramai kendaraan" },
+            { "id": "c", "label": "Agar kelas menjadi gelap" },
+            { "id": "d", "label": "Agar harga makanan turun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَيْ تَصِيرَ = agar menjadi (كَيْ adalah huruf nashab penanda tujuan).",
+          "weakWordRef": {
+            "id": "ww-u22-biah",
+            "unitId": "u22",
+            "arabic": "الْبِيئَةُ النَّظِيفَةُ",
+            "transliteration": "al-bī'atun-naẓīfatu",
+            "meaning": "lingkungan yang bersih",
+            "grammarNote": "الْبِيئَةُ memakai hamzah di atas ya' (ئ) dan ta' marbuthah (ة).",
+            "distractorMeanings": [
+              "kamar yang sempit",
+              "stasiun kereta lama",
+              "pasar yang jauh"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u22-n2",
+      "unitId": "u22",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Lingkungan & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata kebersihan lingkungan (1x & 0.75x) lalu susun kalimat tujuan berpola أَنْ / كَيْ / لِـ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih arti yang tepat:",
+          "arabicPrompt": "نَجْمَعُ النُّفَايَاتِ فِي السَّلَّةِ",
+          "audioText": "نَجْمَعُ النُّفَايَاتِ فِي السَّلَّةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kami mengumpulkan sampah di keranjang sampah" },
+            { "id": "b", "label": "Kami menanam bunga di ruang tamu" },
+            { "id": "c", "label": "Kami menyapu atap rumah sakit" },
+            { "id": "d", "label": "Kami menjual buah di pasar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "النُّفَايَاتُ / الْقُمَامَةُ = sampah; السَّلَّةُ = keranjang/tempat sampah.",
+          "weakWordRef": {
+            "id": "ww-u22-nufayat",
+            "unitId": "u22",
+            "arabic": "النُّفَايَاتُ وَالسَّلَّةُ",
+            "transliteration": "an-nufāyātu was-sallatu",
+            "meaning": "sampah dan tempat sampah",
+            "grammarNote": "النُّفَايَاتُ adalah jamak mu'annats salim dari نُفَايَةٌ.",
+            "distractorMeanings": [
+              "pepohonan dan sungai",
+              "halaman dan pintu",
+              "buku dan rak"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ",
+          "audioText": "إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Menyingkirkan gangguan dari jalan adalah sedekah" },
+            { "id": "b", "label": "Menyewa rumah dekat taman itu mudah" },
+            { "id": "c", "label": "Membaca koran pagi menambah wawasan" },
+            { "id": "d", "label": "Berjalan kaki menuju stasiun menyehatkan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِمَاطَةُ الْأَذَى = menyingkirkan gangguan/duri/sampah (hadits shahih).",
+          "weakWordRef": {
+            "id": "ww-u22-imatah",
+            "unitId": "u22",
+            "arabic": "إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ",
+            "transliteration": "imāṭatul-adzā 'aniṭ-ṭarīqi",
+            "meaning": "menyingkirkan gangguan dari jalan",
+            "grammarNote": "إِمَاطَةُ = mashdar (memakai hamzah qatha' إ dan ة).",
+            "distractorMeanings": [
+              "menyeberangi jalan raya",
+              "membangun taman kota",
+              "menutup jendela kelas"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u22-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · RTL",
+          "prompt": "Susun kalimat tujuan berikut ke dalam Bahasa Arab:",
+          "sourceSentence": "Saya ingin membersihkan halaman sekolah.",
+          "audioText": "أُرِيدُ أَنْ أُنَظِّفَ سَاحَةَ الْمَدْرَسَةِ",
+          "correctTokens": ["أُرِيدُ", "أَنْ", "أُنَظِّفَ", "سَاحَةَ", "الْمَدْرَسَةِ"],
+          "distractorTokens": ["أُنَظِّفُ", "لَمْ"],
+          "grammarNote": "Setelah أَنْ, fi'il mudhari' berfathah: أُنَظِّفَ (bukan أُنَظِّفُ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u22-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · RTL",
+          "prompt": "Susun kalimat berikut dengan huruf nashab كَيْ:",
+          "sourceSentence": "Kami menanam pohon agar lingkungan menjadi indah.",
+          "audioText": "نَزْرَعُ الشَّجَرَ كَيْ تَجْمُلَ الْبِيئَةُ",
+          "correctTokens": ["نَزْرَعُ", "الشَّجَرَ", "كَيْ", "تَجْمُلَ", "الْبِيئَةُ"],
+          "distractorTokens": ["تَجْمُلُ", "الْبِيئَةِ"],
+          "grammarNote": "كَيْ menashabkan تَجْمُلَ (fathah), lalu الْبِيئَةُ sebagai fa'il (dhammah)."
+        }
+      ]
+    },
+    {
+      "id": "u22-n3",
+      "unitId": "u22",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Fi'il Mudhari' Manshub",
+      "arabicTitle": "الْقَوَاعِدُ: نَصْبُ الْفِعْلِ الْمُضَارِعِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami 4 huruf nashab (أَنْ، لَنْ، كَيْ، لِـ) yang mengubah ujung fi'il mudhari' dari dhammah menjadi fathah.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u22-n3-s1",
+          "badge": "Kaidah Mikro #22 · Nahwu A2",
+          "title": "Fi'il Mudhari' Manshub (أَنْ، لَنْ، كَيْ، لِـ)",
+          "arabicTitle": "نَصْبُ الْفِعْلِ الْمُضَارِعِ بِالْفَتْحَةِ",
+          "posterImage": "/images/unit22-biah.svg",
+          "videoLines": [
+            {
+              "id": "u22g1",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "الْأَصْلُ فِي الْفِعْلِ الْمُضَارِعِ الضَّمَّةُ: أُنَظِّفُ، نَزْرَعُ، تَحْفَظُ.",
+              "transliteration": "Al-aṣlu fil-fi'lil-muḍāri'iḍ-ḍammatu: unaẓẓifu, nazra'u, taḥfaẓu.",
+              "indonesian": "Harakat asal fi'il mudhari' adalah dhammah: أُنَظِّفُ, نَزْرَعُ, تَحْفَظُ.",
+              "durationSec": 5
+            },
+            {
+              "id": "u22g2",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "إِذَا سَبَقَتْهُ «أَنْ، لَنْ، كَيْ، لِـ» صَارَ مَنْصُوبًا بِالْفَتْحَةِ: أَنْ أُنَظِّفَ، كَيْ نَزْرَعَ، لِتَحْفَظَ.",
+              "transliteration": "Idzā sabaqathu 'an, lan, kai, li-' ṣāra manṣūban bil-fatḥati: an unaẓẓifa, kai nazra'a, litaḥfaẓa.",
+              "indonesian": "Bila didahului «أَنْ، لَنْ، كَيْ، لِـ», fi'il mudhari' menjadi manshub berfathah: أَنْ أُنَظِّفَ, كَيْ نَزْرَعَ, لِتَحْفَظَ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u22g3",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "مِثَالٌ كَامِلٌ: أَعْمَلُ بِجِدٍّ لِأَحْفَظَ نَظَافَةَ بِيئَتِي وَلَنْ أُهْمِلَ وَاجِبِي.",
+              "transliteration": "Mitsālun kāmilun: a'malu bijiddin li'aḥfaẓa naẓāfata bī'atī wa lan uhmila wājibī.",
+              "indonesian": "Contoh lengkap: Saya bekerja sungguh-sungguh untuk menjaga kebersihan lingkunganku dan tidak akan melalaikan kewajibanku.",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "4 Huruf Penashab Fi'il Mudhari' (Ujung ـُ → ـَ)",
+          "ruleSummary": "Gunakan أَنْ (setelah kata kerja seperti أُرِيدُ/يَجِبُ), لَنْ (tidak akan), serta كَيْ atau لِـ (agar/untuk menyatakan tujuan) — semuanya menuntut harakat akhir fathah pada fi'il mudhari' tunggal.",
+          "colLeftHeader": "Marfu' Asal (ـُ)",
+          "colRightHeader": "Manshub (ـَ)",
+          "comparisons": [
+            {
+              "label": "أَنْ (bahwa/untuk)",
+              "masculine": "يَجِبُ ... أَحْفَظُ",
+              "masculineMeaning": "bentuk asal marfu'",
+              "feminine": "يَجِبُ أَنْ أَحْفَظَ الْبِيئَةَ",
+              "feminineMeaning": "wajib menjaga lingkungan (ـَ)"
+            },
+            {
+              "label": "كَيْ (agar/supaya)",
+              "masculine": "يَنْقَى الْهَوَاءُ",
+              "masculineMeaning": "udara menjadi bersih",
+              "feminine": "نَزْرَعُ الشَّجَرَ كَيْ يَصْفُوَ الْهَوَاءُ",
+              "feminineMeaning": "agar udara menjadi jernih (ـَ)"
+            },
+            {
+              "label": "لِـ التَّعْلِيل (untuk)",
+              "masculine": "أُسَاعِدُ جَارِي",
+              "masculineMeaning": "saya membantu tetanggaku",
+              "feminine": "خَرَجْتُ لِأُسَاعِدَ جَارِي",
+              "feminineMeaning": "saya keluar untuk membantu tetanggaku (ـَ)"
+            },
+            {
+              "label": "لَنْ (tidak akan)",
+              "masculine": "أُلَوِّثُ الْمَاءَ",
+              "masculineMeaning": "saya mencemari air",
+              "feminine": "لَنْ أُلَوِّثَ الْمَاءَ",
+              "feminineMeaning": "saya tidak akan mencemari air (ـَ)"
+            }
+          ],
+          "keyTakeaway": "Kapan pun melihat «أَنْ، لَنْ، كَيْ، لِـ» di depan fi'il mudhari' tunggal, baca ujungnya dengan fathah (ـَ) — bukan dhammah!"
+        }
+      ]
+    },
+    {
+      "id": "u22-n4",
+      "unitId": "u22",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Mudhari' Manshub",
+      "arabicTitle": "تَدْرِيبَاتُ نَصْبِ الْمُضَارِعِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Terapkan harakat fathah manshub setelah أَنْ، لَنْ، كَيْ، dan لِـ dalam kalimat nyata tentang kebersihan.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk fi'il mudhari' yang tepat setelah huruf أَنْ:",
+          "arabicPrompt": "يَجِبُ عَلَيْنَا أَنْ ___ نَظَافَةَ الْمَسْجِدِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "نَحْفَظَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "نَحْفَظُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "نَحْفَظِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "نَحْفَظْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَنْ menashabkan fi'il mudhari' dengan fathah: أَنْ نَحْفَظَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Lengkapi kalimat tujuan berikut dengan bentuk yang benar:",
+          "arabicPrompt": "نَفْرِزُ النُّفَايَاتِ كَيْ ___ إِعَادَةُ التَّدْوِيرِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "تَسْهُلَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "تَسْهُلُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "تَسْهُلْ" },
+            { "id": "d", "label": "Opsi D", "arabic": "تَسْهُلِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَيْ (agar) menashabkan تَسْهُلَ (menjadi mudah) dengan harakat fathah."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Manakah kalimat dengan لِـ التَّعْلِيل (Lam tujuan) yang harakatnya tepat?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "ذَهَبَ الطُّلَّابُ إِلَى الْحَدِيقَةِ لِيَسْقِيَ كُلٌّ مِنْهُمْ شَجَرَةً" },
+            { "id": "b", "label": "Opsi B", "arabic": "ذَهَبَ الطُّلَّابُ إِلَى الْحَدِيقَةِ لِيَسْقِيُ شَجَرَةً" },
+            { "id": "c", "label": "Opsi C", "arabic": "جِئْتُ لِأُنَظِّفُ سَاحَةَ الْمَدْرَسَةِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "نَزْرَعُ الْوَرْدَ كَيْ يَجْمُلُ الْمَكَانُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لِيَسْقِيَ (fathah nampak pada huruf ي) benar, sedangkan لِأُنَظِّفُ dan كَيْ يَجْمُلُ salah dhammah."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u22-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat sangkal masa depan dengan لَنْ berikut:",
+          "sourceSentence": "Saya tidak akan mencemari air sungai.",
+          "audioText": "لَنْ أُلَوِّثَ مَاءَ النَّهْرِ",
+          "correctTokens": ["لَنْ", "أُلَوِّثَ", "مَاءَ", "النَّهْرِ"],
+          "distractorTokens": ["أُلَوِّثُ", "لَمْ"],
+          "grammarNote": "لَنْ + أُلَوِّثَ (fathah manshub) + مَاءَ النَّهْرِ (idhofah)."
+        }
+      ]
+    },
+    {
+      "id": "u22-n5",
+      "unitId": "u22",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Imla' · Kalimat Tujuan Manshub",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ الْفِعْلِ الْمَنْصُوبِ",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Ketik 3 kalimat tujuan berpola أَنْ، كَيْ، dan لِـ menggunakan Keyboard Arab A2 dengan detektor ejaan ketat.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u22-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 1/3 (Pola أَنْ)",
+          "prompt": "Dengarkan audio lalu ketik kalimat tujuan dengan أَنْ (perhatikan hamzah أ pada أُرِيدُ أَنْ أُنَظِّفَ):",
+          "audioText": "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ",
+          "indonesianHint": "Saya ingin membersihkan kelas",
+          "strictSpelling": true,
+          "expectedArabic": "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ",
+          "acceptableAnswers": ["أريد أن أنظف الفصل", "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ"],
+          "grammarNote": "Ketiga kata أُرِيدُ، أَنْ، أُنَظِّفَ memakai hamzah qatha' atas (أ), dan أُنَظِّفَ manshub fathah."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u22-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 2/3 (Pola كَيْ)",
+          "prompt": "Dengarkan audio lalu ketik kalimat tujuan dengan كَيْ (perhatikan ئ dan ة pada الْبِيئَةُ):",
+          "audioText": "نَزْرَعُ الشَّجَرَ كَيْ تَجْمُلَ الْبِيئَةُ",
+          "indonesianHint": "Kami menanam pohon agar lingkungan menjadi indah",
+          "strictSpelling": true,
+          "expectedArabic": "نَزْرَعُ الشَّجَرَ كَيْ تَجْمُلَ الْبِيئَةُ",
+          "acceptableAnswers": ["نزرع الشجر كي تجمل البيئة", "نَزْرَعُ الشَّجَرَ كَيْ تَجْمُلَ الْبِيئَةُ"],
+          "grammarNote": "كَيْ تَجْمُلَ = agar menjadi indah; الْبِيئَةُ memakai hamzah nabirah (ئ) dan ta' marbuthah (ة)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u22-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 3/3 (Pola لِـ)",
+          "prompt": "Dengarkan audio lalu ketik kalimat tujuan dengan لِـ التَّعْلِيل:",
+          "audioText": "جِئْتُ لِأُسَاعِدَ أَصْدِقَائِي",
+          "indonesianHint": "Saya datang untuk membantu teman-temanku",
+          "strictSpelling": true,
+          "expectedArabic": "جِئْتُ لِأُسَاعِدَ أَصْدِقَائِي",
+          "acceptableAnswers": ["جئت لأساعد أصدقائي", "جِئْتُ لِأُسَاعِدَ أَصْدِقَائِي"],
+          "grammarNote": "جِئْتُ (ئ + ت maftuhah) + لِأُسَاعِدَ (لِـ + أُسَاعِدَ manshub fathah)."
+        }
+      ]
+    },
+    {
+      "id": "u22-n6",
+      "unitId": "u22",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story & Kalam · Kebersihan dalam Islam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: النَّظَافَةُ فِي الْإِسْلَامِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca artikel singkat kebersihan dalam Islam (klik arti & audio) lalu latih Kalam menjelaskan tujuan dengan لِـ / كَيْ.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u22-n6-s1",
+          "title": "Kebersihan dan Pelestarian Lingkungan dalam Islam",
+          "arabicTitle": "النَّظَافَةُ وَحِمَايَةُ الْبِيئَةِ فِي الْإِسْلَامِ",
+          "posterImage": "/images/unit22-biah.svg",
+          "contextNote": "Klik setiap kata untuk melihat arti & mendengar pelafalannya (1x / 0.75x).",
+          "paragraphs": [
+            {
+              "id": "u22p1",
+              "speaker": "Artikel Singkat",
+              "fullArabic": "يَحُثُّ الْإِسْلَامُ عَلَى النَّظَافَةِ كَيْ يَعِيشَ النَّاسُ فِي بِيئَةٍ صِحِّيَّةٍ وَآَمِنَةٍ.",
+              "fullIndonesian": "Islam mendorong kebersihan agar manusia hidup di lingkungan yang sehat dan aman.",
+              "words": [
+                { "arabic": "يَحُثُّ", "transliteration": "yaḥutstsu", "meaning": "mendorong / menganjurkan", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْإِسْلَامُ", "transliteration": "al-islāmu", "meaning": "Islam", "grammarTag": "Fa'il" },
+                { "arabic": "عَلَى", "transliteration": "'alā", "meaning": "atas / terhadap", "grammarTag": "Huruf Jarr" },
+                { "arabic": "النَّظَافَةِ", "transliteration": "an-naẓāfati", "meaning": "kebersihan", "grammarTag": "Majrur" },
+                { "arabic": "كَيْ", "transliteration": "kai", "meaning": "agar / supaya", "grammarTag": "Huruf Nashab" },
+                { "arabic": "يَعِيشَ", "transliteration": "ya'īsya", "meaning": "hidup", "grammarTag": "Mudhari' Manshub (ـَ)" },
+                { "arabic": "النَّاسُ", "transliteration": "an-nāsu", "meaning": "manusia", "grammarTag": "Fa'il" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di dalam", "grammarTag": "Huruf Jarr" },
+                { "arabic": "بِيئَةٍ", "transliteration": "bī'atin", "meaning": "lingkungan", "grammarTag": "Isim Majrur" },
+                { "arabic": "صِحِّيَّةٍ", "transliteration": "ṣiḥḥiyyatin", "meaning": "yang sehat", "grammarTag": "Na'at" },
+                { "arabic": "وَآمِنَةٍ.", "transliteration": "wa āminatin", "meaning": "dan aman", "grammarTag": "Alif Madd آ" }
+              ]
+            },
+            {
+              "id": "u22p2",
+              "speaker": "Artikel Singkat",
+              "fullArabic": "لِذٰلِكَ يَجِبُ عَلَى كُلِّ طَالِبٍ أَنْ يَضَعَ الْقُمَامَةَ فِي السَّلَّةِ وَأَنْ يَحْفَظَ الْمَاءَ.",
+              "fullIndonesian": "Oleh karena itu, wajib bagi setiap pelajar untuk meletakkan sampah di tempatnya dan menghemat air.",
+              "words": [
+                { "arabic": "لِذٰلِكَ", "transliteration": "lidzālika", "meaning": "oleh karena itu", "grammarTag": "Penghubung" },
+                { "arabic": "يَجِبُ", "transliteration": "yajibu", "meaning": "wajib", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "عَلَى", "transliteration": "'alā", "meaning": "atas", "grammarTag": "Huruf Jarr" },
+                { "arabic": "كُلِّ", "transliteration": "kulli", "meaning": "setiap", "grammarTag": "Mudhaf" },
+                { "arabic": "طَالِبٍ", "transliteration": "ṭālibin", "meaning": "pelajar", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "أَنْ", "transliteration": "an", "meaning": "untuk / agar", "grammarTag": "Huruf Nashab" },
+                { "arabic": "يَضَعَ", "transliteration": "yaḍa'a", "meaning": "meletakkan", "grammarTag": "Mudhari' Manshub (ـَ)" },
+                { "arabic": "الْقُمَامَةَ", "transliteration": "al-qumāmata", "meaning": "sampah", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di dalam", "grammarTag": "Huruf Jarr" },
+                { "arabic": "السَّلَّةِ", "transliteration": "as-sallati", "meaning": "tempat sampah", "grammarTag": "Isim Majrur" },
+                { "arabic": "وَأَنْ", "transliteration": "wa an", "meaning": "dan untuk", "grammarTag": "Huruf Nashab" },
+                { "arabic": "يَحْفَظَ", "transliteration": "yaḥfaẓa", "meaning": "menjaga / menghemat", "grammarTag": "Mudhari' Manshub (ـَ)" },
+                { "arabic": "الْمَاءَ.", "transliteration": "al-mā'a", "meaning": "air", "grammarTag": "Maf'ul Bih" }
+              ]
+            },
+            {
+              "id": "u22p3",
+              "speaker": "Artikel Singkat",
+              "fullArabic": "وَقَدْ غَرَسَ الطُّلَّابُ أَشْجَارًا جَدِيدَةً لِتَبْقَى الْمَدْرَسَةُ خَضْرَاءَ وَمُرِيحَةً لِلْجَمِيعِ.",
+              "fullIndonesian": "Dan para pelajar telah menanam pohon-pohon baru agar sekolah tetap hijau dan nyaman bagi semua.",
+              "words": [
+                { "arabic": "وَقَدْ", "transliteration": "wa qad", "meaning": "dan sungguh", "grammarTag": "Huruf Tahqiq" },
+                { "arabic": "غَرَسَ", "transliteration": "gharasa", "meaning": "telah menanam", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "الطُّلَّابُ", "transliteration": "aṭ-ṭullābu", "meaning": "para pelajar", "grammarTag": "Jamak Taksir" },
+                { "arabic": "أَشْجَارًا", "transliteration": "asyjāran", "meaning": "pohon-pohon", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "جَدِيدَةً", "transliteration": "jadīdatan", "meaning": "yang baru", "grammarTag": "Na'at" },
+                { "arabic": "لِتَبْقَى", "transliteration": "litabqā", "meaning": "agar tetap", "grammarTag": "لِـ Ta'lil" },
+                { "arabic": "الْمَدْرَسَةُ", "transliteration": "al-madrasatu", "meaning": "sekolah", "grammarTag": "Fa'il" },
+                { "arabic": "خَضْرَاءَ", "transliteration": "khaḍrā'a", "meaning": "hijau", "grammarTag": "Hal" },
+                { "arabic": "وَمُرِيحَةً", "transliteration": "wa murīḥatan", "meaning": "dan nyaman", "grammarTag": "Sifat" },
+                { "arabic": "لِلْجَمِيعِ.", "transliteration": "lil-jamī'i", "meaning": "bagi semua", "grammarTag": "Jarr-Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa dua kewajiban pelajar yang disebutkan dalam artikel di atas?",
+            "options": [
+              { "id": "a", "label": "Meletakkan sampah di tempat sampah dan menghemat air" },
+              { "id": "b", "label": "Membeli sepeda baru dan menyewa apartemen" },
+              { "id": "c", "label": "Bepergian dengan kereta setiap pekan" },
+              { "id": "d", "label": "Menutup semua jendela sekolah" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "أَنْ يَضَعَ الْقُمَامَةَ فِي السَّلَّةِ وَأَنْ يَحْفَظَ الْمَاءَ (keduanya manshub setelah أَنْ)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u22-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Jelaskan tujuan kegiatan kerja bakti menggunakan لِـ dengan lantang:",
+          "arabicPhrase": "أُشَارِكُ فِي الْعَمَلِ التَّطَوُّعِيِّ لِأُنَظِّفَ الْمَدْرَسَةَ",
+          "transliteration": "Usyāriku fil-'amalit-taṭawwu'iyyi li'unaẓẓifal-madrasata",
+          "indonesianMeaning": "Saya ikut serta dalam kerja bakti untuk membersihkan sekolah",
+          "acceptableNormalized": ["اشارك في العمل التطوعي", "لانظف المدرسة", "اشارك في العمل"],
+          "grammarNote": "لِأُنَظِّفَ dibaca dengan fathah akhir karena didahului لِـ Ta'lil."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u22-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ucapkan kalimat tujuan menanam pohon dengan كَيْ:",
+          "arabicPhrase": "نَزْرَعُ الْأَشْجَارَ كَيْ تَصِيرَ الْبِيئَةُ نَظِيفَةً",
+          "transliteration": "Nazra'ul-asyjāra kai taṣīral-bī'atu naẓīfatan",
+          "indonesianMeaning": "Kami menanam pepohonan agar lingkungan menjadi bersih",
+          "acceptableNormalized": ["نزرع الاشجار", "كي تصير البيئة نظيفة", "تصير البيئة"],
+          "grammarNote": "كَيْ تَصِيرَ (agar menjadi) memadukan huruf nashab كَيْ dan saudari كَانَ."
+        }
+      ]
+    },
+    {
+      "id": "u22-n7",
+      "unitId": "u22",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 22 · 4 Maharah",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٢",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian campuran 4 maharah Unit 22 tanpa hint. Skor ≥80% membuka Unit 23 (Persahabatan & Ta'awun).",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "جِئْتُ مُبَكِّرًا لِأُنَظِّفَ الْحَدِيقَةَ وَلَنْ أَرْمِيَ النُّفَايَاتِ فِي الطَّرِيقِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Saya datang pagi-pagi untuk membersihkan taman dan tidak akan membuang sampah di jalan" },
+            { "id": "b", "label": "Saya pulang terlambat dari pasar dan membeli buah segar" },
+            { "id": "c", "label": "Saya tidur siang di ruang tamu setelah membaca buku" },
+            { "id": "d", "label": "Saya tidak lupa menanyakan harga tiket pesawat" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لِأُنَظِّفَ (لِـ + fathah) dan لَنْ أَرْمِيَ (لَنْ + fathah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u22-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Kaidah Nashab",
+          "prompt": "Pilih kalimat dengan i'rab Fi'il Mudhari' Manshub yang 100% tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أُرِيدُ أَنْ أَزْرَعَ شَجَرَةً كَيْ تَصِيرَ الْبِيئَةُ جَمِيلَةً" },
+            { "id": "b", "label": "Opsi B", "arabic": "أُرِيدُ أَنْ أَزْرَعُ شَجَرَةً كَيْ تَصِيرُ الْبِيئَةُ جَمِيلَةٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أُرِيدُ أَنْ أَزْرَعْ شَجَرَةً لِتَصِيرِ الْبِيئَةُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَنْ أَحْفَظُ النَّظَافَةَ أَبَدًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَنْ أَزْرَعَ (fathah) dan كَيْ تَصِيرَ (fathah) + خَبَر تَصِيرَ manshub (جَمِيلَةً)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u22-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Kitabah Imla'",
+          "prompt": "Dengarkan audio lalu ketik kalimat tujuan berikut tanpa petunjuk:",
+          "audioText": "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ",
+          "acceptableAnswers": ["أريد أن أنظف الفصل", "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ"],
+          "grammarNote": "أُرِيدُ أَنْ أُنَظِّفَ الْفَصْلَ — tiga hamzah qatha' atas (أ)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u22-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat komitmen menjaga lingkungan berikut:",
+          "arabicPhrase": "نَحْفَظُ النَّظَافَةَ كَيْ نَعِيشَ فِي بِيئَةٍ صِحِّيَّةٍ",
+          "transliteration": "Naḥfaẓun-naẓāfata kai na'īsya fī bī'atin ṣiḥḥiyyatin",
+          "indonesianMeaning": "Kami menjaga kebersihan agar kami hidup di lingkungan yang sehat",
+          "hideHints": true,
+          "acceptableNormalized": ["نحفظ النظافة", "كي نعيش في بيئة صحية", "نعيش في بيئة"],
+          "grammarNote": "Mumtaz! Anda menuntaskan Unit 22 dan membuka Unit 23 (Persahabatan & Ta'awun)!"
+        }
+      ]
+    }
+  ]
+}

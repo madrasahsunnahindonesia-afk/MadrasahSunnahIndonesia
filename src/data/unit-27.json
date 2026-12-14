@@ -1,0 +1,712 @@
+{
+  "unitId": "u27",
+  "unitNumber": 27,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الْأَعْيَادُ وَالْمُنَاسَبَاتُ",
+  "indonesianTitle": "Hari Raya & Tradisi",
+  "guidebook": {
+    "unitId": "u27",
+    "arabicTitle": "الْأَعْيَادُ وَالْمُنَاسَبَاتُ",
+    "indonesianTitle": "Panduan Unit 27 · Hari Raya & Tradisi",
+    "overview": "Unit 27 mengangkat kemeriahan Idul Fitri, silaturahmi keluarga, dan tradisi hari raya Islam melalui kaidah Al-Af'al al-Khamsah (5 bentuk Fi'il Mudhari' berakhiran nun: يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ) serta aturan WAJIB membuang huruf ن (hadzfun-nun) saat didahului huruf nashab (أَنْ، لَنْ، كَيْ، لِـ) atau jazm (لَمْ، لَا النَّاهِيَةُ) sambil menambahkan Alif Fariqah (ا) di belakang wawu jamak (لَمْ يَذْهَبُوا).",
+    "phrases": [
+      {
+        "arabic": "الْمُسْلِمُونَ يَحْتَفِلُونَ بِعِيدِ الْفِطْرِ وَيَتَبَادَلُونَ التَّهَانِيَ",
+        "transliteration": "Al-muslimūna yaḥtafilūna bi'īdil-fiṭri wa yatabādalūnat-tahāniya",
+        "indonesian": "Kaum muslimin merayakan Idul Fitri dan saling bertukar ucapan selamat",
+        "usage": "يَحْتَفِلُونَ & يَتَبَادَلُونَ = Al-Af'al al-Khamsah marfu' (tetap ada huruf ن)"
+      },
+      {
+        "arabic": "لَمْ يَذْهَبُوا إِلَى السُّوقِ صَبَاحَ الْعِيدِ، بَلْ ذَهَبُوا إِلَى الْمُصَلَّى",
+        "transliteration": "Lam yadzhabū ilas-sūqi ṣabāḥal-'īdi, bal dzahabū ilal-muṣallā",
+        "indonesian": "Mereka tidak pergi ke pasar di pagi hari raya, melainkan pergi ke lapangan shalat",
+        "usage": "يَذْهَبُونَ → لَمْ يَذْهَبُوا (huruf ن dibuang & diberi Alif Fariqah ا setelah و!)"
+      },
+      {
+        "arabic": "لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ وَزِيَارَةَ الْأَقَارِبِ",
+        "transliteration": "Lan yatrukū ṣilatar-raḥimi wa ziyāratal-aqāribi",
+        "indonesian": "Mereka tidak akan meninggalkan silaturahmi dan kunjungan kepada kerabat",
+        "usage": "لَنْ (nashab) membuang ن dari يَتْرُكُونَ → لَنْ يَتْرُكُوا (pakai Alif Fariqah وا)"
+      },
+      {
+        "arabic": "اجْتَمَعَ الْأَطْفَالُ كَيْ يَفْرَحُوا بِالْهَدَايَا وَالْحَلْوَى",
+        "transliteration": "Ijtama'al-aṭfālu kai yafraḥū bil-hadāyā wal-ḥalwā",
+        "indonesian": "Anak-anak berkumpul agar mereka bergembira dengan hadiah dan kue hari raya",
+        "usage": "كَيْ يَفْرَحُوا (manshub dengan membuang ن + Alif Fariqah وا)"
+      },
+      {
+        "arabic": "عِيدٌ مُبَارَكٌ! تَقَبَّلَ اللّٰهُ مِنَّا وَمِنْكُمْ",
+        "transliteration": "'Īdun mubārakun! Taqabbalallāhu minnā wa minkum",
+        "indonesian": "Selamat Hari Raya! Semoga Allah menerima amal ibadah kami dan kalian",
+        "usage": "Ucapan tahni'ah (التَّهْنِئَةُ) sunnah di hari raya Idul Fitri dan Idul Adha"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Al-Af'al al-Khamsah, Buang Nun (ن) & Alif Fariqah (وا)",
+      "explanation": "Al-Af'al al-Khamsah adalah 5 bentuk Fi'il Mudhari' yang bersambung dengan alif mutsanna (يَذْهَبَانِ، تَذْهَبَانِ), wawu jamak (يَذْهَبُونَ، تَذْهَبُونَ), atau ya' mukhathabah (تَذْهَبِينَ). Saat marfu' (normal), huruf ن tetap ditulis. Namun begitu didahului huruf nashab (أَنْ، لَنْ، كَيْ، لِـ) atau huruf jazm (لَمْ، لَا النَّاهِيَةُ), huruf ن WAJIB DIBUANG! Khusus bentuk wawu jamak (يَذْهَبُونَ / تَذْهَبُونَ), wajib ditambahkan huruf alif penutup tak dibaca bernama Alif Fariqah (ا): لَمْ يَذْهَبُوا، لَنْ تَذْهَبُوا — bukan يَذْهَبُون dan bukan يَذْهَبُو!",
+      "colLeftHeader": "Normal / Marfu' (Ada ن)",
+      "colRightHeader": "Setelah لَمْ / لَنْ / كَيْ / لَا (Buang ن + Alif Fariqah)",
+      "rows": [
+        {
+          "label": "هُمْ (Mereka Lk)",
+          "masculine": "يَذْهَبُونَ · يَفْرَحُونَ",
+          "masculineMeaning": "mereka pergi · mereka gembira",
+          "feminine": "لَمْ يَذْهَبُوا · كَيْ يَفْرَحُوا",
+          "feminineMeaning": "buang ن + wajib Alif Fariqah (وا)!"
+        },
+        {
+          "label": "أَنْتُمْ (Kalian Lk)",
+          "masculine": "تَتْرُكُونَ · تَنْسَوْنَ",
+          "masculineMeaning": "kalian meninggalkan · kalian lupa",
+          "feminine": "لَا تَتْرُكُوا · لَا تَنْسَوْا",
+          "feminineMeaning": "jangan kalian tinggalkan / lupakan (وا)"
+        },
+        {
+          "label": "هُمَا / أَنْتُمَا (2 Orang)",
+          "masculine": "يَزُورَانِ · تَزُورَانِ",
+          "masculineMeaning": "mereka/kalian berdua berkunjung",
+          "feminine": "لَمْ يَزُورَا · لَنْ تَزُورَا",
+          "feminineMeaning": "cukup buang ن (berakhir ـَا)"
+        },
+        {
+          "label": "أَنْتِ (Kamu Pr)",
+          "masculine": "تَحْتَفِلِينَ · تَزُورِينَ",
+          "masculineMeaning": "kamu (pr) merayakan / berkunjung",
+          "feminine": "كَيْ تَحْتَفِلِي · لَا تَتَأَخَّرِي",
+          "feminineMeaning": "cukup buang ن (berakhir ـِي)"
+        }
+      ],
+      "memoryTip": "Cek dua aturan emas Alif Fariqah: (1) Setelah لَمْ/لَنْ/كَيْ/لَا pada jamak, BUANG «ن» (jangan tulis لم يذهبون); (2) Setelah wawu jamak kata kerja (ذهبوا / لم يذهبوا), WAJIB pasang «ا» di belakang «و» (Alif Fariqah)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 27 (Imla' A2 · Detektor Alif Fariqah & Buang ن)",
+      "letters": ["لَمْ يَذْهَبُوا", "لَنْ يَتْرُكُوا", "كَيْ يَفْرَحُوا", "اجْتَمَعُوا"],
+      "joinExample": "لَمْ يَذْهَبُوا إِلَى السُّوقِ · لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ",
+      "note": "Ketik kalimat jamak berpola لَمْ / لَنْ / كَيْ — detektor ejaan otomatis memeriksa apakah Anda membuang ن dan menambahkan Alif Fariqah (وا)!"
+    },
+    "culturalNote": "Di berbagai negeri Muslim, silaturahmi (صِلَةُ الرَّحِمِ), berbagi hadiah hari raya (الْعِيدِيَّةُ), dan menyajikan kue kurma (الْمَعْمُولُ) menjadi simbol syukur setelah Ramadan."
+  },
+  "nodes": [
+    {
+      "id": "u27-n1",
+      "unitId": "u27",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Idul Fitri & Silaturahmi",
+      "arabicTitle": "الِاسْتِمَاعُ: عِيدُ الْفِطْرِ وَصِلَةُ الرَّحِمِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak dialog suasana Idul Fitri & silaturahmi yang kaya Al-Af'al al-Khamsah + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u27-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Kemeriahan Idul Fitri & Tradisi Silaturahmi",
+          "subtitle": "Perhatikan perubahan يَذْهَبُونَ → لَمْ يَذْهَبُوا dan يَفْرَحُونَ → كَيْ يَفْرَحُوا!",
+          "posterImage": "/images/unit27-aid.svg",
+          "durationLabel": "1:06",
+          "dialogLines": [
+            {
+              "id": "u27d1",
+              "speaker": "Aisyah (عَائِشَة)",
+              "speakerRole": "female",
+              "arabic": "عِيدٌ مُبَارَكٌ يَا أَخِي! تَقَبَّلَ اللّٰهُ مِنَّا وَمِنْكُمْ صَالِحَ الْأَعْمَالِ.",
+              "transliteration": "'Īdun mubārakun yā akhī! Taqabbalallāhu minnā wa minkum ṣāliḥal-a'māli.",
+              "indonesian": "Selamat Hari Raya wahai saudaraku! Semoga Allah menerima amal saleh kami dan kalian.",
+              "durationSec": 5,
+              "highlightToken": "عِيدٌ مُبَارَكٌ"
+            },
+            {
+              "id": "u27d2",
+              "speaker": "Hamzah (حَمْزَة)",
+              "speakerRole": "male",
+              "arabic": "تَقَبَّلَ اللّٰهُ مِنَّا وَمِنْكُمْ! هَلْ ذَهَبَ أَعْمَامُنَا إِلَى الْمُصَلَّى؟ إِنَّهُمْ لَمْ يَذْهَبُوا إِلَى السُّوقِ الْيَوْمَ.",
+              "transliteration": "Taqabbalallāhu minnā wa minkum! Hal dzahaba a'māmunā ilal-muṣallā? Innahum lam yadzhabū ilas-sūqil-yauma.",
+              "indonesian": "Semoga Allah menerima dari kami dan kalian! Apakah paman-paman kita sudah pergi ke lapangan shalat? Mereka tidak pergi ke pasar hari ini.",
+              "durationSec": 6,
+              "highlightToken": "لَمْ يَذْهَبُوا"
+            },
+            {
+              "id": "u27d3",
+              "speaker": "Aisyah (عَائِشَة)",
+              "speakerRole": "female",
+              "arabic": "نَعَمْ، هُمْ يَسْتَعِدُّونَ الْآنَ لِزِيَارَةِ الْجَدَّةِ؛ فَالْأَقَارِبُ لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ فِي الْعِيدِ.",
+              "transliteration": "Na'am, hum yasta'iddūnal-āna liziyāratil-jaddati; fal-aqāribu lan yatrukū ṣilatar-raḥimi fil-'īdi.",
+              "indonesian": "Benar, mereka sedang bersiap sekarang untuk mengunjungi nenek; para kerabat tidak akan meninggalkan silaturahmi di hari raya.",
+              "durationSec": 6,
+              "highlightToken": "لَنْ يَتْرُكُوا"
+            },
+            {
+              "id": "u27d4",
+              "speaker": "Hamzah (حَمْزَة)",
+              "speakerRole": "male",
+              "arabic": "وَأَعْدَدْنَا الْحَلْوَى وَالْهَدَايَا لِلْأَطْفَالِ كَيْ يَفْرَحُوا بِهٰذَا الْيَوْمِ السَّعِيدِ!",
+              "transliteration": "Wa a'dadnal-ḥalwā wal-hadāyā lil-aṭfāli kai yafraḥū bihādzal-yaumis-sa'īdi!",
+              "indonesian": "Dan kita telah menyiapkan kue-kue serta hadiah untuk anak-anak agar mereka bergembira di hari bahagia ini!",
+              "durationSec": 6,
+              "highlightToken": "كَيْ يَفْرَحُوا"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa yang sedang dipersiapkan para paman dan kerabat setelah shalat Id?",
+          "arabicPrompt": "يَسْتَعِدُّونَ لِزِيَارَةِ الْجَدَّةِ، وَلَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ",
+          "audioText": "هُمْ يَسْتَعِدُّونَ الْآنَ لِزِيَارَةِ الْجَدَّةِ فَالْأَقَارِبُ لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Bersiap mengunjungi nenek dan menjaga silaturahmi" },
+            { "id": "b", "label": "Pergi berbelanja bahan bangunan di pasar" },
+            { "id": "c", "label": "Meminjam buku sejarah di perpustakaan" },
+            { "id": "d", "label": "Berangkat ke bandara untuk bekerja" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَسْتَعِدُّونَ (marfu' tetap ن) vs لَنْ يَتْرُكُوا (manshub buang ن + Alif Fariqah وا).",
+          "weakWordRef": {
+            "id": "ww-u27-silah",
+            "unitId": "u27",
+            "arabic": "صِلَةُ الرَّحِمِ",
+            "transliteration": "ṣilatur-raḥimi",
+            "meaning": "silaturahmi / menyambung kekerabatan",
+            "grammarNote": "Idhofah khas tradisi Islam (صِلَةُ memakai ta' marbuthah ة).",
+            "distractorMeanings": [
+              "kerja bakti sekolah",
+              "pinjaman perpustakaan",
+              "tiket perjalanan"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Mengapa keluarga menyiapkan kue dan hadiah untuk anak-anak?",
+          "arabicPrompt": "كَيْ يَفْرَحُوا بِهٰذَا الْيَوْمِ السَّعِيدِ",
+          "audioText": "أَعْدَدْنَا الْحَلْوَى وَالْهَدَايَا لِلْأَطْفَالِ كَيْ يَفْرَحُوا بِالْعِيدِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Agar mereka bergembira menyambut hari raya yang bahagia" },
+            { "id": "b", "label": "Agar mereka pulang lebih awal dari sekolah" },
+            { "id": "c", "label": "Agar mereka menjual kue di pinggir jalan" },
+            { "id": "d", "label": "Agar mereka tidur sepanjang pagi hari raya" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَيْ يَفْرَحُوا (asalnya يَفْرَحُونَ, huruf ن dibuang setelah كَيْ + Alif Fariqah وا).",
+          "weakWordRef": {
+            "id": "ww-u27-tahani",
+            "unitId": "u27",
+            "arabic": "يَتَبَادَلُونَ التَّهَانِيَ",
+            "transliteration": "yatabādalūnat-tahāniya",
+            "meaning": "mereka saling bertukar ucapan selamat",
+            "grammarNote": "يَتَبَادَلُونَ = Al-Af'al al-Khamsah marfu' (tetap ada ن).",
+            "distractorMeanings": [
+              "mereka membuang sampah",
+              "mereka menulis surat resmi",
+              "mereka menyewa rumah"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u27-n2",
+      "unitId": "u27",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Hari Raya & Susun Af'al Khamsah",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالْأَفْعَالُ الْخَمْسَةُ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata hari raya & tradisi lalu susun kalimat Al-Af'al al-Khamsah (marfu' vs buang ن).",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الْجِيرَانُ يَتَزَاوَرُونَ وَيُقَدِّمُونَ الْهَدَايَا فِي الْعِيدِ",
+          "audioText": "الْجِيرَانُ يَتَزَاوَرُونَ وَيُقَدِّمُونَ الْهَدَايَا فِي الْعِيدِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Para tetangga saling berkunjung dan memberikan hadiah di hari raya" },
+            { "id": "b", "label": "Para siswa membaca majalah sejarah di ruang baca" },
+            { "id": "c", "label": "Para petani menanam padi di desa yang tenang" },
+            { "id": "d", "label": "Para penumpang menunggu kereta di stasiun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَتَزَاوَرُونَ (saling berkunjung) & يُقَدِّمُونَ (memberikan) — keduanya marfu' ada ن.",
+          "weakWordRef": {
+            "id": "ww-u27-halwa",
+            "unitId": "u27",
+            "arabic": "الْحَلْوَى وَالْهَدَايَا",
+            "transliteration": "al-ḥalwā wal-hadāyā",
+            "meaning": "kue manis dan hadiah-hadiah",
+            "grammarNote": "الْهَدَايَا = Jamak Taksir dari هَدِيَّةٌ (hadiah).",
+            "distractorMeanings": [
+              "jalan dan jembatan",
+              "obat dan resep",
+              "kamar dan balkon"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan kalimat berikut lalu pilih artinya:",
+          "arabicPrompt": "لَا تَنْسَوْا تَهْنِئَةَ الْأَقَارِبِ وَالْجِيرَانِ",
+          "audioText": "لَا تَنْسَوْا تَهْنِئَةَ الْأَقَارِبِ وَالْجِيرَانِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jangan kalian lupakan mengucapkan selamat kepada kerabat dan tetangga" },
+            { "id": "b", "label": "Jangan kamu lupa menutup pintu perpustakaan" },
+            { "id": "c", "label": "Mereka tidak pergi ke taman kota kemarin" },
+            { "id": "d", "label": "Kita harus membersihkan halaman setiap Jumat" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا تَنْسَوْا (asal تَنْسَوْنَ → buang ن + Alif Fariqah setelah لَا النَّاهِيَةُ).",
+          "weakWordRef": {
+            "id": "ww-u27-lamyadzhabu",
+            "unitId": "u27",
+            "arabic": "لَمْ يَذْهَبُوا / لَا تَنْسَوْا",
+            "transliteration": "lam yadzhabū / lā tansau",
+            "meaning": "mereka tidak pergi / jangan kalian lupa",
+            "grammarNote": "Buang huruf ن + wajib tambahkan Alif Fariqah (ا) sesudah wawu jamak!",
+            "distractorMeanings": [
+              "mereka sedang duduk / bacalah",
+              "ia tidak datang / tulislah",
+              "kami sudah pulang / diamlah"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u27-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · RTL",
+          "prompt": "Susun kalimat jamak dengan لَمْ (buang ن + Alif Fariqah):",
+          "sourceSentence": "Mereka tidak pergi ke pasar pada pagi hari raya.",
+          "audioText": "لَمْ يَذْهَبُوا إِلَى السُّوقِ صَبَاحَ الْعِيدِ",
+          "correctTokens": ["لَمْ", "يَذْهَبُوا", "إِلَى", "السُّوقِ", "صَبَاحَ", "الْعِيدِ"],
+          "distractorTokens": ["يَذْهَبُونَ", "يَذْهَبُو"],
+          "grammarNote": "Setelah لَمْ: wajib يَذْهَبُوا (bukan يَذْهَبُونَ dan bukan يَذْهَبُو tanpa ا)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u27-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · RTL",
+          "prompt": "Susun kalimat tujuan jamak berikut:",
+          "sourceSentence": "Para kerabat berkumpul agar mereka bergembira di hari raya.",
+          "audioText": "اجْتَمَعَ الْأَقَارِبُ كَيْ يَفْرَحُوا بِالْعِيدِ",
+          "correctTokens": ["اجْتَمَعَ", "الْأَقَارِبُ", "كَيْ", "يَفْرَحُوا", "بِالْعِيدِ"],
+          "distractorTokens": ["يَفْرَحُونَ", "يَفْرَحُو"],
+          "grammarNote": "كَيْ (huruf nashab) membuang ن dari يَفْرَحُونَ → يَفْرَحُوا."
+        }
+      ]
+    },
+    {
+      "id": "u27-n3",
+      "unitId": "u27",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Al-Af'al al-Khamsah",
+      "arabicTitle": "الْقَوَاعِدُ: الْأَفْعَالُ الْخَمْسَةُ وَالْأَلِفُ الْفَارِقَةُ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami 5 pola Al-Af'al al-Khamsah, aturan buang ن saat nashab/jazm, serta fungsi Alif Fariqah (وا).",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u27-n3-s1",
+          "badge": "Kaidah Mikro #27 · Nahwu & Imla' A2",
+          "title": "Al-Af'al al-Khamsah & Pembuangan Nun (ن)",
+          "arabicTitle": "الْأَفْعَالُ الْخَمْسَةُ وَحَذْفُ النُّونِ وَالْأَلِفُ الْفَارِقَةُ",
+          "posterImage": "/images/unit27-aid.svg",
+          "videoLines": [
+            {
+              "id": "u27g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الْأَفْعَالُ الْخَمْسَةُ كُلُّ فِعْلٍ مُضَارِعٍ اتَّصَلَتْ بِهِ أَلِفُ الِاثْنَيْنِ أَوْ وَاوُ الْجَمَاعَةِ أَوْ يَاءُ الْمُخَاطَبَةِ: يَذْهَبَانِ، تَذْهَبَانِ، يَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ.",
+              "transliteration": "Al-af'ālul-khamsatu kullu fi'lin muḍāri'in ittaṣalat bihi aliful-itsnaini au wāwul-jamā'ati au yā'ul-mukhāṭabati.",
+              "indonesian": "Al-Af'al al-Khamsah adalah setiap fi'il mudhari' yang bersambung alif mutsanna, wawu jamak, atau ya' mukhathabah: يَذْهَبَانِ، تَذْهَبَانِ، يَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ.",
+              "durationSec": 7
+            },
+            {
+              "id": "u27g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "عِنْدَ النَّصْبِ (أَنْ، لَنْ، كَيْ، لِـ) أَوِ الْجَزْمِ (لَمْ، لَا النَّاهِيَةُ) تُحْذَفُ النُّونُ: لَمْ يَذْهَبُوا، لَنْ يَتْرُكُوا، كَيْ تَفْرَحِي.",
+              "transliteration": "'Indan-naṣbi auil-jazmi tuḥdzaful-nūnu: lam yadzhabū, lan yatrukū, kai tafraḥī.",
+              "indonesian": "Saat nashab (أَنْ، لَنْ، كَيْ، لِـ) atau jazm (لَمْ، لَا النَّاهِيَةُ), huruf nun (ن) WAJIB dibuang: لَمْ يَذْهَبُوا, لَنْ يَتْرُكُوا, كَيْ تَفْرَحِي.",
+              "durationSec": 6
+            },
+            {
+              "id": "u27g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَبَعْدَ وَاوِ الْجَمَاعَةِ فِي الْأَفْعَالِ نَكْتُبُ الْأَلِفَ الْفَارِقَةَ (ا): ذَهَبُوا، لَمْ يَذْهَبُوا — وَلَا نَكْتُبُهَا بِلَا أَلِفٍ!",
+              "transliteration": "Wa ba'da wāwil-jamā'ati fil-af'āli naktubul-alifal-fāriqata: dzahabū, lam yadzhabū.",
+              "indonesian": "Dan setelah wawu jamak pada kata kerja, kita wajib menulis Alif Fariqah (ا): ذَهَبُوا, لَمْ يَذْهَبُوا — jangan menulisnya tanpa alif!",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Buang Huruf ن + Pasang Alif Fariqah (وا)",
+          "ruleSummary": "Tanda rafa' Al-Af'al al-Khamsah adalah tetapnya huruf ن (ثُبُوتُ النُّونِ), sedangkan tanda nashab & jazmnya adalah dibuangnya huruf ن (حَذْفُ النُّونِ) disertai Alif Fariqah (ا) khusus setelah wawu jamak.",
+          "colLeftHeader": "Marfu' (Tetap ن)",
+          "colRightHeader": "Manshub / Majzum (Buang ن)",
+          "comparisons": [
+            {
+              "label": "هُمْ (Jamak Lk)",
+              "masculine": "يَذْهَبُونَ · يَتْرُكُونَ",
+              "masculineMeaning": "tetap ada ن",
+              "feminine": "لَمْ يَذْهَبُوا · لَنْ يَتْرُكُوا",
+              "feminineMeaning": "buang ن + wajib Alif Fariqah (وا)"
+            },
+            {
+              "label": "أَنْتُمْ (Kalian Lk)",
+              "masculine": "تَفْرَحُونَ · تَزُورُونَ",
+              "masculineMeaning": "tetap ada ن",
+              "feminine": "كَيْ تَفْرَحُوا · لَا تَتَأَخَّرُوا",
+              "feminineMeaning": "buang ن + wajib Alif Fariqah (وا)"
+            },
+            {
+              "label": "هُمَا / أَنْتُمَا (Berdua)",
+              "masculine": "يَحْتَفِلَانِ · تَحْتَفِلَانِ",
+              "masculineMeaning": "tetap ada ن",
+              "feminine": "لِتَحْتَفِلَا · لَمْ يَتَأَخَّرَا",
+              "feminineMeaning": "buang ن (berakhir alif ـَا)"
+            },
+            {
+              "label": "أَنْتِ (Kamu Pr)",
+              "masculine": "تَزُورِينَ · تَقْرَئِينَ",
+              "masculineMeaning": "tetap ada ن",
+              "feminine": "أَنْ تَزُورِي · لَا تَنْسَيْ",
+              "feminineMeaning": "buang ن (berakhir ya' ـِي)"
+            }
+          ],
+          "keyTakeaway": "Kapan pun mengetik fi'il jamak mudzakkar (madhi: ذَهَبُوا, amr: اصْدُقُوا, atau mudhari' setelah لَمْ/لَنْ/كَيْ: لَمْ يَذْهَبُوا), akhiran WAJIB «وا» dengan Alif Fariqah!"
+        }
+      ]
+    },
+    {
+      "id": "u27-n4",
+      "unitId": "u27",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Af'al Khamsah & Alif Fariqah",
+      "arabicTitle": "تَدْرِيبَاتُ الْأَفْعَالِ الْخَمْسَةِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Uji ketepatan membuang huruf ن dan menuliskan Alif Fariqah dalam kalimat hari raya.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk fi'il yang benar setelah لَمْ:",
+          "arabicPrompt": "الْأَقَارِبُ لَمْ ___ زِيَارَةَ الْجَدَّةِ فِي يَوْمِ الْعِيدِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "يَتْرُكُوا" },
+            { "id": "b", "label": "Opsi B", "arabic": "يَتْرُكُونَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "يَتْرُكُو" },
+            { "id": "d", "label": "Opsi D", "arabic": "يَتْرُكُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Setelah لَمْ: buang ن dan tambahkan Alif Fariqah → يَتْرُكُوا (bukan يَتْرُكُونَ maupun يَتْرُكُو)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Pilih bentuk yang tepat untuk أَنْتِ (kamu perempuan) setelah huruf nashab كَيْ:",
+          "arabicPrompt": "يَا مَرْيَمُ، جِئْتِ مُبَكِّرَةً كَيْ ___ مَعَنَا بِالْعِيدِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "تَحْتَفِلِي" },
+            { "id": "b", "label": "Opsi B", "arabic": "تَحْتَفِلِينَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "تَحْتَفِلُوا" },
+            { "id": "d", "label": "Opsi D", "arabic": "تَحْتَفِلَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَحْتَفِلِينَ (أَنْتِ) setelah كَيْ dibuang huruf ن-nya → تَحْتَفِلِي."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Manakah kalimat dengan ejaan Al-Af'al al-Khamsah dan Alif Fariqah yang 100% BENAR?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "الطُّلَّابُ اجْتَمَعُوا لِيَفْرَحُوا بِالْعِيدِ وَلَمْ يَتَأَخَّرُوا عَنِ الصَّلَاةِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "الطُّلَّابُ اجْتَمَعُو لِيَفْرَحُونَ بِالْعِيدِ وَلَمْ يَتَأَخَّرُونَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الْمُسْلِمُونَ يَحْتَفِلُوا الْيَوْمَ بِلَا نَاصِبٍ أَوْ جَازِمٍ" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَنْ يَذْهَبُونَ إِلَى السُّوقِ صَبَاحًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اجْتَمَعُوا، لِيَفْرَحُوا، لَمْ يَتَأَخَّرُوا semuanya membuang ن dan memasang Alif Fariqah (وا)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u27-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat larangan jamak (أَنْتُمْ) berikut:",
+          "sourceSentence": "Wahai teman-teman, jangan kalian melupakan silaturahmi!",
+          "audioText": "يَا أَصْدِقَائِي لَا تَتْرُكُوا صِلَةَ الرَّحِمِ",
+          "correctTokens": ["يَا", "أَصْدِقَائِي", "لَا", "تَتْرُكُوا", "صِلَةَ", "الرَّحِمِ"],
+          "distractorTokens": ["تَتْرُكُونَ", "تَتْرُكُو"],
+          "grammarNote": "لَا النَّاهِيَةُ membuang ن dari تَتْرُكُونَ → لَا تَتْرُكُوا."
+        }
+      ]
+    },
+    {
+      "id": "u27-n5",
+      "unitId": "u27",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Imla' · Af'al Khamsah & Alif Fariqah",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ الْأَلِفِ الْفَارِقَةِ وَحَذْفِ النُّونِ",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Ketik 3 kalimat jamak dengan لَمْ / لَنْ / كَيْ — detektor ejaan otomatis memeriksa Alif Fariqah (وا) & pembuangan huruf ن!",
+      "xpReward": 40,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u27-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 1/3 (Detektor Alif Fariqah & Buang ن)",
+          "prompt": "Dengarkan audio lalu ketik kalimat jamak dengan لَمْ (wajib buang ن & pakai Alif Fariqah وا pada يَذْهَبُوا!):",
+          "audioText": "لَمْ يَذْهَبُوا إِلَى السُّوقِ",
+          "indonesianHint": "Mereka tidak pergi ke pasar",
+          "strictSpelling": true,
+          "expectedArabic": "لَمْ يَذْهَبُوا إِلَى السُّوقِ",
+          "acceptableAnswers": ["لم يذهبوا إلى السوق", "لَمْ يَذْهَبُوا إِلَى السُّوقِ"],
+          "grammarNote": "يَذْهَبُونَ setelah لَمْ menjadi يَذْهَبُوا (buang ن + Alif Fariqah ا di belakang و)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u27-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 2/3 (Detektor لَنْ + وا)",
+          "prompt": "Dengarkan audio lalu ketik kalimat dengan لَنْ (buang ن pada يَتْرُكُوا + ة pada صِلَةَ):",
+          "audioText": "لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ",
+          "indonesianHint": "Mereka tidak akan meninggalkan silaturahmi",
+          "strictSpelling": true,
+          "expectedArabic": "لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ",
+          "acceptableAnswers": ["لن يتركوا صلة الرحم", "لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ"],
+          "grammarNote": "لَنْ يَتْرُكُوا memakai Alif Fariqah (وا), dan صِلَةَ berakhiran ta' marbuthah (ة)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u27-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 3/3 (Dua Alif Fariqah)",
+          "prompt": "Dengarkan audio lalu ketik kalimat tujuan hari raya berikut (perhatikan وا pada اجْتَمَعُوا dan يَفْرَحُوا):",
+          "audioText": "اجْتَمَعُوا كَيْ يَفْرَحُوا بِالْعِيدِ",
+          "indonesianHint": "Mereka berkumpul agar mereka bergembira dengan hari raya",
+          "strictSpelling": true,
+          "expectedArabic": "اجْتَمَعُوا كَيْ يَفْرَحُوا بِالْعِيدِ",
+          "acceptableAnswers": ["اجتمعوا كي يفرحوا بالعيد", "اجْتَمَعُوا كَيْ يَفْرَحُوا بِالْعِيدِ"],
+          "grammarNote": "اجْتَمَعُوا (Hamzah Washal ا + Alif Fariqah وا) dan كَيْ يَفْرَحُوا (buang ن + Alif Fariqah وا)."
+        }
+      ]
+    },
+    {
+      "id": "u27-n6",
+      "unitId": "u27",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story & Kalam · Tradisi Hari Raya Islam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: تَقَالِيدُ الْعِيدِ فِي الْإِسْلَامِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca teks tradisi hari raya Islam (klik arti & audio) lalu latih Kalam bercerita memakai Al-Af'al al-Khamsah.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u27-n6-s1",
+          "title": "Kehangatan Tradisi Hari Raya di Tengah Keluarga",
+          "arabicTitle": "بَهْجَةُ الْعِيدِ وَصِلَةُ الرَّحِمِ",
+          "posterImage": "/images/unit27-aid.svg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u27p1",
+              "speaker": "Bacaan Tradisi",
+              "fullArabic": "فِي صَبَاحِ عِيدِ الْفِطْرِ يَخْرُجُ الْمُسْلِمُونَ إِلَى الْمُصَلَّى وَيُكَبِّرُونَ اللّٰهَ شُكْرًا عَلَى نِعْمَةِ رَمَضَانَ.",
+              "fullIndonesian": "Di pagi hari Idul Fitri kaum muslimin keluar menuju lapangan shalat dan bertakbir mengagungkan Allah sebagai syukur atas nikmat Ramadan.",
+              "words": [
+                { "arabic": "فِي صَبَاحِ", "transliteration": "fī ṣabāḥi", "meaning": "di pagi hari", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "عِيدِ الْفِطْرِ", "transliteration": "'īdil-fiṭri", "meaning": "Idul Fitri", "grammarTag": "Idhofah" },
+                { "arabic": "يَخْرُجُ", "transliteration": "yakhruju", "meaning": "keluar", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْمُسْلِمُونَ", "transliteration": "al-muslimūna", "meaning": "kaum muslimin", "grammarTag": "Jamak Mudzakkar" },
+                { "arabic": "إِلَى الْمُصَلَّى", "transliteration": "ilal-muṣallā", "meaning": "ke lapangan shalat", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "وَيُكَبِّرُونَ", "transliteration": "wa yukabbirūna", "meaning": "dan mereka bertakbir", "grammarTag": "Af'al Khamsah (ن)" },
+                { "arabic": "اللّٰهَ", "transliteration": "Allāha", "meaning": "Allah", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "شُكْرًا", "transliteration": "syukran", "meaning": "sebagai rasa syukur", "grammarTag": "Maf'ul li'ajlih" },
+                { "arabic": "عَلَى نِعْمَةِ", "transliteration": "'alā ni'mati", "meaning": "atas nikmat", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "رَمَضَانَ.", "transliteration": "Ramaḍāna", "meaning": "Ramadan", "grammarTag": "Mudhaf Ilaih" }
+              ]
+            },
+            {
+              "id": "u27p2",
+              "speaker": "Bacaan Tradisi",
+              "fullArabic": "بَعْدَ الصَّلَاةِ يَتَزَاوَرُ الْأَقَارِبُ وَالْجِيرَانُ، وَلَا يَنْسَوْنَ إِكْرَامَ الْفُقَرَاءِ كَيْ يَفْرَحُوا جَمِيعًا.",
+              "fullIndonesian": "Setelah shalat, para kerabat dan tetangga saling berkunjung, dan mereka tidak melupakan memuliakan fakir miskin agar semuanya bergembira.",
+              "words": [
+                { "arabic": "بَعْدَ الصَّلَاةِ", "transliteration": "ba'daṣ-ṣalāti", "meaning": "setelah shalat", "grammarTag": "Dzarf Zaman" },
+                { "arabic": "يَتَزَاوَرُ", "transliteration": "yatazāwaru", "meaning": "saling berkunjung", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْأَقَارِبُ", "transliteration": "al-aqāribu", "meaning": "para kerabat", "grammarTag": "Jamak Taksir" },
+                { "arabic": "وَالْجِيرَانُ،", "transliteration": "wal-jīrānu", "meaning": "dan para tetangga", "grammarTag": "Jamak Taksir" },
+                { "arabic": "وَلَا يَنْسَوْنَ", "transliteration": "wa lā yansauna", "meaning": "dan tidak melupakan", "grammarTag": "Nafi + Af'al Khamsah" },
+                { "arabic": "إِكْرَامَ", "transliteration": "ikrāma", "meaning": "memuliakan", "grammarTag": "Mashdar (إ)" },
+                { "arabic": "الْفُقَرَاءِ", "transliteration": "al-fuqarā'i", "meaning": "kaum fakir miskin", "grammarTag": "Jamak Taksir" },
+                { "arabic": "كَيْ", "transliteration": "kai", "meaning": "agar", "grammarTag": "Huruf Nashab" },
+                { "arabic": "يَفْرَحُوا", "transliteration": "yafraḥū", "meaning": "mereka bergembira", "grammarTag": "Buang ن + Alif Fariqah" },
+                { "arabic": "جَمِيعًا.", "transliteration": "jamī'an", "meaning": "semuanya", "grammarTag": "Hal" }
+              ]
+            },
+            {
+              "id": "u27p3",
+              "speaker": "Bacaan Tradisi",
+              "fullArabic": "لَمْ يَتَأَخَّرِ الْأَطْفَالُ عَنْ لُبْسِ الثِّيَابِ الْجَدِيدَةِ، وَقَالُوا بِفَرَحٍ: تَقَبَّلَ اللّٰهُ مِنَّا وَمِنْكُمْ!",
+              "fullIndonesian": "Anak-anak tidak terlambat mengenakan pakaian baru, dan mereka berkata dengan gembira: Semoga Allah menerima amal kami dan kalian!",
+              "words": [
+                { "arabic": "لَمْ يَتَأَخَّرِ", "transliteration": "lam yata'akhkharil", "meaning": "tidak terlambat", "grammarTag": "Majzum" },
+                { "arabic": "الْأَطْفَالُ", "transliteration": "al-aṭfālu", "meaning": "anak-anak", "grammarTag": "Jamak Taksir" },
+                { "arabic": "عَنْ لُبْسِ", "transliteration": "'an lubsi", "meaning": "mengenakan", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "الثِّيَابِ", "transliteration": "ats-tsiyābi", "meaning": "pakaian-pakaian", "grammarTag": "Jamak Taksir" },
+                { "arabic": "الْجَدِيدَةِ،", "transliteration": "al-jadīdati", "meaning": "yang baru", "grammarTag": "Na'at" },
+                { "arabic": "وَقَالُوا", "transliteration": "wa qālū", "meaning": "dan mereka berkata", "grammarTag": "Madhi + Alif Fariqah" },
+                { "arabic": "بِفَرَحٍ:", "transliteration": "bifaraḥin", "meaning": "dengan gembira", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "تَقَبَّلَ اللّٰهُ", "transliteration": "taqabbalallāhu", "meaning": "semoga Allah menerima", "grammarTag": "Doa Tahni'ah" },
+                { "arabic": "مِنَّا وَمِنْكُمْ!", "transliteration": "minnā wa minkum", "meaning": "dari kami dan kalian", "grammarTag": "Ungkapan Id" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Mengapa kaum muslimin juga memuliakan fakir miskin di hari raya menurut bacaan?",
+            "options": [
+              { "id": "a", "label": "Agar semuanya dapat bergembira bersama di hari raya (كَيْ يَفْرَحُوا جَمِيعًا)" },
+              { "id": "b", "label": "Agar mereka menjaga perpustakaan selama liburan" },
+              { "id": "c", "label": "Agar pasar tetap buka hingga larut malam" },
+              { "id": "d", "label": "Agar perjalanan kereta menjadi lebih cepat" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "كَيْ يَفْرَحُوا جَمِيعًا — huruf ن dibuang setelah كَيْ disertai Alif Fariqah (وا)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u27-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Ceritakan tradisi hari raya memakai Al-Af'al al-Khamsah:",
+          "arabicPhrase": "الْأَقَارِبُ يَتَبَادَلُونَ التَّهَانِيَ وَلَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ",
+          "transliteration": "Al-aqāribu yatabādalūnat-tahāniya wa lan yatrukū ṣilatar-raḥimi",
+          "indonesianMeaning": "Para kerabat saling bertukar ucapan selamat dan tidak akan meninggalkan silaturahmi",
+          "acceptableNormalized": ["الاقارب يتبادلون التهاني", "ولن يتركوا صلة الرحم", "يتبادلون التهاني"],
+          "grammarNote": "Rasakan bedanya: يَتَبَادَلُونَ (ada bunyi -ūna) vs لَنْ يَتْرُكُوا (berhenti -ū tanpa nun)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u27-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ucapkan ucapan selamat hari raya sunnah dengan hangat:",
+          "arabicPhrase": "عِيدٌ مُبَارَكٌ، تَقَبَّلَ اللّٰهُ مِنَّا وَمِنْكُمْ",
+          "transliteration": "'Īdun mubārakun, taqabbalallāhu minnā wa minkum",
+          "indonesianMeaning": "Selamat Hari Raya, semoga Allah menerima amal kami dan kalian",
+          "acceptableNormalized": ["عيد مبارك", "تقبل الله منا ومنكم", "تقبل الله"],
+          "grammarNote": "Ungkapan tahni'ah paling baku dan berkah pada Idul Fitri & Idul Adha."
+        }
+      ]
+    },
+    {
+      "id": "u27-n7",
+      "unitId": "u27",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 27 · 4 Maharah",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٧",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian campuran 4 maharah Unit 27 tanpa hint. Skor ≥80% membuka Unit 28 (Cerita Pendek & Hikmah).",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "اجْتَمَعَ الْأَقَارِبُ فِي بَيْتِ الْجَدَّةِ كَيْ يَفْرَحُوا بِالْعِيدِ وَيَتَبَادَلُوا التَّهَانِيَ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Para kerabat berkumpul di rumah nenek agar bergembira di hari raya dan saling memberi ucapan selamat" },
+            { "id": "b", "label": "Para siswa pergi ke kebun sekolah untuk menanam pohon zaitun" },
+            { "id": "c", "label": "Para dokter mengadakan pertemuan di rumah sakit kota" },
+            { "id": "d", "label": "Para penumpang membeli tiket pulang pergi di stasiun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَيْ يَفْرَحُوا وَيَتَبَادَلُوا — keduanya manshub membuang ن + Alif Fariqah."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u27-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Af'al Khamsah & Alif Fariqah",
+          "prompt": "Pilih kalimat dengan i'rab Al-Af'al al-Khamsah dan Alif Fariqah yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "الْمُسْلِمُونَ يَحْتَفِلُونَ بِالْعِيدِ، وَلَمْ يَذْهَبُوا إِلَى السُّوقِ، وَلَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "الْمُسْلِمُونَ يَحْتَفِلُوا بِالْعِيدِ، وَلَمْ يَذْهَبُونَ إِلَى السُّوقِ، وَلَنْ يَتْرُكُو صِلَةَ الرَّحِمِ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الْمُسْلِمُونَ لَمْ يَذْهَبُو وَكَيْ يَفْرَحُونَ بِالْعِيدِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "يَا مَرْيَمُ، لَا تَتَأَخَّرِينَ عَنْ زِيَارَةِ الْجَدَّةِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَحْتَفِلُونَ (marfu' ada ن), لَمْ يَذْهَبُوا & لَنْ يَتْرُكُوا (buang ن + Alif Fariqah وا)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u27-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Kitabah Imla' Alif Fariqah",
+          "prompt": "Dengarkan audio lalu ketik kalimat berikut tanpa petunjuk (perhatikan pembuangan ن & Alif Fariqah!):",
+          "audioText": "لَمْ يَذْهَبُوا إِلَى السُّوقِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "لَمْ يَذْهَبُوا إِلَى السُّوقِ",
+          "acceptableAnswers": ["لم يذهبوا إلى السوق", "لَمْ يَذْهَبُوا إِلَى السُّوقِ"],
+          "grammarNote": "لَمْ يَذْهَبُوا — buang ن dan wajib Alif Fariqah (ا) di belakang wawu jamak."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u27-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat silaturahmi hari raya berikut:",
+          "arabicPhrase": "لَنْ يَتْرُكُوا صِلَةَ الرَّحِمِ كَيْ يَفْرَحُوا جَمِيعًا بِالْعِيدِ",
+          "transliteration": "Lan yatrukū ṣilatar-raḥimi kai yafraḥū jamī'an bil-'īdi",
+          "indonesianMeaning": "Mereka tidak akan meninggalkan silaturahmi agar semua bergembira di hari raya",
+          "hideHints": true,
+          "acceptableNormalized": ["لن يتركوا صلة الرحم", "كي يفرحوا جميعا بالعيد", "لن يتركوا"],
+          "grammarNote": "Mumtaz! Unit 27 tuntas dan Unit 28 (Cerita Pendek & Hikmah — Puncak A2) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "unitId": "u23",
+  "unitNumber": 23,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الصَّدَاقَةُ وَالتَّعَاوُنُ",
+  "indonesianTitle": "Persahabatan & Ta'awun",
+  "guidebook": {
+    "unitId": "u23",
+    "arabicTitle": "الصَّدَاقَةُ وَالتَّعَاوُنُ",
+    "indonesianTitle": "Panduan Unit 23 · Persahabatan & Ta'awun",
+    "overview": "Unit 23 melatih ungkapan tolong-menolong (التَّعَاوُنُ) dan persahabatan sejati melalui kaidah Fi'il Mudhari' Majzum setelah huruf jazm لَمْ ('belum/tidak' untuk masa lampau) dan لَا النَّاهِيَةُ ('jangan!' untuk larangan halus) yang mematikan harakat akhir menjadi sukun (ـْ).",
+    "phrases": [
+      {
+        "arabic": "لَا تَكْسَلْ فِي مُرَاجَعَةِ الدُّرُوسِ يَا صَدِيقِي",
+        "transliteration": "Lā taksal fī murāja'atid-durūsi yā ṣadīqī",
+        "indonesian": "Jangan malas mengulang pelajaran, wahai sahabatku",
+        "usage": "لَا النَّاهِيَةُ (jangan) + تَكْسَلْ (majzum sukun)"
+      },
+      {
+        "arabic": "لَمْ يَتَأَخَّرْ زَمِيلِي عَنْ مُسَاعَدَتِي أَمْسِ",
+        "transliteration": "Lam yata'akhkhar zamīlī 'an musā'adatī amsi",
+        "indonesian": "Temanku tidak terlambat membantuku kemarin",
+        "usage": "لَمْ + Fi'il Mudhari' Majzum (يَتَأَخَّرْ sukun) bermakna lampau ('tidak/belum')"
+      },
+      {
+        "arabic": "لَا تَتْرُكْ صَاحِبَكَ وَحْدَهُ عِنْدَ الشِّدَّةِ",
+        "transliteration": "Lā tatruk ṣāḥibaka waḥdahu 'indasy-syiddati",
+        "indonesian": "Jangan tinggalkan sahabatmu sendirian saat kesulitan",
+        "usage": "لَا تَتْرُكْ = larangan tegas namun santun (majzum sukun)"
+      },
+      {
+        "arabic": "لَمْ أَفْهَمْ هٰذَا السُّؤَالَ فَسَاعَدَنِي صَدِيقِي",
+        "transliteration": "Lam afham hādzas-su'āla fasā'adanī ṣadīqī",
+        "indonesian": "Saya belum memahami soal ini, lalu sahabatku membantuku",
+        "usage": "لَمْ أَفْهَمْ = saya belum paham (sukun akhir pada مْ)"
+      },
+      {
+        "arabic": "تَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى",
+        "transliteration": "Ta'āwanū 'alal-birri wat-taqwā",
+        "indonesian": "Tolong-menolonglah kalian dalam kebaikan dan ketakwaan",
+        "usage": "Ungkapan pokok ta'awun dalam Islam (QS Al-Ma'idah: 2)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Mudhari' Majzum (لَمْ & لَا النَّاهِيَةُ · Sukun)",
+      "explanation": "Apabila Fi'il Mudhari' shahih akhir didahului huruf jazm لَمْ (tidak/belum di masa lampau) atau لَا النَّاهِيَةُ (jangan!), maka harakat akhirnya berubah dari dhammah (ـُ) menjadi sukun (ـْ). Bedakan: لَا النَّافِيَةُ ('tidak') tidak mengubah harakat (لَا تَكْسَلُ = kamu tidak malas), sedangkan لَا النَّاهِيَةُ ('jangan!') mensukunkan akhir kata (لَا تَكْسَلْ = jangan malas!).",
+      "colLeftHeader": "Asal Marfu' (ـُ) / Nafi",
+      "colRightHeader": "Majzum Setelah لَمْ / لَا النَّاهِيَة (ـْ)",
+      "rows": [
+        {
+          "label": "لَمْ (tidak/belum lampau)",
+          "masculine": "يَتَأَخَّرُ صَدِيقِي",
+          "masculineMeaning": "temanku terlambat",
+          "feminine": "لَمْ يَتَأَخَّرْ صَدِيقِي",
+          "feminineMeaning": "temanku tidak terlambat (ـْ)"
+        },
+        {
+          "label": "لَمْ + أَنَا",
+          "masculine": "أَفْهَمُ الدَّرْسَ",
+          "masculineMeaning": "saya paham pelajaran",
+          "feminine": "لَمْ أَفْهَمْ هٰذَا الدَّرْسَ",
+          "feminineMeaning": "saya belum paham pelajaran ini (ـْ)"
+        },
+        {
+          "label": "لَا النَّاهِيَةُ (jangan!)",
+          "masculine": "تَكْسَلُ فِي الدِّرَاسَةِ",
+          "masculineMeaning": "kamu malas belajar",
+          "feminine": "لَا تَكْسَلْ فِي الدِّرَاسَةِ",
+          "feminineMeaning": "jangan malas dalam belajar! (ـْ)"
+        },
+        {
+          "label": "لَا النَّاهِيَةُ (larangan)",
+          "masculine": "تَغْضَبُ عَلَى صَاحِبِكَ",
+          "masculineMeaning": "kamu marah pada sahabatmu",
+          "feminine": "لَا تَغْضَبْ عَلَى صَاحِبِكَ",
+          "feminineMeaning": "jangan marah pada sahabatmu! (ـْ)"
+        }
+      ],
+      "memoryTip": "Ingat peta 3 harakat Fi'il Mudhari' tunggal: Polos = Dhammah (ـُ), setelah أَنْ/لَنْ/كَيْ/لِـ = Fathah (ـَ), setelah لَمْ / لَا النَّاهِيَة = Sukun (ـْ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 23 (Imla' A2 · Larangan & Sangkal لَمْ)",
+      "letters": ["لَمْ", "لَا تَكْسَلْ", "يَتَأَخَّرْ", "تَتْرُكْ"],
+      "joinExample": "لَا تَكْسَلْ فِي الدِّرَاسَةِ · لَمْ يَتَأَخَّرْ صَدِيقِي",
+      "note": "Ketik kalimat larangan halus (لَا النَّاهِيَة) dan sangkal lampau (لَمْ) dengan ketelitian hamzah di tengah kata (يَتَأَخَّرْ) serta akhiran ة pada الدِّرَاسَةِ."
+    },
+    "culturalNote": "Pepatah Arab klasik menyatakan «الصَّدِيقُ وَقْتَ الضِّيقِ» (Sahabat sejati tampak di waktu sempit/kesulitan), menegaskan makna ta'awun dalam ukhuwah."
+  },
+  "nodes": [
+    {
+      "id": "u23-n1",
+      "unitId": "u23",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Menolong Teman Belajar",
+      "arabicTitle": "الِاسْتِمَاعُ: مُسَاعَدَةُ الصَّدِيقِ فِي الدِّرَاسَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak dialog dua sahabat saling membantu persiapan ujian dengan pola لَمْ dan لَا النَّاهِيَةُ + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u23-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Menolong Sahabat Memahami Pelajaran",
+          "subtitle": "Perhatikan harakat sukun pada kata kerja setelah لَمْ dan لَا النَّاهِيَةُ.",
+          "posterImage": "/images/unit23-sadaqah.svg",
+          "durationLabel": "1:04",
+          "dialogLines": [
+            {
+              "id": "u23d1",
+              "speaker": "Bilal (بِلَال)",
+              "speakerRole": "male",
+              "arabic": "يَا يُوسُفُ، لَمْ أَفْهَمْ قَاعِدَةَ الْجَزْمِ جَيِّدًا، وَالِاخْتِبَارُ غَدًا!",
+              "transliteration": "Yā Yūsufu, lam afham qā'idatal-jazmi jayyidan, wal-ikhtibāru ghadan!",
+              "indonesian": "Wahai Yusuf, saya belum memahami kaidah jazm dengan baik, padahal ujiannya besok!",
+              "durationSec": 5,
+              "highlightToken": "لَمْ أَفْهَمْ"
+            },
+            {
+              "id": "u23d2",
+              "speaker": "Yusuf (يُوسُف)",
+              "speakerRole": "male",
+              "arabic": "لَا تَقْلَقْ وَلَا تَحْزَنْ يَا بِلَالُ! سَأَشْرَحُهَا لَكَ الْآنَ بِسُهُولَةٍ.",
+              "transliteration": "Lā taqlaq wa lā taḥzan yā Bilālu! Sa'asyraḥuhā lakal-āna bisuhūlatin.",
+              "indonesian": "Jangan khawatir dan jangan bersedih, wahai Bilal! Saya akan menjelaskannya kepadamu sekarang dengan mudah.",
+              "durationSec": 6,
+              "highlightToken": "لَا تَقْلَقْ"
+            },
+            {
+              "id": "u23d3",
+              "speaker": "Bilal (بِلَال)",
+              "speakerRole": "male",
+              "arabic": "جَزَاكَ اللّٰهُ خَيْرًا! أَنْتَ صَدِيقٌ وَفِيٌّ، لَمْ تَتَأَخَّرْ عَنْ مُسَاعَدَتِي أَبَدًا.",
+              "transliteration": "Jazākallāhu khairan! Anta ṣadīqun wafiyyun, lam tata'akhkhar 'an musā'adatī abadan.",
+              "indonesian": "Semoga Allah membalasmu dengan kebaikan! Kamu sahabat yang setia, kamu tidak pernah terlambat membantuku.",
+              "durationSec": 6,
+              "highlightToken": "لَمْ تَتَأَخَّرْ"
+            },
+            {
+              "id": "u23d4",
+              "speaker": "Yusuf (يُوسُف)",
+              "speakerRole": "male",
+              "arabic": "هٰذَا وَاجِبُ الصَّدَاقَةِ، فَلَا تَكْسَلْ وَهَيَّا نُرَاجِعْ مَعًا!",
+              "transliteration": "Hādzā wājibuṣ-ṣadāqati, falā taksal wa hayyā nurāji' ma'an!",
+              "indonesian": "Ini kewajiban persahabatan, jadi jangan malas dan mari kita muraja'ah bersama!",
+              "durationSec": 5,
+              "highlightToken": "لَا تَكْسَلْ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa kesulitan yang disampaikan Bilal di awal dialog?",
+          "arabicPrompt": "لَمْ أَفْهَمْ قَاعِدَةَ الْجَزْمِ جَيِّدًا",
+          "audioText": "لَمْ أَفْهَمْ قَاعِدَةَ الْجَزْمِ جَيِّدًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ia belum memahami kaidah jazm dengan baik" },
+            { "id": "b", "label": "Ia lupa membawa tas ke sekolah" },
+            { "id": "c", "label": "Ia tidak menemukan alamat perpustakaan" },
+            { "id": "d", "label": "Ia belum makan sarapan pagi" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَمْ أَفْهَمْ = saya belum/tidak paham (sukun akhir pada أَفْهَمْ).",
+          "weakWordRef": {
+            "id": "ww-u23-lamafham",
+            "unitId": "u23",
+            "arabic": "لَمْ أَفْهَمْ الدَّرْسَ",
+            "transliteration": "lam afhamid-darsa",
+            "meaning": "saya belum memahami pelajaran",
+            "grammarNote": "لَمْ + Fi'il Mudhari' Majzum sukun bermakna lampau negatif.",
+            "distractorMeanings": [
+              "saya akan menulis pelajaran",
+              "saya suka membaca buku",
+              "saya pergi bersama sahabat"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa kalimat penyemangat (larangan halus) yang diucapkan Yusuf?",
+          "arabicPrompt": "لَا تَقْلَقْ وَلَا تَحْزَنْ يَا بِلَالُ",
+          "audioText": "لَا تَقْلَقْ وَلَا تَحْزَنْ يَا بِلَالُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jangan khawatir dan jangan bersedih, wahai Bilal" },
+            { "id": "b", "label": "Jangan pulang sebelum sore, wahai Bilal" },
+            { "id": "c", "label": "Jangan makan terlalu cepat, wahai Bilal" },
+            { "id": "d", "label": "Jangan duduk dekat jendela, wahai Bilal" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا تَقْلَقْ (jangan khawatir) dan لَا تَحْزَنْ (jangan bersedih) — keduanya majzum sukun.",
+          "weakWordRef": {
+            "id": "ww-u23-lataqlaq",
+            "unitId": "u23",
+            "arabic": "لَا تَقْلَقْ وَلَا تَحْزَنْ",
+            "transliteration": "lā taqlaq wa lā taḥzan",
+            "meaning": "jangan khawatir dan jangan bersedih",
+            "grammarNote": "لَا النَّاهِيَةُ menuntut harakat sukun di ujung fi'il mudhari'.",
+            "distractorMeanings": [
+              "jangan berbicara dengan keras",
+              "jangan melupakan janji",
+              "jangan membuang sampah"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u23-n2",
+      "unitId": "u23",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Ta'awun & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Kuasai kosakata persahabatan & gotong royong lalu susun kalimat berpola لَمْ dan لَا النَّاهِيَةُ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الصَّدِيقُ الْوَفِيُّ يُسَاعِدُ عِنْدَ الشِّدَّةِ",
+          "audioText": "الصَّدِيقُ الْوَفِيُّ يُسَاعِدُ عِنْدَ الشِّدَّةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sahabat yang setia membantu saat kesulitan" },
+            { "id": "b", "label": "Pedagang yang jujur membuka tokonya pagi hari" },
+            { "id": "c", "label": "Dokter memeriksa pasien di ruang klinik" },
+            { "id": "d", "label": "Pelajar menanam pohon di kebun sekolah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "وَفِيٌّ = setia; عِنْدَ الشِّدَّةِ = ketika menghadapi kesulitan.",
+          "weakWordRef": {
+            "id": "ww-u23-wafiy",
+            "unitId": "u23",
+            "arabic": "الصَّدِيقُ الْوَفِيُّ",
+            "transliteration": "aṣ-ṣadīqul-wafiyyu",
+            "meaning": "sahabat yang setia",
+            "grammarNote": "Na'at-man'ut mudzakkar ma'rifah (الصَّدِيقُ الْوَفِيُّ).",
+            "distractorMeanings": [
+              "tetangga yang jauh",
+              "guru yang sibuk",
+              "tamu yang baru"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan ungkapan berikut lalu pilih artinya:",
+          "arabicPrompt": "لَا تَتْرُكْ صَاحِبَكَ وَحْدَهُ",
+          "audioText": "لَا تَتْرُكْ صَاحِبَكَ وَحْدَهُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jangan tinggalkan sahabatmu sendirian" },
+            { "id": "b", "label": "Jangan tutup jendela kelasmu" },
+            { "id": "c", "label": "Jangan minum air terlalu dingin" },
+            { "id": "d", "label": "Jangan datang tanpa membawa buku" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا تَتْرُكْ (majzum sukun) + صَاحِبَكَ (sahabatmu) + وَحْدَهُ (sendirian).",
+          "weakWordRef": {
+            "id": "ww-u23-latatruk",
+            "unitId": "u23",
+            "arabic": "لَا تَتْرُكْ صَاحِبَكَ",
+            "transliteration": "lā tatruk ṣāḥibaka",
+            "meaning": "jangan tinggalkan sahabatmu",
+            "grammarNote": "لَا النَّاهِيَةُ + تَتْرُكْ bertanda sukun di huruf terakhir.",
+            "distractorMeanings": [
+              "jangan menanyakan kabar",
+              "jangan mengulang pelajaran",
+              "jangan menyapa tamu"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u23-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · RTL",
+          "prompt": "Susun kalimat larangan halus berikut:",
+          "sourceSentence": "Jangan malas dalam belajar!",
+          "audioText": "لَا تَكْسَلْ فِي الدِّرَاسَةِ",
+          "correctTokens": ["لَا", "تَكْسَلْ", "فِي", "الدِّرَاسَةِ"],
+          "distractorTokens": ["تَكْسَلُ", "تَكْسَلَ"],
+          "grammarNote": "لَا النَّاهِيَةُ mensukunkan akhir fi'il: لَا تَكْسَلْ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u23-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · RTL",
+          "prompt": "Susun kalimat sangkal lampau dengan لَمْ berikut:",
+          "sourceSentence": "Temanku tidak terlambat membantuku.",
+          "audioText": "لَمْ يَتَأَخَّرْ صَدِيقِي عَنْ مُسَاعَدَتِي",
+          "correctTokens": ["لَمْ", "يَتَأَخَّرْ", "صَدِيقِي", "عَنْ", "مُسَاعَدَتِي"],
+          "distractorTokens": ["يَتَأَخَّرُ", "لَنْ"],
+          "grammarNote": "لَمْ + يَتَأَخَّرْ (majzum sukun) menyatakan penyangkalan di waktu lampau."
+        }
+      ]
+    },
+    {
+      "id": "u23-n3",
+      "unitId": "u23",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Fi'il Mudhari' Majzum",
+      "arabicTitle": "الْقَوَاعِدُ: جَزْمُ الْفِعْلِ الْمُضَارِعِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami cara kerja huruf jazm لَمْ dan لَا النَّاهِيَةُ serta perbedaannya dengan لَا النَّافِيَةُ.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u23-n3-s1",
+          "badge": "Kaidah Mikro #23 · Nahwu A2",
+          "title": "Fi'il Mudhari' Majzum (لَمْ & لَا النَّاهِيَةُ)",
+          "arabicTitle": "جَزْمُ الْمُضَارِعِ بِالسُّكُونِ",
+          "posterImage": "/images/unit23-sadaqah.svg",
+          "videoLines": [
+            {
+              "id": "u23g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "إِذَا دَخَلَتْ «لَمْ» عَلَى الْمُضَارِعِ جَزَمَتْهُ بِالسُّكُونِ وَقَلَبَتْ مَعْنَاهُ إِلَى الْمَاضِي: لَمْ يَذْهَبْ.",
+              "transliteration": "Idzā dakhalat 'lam' 'alal-muḍāri'i jazamathu bis-sukūni wa qalabat ma'nāhu ilal-māḍī: lam yadzhab.",
+              "indonesian": "Bila «لَمْ» masuk ke fi'il mudhari', ia menjazmkannya dengan sukun dan membalik maknanya ke waktu lampau: لَمْ يَذْهَبْ (ia belum/tidak pergi).",
+              "durationSec": 6
+            },
+            {
+              "id": "u23g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَمَّا «لَا النَّاهِيَةُ» فَتُفِيدُ النَّهْيَ وَالطَّلَبَ وَتَجْزِمُ الْفِعْلَ بِالسُّكُونِ: لَا تَكْسَلْ، لَا تَغْضَبْ.",
+              "transliteration": "Ammā 'lān-nāhiyatu' fatufīdun-nahya waṭ-ṭalaba wa tajzimul-fi'la bis-sukūni: lā taksal, lā taghḍab.",
+              "indonesian": "Adapun «لَا النَّاهِيَةُ» bermakna larangan ('jangan!') dan menjazmkan fi'il dengan sukun: لَا تَكْسَلْ, لَا تَغْضَبْ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u23g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "فَرِّقْ جَيِّدًا: لَا تَكْذِبُ (أَنْتَ لَا تَكْذِبُ) نَفْيٌ بِالضَّمَّةِ، أَمَّا لَا تَكْذِبْ فَنَهْيٌ بِالسُّكُونِ!",
+              "transliteration": "Farriq jayyidan: lā takdzibu (anta lā takdzibu) nafyun biḍ-ḍammati, ammā lā takdzib fanahyun bis-sukūni!",
+              "indonesian": "Bedakan dengan teliti: لَا تَكْذِبُ (kamu tidak berdusta) adalah nafi berdhammah, sedangkan لَا تَكْذِبْ (jangan berdusta!) adalah larangan bersukun!",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Jazm Fi'il Mudhari' dengan Sukun (لَمْ & لَا النَّاهِيَةُ)",
+          "ruleSummary": "لَمْ menjazmkan fi'il mudhari' (sukun) sekaligus menggeser artinya menjadi 'tidak/belum (lampau)'. لَا النَّاهِيَةُ menjazmkan fi'il mudhari' mukhathab (kamu) untuk menyatakan larangan ('jangan!').",
+          "colLeftHeader": "Marfu' (ـُ) / Pernyataan",
+          "colRightHeader": "Majzum (ـْ) / Jazm",
+          "comparisons": [
+            {
+              "label": "لَمْ + هُوَ",
+              "masculine": "يَتَأَخَّرُ زَمِيلِي",
+              "masculineMeaning": "temanku terlambat",
+              "feminine": "لَمْ يَتَأَخَّرْ زَمِيلِي",
+              "feminineMeaning": "temanku tidak terlambat (ـْ)"
+            },
+            {
+              "label": "لَمْ + أَنَا",
+              "masculine": "أَكْتُبُ الْوَاجِبَ",
+              "masculineMeaning": "saya menulis PR",
+              "feminine": "لَمْ أَكْتُبْ بَعْدُ",
+              "feminineMeaning": "saya belum menulis (ـْ)"
+            },
+            {
+              "label": "لَا النَّاهِيَةُ",
+              "masculine": "تَكْسَلُ (kamu tidak malas)",
+              "masculineMeaning": "Nafi (dhammah ـُ)",
+              "feminine": "لَا تَكْسَلْ! (jangan malas!)",
+              "feminineMeaning": "Nahyi / larangan (sukun ـْ)"
+            },
+            {
+              "label": "لَا النَّاهِيَةُ",
+              "masculine": "تَتْرُكُ صَدِيقَكَ",
+              "masculineMeaning": "kamu meninggalkan temanmu",
+              "feminine": "لَا تَتْرُكْ صَدِيقَكَ!",
+              "feminineMeaning": "jangan tinggalkan temanmu! (ـْ)"
+            }
+          ],
+          "keyTakeaway": "Sukun di ujung kata kerja setelah «لَا» mengubah arti 'tidak' menjadi perintah larangan 'JANGAN!' — dan «لَمْ» + mudhari' sukun berarti 'tidak/belum (lampau)'."
+        }
+      ]
+    },
+    {
+      "id": "u23-n4",
+      "unitId": "u23",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Mudhari' Majzum",
+      "arabicTitle": "تَدْرِيبَاتُ جَزْمِ الْمُضَارِعِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Latih ketepatan sukun pada لَمْ dan لَا النَّاهِيَةُ serta bedakan dengan huruf nashab لَنْ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk fi'il mudhari' yang tepat setelah لَمْ:",
+          "arabicPrompt": "لَمْ ___ صَدِيقِي عَنْ مَوْعِدِ الْمُرَاجَعَةِ أَمْسِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "يَتَأَخَّرْ" },
+            { "id": "b", "label": "Opsi B", "arabic": "يَتَأَخَّرُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "يَتَأَخَّرَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "تَأَخَّرَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَمْ hanya masuk ke Fi'il Mudhari' dan menjazmkannya dengan sukun: لَمْ يَتَأَخَّرْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Manakah kalimat larangan ('Jangan marah kepada temanmu!') yang tepat?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "لَا تَغْضَبْ عَلَى صَدِيقِكَ!" },
+            { "id": "b", "label": "Opsi B", "arabic": "لَا تَغْضَبُ عَلَى صَدِيقِكَ!" },
+            { "id": "c", "label": "Opsi C", "arabic": "لَا تَغْضَبَ عَلَى صَدِيقِكَ!" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَنْ تَغْضَبْ عَلَى صَدِيقِكَ!" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا النَّاهِيَةُ (jangan) wajib bertanda sukun: لَا تَغْضَبْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Pilih pasangan yang benar antara لَمْ (sukun · lampau) dan لَنْ (fathah · masa depan):",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "لَمْ أَفْهَمْ أَمْسِ، وَلَنْ أَكْسَلَ غَدًا" },
+            { "id": "b", "label": "Opsi B", "arabic": "لَمْ أَفْهَمَ أَمْسِ، وَلَنْ أَكْسَلْ غَدًا" },
+            { "id": "c", "label": "Opsi C", "arabic": "لَمْ أَفْهَمُ أَمْسِ، وَلَنْ أَكْسَلُ غَدًا" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَنْ أَفْهَمْ أَمْسِ، وَلَمْ أَكْسَلَ غَدًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَمْ = sukun + lampau (أَفْهَمْ أَمْسِ); لَنْ = fathah + depan (أَكْسَلَ غَدًا)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u23-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat berikut dengan لَا النَّاهِيَةُ:",
+          "sourceSentence": "Jangan bersedih, sesungguhnya Allah bersama kita.",
+          "audioText": "لَا تَحْزَنْ إِنَّ اللّٰهَ مَعَنَا",
+          "correctTokens": ["لَا", "تَحْزَنْ", "إِنَّ", "اللّٰهَ", "مَعَنَا"],
+          "distractorTokens": ["تَحْزَنُ", "تَحْزَنَ"],
+          "grammarNote": "لَا تَحْزَنْ (majzum sukun) + إِنَّ اللّٰهَ مَعَنَا (Inna + isim manshub)."
+        }
+      ]
+    },
+    {
+      "id": "u23-n5",
+      "unitId": "u23",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Imla' · Larangan & Sangkal لَمْ",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ الْجَزْمِ (لَمْ / لَا)",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Ketik 3 kalimat larangan halus (لَا النَّاهِيَةُ) dan sangkal lampau (لَمْ) memakai Keyboard Arab A2.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u23-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 1/3 (Larangan)",
+          "prompt": "Dengarkan audio lalu ketik kalimat larangan berikut (perhatikan ة pada الدِّرَاسَةِ):",
+          "audioText": "لَا تَكْسَلْ فِي الدِّرَاسَةِ",
+          "indonesianHint": "Jangan malas dalam belajar",
+          "strictSpelling": true,
+          "expectedArabic": "لَا تَكْسَلْ فِي الدِّرَاسَةِ",
+          "acceptableAnswers": ["لا تكسل في الدراسة", "لَا تَكْسَلْ فِي الدِّرَاسَةِ"],
+          "grammarNote": "تَكْسَلْ majzum sukun setelah لَا النَّاهِيَةُ; الدِّرَاسَةِ berakhiran ta' marbuthah (ة)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u23-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 2/3 (Sangkal لَمْ)",
+          "prompt": "Dengarkan audio lalu ketik kalimat sangkal lampau berikut (perhatikan hamzah أ di tengah يَتَأَخَّرْ):",
+          "audioText": "لَمْ يَتَأَخَّرْ صَدِيقِي",
+          "indonesianHint": "Temanku tidak terlambat",
+          "strictSpelling": true,
+          "expectedArabic": "لَمْ يَتَأَخَّرْ صَدِيقِي",
+          "acceptableAnswers": ["لم يتأخر صديقي", "لَمْ يَتَأَخَّرْ صَدِيقِي"],
+          "grammarNote": "يَتَأَخَّرْ memakai hamzah di atas alif (أ) dan bersukun setelah لَمْ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u23-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 3/3 (Larangan Persahabatan)",
+          "prompt": "Dengarkan audio lalu ketik kalimat nasihat persahabatan berikut:",
+          "audioText": "لَا تَتْرُكْ صَاحِبَكَ وَحْدَهُ",
+          "indonesianHint": "Jangan tinggalkan sahabatmu sendirian",
+          "strictSpelling": true,
+          "expectedArabic": "لَا تَتْرُكْ صَاحِبَكَ وَحْدَهُ",
+          "acceptableAnswers": ["لا تترك صاحبك وحده", "لَا تَتْرُكْ صَاحِبَكَ وَحْدَهُ"],
+          "grammarNote": "تَتْرُكْ majzum sukun; وَحْدَهُ berakhiran ha' dhamir (ه tanpa titik)."
+        }
+      ]
+    },
+    {
+      "id": "u23-n6",
+      "unitId": "u23",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story & Kalam · Kisah Persahabatan",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: قِصَّةُ الصَّدَاقَةِ وَالتَّعَاوُنِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca kisah persahabatan & ta'awun di kelas (klik arti & audio) lalu latih Kalam larangan halus & sangkal لَمْ.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u23-n6-s1",
+          "title": "Sahabat Sejati di Saat Ujian",
+          "arabicTitle": "الصَّدِيقُ الْوَفِيُّ وَقْتَ الِاخْتِبَارِ",
+          "posterImage": "/images/unit23-sadaqah.svg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan audionya.",
+          "paragraphs": [
+            {
+              "id": "u23p1",
+              "speaker": "Kisah",
+              "fullArabic": "مَرِضَ سَالِمٌ قَبْلَ الِاخْتِبَارِ فَلَمْ يَحْضُرْ إِلَى الْمَدْرَسَةِ يَوْمَيْنِ.",
+              "fullIndonesian": "Salim jatuh sakit sebelum ujian sehingga ia tidak hadir ke sekolah selama dua hari.",
+              "words": [
+                { "arabic": "مَرِضَ", "transliteration": "mariḍa", "meaning": "sakit", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "سَالِمٌ", "transliteration": "Sālimun", "meaning": "Salim", "grammarTag": "Fa'il" },
+                { "arabic": "قَبْلَ", "transliteration": "qabla", "meaning": "sebelum", "grammarTag": "Dzarf Zaman" },
+                { "arabic": "الِاخْتِبَارِ", "transliteration": "al-ikhtibāri", "meaning": "ujian", "grammarTag": "Hamzah Washal" },
+                { "arabic": "فَلَمْ", "transliteration": "falam", "meaning": "maka tidak", "grammarTag": "Huruf Jazm" },
+                { "arabic": "يَحْضُرْ", "transliteration": "yaḥḍur", "meaning": "hadir", "grammarTag": "Mudhari' Majzum (ـْ)" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "ke", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمَدْرَسَةِ", "transliteration": "al-madrasati", "meaning": "sekolah", "grammarTag": "Majrur" },
+                { "arabic": "يَوْمَيْنِ.", "transliteration": "yaumaini", "meaning": "dua hari", "grammarTag": "Mutsanna" }
+              ]
+            },
+            {
+              "id": "u23p2",
+              "speaker": "Kisah",
+              "fullArabic": "لَمْ يَنْسَهُ صَدِيقُهُ عُمَرُ، بَلْ زَارَهُ فِي بَيْتِهِ وَقَالَ لَهُ: لَا تَقْلَقْ، سَنَتَعَاوَنُ مَعًا.",
+              "fullIndonesian": "Sahabatnya Umar tidak melupakannya, bahkan ia mengunjunginya di rumahnya dan berkata: Jangan khawatir, kita akan bekerja sama.",
+              "words": [
+                { "arabic": "لَمْ", "transliteration": "lam", "meaning": "tidak (lampau)", "grammarTag": "Huruf Jazm" },
+                { "arabic": "يَنْسَهُ", "transliteration": "yansahu", "meaning": "melupakannya", "grammarTag": "Majzum + Dhamir" },
+                { "arabic": "صَدِيقُهُ", "transliteration": "ṣadīquhu", "meaning": "sahabatnya", "grammarTag": "Fa'il" },
+                { "arabic": "عُمَرُ،", "transliteration": "'Umaru", "meaning": "Umar", "grammarTag": "Badal" },
+                { "arabic": "بَلْ", "transliteration": "bal", "meaning": "bahkan / melainkan", "grammarTag": "Huruf Athaf" },
+                { "arabic": "زَارَهُ", "transliteration": "zārahu", "meaning": "mengunjunginya", "grammarTag": "Madhi + Dhamir" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "بَيْتِهِ", "transliteration": "baitihi", "meaning": "rumahnya", "grammarTag": "Majrur" },
+                { "arabic": "وَقَالَ", "transliteration": "wa qāla", "meaning": "dan berkata", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "لَهُ:", "transliteration": "lahu", "meaning": "kepadanya", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "لَا", "transliteration": "lā", "meaning": "jangan", "grammarTag": "La Nahiyah" },
+                { "arabic": "تَقْلَقْ،", "transliteration": "taqlaq", "meaning": "khawatir", "grammarTag": "Majzum (ـْ)" },
+                { "arabic": "سَنَتَعَاوَنُ", "transliteration": "sanata'āwanu", "meaning": "kita akan bekerja sama", "grammarTag": "Mustaqbal" },
+                { "arabic": "مَعًا.", "transliteration": "ma'an", "meaning": "bersama", "grammarTag": "Hal" }
+              ]
+            },
+            {
+              "id": "u23p3",
+              "speaker": "Kisah",
+              "fullArabic": "شَرَحَ عُمَرُ الدُّرُوسَ لِسَالِمٍ حَتَّى فَهِمَهَا كُلَّهَا، وَنَجَحَ الصَّدِيقَانِ بِتَفَوُّقٍ.",
+              "fullIndonesian": "Umar menjelaskan pelajaran kepada Salim hingga ia memahami semuanya, dan kedua sahabat itu lulus dengan gemilang.",
+              "words": [
+                { "arabic": "شَرَحَ", "transliteration": "syaraḥa", "meaning": "menjelaskan", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "عُمَرُ", "transliteration": "'Umaru", "meaning": "Umar", "grammarTag": "Fa'il" },
+                { "arabic": "الدُّرُوسَ", "transliteration": "ad-durūsa", "meaning": "pelajaran-pelajaran", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "لِسَالِمٍ", "transliteration": "li-Sālimin", "meaning": "kepada Salim", "grammarTag": "Jarr-Majrur" },
+                { "arabic": "حَتَّى", "transliteration": "ḥattā", "meaning": "hingga", "grammarTag": "Penghubung" },
+                { "arabic": "فَهِمَهَا", "transliteration": "fahimahā", "meaning": "memahaminya", "grammarTag": "Madhi + Dhamir" },
+                { "arabic": "كُلَّهَا،", "transliteration": "kullahā", "meaning": "semuanya", "grammarTag": "Taukid" },
+                { "arabic": "وَنَجَحَ", "transliteration": "wa najaḥa", "meaning": "dan lulus", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "الصَّدِيقَانِ", "transliteration": "aṣ-ṣadīqāni", "meaning": "kedua sahabat itu", "grammarTag": "Mutsanna" },
+                { "arabic": "بِتَفَوُّقٍ.", "transliteration": "bitafawwuqin", "meaning": "dengan gemilang", "grammarTag": "Jarr-Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang dilakukan Umar ketika Salim tidak hadir selama dua hari?",
+            "options": [
+              { "id": "a", "label": "Mengunjungi Salim di rumahnya dan menjelaskan pelajaran bersama" },
+              { "id": "b", "label": "Menunda ujian sekolah hingga bulan depan" },
+              { "id": "c", "label": "Pergi berlibur ke luar kota sendirian" },
+              { "id": "d", "label": "Membeli buku cerita di pasar" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "زَارَهُ فِي بَيْتِهِ وَشَرَحَ الدُّرُوسَ لِسَالِمٍ — teladan nyata persahabatan & ta'awun."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u23-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Sampaikan larangan halus menyemangati teman belajar:",
+          "arabicPhrase": "لَا تَكْسَلْ وَلَا تَقْلَقْ، سَنَتَعَاوَنُ مَعًا",
+          "transliteration": "Lā taksal wa lā taqlaq, sanata'āwanu ma'an",
+          "indonesianMeaning": "Jangan malas dan jangan khawatir, kita akan bekerja sama",
+          "acceptableNormalized": ["لا تكسل ولا تقلق", "سنتعاون معا", "لا تكسل"],
+          "grammarNote": "Ucapkan bunyi sukun tegas di akhir تَكْسَلْ dan تَقْلَقْ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u23-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Sampaikan pernyataan sangkal lampau dengan لَمْ:",
+          "arabicPhrase": "لَمْ يَتَأَخَّرْ صَدِيقِي عَنْ مُسَاعَدَتِي أَبَدًا",
+          "transliteration": "Lam yata'akhkhar ṣadīqī 'an musā'adatī abadan",
+          "indonesianMeaning": "Sahabatku tidak pernah terlambat membantuku",
+          "acceptableNormalized": ["لم يتاخر صديقي", "عن مساعدتي ابدا", "لم يتاخر"],
+          "grammarNote": "لَمْ يَتَأَخَّرْ bertanda sukun dan bermakna lampau."
+        }
+      ]
+    },
+    {
+      "id": "u23-n7",
+      "unitId": "u23",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 23 · 4 Maharah",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٣",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian campuran 4 maharah Unit 23 tanpa hint. Skor ≥80% membuka Unit 24 (Akhlak & Hadits).",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "لَمْ أَفْهَمْ هٰذَا الدَّرْسَ أَمْسِ، فَسَاعَدَنِي صَدِيقِي الْوَفِيُّ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Saya belum memahami pelajaran ini kemarin, lalu sahabat setiaku membantuku" },
+            { "id": "b", "label": "Saya sudah menyelesaikan semua tugas sejak pekan lalu" },
+            { "id": "c", "label": "Saya lupa membalas surat sahabatku" },
+            { "id": "d", "label": "Saya menanam dua pohon di taman sekolah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَمْ أَفْهَمْ (majzum sukun · lampau) + سَاعَدَنِي (dhamir objek)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u23-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Kaidah Jazm",
+          "prompt": "Pilih kalimat dengan i'rab Fi'il Mudhari' Majzum yang 100% tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "لَا تَكْسَلْ فِي الدِّرَاسَةِ، وَلَمْ يَتَأَخَّرْ زَمِيلِي عَنِ التَّعَاوُنِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "لَا تَكْسَلُ فِي الدِّرَاسَةِ، وَلَمْ يَتَأَخَّرُ زَمِيلِي" },
+            { "id": "c", "label": "Opsi C", "arabic": "لَا تَكْسَلَ فِي الدِّرَاسَةِ، وَلَمْ يَتَأَخَّرَ زَمِيلِي" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَمْ تَأَخَّرَ زَمِيلِي عَنِ الْمَدْرَسَةِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Baik لَا تَكْسَلْ maupun لَمْ يَتَأَخَّرْ wajib berakhir sukun (ـْ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u23-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Kitabah Imla'",
+          "prompt": "Dengarkan audio lalu ketik kalimat majzum berikut tanpa petunjuk:",
+          "audioText": "لَمْ يَتَأَخَّرْ صَدِيقِي",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "لَمْ يَتَأَخَّرْ صَدِيقِي",
+          "acceptableAnswers": ["لم يتأخر صديقي", "لَمْ يَتَأَخَّرْ صَدِيقِي"],
+          "grammarNote": "يَتَأَخَّرْ memakai hamzah atas (أ) di tengah kata."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u23-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat nasihat persahabatan berikut:",
+          "arabicPhrase": "لَا تَتْرُكْ صَاحِبَكَ وَحْدَهُ عِنْدَ الشِّدَّةِ",
+          "transliteration": "Lā tatruk ṣāḥibaka waḥdahu 'indasy-syiddati",
+          "indonesianMeaning": "Jangan tinggalkan sahabatmu sendirian saat kesulitan",
+          "hideHints": true,
+          "acceptableNormalized": ["لا تترك صاحبك", "وحده عند الشدة", "لا تترك"],
+          "grammarNote": "Mumtaz! Unit 23 tuntas dan Unit 24 (Akhlak & Hadits) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

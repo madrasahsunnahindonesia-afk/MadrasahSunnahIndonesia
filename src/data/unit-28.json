@@ -1,0 +1,693 @@
+{
+  "unitId": "u28",
+  "unitNumber": 28,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "قِصَصٌ قَصِيرَةٌ وَحِكَمٌ",
+  "indonesianTitle": "Cerita Pendek & Hikmah",
+  "guidebook": {
+    "unitId": "u28",
+    "arabicTitle": "قِصَصٌ قَصِيرَةٌ وَحِكَمٌ",
+    "indonesianTitle": "Panduan Unit 28 · Cerita Pendek & Hikmah (Jembatan A2 → B1)",
+    "overview": "Unit penutup Section 2 (Level A2) ini menjadi jembatan menuju Level B1! Anda akan memahami kunci terbesar kosakata Bahasa Arab: Tashrif Istilahi dasar Tsulatsi Mujarrad (peta akar 3 huruf / Jadzr: Madhi – Mudhari' – Mashdar – Isim Fa'il – Isim Maf'ul – Fi'il Amr), membaca kisah hikmah berharakat parsial dilengkapi popover akar kata (Jadzr), dan menulis ringkasan cerita 4–5 kalimat via TabirEditor.",
+    "phrases": [
+      {
+        "arabic": "كَتَبَ – يَكْتُبُ – كِتَابَةً – كَاتِبٌ – مَكْتُوبٌ – اكْتُبْ",
+        "transliteration": "Kataba – yaktubu – kitābatan – kātibun – maktūbun – uktub",
+        "indonesian": "Menulis – sedang menulis – penulisan – penulis – yang tertulis – tulislah! (Akar: ك-ت-ب)",
+        "usage": "Peta 6 cabang utama Tashrif Istilahi dari satu akar 3 huruf (Jadzr ك-ت-ب)"
+      },
+      {
+        "arabic": "عَلِمَ – يَعْلَمُ – عِلْمًا – عَالِمٌ – مَعْلُومٌ – اعْلَمْ",
+        "transliteration": "'Alima – ya'lamu – 'ilman – 'ālimun – ma'lūmun – i'lam",
+        "indonesian": "Mengetahui – sedang mengetahui – ilmu – orang berilmu – yang diketahui – ketahuilah! (Akar: ع-ل-م)",
+        "usage": "Pola عَالِمٌ (Isim Fa'il = pelaku) dan مَعْلُومٌ (Isim Maf'ul = objek yang dikenai)"
+      },
+      {
+        "arabic": "صَدَقَ – يَصْدُقُ – صِدْقًا – صَادِقٌ – اصْدُقْ",
+        "transliteration": "Ṣadaqa – yaṣduqu – ṣidqan – ṣādiqun – uṣduq",
+        "indonesian": "Berlaku jujur – sedang jujur – kejujuran – orang yang jujur – jujurlah! (Akar: ص-د-ق)",
+        "usage": "Akar ص-د-ق melahirkan keluarga makna kejujuran & persahabatan (صَدِيقٌ)"
+      },
+      {
+        "arabic": "مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ",
+        "transliteration": "Man jadda wajada, wa man zara'a ḥaṣada",
+        "indonesian": "Siapa yang bersungguh-sungguh pasti berhasil, dan siapa yang menanam pasti menuai",
+        "usage": "Hikmah klasik Arab yang menjadi semboyan penuntut ilmu"
+      },
+      {
+        "arabic": "التَّاجِرُ الصَّادِقُ مَحْبُوبٌ عِنْدَ اللّٰهِ وَعِنْدَ النَّاسِ",
+        "transliteration": "At-tājiruṣ-ṣādiqu maḥbūbun 'indallāhi wa 'indan-nāsi",
+        "indonesian": "Pedagang yang jujur dicintai di sisi Allah dan di tengah manusia",
+        "usage": "التَّاجِرُ & الصَّادِقُ (Isim Fa'il: فَاعِلٌ); مَحْبُوبٌ (Isim Maf'ul: مَفْعُولٌ)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Tashrif Istilahi Dasar Tsulatsi Mujarrad (Peta Akar 3 Huruf · Jadzr)",
+      "explanation": "Hampir seluruh kosakata Arab lahir dari 3 huruf akar (الْجَذْرُ / Jadzr) yang dimasukkan ke dalam cetakan pola (الْوَزْنُ). Jika Anda mengenali 6 cetakan dasar ini — Madhi (فَعَلَ), Mudhari' (يَفْعُلُ), Mashdar (فِعَالَة/فَعْل), Isim Fa'il pelaku (فَاعِلٌ), Isim Maf'ul objek (مَفْعُولٌ), dan Fi'il Amr (افْعُلْ) — Anda dapat menebak arti kata baru bahkan pada teks berharakat parsial di Level B1–B2!",
+      "colLeftHeader": "Akar 3 Huruf (Jadzr)",
+      "colRightHeader": "Madhi · Mudhari' · Mashdar · Fa'il · Maf'ul · Amr",
+      "rows": [
+        {
+          "label": "Akar ك-ت-ب (Menulis)",
+          "masculine": "كَتَبَ · يَكْتُبُ · كِتَابَةً",
+          "masculineMeaning": "Madhi · Mudhari' · Mashdar",
+          "feminine": "كَاتِبٌ · مَكْتُوبٌ · اكْتُبْ",
+          "feminineMeaning": "Fa'il (penulis) · Maf'ul (tertulis) · Amr"
+        },
+        {
+          "label": "Akar ع-ل-م (Ilmu)",
+          "masculine": "عَلِمَ · يَعْلَمُ · عِلْمًا",
+          "masculineMeaning": "Madhi · Mudhari' · Mashdar",
+          "feminine": "عَالِمٌ · مَعْلُومٌ · اعْلَمْ",
+          "feminineMeaning": "Fa'il (ulama/berilmu) · Maf'ul (diketahui) · Amr"
+        },
+        {
+          "label": "Akar ف-ت-ح (Membuka)",
+          "masculine": "فَتَحَ · يَفْتَحُ · فَتْحًا",
+          "masculineMeaning": "Madhi · Mudhari' · Mashdar",
+          "feminine": "فَاتِحٌ · مَفْتُوحٌ · افْتَحْ",
+          "feminineMeaning": "Fa'il (pembuka) · Maf'ul (terbuka) · Amr"
+        },
+        {
+          "label": "Akar ح-ف-ظ (Menjaga)",
+          "masculine": "حَفِظَ · يَحْفَظُ · حِفْظًا",
+          "masculineMeaning": "Madhi · Mudhari' · Mashdar",
+          "feminine": "حَافِظٌ · مَحْفُوظٌ · احْفَظْ",
+          "feminineMeaning": "Fa'il (penjaga/hafizh) · Maf'ul (terjaga) · Amr"
+        }
+      ],
+      "memoryTip": "Kenali 2 cetakan super-populer: tambah alif setelah huruf ke-1 (فَاعِلٌ: كَاتِبٌ، عَالِمٌ، صَادِقٌ، تَاجِرٌ) = PELAKU; tambah «مَـ» di awal & «ـو» sebelum huruf akhir (مَفْعُولٌ: مَكْتُوبٌ، مَعْلُومٌ، مَحْفُوظٌ، مَحْبُوبٌ) = YANG DIKENAI!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 28 (Ta'bir A2 Puncak · Ringkasan 4–5 Kalimat)",
+      "letters": ["كَاتِبٌ", "مَكْتُوبٌ", "عَالِمٌ", "صَادِقٌ"],
+      "joinExample": "كَانَ التَّاجِرُ صَادِقًا فِي تِجَارَتِهِ. حَفِظَ الْأَمَانَةَ فَأَحَبَّهُ النَّاسُ.",
+      "note": "Tulis ringkasan cerita hikmah 4–5 kalimat dengan kosakata turunan akar 3 huruf melalui TabirEditor terkoreksi AI."
+    },
+    "culturalNote": "Penguasaan akar kata 3 huruf (الْجَذْرُ الثُّلَاثِيُّ) adalah rahasia membaca kamus Arab klasik (seperti Al-Mu'jam Al-Wasith) dan memahami teks gundul secara mandiri di Level B1–B2."
+  },
+  "nodes": [
+    {
+      "id": "u28-n1",
+      "unitId": "u28",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Kisah Hikmah Pedagang Jujur",
+      "arabicTitle": "الِاسْتِمَاعُ: قِصَّةُ التَّاجِرِ الصَّادِقِ وَالْحِكْمَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak kisah hikmah penuh tentang pedagang jujur & penuntut ilmu yang sarat kata turunan akar 3 huruf + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u28-n1-s1",
+          "badge": "Adegan Kisah #1 · Istima' A2 Puncak",
+          "title": "Kisah Hikmah Pedagang Jujur & Surat Amanah",
+          "subtitle": "Perhatikan keluarga kata dari akar ص-د-ق (صَدَقَ/صَادِقٌ/صِدْقٌ) dan ك-ت-ب (كَتَبَ/مَكْتُوبٌ/كَاتِبٌ).",
+          "posterImage": "/images/unit28-hikam.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u28d1",
+              "speaker": "Narator (الرَّاوِي)",
+              "speakerRole": "narrator",
+              "arabic": "كَانَ فِي مَدِينَةٍ قَدِيمَةٍ تَاجِرٌ صَادِقٌ اسْمُهُ سَعِيدٌ، يَشْتَهِرُ بِالصِّدْقِ وَالْأَمَانَةِ.",
+              "transliteration": "Kāna fī madīnatin qadīmatin tājirun ṣādiqun ismuhu Sa'īdun, yasytahiru biṣ-ṣidqi wal-amānati.",
+              "indonesian": "Dahulu di sebuah kota tua ada seorang pedagang jujur bernama Sa'id, yang terkenal dengan kejujuran dan amanahnya.",
+              "durationSec": 6,
+              "highlightToken": "صَادِقٌ"
+            },
+            {
+              "id": "u28d2",
+              "speaker": "Narator (الرَّاوِي)",
+              "speakerRole": "narrator",
+              "arabic": "ذَاتَ يَوْمٍ وَجَدَ كِيسًا مَخْتُومًا فِيهِ دَنَانِيرُ وَرِسَالَةٌ مَكْتُوبَةٌ بِخَطٍّ وَاضِحٍ.",
+              "transliteration": "Dzāta yaumin wajada kīsan makhtūman fīhi danānīru wa risālatun maktūbatun bikhaṭṭin wāḍiḥin.",
+              "indonesian": "Suatu hari ia menemukan sebuah kantong tersegel berisi keping dinar dan sepucuk surat yang tertulis dengan tulisan jelas.",
+              "durationSec": 6,
+              "highlightToken": "مَكْتُوبَةٌ"
+            },
+            {
+              "id": "u28d3",
+              "speaker": "Sa'id (سَعِيد)",
+              "speakerRole": "male",
+              "arabic": "قَرَأَ سَعِيدٌ الرِّسَالَةَ فَعَلِمَ اسْمَ صَاحِبِهَا، وَقَالَ: سَأَحْفَظُ هٰذِهِ الْأَمَانَةَ حَتَّى أَرُدَّهَا إِلَيْهِ!",
+              "transliteration": "Qara'a Sa'īdunir-risālata fa'alimasma ṣāḥibihā, wa qāla: sa'aḥfaẓu hādzihil-amānata ḥattā aruddahā ilaihi!",
+              "indonesian": "Sa'id membaca surat itu lalu mengetahui nama pemiliknya, dan berkata: Aku akan menjaga amanah ini hingga aku mengembalikannya kepadanya!",
+              "durationSec": 6,
+              "highlightToken": "فَعَلِمَ"
+            },
+            {
+              "id": "u28d4",
+              "speaker": "Narator (الرَّاوِي)",
+              "speakerRole": "narrator",
+              "arabic": "لَمَّا عَادَ الْمُسَافِرُ شَكَرَهُ كَثِيرًا، فَأَصْبَحَ سَعِيدٌ مَحْبُوبًا وَمَعْرُوفًا بِالْحِكْمَةِ بَيْنَ النَّاسِ.",
+              "transliteration": "Lammā 'ādal-musāfiru syakarahu katsīran, fa'aṣbaḥa Sa'īdun maḥbūban wa ma'rūfan bil-ḥikmati bainan-nāsi.",
+              "indonesian": "Ketika sang musafir kembali ia sangat berterima kasih, maka Sa'id menjadi orang yang dicintai dan dikenal berhikmah di tengah manusia.",
+              "durationSec": 6,
+              "highlightToken": "مَحْبُوبًا"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Bagaimana Sa'id mengetahui pemilik kantong dinar yang ditemukannya?",
+          "arabicPrompt": "قَرَأَ سَعِيدٌ الرِّسَالَةَ الْمَكْتُوبَةَ فَعَلِمَ اسْمَ صَاحِبِهَا",
+          "audioText": "قَرَأَ سَعِيدٌ الرِّسَالَةَ فَعَلِمَ اسْمَ صَاحِبِهَا وَحَفِظَ الْأَمَانَةَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ia membaca surat yang tertulis jelas di dalam kantong itu" },
+            { "id": "b", "label": "Ia menanyakan kepada penjaga stasiun kereta" },
+            { "id": "c", "label": "Ia membuka buku sejarah di perpustakaan" },
+            { "id": "d", "label": "Ia mengumumkannya di pasar desa sebelah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَكْتُوبَةٌ = yang tertulis (Isim Maf'ul dari akar ك-ت-ب); عَلِمَ = mengetahui (akar ع-ل-م).",
+          "weakWordRef": {
+            "id": "ww-u28-maktub",
+            "unitId": "u28",
+            "arabic": "كَاتِبٌ / مَكْتُوبٌ",
+            "transliteration": "kātibun / maktūbun",
+            "meaning": "penulis (Fa'il) / yang tertulis (Maf'ul)",
+            "grammarNote": "Keduanya berasal dari akar 3 huruf ك-ت-ب (pola فَاعِلٌ vs مَفْعُولٌ).",
+            "distractorMeanings": [
+              "pembaca / perpustakaan",
+              "guru / kelas",
+              "tamu / rumah"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa buah dari kejujuran dan amanah Sa'id di akhir kisah?",
+          "arabicPrompt": "أَصْبَحَ سَعِيدٌ مَحْبُوبًا وَمَعْرُوفًا بِالْحِكْمَةِ",
+          "audioText": "فَأَصْبَحَ سَعِيدٌ مَحْبُوبًا وَمَعْرُوفًا بِالْحِكْمَةِ بَيْنَ النَّاسِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ia menjadi dicintai dan dikenal berhikmah di tengah masyarakat" },
+            { "id": "b", "label": "Ia pindah tinggal ke luar negeri selamanya" },
+            { "id": "c", "label": "Ia menutup tokonya dan berhenti berdagang" },
+            { "id": "d", "label": "Ia lupa mengembalikan surat sang musafir" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَحْبُوبًا (yang dicintai · ح-ب-ب) & مَعْرُوفًا (yang dikenal · ع-ر-ف) — pola Isim Maf'ul مَفْعُولٌ.",
+          "weakWordRef": {
+            "id": "ww-u28-mahbub",
+            "unitId": "u28",
+            "arabic": "مَحْبُوبٌ وَمَعْرُوفٌ",
+            "transliteration": "maḥbūbun wa ma'rūfun",
+            "meaning": "dicintai dan dikenal baik",
+            "grammarNote": "Dua contoh Isim Maf'ul berpola مَفْعُولٌ (akar ح-ب-ب dan ع-ر-ف).",
+            "distractorMeanings": [
+              "terbuka dan tertutup",
+              "cepat dan lambat",
+              "tinggi dan luas"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u28-n2",
+      "unitId": "u28",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Peta Akar Kata & Susun Hikmah",
+      "arabicTitle": "الْجُذُورُ وَتَرْتِيبُ الْحِكَمِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Kenali keluarga kata dari akar 3 huruf (Jadzr) lalu susun pepatah hikmah Arab RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Akar Kata 1/2",
+          "prompt": "Dengarkan deret Tashrif Istilahi berikut lalu pilih akar 3 hurufnya (Jadzr):",
+          "arabicPrompt": "عَلِمَ – يَعْلَمُ – عِلْمًا – عَالِمٌ – مَعْلُومٌ",
+          "audioText": "عَلِمَ يَعْلَمُ عِلْمًا عَالِمٌ مَعْلُومٌ اعْلَمْ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Akar ع-ل-م (mengetahui / ilmu)" },
+            { "id": "b", "label": "Akar ك-ت-ب (menulis / buku)" },
+            { "id": "c", "label": "Akar ف-ت-ح (membuka / kunci)" },
+            { "id": "d", "label": "Akar ح-ف-ظ (menjaga / menghafal)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Seluruh kata عَلِمَ، يَعْلَمُ، عِلْمٌ، عَالِمٌ، مَعْلُومٌ، مَعْلُومَاتٌ lahir dari akar ع-ل-م!",
+          "weakWordRef": {
+            "id": "ww-u28-alim",
+            "unitId": "u28",
+            "arabic": "عَالِمٌ / مَعْلُومٌ",
+            "transliteration": "'ālimun / ma'lūmun",
+            "meaning": "orang berilmu / yang diketahui",
+            "grammarNote": "Akar ع-ل-م: عَالِمٌ (Isim Fa'il · pelaku) vs مَعْلُومٌ (Isim Maf'ul · objek).",
+            "distractorMeanings": [
+              "pekerja / pekerjaan",
+              "penulis / surat",
+              "penjaga / amanah"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Hikmah 2/2",
+          "prompt": "Dengarkan pepatah hikmah Arab berikut lalu pilih artinya:",
+          "arabicPrompt": "مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ",
+          "audioText": "مَنْ جَدَّ وَجَدَ وَمَنْ زَرَعَ حَصَدَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Siapa bersungguh-sungguh pasti berhasil, dan siapa menanam pasti menuai" },
+            { "id": "b", "label": "Siapa pergi ke pasar pasti membeli pakaian baru" },
+            { "id": "c", "label": "Siapa tinggal di kota pasti memiliki dua kamar" },
+            { "id": "d", "label": "Siapa naik kereta pasti tiba sebelum siang" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "زَرَعَ (menanam · ز-ر-ع) dan حَصَدَ (menuai · ح-ص-د).",
+          "weakWordRef": {
+            "id": "ww-u28-manjadda",
+            "unitId": "u28",
+            "arabic": "مَنْ جَدَّ وَجَدَ",
+            "transliteration": "man jadda wajada",
+            "meaning": "barang siapa bersungguh-sungguh pasti berhasil",
+            "grammarNote": "Hikmah klasik tentang ketekunan menuntut ilmu.",
+            "distractorMeanings": [
+              "selamat datang di rumah kami",
+              "kebersihan adalah bagian dari iman",
+              "kota lebih besar daripada desa"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u28-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · RTL",
+          "prompt": "Susun kalimat hikmah dengan Isim Fa'il & Isim Maf'ul berikut:",
+          "sourceSentence": "Pedagang yang jujur dicintai di tengah manusia.",
+          "audioText": "التَّاجِرُ الصَّادِقُ مَحْبُوبٌ بَيْنَ النَّاسِ",
+          "correctTokens": ["التَّاجِرُ", "الصَّادِقُ", "مَحْبُوبٌ", "بَيْنَ", "النَّاسِ"],
+          "distractorTokens": ["تِجَارَةٌ", "مَحْبُوبَةٌ"],
+          "grammarNote": "التَّاجِرُ & الصَّادِقُ (فَاعِلٌ) + مَحْبُوبٌ (مَفْعُولٌ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u28-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · RTL",
+          "prompt": "Susun kalimat tentang ilmu dan kitab berikut:",
+          "sourceSentence": "Pintu ilmu terbuka bagi setiap pelajar yang bersungguh-sungguh.",
+          "audioText": "بَابُ الْعِلْمِ مَفْتُوحٌ لِكُلِّ طَالِبٍ مُجْتَهِدٍ",
+          "correctTokens": ["بَابُ", "الْعِلْمِ", "مَفْتُوحٌ", "لِكُلِّ", "طَالِبٍ", "مُجْتَهِدٍ"],
+          "distractorTokens": ["فَاتِحٌ", "مَفْتُوحَةٌ"],
+          "grammarNote": "مَفْتُوحٌ = yang terbuka (Isim Maf'ul dari akar ف-ت-ح)."
+        }
+      ]
+    },
+    {
+      "id": "u28-n3",
+      "unitId": "u28",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Tashrif Istilahi Tsulatsi",
+      "arabicTitle": "الْقَوَاعِدُ: التَّصْرِيفُ الِاصْطِلَاحِيُّ وَالْجَذْرُ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami 6 cabang utama akar 3 huruf (Madhi–Mudhari'–Mashdar–Fa'il–Maf'ul–Amr) sebagai bekal masuk Level B1.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u28-n3-s1",
+          "badge": "Kaidah Mikro #28 · Sharf Transisi B1",
+          "title": "Tashrif Istilahi Dasar Tsulatsi Mujarrad (Akar 3 Huruf)",
+          "arabicTitle": "الْجَذْرُ الثُّلَاثِيُّ: الْمَاضِي – الْمُضَارِعُ – الْمَصْدَرُ – الْفَاعِلُ – الْمَفْعُولُ – الْأَمْرُ",
+          "posterImage": "/images/unit28-hikam.svg",
+          "videoLines": [
+            {
+              "id": "u28g1",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "لِكُلِّ كَلِمَةٍ عَرَبِيَّةٍ أَصْلٌ مِنْ ثَلَاثَةِ حُرُوفٍ يُسَمَّى «الْجَذْرَ»، مِثْلُ (ك-ت-ب) وَ(ع-ل-م) وَ(ف-ت-ح).",
+              "transliteration": "Likulli kalimatin 'arabiyyatin aṣlun min tsalātsati ḥurūfin yusammal-'jadzra', mitslu (k-t-b), ('a-l-m), (f-t-ḥ).",
+              "indonesian": "Setiap kata Arab memiliki asal 3 huruf yang disebut «Jadzr» (akar kata), seperti (ك-ت-ب), (ع-ل-م), dan (ف-ت-ح).",
+              "durationSec": 6
+            },
+            {
+              "id": "u28g2",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "مِنْ جَذْرٍ وَاحِدٍ نَبْنِي سِتَّ صِيَغٍ أَسَاسِيَّةٍ: كَتَبَ (مَاضِي)، يَكْتُبُ (مُضَارِع)، كِتَابَةً (مَصْدَر)، كَاتِبٌ (فَاعِل)، مَكْتُوبٌ (مَفْعُول)، اكْتُبْ (أَمْر).",
+              "transliteration": "Min jadzrin wāḥidin nabnī sitta ṣiyaghin asāsiyyatin: kataba, yaktubu, kitābatan, kātibun, maktūbun, uktub.",
+              "indonesian": "Dari satu akar kita membangun 6 bentuk dasar: كَتَبَ (madhi), يَكْتُبُ (mudhari'), كِتَابَةً (mashdar), كَاتِبٌ (fa'il), مَكْتُوبٌ (maf'ul), اكْتُبْ (amr).",
+              "durationSec": 7
+            },
+            {
+              "id": "u28g3",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "إِذَا عَرَفْتَ الْجَذْرَ وَالْوَزْنَ، اسْتَطَعْتَ قِرَاءَةَ النُّصُوصِ قَلِيلَةِ الشَّكْلِ فِي الْمُسْتَوَى الثَّالِثِ B1 بِثِقَةٍ!",
+              "transliteration": "Idzā 'araftal-jadzra wal-wazna, istaṭa'ta qirā'atan-nuṣūṣi qalīlatisy-syakli fil-mustawats-tsālitsi B1 bitsiqatin!",
+              "indonesian": "Bila kamu mengenali akar kata dan polanya, kamu akan mampu membaca teks berharakat sedikit di Level B1 dengan percaya diri!",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Peta 6 Cabang Tashrif Istilahi Tsulatsi Mujarrad",
+          "ruleSummary": "Satu akar 3 huruf (ف – ع – ل) menurunkan kata kerja lampau, kata kerja kini, kata benda proses (Mashdar), pelaku (فَاعِلٌ), objek (مَفْعُولٌ), dan perintah (افْعُلْ).",
+          "colLeftHeader": "Akar (Jadzr) & Kata Kerja",
+          "colRightHeader": "Mashdar · Isim Fa'il · Isim Maf'ul",
+          "comparisons": [
+            {
+              "label": "ك-ت-ب (Menulis)",
+              "masculine": "كَتَبَ – يَكْتُبُ – اكْتُبْ",
+              "masculineMeaning": "Madhi · Mudhari' · Amr",
+              "feminine": "كِتَابَةٌ · كَاتِبٌ · مَكْتُوبٌ",
+              "feminineMeaning": "penulisan · penulis · tertulis"
+            },
+            {
+              "label": "ع-ل-م (Mengetahui)",
+              "masculine": "عَلِمَ – يَعْلَمُ – اعْلَمْ",
+              "masculineMeaning": "Madhi · Mudhari' · Amr",
+              "feminine": "عِلْمٌ · عَالِمٌ · مَعْلُومٌ",
+              "feminineMeaning": "ilmu · orang berilmu · diketahui"
+            },
+            {
+              "label": "ح-ف-ظ (Menjaga)",
+              "masculine": "حَفِظَ – يَحْفَظُ – احْفَظْ",
+              "masculineMeaning": "Madhi · Mudhari' · Amr",
+              "feminine": "حِفْظٌ · حَافِظٌ · مَحْفُوظٌ",
+              "feminineMeaning": "penjagaan · penjaga/hafizh · terjaga"
+            },
+            {
+              "label": "ف-ت-ح (Membuka)",
+              "masculine": "فَتَحَ – يَفْتَحُ – افْتَحْ",
+              "masculineMeaning": "Madhi · Mudhari' · Amr",
+              "feminine": "فَتْحٌ · فَاتِحٌ · مَفْتُوحٌ",
+              "feminineMeaning": "pembukaan · pembuka · terbuka"
+            }
+          ],
+          "keyTakeaway": "Kuasai pola «فَاعِلٌ» (pelaku) & «مَفْعُولٌ» (yang dikenai) + ekstrak 3 huruf akar (Jadzr) — inilah kompas utama membaca teks Arab Level B1!"
+        }
+      ]
+    },
+    {
+      "id": "u28-n4",
+      "unitId": "u28",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Tashrif Istilahi & Akar Kata",
+      "arabicTitle": "تَدْرِيبَاتُ التَّصْرِيفِ الِاصْطِلَاحِيِّ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Latih identifikasi akar 3 huruf (Jadzr), Isim Fa'il (فَاعِلٌ), dan Isim Maf'ul (مَفْعُولٌ).",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Apakah bentuk Isim Maf'ul ('yang terjaga / terpelihara') dari akar ح-ف-ظ?",
+          "arabicPrompt": "حَفِظَ – يَحْفَظُ – حِفْظًا – حَافِظٌ – ___",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَحْفُوظٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "حَافِظَةٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "احْفَظْ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مِحْفَظَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Pola Isim Maf'ul adalah مَفْعُولٌ → dari ح-ف-ظ menjadi مَحْفُوظٌ (yang terjaga/dihafal)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Manakah kata yang merupakan Isim Fa'il ('pelaku') berpola فَاعِلٌ?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "صَادِقٌ · عَالِمٌ · كَاتِبٌ · تَاجِرٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَكْتُوبٌ · مَعْلُومٌ · مَفْتُوحٌ · مَحْبُوبٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "اكْتُبْ · اعْلَمْ · افْتَحْ · اصْدُقْ" },
+            { "id": "d", "label": "Opsi D", "arabic": "كِتَابَةٌ · قِرَاءَةٌ · سِبَاحَةٌ · تِجَارَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صَادِقٌ، عَالِمٌ، كَاتِبٌ، تَاجِرٌ semuanya mengikuti wazan فَاعِلٌ (pelaku)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Apakah akar 3 huruf (Jadzr) dari kata «مَفْتُوحٌ» (terbuka) dan «مِفْتَاحٌ» (kunci)?",
+          "options": [
+            { "id": "a", "label": "Akar ف-ت-ح (membuka)" },
+            { "id": "b", "label": "Akar م-ف-ت (tidak ada)" },
+            { "id": "c", "label": "Akar ك-ت-ب (menulis)" },
+            { "id": "d", "label": "Akar ص-د-ق (jujur)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Buang huruf tambahan م dan و/ا → tersisa 3 huruf akar asli: ف-ت-ح!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u28-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat hikmah yang memadukan Isim Fa'il & Isim Maf'ul:",
+          "sourceSentence": "Orang berilmu yang mengamalkan ilmunya dikenal di tengah manusia.",
+          "audioText": "الْعَالِمُ الْعَامِلُ مَعْرُوفٌ بَيْنَ النَّاسِ",
+          "correctTokens": ["الْعَالِمُ", "الْعَامِلُ", "مَعْرُوفٌ", "بَيْنَ", "النَّاسِ"],
+          "distractorTokens": ["مَعْلُومٌ", "عِلْمًا"],
+          "grammarNote": "الْعَالِمُ (ع-ل-م) + الْعَامِلُ (ع-م-ل) + مَعْرُوفٌ (ع-ر-ف · Isim Maf'ul)."
+        }
+      ]
+    },
+    {
+      "id": "u28-n5",
+      "unitId": "u28",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir A2 · Ringkasan Kisah 4–5 Kalimat",
+      "arabicTitle": "الْكِتَابَةُ: تَلْخِيصُ قِصَّةٍ وَحِكْمَةٍ (٤–٥ جُمَلٍ)",
+      "maharahLabel": "Kitabah (Ta'bir A2 Puncak)",
+      "shortDescription": "Tulis ringkasan cerita hikmah pedagang jujur 4–5 kalimat terkoreksi AI via TabirEditor sebagai puncak Kitabah A2.",
+      "xpReward": 45,
+      "estimatedMinutes": 7,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u28-n5-s1",
+          "badge": "Kitabah A2 Puncak · Ta'bir 4–5 Kalimat (Unit 28)",
+          "level": "A2",
+          "prompt": "Tulislah ringkasan cerita hikmah «Pedagang Jujur» dalam 4–5 kalimat Bahasa Arab Fusha! Gunakan kata turunan akar 3 huruf (تَاجِرٌ صَادِقٌ، مَكْتُوبَةٌ، مَحْبُوبٌ، حَفِظَ) dan kaidah Section 2 (كَانَ / إِنَّ / الَّذِي / لَمْ).",
+          "topicArabic": "تَلْخِيصُ قِصَّةِ التَّاجِرِ الصَّادِقِ",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (4–5 kalimat) berbahasa Arab Fusha.",
+            "Ceritakan tokoh pedagang jujur, benda yang ditemukannya, sikap amanahnya, dan hikmah di akhir kisah.",
+            "Gunakan minimal 2 pola A2 (seperti كَانَ، إِنَّ، لَمْ، الَّذِي، Isim Fa'il/Maf'ul)."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "promptHints": [
+            { "arabic": "كَانَ سَعِيدٌ تَاجِرًا صَادِقًا", "meaning": "Sa'id adalah pedagang yang jujur" },
+            { "arabic": "وَجَدَ كِيسًا وَرِسَالَةً مَكْتُوبَةً", "meaning": "ia menemukan kantong & surat tertulis" },
+            { "arabic": "لَمْ يَأْخُذِ الْمَالَ بَلْ حَفِظَ الْأَمَانَةَ", "meaning": "ia tidak mengambil harta melainkan menjaga amanah" },
+            { "arabic": "إِنَّ الصِّدْقَ يَجْعَلُ الْإِنْسَانَ مَحْبُوبًا", "meaning": "sesungguhnya kejujuran membuat manusia dicintai" }
+          ],
+          "targetKeywords": ["تاجر", "صادق", "الامانة", "رسالة", "الصدق", "محبوب"],
+          "sampleReference": "كَانَ سَعِيدٌ تَاجِرًا صَادِقًا فِي مَدِينَةٍ كَبِيرَةٍ. وَجَدَ ذَاتَ يَوْمٍ كِيسَ نُقُودٍ وَرِسَالَةً مَكْتُوبَةً فِيهِ. لَمْ يَأْخُذِ الْمَالَ لِنَفْسِهِ بَلْ حَفِظَ الْأَمَانَةَ وَرَدَّهَا إِلَى صَاحِبِهَا. فَأَصْبَحَ مَحْبُوبًا بَيْنَ النَّاسِ؛ لِأَنَّ الصِّدْقَ طَرِيقُ النَّجَاحِ وَالْحِكْمَةِ.",
+          "grammarNote": "Mumtaz! Ringkasan 4–5 kalimat Anda memadukan seluruh fondasi A2 dan siap melangkah ke Level B1."
+        }
+      ]
+    },
+    {
+      "id": "u28-n6",
+      "unitId": "u28",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Jadzr (Harakat Parsial) & Kalam Hikmah",
+      "arabicTitle": "الْقِرَاءَةُ بِالْجَذْرِ وَالْكَلَامُ: حِكْمَةُ الصِّدْقِ وَالْعِلْمِ",
+      "maharahLabel": "Qira'ah Jadzr & Kalam",
+      "shortDescription": "Baca cerita pendek berharakat parsial dengan popover Akar Kata (Jadzr) & Jenis Kata, lalu ceritakan ulang inti kisah 4 kalimat.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u28-n6-s1",
+          "title": "Hikmah Pedagang Jujur dan Penuntut Ilmu",
+          "arabicTitle": "التاجرُ الصادقُ وطالبُ العلمِ",
+          "posterImage": "/images/unit28-hikam.svg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, Akar 3 Huruf (Jadzr), Jenis Kata, dan audionya!",
+          "partialHarakatNote": "Transisi A2 → B1: Teks cerita ini mulai menggunakan harakat parsial (hanya pada harakat penentu i'rab). Klik kata mana pun untuk membedah Akar 3 Huruf (Jadzr) dan Jenis Katanya di popover!",
+          "paragraphs": [
+            {
+              "id": "u28p1",
+              "speaker": "Kisah Hikmah · Paragraf 1",
+              "fullArabic": "كَانَ سَعِيدٌ تَاجِرًا صَادِقًا يُحِبُّ الْعِلْمَ وَالْحِكْمَةَ.",
+              "fullIndonesian": "Dahulu Sa'id adalah seorang pedagang jujur yang mencintai ilmu dan hikmah.",
+              "words": [
+                { "arabic": "كانَ", "transliteration": "kāna", "meaning": "dahulu / adalah", "grammarTag": "Kana wa Akhawatuha", "root": "ك-و-ن", "pos": "Fi'il Madhi Naqish" },
+                { "arabic": "سعيدٌ", "transliteration": "Sa'īdun", "meaning": "Sa'id (yang bahagia)", "grammarTag": "Isim Kana", "root": "س-ع-د", "pos": "Isim 'Alam / Sifat" },
+                { "arabic": "تاجرًا", "transliteration": "tājiran", "meaning": "seorang pedagang", "grammarTag": "Khabar Kana (ـًا)", "root": "ت-ج-ر", "pos": "Isim Fa'il (فَاعِلٌ)" },
+                { "arabic": "صادقًا", "transliteration": "ṣādiqan", "meaning": "yang jujur", "grammarTag": "Na'at Manshub", "root": "ص-د-ق", "pos": "Isim Fa'il (فَاعِلٌ)" },
+                { "arabic": "يُحبُّ", "transliteration": "yuḥibbu", "meaning": "mencintai", "grammarTag": "Mudhari' Marfu'", "root": "ح-ب-ب", "pos": "Fi'il Mudhari'" },
+                { "arabic": "العلمَ", "transliteration": "al-'ilma", "meaning": "ilmu pengetahuan", "grammarTag": "Maf'ul Bih", "root": "ع-ل-م", "pos": "Mashdar / Isim" },
+                { "arabic": "والحكمةَ.", "transliteration": "wal-ḥikmata", "meaning": "dan kebijaksanaan (hikmah)", "grammarTag": "Athaf", "root": "ح-ك-م", "pos": "Isim" }
+              ]
+            },
+            {
+              "id": "u28p2",
+              "speaker": "Kisah Hikmah · Paragraf 2",
+              "fullArabic": "وَجَدَ كِتَابًا مَفْقُودًا وَفِيهِ رِسَالَةٌ مَكْتُوبَةٌ فَحَفِظَهُ وَرَدَّهُ إِلَى صَاحِبِهِ الْعَالِمِ.",
+              "fullIndonesian": "Ia menemukan sebuah buku yang hilang dan di dalamnya ada surat tertulis, lalu ia menjaganya dan mengembalikannya kepada pemiliknya yang berilmu.",
+              "words": [
+                { "arabic": "وجدَ", "transliteration": "wajada", "meaning": "menemukan", "grammarTag": "Madhi Tsulatsi", "root": "و-ج-د", "pos": "Fi'il Madhi" },
+                { "arabic": "كتابًا", "transliteration": "kitāban", "meaning": "sebuah buku", "grammarTag": "Maf'ul Bih", "root": "ك-ت-ب", "pos": "Isim" },
+                { "arabic": "مفقودًا", "transliteration": "mafqūdan", "meaning": "yang hilang", "grammarTag": "Na'at", "root": "ف-ق-د", "pos": "Isim Maf'ul (مَفْعُولٌ)" },
+                { "arabic": "رسالةٌ", "transliteration": "risālatun", "meaning": "sepucuk surat", "grammarTag": "Mubtada'", "root": "ر-س-ل", "pos": "Isim" },
+                { "arabic": "مكتوبةٌ", "transliteration": "maktūbatun", "meaning": "yang tertulis", "grammarTag": "Na'at", "root": "ك-ت-ب", "pos": "Isim Maf'ul (مَفْعُولٌ)" },
+                { "arabic": "فحفظَهُ", "transliteration": "faḥafiẓahu", "meaning": "maka ia menjaganya", "grammarTag": "Madhi + Dhamir", "root": "ح-ف-ظ", "pos": "Fi'il Madhi" },
+                { "arabic": "وردَّهُ", "transliteration": "wa raddahu", "meaning": "dan mengembalikannya", "grammarTag": "Madhi + Dhamir", "root": "ر-د-د", "pos": "Fi'il Madhi" },
+                { "arabic": "إلى صاحبِه", "transliteration": "ilā ṣāḥibihi", "meaning": "kepada pemiliknya", "grammarTag": "Jarr-Majrur", "root": "ص-ح-ب", "pos": "Isim Fa'il" },
+                { "arabic": "العالمِ.", "transliteration": "al-'ālimi", "meaning": "yang berilmu (ulama)", "grammarTag": "Na'at Majrur", "root": "ع-ل-م", "pos": "Isim Fa'il (فَاعِلٌ)" }
+              ]
+            },
+            {
+              "id": "u28p3",
+              "speaker": "Kisah Hikmah · Paragraf 3",
+              "fullArabic": "قَالَ الْعَالِمُ: اعْلَمْ أَنَّ الصِّدْقَ مِفْتَاحُ النَّجَاحِ، وَمَنْ جَدَّ وَجَدَ!",
+              "fullIndonesian": "Sang ulama berkata: Ketahuilah bahwa kejujuran adalah kunci kesuksesan, dan barang siapa bersungguh-sungguh pasti berhasil!",
+              "words": [
+                { "arabic": "قالَ", "transliteration": "qāla", "meaning": "berkata", "grammarTag": "Madhi", "root": "ق-و-ل", "pos": "Fi'il Madhi" },
+                { "arabic": "العالمُ:", "transliteration": "al-'ālimu", "meaning": "orang berilmu (ulama)", "grammarTag": "Fa'il", "root": "ع-ل-م", "pos": "Isim Fa'il (فَاعِلٌ)" },
+                { "arabic": "اعلمْ", "transliteration": "i'lam", "meaning": "ketahuilah!", "grammarTag": "Amr Washal", "root": "ع-ل-م", "pos": "Fi'il Amr" },
+                { "arabic": "أنَّ", "transliteration": "anna", "meaning": "sesungguhnya / bahwa", "grammarTag": "Inna wa Akhawatuha", "root": "حرف", "pos": "Huruf Taukid" },
+                { "arabic": "الصدقَ", "transliteration": "aṣ-ṣidqa", "meaning": "kejujuran", "grammarTag": "Isim Anna", "root": "ص-د-ق", "pos": "Mashdar" },
+                { "arabic": "مفتاحُ", "transliteration": "miftāḥu", "meaning": "kunci (pembuka)", "grammarTag": "Khabar Anna", "root": "ف-ت-ح", "pos": "Isim Alat" },
+                { "arabic": "النجاحِ،", "transliteration": "an-najāḥi", "meaning": "kesuksesan", "grammarTag": "Mudhaf Ilaih", "root": "ن-ج-ح", "pos": "Mashdar" },
+                { "arabic": "ومَنْ جدَّ", "transliteration": "wa man jadda", "meaning": "dan siapa bersungguh-sungguh", "grammarTag": "Syarat", "root": "ج-د-د", "pos": "Fi'il Madhi" },
+                { "arabic": "وجدَ!", "transliteration": "wajada", "meaning": "pasti berhasil / menemukan", "grammarTag": "Jawab Syarat", "root": "و-ج-د", "pos": "Fi'il Madhi" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Menurut pesan sang ulama di akhir kisah, apakah kunci kesuksesan (مِفْتَاحُ النَّجَاحِ)?",
+            "options": [
+              { "id": "a", "label": "Kejujuran (الصِّدْقُ) dan kesungguhan (مَنْ جَدَّ وَجَدَ)" },
+              { "id": "b", "label": "Tinggal di apartemen dekat bandara" },
+              { "id": "c", "label": "Menunda tugas hingga akhir pekan" },
+              { "id": "d", "label": "Menghindari membaca buku sejarah" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "اعْلَمْ أَنَّ الصِّدْقَ مِفْتَاحُ النَّجَاحِ — akar kata ع-ل-م، ص-د-ق، ف-ت-ح، ن-ج-ح!"
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u28-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Ceritakan ulang bagian pertama kisah hikmah (kalimat 1–2):",
+          "arabicPhrase": "كَانَ سَعِيدٌ تَاجِرًا صَادِقًا، وَجَدَ كِتَابًا مَفْقُودًا وَرِسَالَةً مَكْتُوبَةً",
+          "transliteration": "Kāna Sa'īdun tājiran ṣādiqan, wajada kitāban mafqūdan wa risālatan maktūbatan",
+          "indonesianMeaning": "Sa'id adalah pedagang jujur, ia menemukan buku hilang dan surat tertulis",
+          "acceptableNormalized": ["كان سعيد تاجرا صادقا", "وجد كتابا مفقودا", "ورسالة مكتوبة", "تاجرا صادقا"],
+          "grammarNote": "Perhatikan bunyi tanwin fathah manshub pada تَاجِرًا صَادِقًا dan كِتَابًا مَفْقُودًا."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u28-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ceritakan ulang bagian penutup kisah hikmah (kalimat 3–4):",
+          "arabicPhrase": "حَفِظَ الْأَمَانَةَ وَرَدَّهَا إِلَى الْعَالِمِ، فَقَالَ: الصِّدْقُ مِفْتَاحُ النَّجَاحِ وَمَنْ جَدَّ وَجَدَ",
+          "transliteration": "Ḥafiẓal-amānata wa raddahā ilal-'ālimi, faqāla: aṣ-ṣidqu miftāḥun-najāḥi wa man jadda wajada",
+          "indonesianMeaning": "Ia menjaga amanah dan mengembalikannya kepada sang ulama, lalu ia berkata: Kejujuran kunci kesuksesan dan siapa bersungguh-sungguh pasti berhasil",
+          "acceptableNormalized": ["حفظ الامانة وردها", "الصدق مفتاح النجاح", "ومن جد وجد", "مفتاح النجاح"],
+          "grammarNote": "Mumtaz! Anda berhasil menceritakan ulang seluruh inti cerita hikmah dalam 4 kalimat padu."
+        }
+      ]
+    },
+    {
+      "id": "u28-n7",
+      "unitId": "u28",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 28 · 4 Maharah (Penutup A2)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٨",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian puncak Unit 28 tanpa hint. Skor ≥80% menuntaskan seluruh 14 Unit A2 & membuka Checkpoint 4!",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio hikmah tanpa teks lalu pilih artinya:",
+          "audioText": "اعْلَمْ أَنَّ الصِّدْقَ مِفْتَاحُ النَّجَاحِ وَأَنَّ الْعَالِمَ الْعَامِلَ مَحْبُوبٌ بَيْنَ النَّاسِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Ketahuilah bahwa kejujuran adalah kunci kesuksesan dan orang berilmu yang beramal dicintai manusia" },
+            { "id": "b", "label": "Ketahuilah bahwa desa lebih kecil daripada kota besar" },
+            { "id": "c", "label": "Jangan lupa meminjam dua buku sebelum hari raya" },
+            { "id": "d", "label": "Para pelajar menanam pepohonan di depan perpustakaan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اعْلَمْ (Amr · ع-ل-م), الصِّدْقَ (ص-د-ق), مِفْتَاحُ (ف-ت-ح), الْعَالِمَ (ع-ل-م), مَحْبُوبٌ (ح-ب-ب)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u28-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Tashrif Istilahi & Jadzr",
+          "prompt": "Pilih deret Tashrif Istilahi (Madhi – Mudhari' – Mashdar – Fa'il – Maf'ul – Amr) yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "كَتَبَ – يَكْتُبُ – كِتَابَةً – كَاتِبٌ – مَكْتُوبٌ – اكْتُبْ" },
+            { "id": "b", "label": "Opsi B", "arabic": "كَتَبَ – كَاتِبٌ – اكْتُبْ – مَكْتُوبٌ – كَتَبُوا – كُتُبٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "عَلِمَ – يَعْلَمُ – مَعْلُومٌ – عِلْمًا – عَالِمٌ – أَعْلَمْ" },
+            { "id": "d", "label": "Opsi D", "arabic": "فَتَحَ – يَفْتَحُ – فَاتِحٌ – مَفْتُوحٌ – فَتْحًا – أَفْتَحْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَتَبَ (Madhi) – يَكْتُبُ (Mudhari') – كِتَابَةً (Mashdar) – كَاتِبٌ (Fa'il) – مَكْتُوبٌ (Maf'ul) – اكْتُبْ (Amr Washal)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u28-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Kitabah Imla'",
+          "prompt": "Dengarkan audio lalu ketik kalimat hikmah berikut tanpa petunjuk:",
+          "audioText": "التَّاجِرُ الصَّادِقُ مَحْبُوبٌ بَيْنَ النَّاسِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "التَّاجِرُ الصَّادِقُ مَحْبُوبٌ بَيْنَ النَّاسِ",
+          "acceptableAnswers": ["التاجر الصادق محبوب بين الناس", "التَّاجِرُ الصَّادِقُ مَحْبُوبٌ بَيْنَ النَّاسِ"],
+          "grammarNote": "التَّاجِرُ & الصَّادِقُ (Isim Fa'il dengan mad alif) + مَحْبُوبٌ (Isim Maf'ul dengan mad wawu)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u28-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan pepatah hikmah penutup Level A2 dengan penuh keyakinan:",
+          "arabicPhrase": "مَنْ جَدَّ وَجَدَ، وَالصِّدْقُ مِفْتَاحُ النَّجَاحِ",
+          "transliteration": "Man jadda wajada, waṣ-ṣidqu miftāḥun-najāḥi",
+          "indonesianMeaning": "Barang siapa bersungguh-sungguh pasti berhasil, dan kejujuran adalah kunci kesuksesan",
+          "hideHints": true,
+          "acceptableNormalized": ["من جد وجد", "والصدق مفتاح النجاح", "مفتاح النجاح"],
+          "grammarNote": "Mumtaz! Seluruh 14 Unit Section 2 (A2) telah tuntas — Checkpoint 4 (Ujian Kenaikan Level B1) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

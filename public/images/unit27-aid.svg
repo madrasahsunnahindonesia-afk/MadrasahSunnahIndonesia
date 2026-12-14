@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="372" width="960" height="168" fill="#f1e8d6"/>
+  <line x1="0" y1="372" x2="960" y2="372" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Festive crescent moon & stars -->
+  <path d="M498 62 C460 66 436 98 442 134 C448 168 480 190 514 182 C486 176 470 152 472 124 C474 96 488 76 498 62 Z" fill="#9a4e1c" stroke="#723813" stroke-width="2.5"/>
+  <circle cx="534" cy="108" r="6" fill="#1b4332"/>
+  <circle cx="408" cy="96" r="5" fill="#9a4e1c"/>
+  <circle cx="566" cy="144" r="4" fill="#9a4e1c"/>
+  <!-- Festive decorative bunting banner -->
+  <path d="M40 70 Q240 132 440 76 M520 76 Q720 132 920 70" stroke="#1b4332" stroke-width="2.5" fill="none"/>
+  <path d="M126 92 L144 126 L164 96 Z" fill="#1b4332"/>
+  <path d="M214 104 L234 138 L254 104 Z" fill="#9a4e1c"/>
+  <path d="M304 96 L322 130 L342 92 Z" fill="#1b4332"/>
+  <path d="M618 92 L638 130 L656 96 Z" fill="#1b4332"/>
+  <path d="M706 104 L726 138 L746 104 Z" fill="#9a4e1c"/>
+  <path d="M796 96 L816 126 L834 92 Z" fill="#1b4332"/>
+  <!-- Mosque dome silhouette in soft background -->
+  <path d="M356 372 V290 C356 226 414 196 480 196 C546 196 604 226 604 290 V372 Z" fill="#eaf3ee" stroke="#1b4332" stroke-width="3.5"/>
+  <rect x="292" y="220" width="28" height="152" rx="4" fill="#f6f1e6" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M292 220 L306 186 L320 220 Z" fill="#9a4e1c"/>
+  <rect x="640" y="220" width="28" height="152" rx="4" fill="#f6f1e6" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M640 220 L654 186 L668 220 Z" fill="#9a4e1c"/>
+  <!-- Festive Eid sweets tray & gift parcels -->
+  <rect x="336" y="388" width="288" height="18" rx="6" fill="#9a4e1c" stroke="#723813" stroke-width="2.5"/>
+  <ellipse cx="480" cy="384" rx="110" ry="12" fill="#ffffff" stroke="#1b4332" stroke-width="2.5"/>
+  <!-- Eid pastries / ma'moul -->
+  <circle cx="436" cy="374" r="14" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <circle cx="466" cy="372" r="14" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <circle cx="496" cy="372" r="14" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <circle cx="526" cy="374" r="14" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <!-- Eid gifts (Hadiyah) on left & right -->
+  <rect x="160" y="376" width="84" height="72" rx="8" fill="#1b4332" stroke="#122e22" stroke-width="3"/>
+  <rect x="196" y="376" width="12" height="72" fill="#f9efe6"/>
+  <rect x="160" y="406" width="84" height="12" fill="#f9efe6"/>
+  <rect x="716" y="384" width="82" height="64" rx="8" fill="#9a4e1c" stroke="#723813" stroke-width="3"/>
+  <rect x="751" y="384" width="12" height="64" fill="#fcfaf5"/>
+  <rect x="716" y="410" width="82" height="12" fill="#fcfaf5"/>
+  <!-- Hanging Eid lanterns -->
+  <line x1="150" y1="0" x2="150" y2="180" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M126 206 L150 176 L174 206 L166 260 H134 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="3"/>
+  <line x1="810" y1="0" x2="810" y2="180" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M786 206 L810 176 L834 206 L826 260 H794 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="3"/>
+</svg>

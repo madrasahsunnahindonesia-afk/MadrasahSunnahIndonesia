@@ -1,0 +1,718 @@
+{
+  "unitId": "u25",
+  "unitNumber": 25,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الْمَكْتَبَةُ وَالْمُطَالَعَةُ",
+  "indonesianTitle": "Perpustakaan & Membaca",
+  "guidebook": {
+    "unitId": "u25",
+    "arabicTitle": "الْمَكْتَبَةُ وَالْمُطَالَعَةُ",
+    "indonesianTitle": "Panduan Unit 25 · Perpustakaan & Membaca",
+    "overview": "Unit 25 melatih percakapan meminjam buku di perpustakaan, mendeskripsikan karya bacaan dan penulisnya, serta menggabungkan dua kalimat pendek menjadi kalimat majemuk yang kaya makna memakai Isim Maushul ('yang'): الَّذِي (tunggal lk), الَّتِي (tunggal pr / jamak benda tak berakal), dan الَّذِينَ (jamak lk berakal).",
+    "phrases": [
+      {
+        "arabic": "هٰذَا هُوَ الْكِتَابُ الَّذِي اسْتَعَرْتُهُ مِنَ الْمَكْتَبَةِ",
+        "transliteration": "Hādzā huwal-kitābul-ladzis-ta'artuhu minal-maktabati",
+        "indonesian": "Inilah buku yang saya pinjam dari perpustakaan",
+        "usage": "الَّذِي ('yang') untuk isim tunggal mudzakkar (الْكِتَابُ); perhatikan dhamir kembali ـهُ"
+      },
+      {
+        "arabic": "أُعْجِبْتُ بِالْقِصَّةِ الَّتِي كَتَبَهَا الْمُؤَلِّفُ",
+        "transliteration": "U'jibtu bil-qiṣṣatil-latī katabahal-mu'allifu",
+        "indonesian": "Saya kagum dengan kisah yang ditulis oleh sang pengarang",
+        "usage": "الَّتِي ('yang') untuk isim tunggal mu'annats (الْقِصَّةِ)"
+      },
+      {
+        "arabic": "أَحْتَرِمُ الطُّلَّابَ الَّذِينَ يَقْرَؤُونَ فِي الْمَكْتَبَةِ",
+        "transliteration": "Aḥtarimuṭ-ṭullābal-ladzīna yaqra'ūna fil-maktabati",
+        "indonesian": "Saya menghormati para pelajar yang membaca di perpustakaan",
+        "usage": "الَّذِينَ ('yang') untuk jamak mudzakkar berakal (الطُّلَّابَ)"
+      },
+      {
+        "arabic": "الْكُتُبُ الَّتِي عَلَى الرَّفِّ مُفِيدَةٌ جِدًّا",
+        "transliteration": "Al-kutubul-latī 'alar-raffi mufīdatun jiddan",
+        "indonesian": "Buku-buku yang ada di atas rak itu sangat bermanfaat",
+        "usage": "Jamak benda tak berakal (الْكُتُبُ) dihukumi tunggal mu'annats → memakai الَّتِي!"
+      },
+      {
+        "arabic": "خَيْرُ جَلِيسٍ فِي الزَّمَانِ كِتَابٌ",
+        "transliteration": "Khairu jalīsin fiz-zamāni kitābun",
+        "indonesian": "Sebaik-baik teman duduk sepanjang zaman adalah buku",
+        "usage": "Syair klasik Al-Mutanabbi yang termasyhur tentang keutamaan membaca (الْمُطَالَعَةُ)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ)",
+      "explanation": "Isim Maushul berfungsi seperti kata 'yang' dalam Bahasa Indonesia untuk menyambungkan isim ma'rifah dengan klausa penjelas (shilah). Pilihannya bergantung pada kata sebelumnya: الَّذِي (1 mudzakkar), الَّتِي (1 mu'annats ATAU jamak benda tidak berakal seperti الْكُتُبُ / الْقِصَصُ), dan الَّذِينَ (jamak mudzakkar berakal seperti الطُّلَّابُ / الْعُلَمَاءُ). Perhatikan ejaannya: ketiganya ditulis dengan SATU lam bertasydid (الَّـ), bukan dua lam!",
+      "colLeftHeader": "Jenis Kata Sebelumnya",
+      "colRightHeader": "Isim Maushul & Contoh Gabungan",
+      "rows": [
+        {
+          "label": "Tunggal Mudzakkar",
+          "masculine": "الْكِتَابُ / الْمُؤَلِّفُ",
+          "masculineMeaning": "buku / pengarang (lk)",
+          "feminine": "الْكِتَابُ الَّذِي قَرَأْتُهُ",
+          "feminineMeaning": "buku yang saya baca (الَّذِي)"
+        },
+        {
+          "label": "Tunggal Mu'annats",
+          "masculine": "الْقِصَّةُ / الْمَجَلَّةُ",
+          "masculineMeaning": "kisah / majalah (pr)",
+          "feminine": "الْقِصَّةُ الَّتِي أُحِبُّهَا",
+          "feminineMeaning": "kisah yang saya sukai (الَّتِي)"
+        },
+        {
+          "label": "Jamak Benda (Ghairu 'Aqil)",
+          "masculine": "الْكُتُبُ / الْمَصَادِرُ",
+          "masculineMeaning": "buku-buku / referensi",
+          "feminine": "الْكُتُبُ الَّتِي فِي الْمَكْتَبَةِ",
+          "feminineMeaning": "tetap pakai الَّتِي (bukan الَّذِينَ!)"
+        },
+        {
+          "label": "Jamak Berakal (Mudzakkar)",
+          "masculine": "الطُّلَّابُ / الْعُلَمَاءُ",
+          "masculineMeaning": "para siswa / para ulama",
+          "feminine": "الْعُلَمَاءُ الَّذِينَ أَلَّفُوا الْكُتُبَ",
+          "feminineMeaning": "para ulama yang mengarang buku (الَّذِينَ)"
+        }
+      ],
+      "memoryTip": "Ingat 2 jebakan klasik Isim Maushul: (1) Jamak benda seperti الْكُتُبُ pakai الَّتِي (bukan الَّذِينَ); (2) Tulis satu lam bertasydid «الَّذِي، الَّتِي، الَّذِينَ»!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 25 (Imla' A2 · Gabung Kalimat dengan Maushul)",
+      "letters": ["الَّذِي", "الَّتِي", "الَّذِينَ", "الْمَكْتَبَةُ"],
+      "joinExample": "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ · هٰذِهِ الْقِصَّةُ الَّتِي أُحِبُّهَا",
+      "note": "Latih menggabungkan dua kalimat pendek menjadi satu kalimat padu dengan الَّذِي، الَّتِي، dan الَّذِينَ memakai Keyboard Arab A2."
+    },
+    "culturalNote": "Baitul Hikmah di Baghdad dan Perpustakaan Al-Qarawiyyin di Fez menjadi bukti sejarah betapa mulianya tradisi membaca (الْمُطَالَعَةُ) dan peminjaman buku dalam peradaban Islam."
+  },
+  "nodes": [
+    {
+      "id": "u25-n1",
+      "unitId": "u25",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Meminjam Buku Sejarah",
+      "arabicTitle": "الِاسْتِمَاعُ: اسْتِعَارَةُ كِتَابٍ مِنَ الْمَكْتَبَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak dialog meminjam buku sejarah di perpustakaan memakai الَّذِي، الَّتِي، dan الَّذِينَ + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u25-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Meminjam Buku Sejarah di Perpustakaan",
+          "subtitle": "Perhatikan penggunaan الَّذِي (buku), الَّتِي (perpustakaan/buku-buku), dan الَّذِينَ (para ulama).",
+          "posterImage": "/images/unit25-maktabah.svg",
+          "durationLabel": "1:04",
+          "dialogLines": [
+            {
+              "id": "u25d1",
+              "speaker": "Zaid (زَيْد)",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ، أَبْحَثُ عَنِ الْكِتَابِ الَّذِي يَتَحَدَّثُ عَنْ تَارِيخِ الْعُلَمَاءِ.",
+              "transliteration": "As-salāmu 'alaikum, abḥatsu 'anil-kitābil-ladzī yataḥaddatsu 'an tārīkhil-'ulamā'i.",
+              "indonesian": "Assalamu'alaikum, saya sedang mencari buku yang membahas tentang sejarah para ulama.",
+              "durationSec": 6,
+              "highlightToken": "الَّذِي"
+            },
+            {
+              "id": "u25d2",
+              "speaker": "Pustakawati (أَمِينَةُ الْمَكْتَبَةِ)",
+              "speakerRole": "female",
+              "arabic": "وَعَلَيْكُمُ السَّلَامُ! تَجِدُهُ عَلَى الرَّفِّ الثَّانِي مَعَ الْكُتُبِ الَّتِي جَمَعْنَاهَا هٰذَا الشَّهْرَ.",
+              "transliteration": "Wa 'alaikumus-salām! Tajiduhu 'alar-raffits-tsānī ma'al-kutubil-latī jama'nāhā hādzasy-syahra.",
+              "indonesian": "Wa'alaikumussalam! Kamu bisa menemukannya di rak kedua bersama buku-buku yang kami kumpulkan bulan ini.",
+              "durationSec": 6,
+              "highlightToken": "الَّتِي"
+            },
+            {
+              "id": "u25d3",
+              "speaker": "Zaid (زَيْد)",
+              "speakerRole": "male",
+              "arabic": "شُكْرًا! أُحِبُّ قِرَاءَةَ سِيَرِ الْعُلَمَاءِ الَّذِينَ خَدَمُوا الْعِلْمَ وَالْإِنْسَانِيَّةَ.",
+              "transliteration": "Syukran! Uḥibbu qirā'ata siyaril-'ulamā'il-ladzīna khadamul-'ilma wal-insāniyyata.",
+              "indonesian": "Terima kasih! Saya suka membaca biografi para ulama yang telah mengabdi kepada ilmu dan kemanusiaan.",
+              "durationSec": 6,
+              "highlightToken": "الَّذِينَ"
+            },
+            {
+              "id": "u25d4",
+              "speaker": "Pustakawati (أَمِينَةُ الْمَكْتَبَةِ)",
+              "speakerRole": "female",
+              "arabic": "أَعْطِنِي بِطَاقَةَ الْمَكْتَبَةِ، وَيُمْكِنُكَ اسْتِعَارَتُهُ لِمُدَّةِ أُسْبُوعَيْنِ.",
+              "transliteration": "A'ṭinī biṭāqatal-maktabati, wa yumkinukas-ti'āratuhu limuddati usbū'aini.",
+              "indonesian": "Berikan kartu perpustakaanmu, dan kamu boleh meminjamnya selama dua minggu.",
+              "durationSec": 5,
+              "highlightToken": "اسْتِعَارَتُهُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Buku apakah yang sedang dicari Zaid di perpustakaan?",
+          "arabicPrompt": "الْكِتَابِ الَّذِي يَتَحَدَّثُ عَنْ تَارِيخِ الْعُلَمَاءِ",
+          "audioText": "أَبْحَثُ عَنِ الْكِتَابِ الَّذِي يَتَحَدَّثُ عَنْ تَارِيخِ الْعُلَمَاءِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Buku yang membahas tentang sejarah para ulama" },
+            { "id": "b", "label": "Kamus peta cuaca dan musim" },
+            { "id": "c", "label": "Buku resep masakan tradisional" },
+            { "id": "d", "label": "Panduan jadwal penerbangan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْكِتَابُ (tunggal mudzakkar) disambung dengan الَّذِي ('yang').",
+          "weakWordRef": {
+            "id": "ww-u25-istiarah",
+            "unitId": "u25",
+            "arabic": "اسْتِعَارَةُ الْكِتَابِ",
+            "transliteration": "isti'āratul-kitābi",
+            "meaning": "peminjaman buku",
+            "grammarNote": "اسْتِعَارَةٌ (Hamzah Washal ا + ta' marbuthah ة).",
+            "distractorMeanings": [
+              "penyewaan apartemen",
+              "penanaman pohon",
+              "pemberian hadiah"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Berapa lama Zaid boleh meminjam buku tersebut menurut pustakawati?",
+          "arabicPrompt": "يُمْكِنُكَ اسْتِعَارَتُهُ لِمُدَّةِ أُسْبُوعَيْنِ",
+          "audioText": "يُمْكِنُكَ اسْتِعَارَتُهُ لِمُدَّةِ أُسْبُوعَيْنِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Selama dua minggu (أُسْبُوعَيْنِ)" },
+            { "id": "b", "label": "Selama dua hari saja" },
+            { "id": "c", "label": "Selama tiga bulan penuh" },
+            { "id": "d", "label": "Tidak boleh dipinjam pulang" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لِمُدَّةِ أُسْبُوعَيْنِ = selama dua minggu (Mutsanna majrur dengan ـَيْنِ).",
+          "weakWordRef": {
+            "id": "ww-u25-bitaqah",
+            "unitId": "u25",
+            "arabic": "بِطَاقَةُ الْمَكْتَبَةِ",
+            "transliteration": "biṭāqatul-maktabati",
+            "meaning": "kartu perpustakaan",
+            "grammarNote": "Idhofah dua isim mu'annats (بِطَاقَةُ + الْمَكْتَبَةِ).",
+            "distractorMeanings": [
+              "tiket kereta cepat",
+              "resep dokter klinik",
+              "faktur belanja pasar"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u25-n2",
+      "unitId": "u25",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Perpustakaan & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata membaca & perpustakaan lalu susun kalimat majemuk memakai الَّذِي / الَّتِي / الَّذِينَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الْمُطَالَعَةُ تُوَسِّعُ الْعَقْلَ وَتَزِيدُ الثَّقَافَةَ",
+          "audioText": "الْمُطَالَعَةُ تُوَسِّعُ الْعَقْلَ وَتَزِيدُ الثَّقَافَةَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Membaca memperluas akal dan menambah wawasan/budaya" },
+            { "id": "b", "label": "Kerja bakti memperindah taman sekolah" },
+            { "id": "c", "label": "Olahraga renang menguatkan tubuh" },
+            { "id": "d", "label": "Kereta pagi tiba tepat waktu di stasiun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُطَالَعَةُ = membaca/menelaah; الثَّقَافَةُ = wawasan/kebudayaan.",
+          "weakWordRef": {
+            "id": "ww-u25-mutalaah",
+            "unitId": "u25",
+            "arabic": "الْمُطَالَعَةُ وَالثَّقَافَةُ",
+            "transliteration": "al-muṭāla'atu wats-tsaqāfatu",
+            "meaning": "membaca (menelaah) dan wawasan",
+            "grammarNote": "Keduanya isim mashdar mu'annats berakhiran ta' marbuthah (ة).",
+            "distractorMeanings": [
+              "kebersihan dan lingkungan",
+              "perdagangan dan keuntungan",
+              "kesehatan dan obat"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "هٰذِهِ هِيَ الْمَجَلَّةُ الَّتِي قَرَأْتُهَا أَمْسِ",
+          "audioText": "هٰذِهِ هِيَ الْمَجَلَّةُ الَّتِي قَرَأْتُهَا أَمْسِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Inilah majalah yang saya baca kemarin" },
+            { "id": "b", "label": "Itulah perpustakaan yang baru dibangun" },
+            { "id": "c", "label": "Inilah guru yang mengajar sejarah" },
+            { "id": "d", "label": "Mereka adalah siswa yang meminjam kamus" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمَجَلَّةُ (mu'annats) memakai الَّتِي dan dhamir kembali ـهَا (قَرَأْتُهَا).",
+          "weakWordRef": {
+            "id": "ww-u25-muallif",
+            "unitId": "u25",
+            "arabic": "الْمُؤَلِّفُ وَالرَّفُّ",
+            "transliteration": "al-mu'allifu war-raffu",
+            "meaning": "pengarang dan rak buku",
+            "grammarNote": "الْمُؤَلِّفُ memakai hamzah di atas wawu (ؤ).",
+            "distractorMeanings": [
+              "dokter dan ruang periksa",
+              "petani dan kebun",
+              "supir dan terminal"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u25-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · RTL",
+          "prompt": "Susun kalimat majemuk berikut dengan الَّذِي:",
+          "sourceSentence": "Ini adalah buku yang saya baca di perpustakaan.",
+          "audioText": "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ فِي الْمَكْتَبَةِ",
+          "correctTokens": ["هٰذَا", "الْكِتَابُ", "الَّذِي", "قَرَأْتُهُ", "فِي", "الْمَكْتَبَةِ"],
+          "distractorTokens": ["الَّتِي", "الَّذِينَ"],
+          "grammarNote": "الْكِتَابُ (tunggal lk) → الَّذِي + dhamir kembali ـهُ pada قَرَأْتُهُ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u25-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · RTL",
+          "prompt": "Susun kalimat berikut dengan الَّذِينَ:",
+          "sourceSentence": "Mereka adalah para pelajar yang suka membaca.",
+          "audioText": "هٰؤُلَاءِ الطُّلَّابُ الَّذِينَ يُحِبُّونَ الْمُطَالَعَةَ",
+          "correctTokens": ["هٰؤُلَاءِ", "الطُّلَّابُ", "الَّذِينَ", "يُحِبُّونَ", "الْمُطَالَعَةَ"],
+          "distractorTokens": ["الَّذِي", "الَّتِي"],
+          "grammarNote": "الطُّلَّابُ (jamak berakal lk) → الَّذِينَ + يُحِبُّونَ."
+        }
+      ]
+    },
+    {
+      "id": "u25-n3",
+      "unitId": "u25",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Isim Maushul",
+      "arabicTitle": "الْقَوَاعِدُ: الْأَسْمَاءُ الْمَوْصُولَةُ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami cara menyambung dua kalimat memakai الَّذِي، الَّتِي، dan الَّذِينَ beserta dhamir penghubungnya.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u25-n3-s1",
+          "badge": "Kaidah Mikro #25 · Nahwu A2",
+          "title": "Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ)",
+          "arabicTitle": "الرَّبْطُ بِالْأَسْمَاءِ الْمَوْصُولَةِ",
+          "posterImage": "/images/unit25-maktabah.svg",
+          "videoLines": [
+            {
+              "id": "u25g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "نَسْتَعْمِلُ الْأَسْمَاءَ الْمَوْصُولَةَ لِرَبْطِ جُمْلَتَيْنِ فِي جُمْلَةٍ وَاحِدَةٍ جَمِيلَةٍ.",
+              "transliteration": "Nasta'milul-asmā'al-mauṣūlata lirabṭi jumlataini fī jumlatin wāḥidatin jamīlatin.",
+              "indonesian": "Kita menggunakan Isim Maushul untuk menyambungkan dua kalimat menjadi satu kalimat indah.",
+              "durationSec": 5
+            },
+            {
+              "id": "u25g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الَّذِي لِلْمُفْرَدِ الْمُذَكَّرِ (الْكِتَابُ الَّذِي)، وَالَّتِي لِلْمُفْرَدِ الْمُؤَنَّثِ وَجَمْعِ غَيْرِ الْعَاقِلِ (الْقِصَّةُ الَّتِي / الْكُتُبُ الَّتِي).",
+              "transliteration": "Alladzī lil-mufradil-mudzakkari, wallatī lil-mufradil-mu'annatsi wa jam'i ghairil-'āqili.",
+              "indonesian": "الَّذِي untuk tunggal laki-laki (الْكِتَابُ الَّذِي), dan الَّتِي untuk tunggal perempuan serta jamak benda tak berakal (الْقِصَّةُ الَّتِي / الْكُتُبُ الَّتِي).",
+              "durationSec": 6
+            },
+            {
+              "id": "u25g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَالَّذِينَ لِجَمْعِ الْمُذَكَّرِ الْعَاقِلِ: الطُّلَّابُ الَّذِينَ يَقْرَؤُونَ فِي الْمَكْتَبَةِ.",
+              "transliteration": "Walladzīna lijam'il-mudzakkaril-'āqili: aṭ-ṭullābul-ladzīna yaqra'ūna fil-maktabati.",
+              "indonesian": "Dan الَّذِينَ khusus untuk jamak laki-laki berakal: para pelajar yang membaca di perpustakaan.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Memilih الَّذِي / الَّتِي / الَّذِينَ dengan Tepat",
+          "ruleSummary": "Cocokkan Isim Maushul dengan kata benda (ma'rifah) tepat di depannya, dan ingat bahwa jamak benda tak berakal (الْكُتُبُ، الْمَكْتَبَاتُ) selalu diperlakukan seperti tunggal mu'annats (الَّتِي).",
+          "colLeftHeader": "Dua Kalimat Terpisah",
+          "colRightHeader": "Digabung dengan Isim Maushul",
+          "comparisons": [
+            {
+              "label": "الَّذِي (Tunggal Lk)",
+              "masculine": "هٰذَا الْكِتَابُ. قَرَأْتُهُ.",
+              "masculineMeaning": "Ini buku itu. Saya membacanya.",
+              "feminine": "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ",
+              "feminineMeaning": "Ini buku yang saya baca."
+            },
+            {
+              "label": "الَّتِي (Tunggal Pr)",
+              "masculine": "هٰذِهِ الْقِصَّةُ. أُحِبُّهَا.",
+              "masculineMeaning": "Ini kisah itu. Saya menyukainya.",
+              "feminine": "هٰذِهِ الْقِصَّةُ الَّتِي أُحِبُّهَا",
+              "feminineMeaning": "Ini kisah yang saya sukai."
+            },
+            {
+              "label": "الَّتِي (Jamak Benda)",
+              "masculine": "الْكُتُبُ عَلَى الرَّفِّ. هِيَ مُفِيدَةٌ.",
+              "masculineMeaning": "Buku-buku di rak. Ia bermanfaat.",
+              "feminine": "الْكُتُبُ الَّتِي عَلَى الرَّفِّ مُفِيدَةٌ",
+              "feminineMeaning": "Buku-buku yang di rak itu bermanfaat."
+            },
+            {
+              "label": "الَّذِينَ (Jamak Berakal)",
+              "masculine": "هٰؤُلَاءِ الطُّلَّابُ. هُمْ يَقْرَؤُونَ.",
+              "masculineMeaning": "Mereka siswa-siswa itu. Mereka membaca.",
+              "feminine": "هٰؤُلَاءِ الطُّلَّابُ الَّذِينَ يَقْرَؤُونَ",
+              "feminineMeaning": "Mereka para siswa yang membaca."
+            }
+          ],
+          "keyTakeaway": "Cek dulu kata sebelum 'yang': 1 laki-laki → الَّذِي · 1 perempuan atau jamak benda → الَّتِي · jamak orang → الَّذِينَ."
+        }
+      ]
+    },
+    {
+      "id": "u25-n4",
+      "unitId": "u25",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Isim Maushul",
+      "arabicTitle": "تَدْرِيبَاتُ الْأَسْمَاءِ الْمَوْصُولَةِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Pilih الَّذِي، الَّتِي، atau الَّذِينَ yang tepat termasuk jebakan jamak tak berakal (الْكُتُبُ).",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Lengkapi kalimat berikut (hati-hati: الْكُتُبُ adalah jamak benda tak berakal!):",
+          "arabicPrompt": "اسْتَعَرْتُ الْكُتُبَ ___ نَصَحَنِي بِهَا الْأُسْتَاذُ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "الَّتِي" },
+            { "id": "b", "label": "Opsi B", "arabic": "الَّذِينَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الَّذِي" },
+            { "id": "d", "label": "Opsi D", "arabic": "هٰذَا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْكُتُبَ adalah jamak ghairu 'aqil (benda), maka wajib memakai الَّتِي (bukan الَّذِينَ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Pilih Isim Maushul yang tepat untuk para ulama (الْعُلَمَاءُ):",
+          "arabicPrompt": "أُقَدِّرُ الْعُلَمَاءَ ___ أَلَّفُوا كُتُبَ التَّارِيخِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "الَّذِينَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "الَّتِي" },
+            { "id": "c", "label": "Opsi C", "arabic": "الَّذِي" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْعُلَمَاءَ adalah jamak mudzakkar berakal → memakai الَّذِينَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Manakah gabungan dua kalimat «هٰذَا الْمُؤَلِّفُ. هُوَ كَتَبَ الْقِصَّةَ» yang tepat?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "هٰذَا الْمُؤَلِّفُ الَّذِي كَتَبَ الْقِصَّةَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "هٰذَا الْمُؤَلِّفُ الَّتِي كَتَبَ الْقِصَّةَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "هٰذَا الْمُؤَلِّفُ الَّذِينَ كَتَبُوا الْقِصَّةَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "هٰذِهِ الْمُؤَلِّفُ الَّذِي كَتَبَتِ الْقِصَّةَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُؤَلِّفُ tunggal mudzakkar → الَّذِي كَتَبَ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u25-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat berikut dengan الَّتِي:",
+          "sourceSentence": "Perpustakaan yang dekat dari rumahku sangat luas.",
+          "audioText": "الْمَكْتَبَةُ الَّتِي قَرِيبَةٌ مِنْ بَيْتِي وَاسِعَةٌ",
+          "correctTokens": ["الْمَكْتَبَةُ", "الَّتِي", "قَرِيبَةٌ", "مِنْ", "بَيْتِي", "وَاسِعَةٌ"],
+          "distractorTokens": ["الَّذِي", "وَاسِعٌ"],
+          "grammarNote": "الْمَكْتَبَةُ (mu'annats) → الَّتِي + قَرِيبَةٌ + وَاسِعَةٌ."
+        }
+      ]
+    },
+    {
+      "id": "u25-n5",
+      "unitId": "u25",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Imla' · Gabung Kalimat Maushul",
+      "arabicTitle": "الْكِتَابَةُ: الرَّبْطُ بِالَّذِي وَالَّتِي وَالَّذِينَ",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Gabungkan 2 kalimat pendek menjadi kalimat majemuk dengan mengetik الَّذِي، الَّتِي، dan الَّذِينَ memakai Keyboard A2.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u25-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 1/3 (Gabung dengan الَّذِي)",
+          "prompt": "Gabungkan «هٰذَا الْكِتَابُ» + «قَرَأْتُهُ» menjadi satu kalimat memakai الَّذِي (perhatikan قَرَأْتُهُ dengan أ dan ت):",
+          "audioText": "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ",
+          "indonesianHint": "Ini buku yang saya baca",
+          "strictSpelling": true,
+          "expectedArabic": "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ",
+          "acceptableAnswers": ["هذا الكتاب الذي قرأته", "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ"],
+          "grammarNote": "الَّذِي ditulis dengan satu lam; قَرَأْتُهُ memakai أ di tengah dan ت maftuhah."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u25-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 2/3 (Gabung dengan الَّتِي)",
+          "prompt": "Gabungkan «هٰذِهِ الْقِصَّةُ» + «أُحِبُّهَا» memakai الَّتِي (perhatikan ة pada الْقِصَّةُ dan أ pada أُحِبُّهَا):",
+          "audioText": "هٰذِهِ الْقِصَّةُ الَّتِي أُحِبُّهَا",
+          "indonesianHint": "Ini kisah yang saya sukai",
+          "strictSpelling": true,
+          "expectedArabic": "هٰذِهِ الْقِصَّةُ الَّتِي أُحِبُّهَا",
+          "acceptableAnswers": ["هذه القصة التي أحبها", "هٰذِهِ الْقِصَّةُ الَّتِي أُحِبُّهَا"],
+          "grammarNote": "الْقِصَّةُ (ة) disambung dengan الَّتِي + أُحِبُّهَا (hamzah أ + ـهَا)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u25-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Kitabah A2 · 3/3 (Gabung dengan الَّذِينَ)",
+          "prompt": "Gabungkan «أُحِبُّ الطُّلَّابَ» + «يَقْرَؤُونَ الْكُتُبَ» memakai الَّذِينَ:",
+          "audioText": "أُحِبُّ الطُّلَّابَ الَّذِينَ يَقْرَؤُونَ الْكُتُبَ",
+          "indonesianHint": "Saya menyukai para pelajar yang membaca buku-buku",
+          "strictSpelling": true,
+          "expectedArabic": "أُحِبُّ الطُّلَّابَ الَّذِينَ يَقْرَؤُونَ الْكُتُبَ",
+          "acceptableAnswers": ["أحب الطلاب الذين يقرؤون الكتب", "أحب الطلاب الذين يقرأون الكتب", "أُحِبُّ الطُّلَّابَ الَّذِينَ يَقْرَؤُونَ الْكُتُبَ"],
+          "grammarNote": "الطُّلَّابَ (jamak berakal) disambung dengan الَّذِينَ (satu lam)."
+        }
+      ]
+    },
+    {
+      "id": "u25-n6",
+      "unitId": "u25",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story & Kalam · Manfaat Perpustakaan",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: فَائِدَةُ الْمَكْتَبَةِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca teks manfaat perpustakaan & sinopsis buku sejarah lalu latih Kalam mendeskripsikan buku memakai الَّذِي / الَّتِي.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u25-n6-s1",
+          "title": "Perpustakaan sebagai Taman Ilmu",
+          "arabicTitle": "الْمَكْتَبَةُ حَدِيقَةُ الْعِلْمِ وَالْمَعْرِفَةِ",
+          "posterImage": "/images/unit25-maktabah.svg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan audio.",
+          "paragraphs": [
+            {
+              "id": "u25p1",
+              "speaker": "Artikel Perpustakaan",
+              "fullArabic": "الْمَكْتَبَةُ هِيَ الْمَكَانُ الَّذِي يَجْتَمِعُ فِيهِ الْعِلْمُ وَالْحِكْمَةُ مِنْ كُلِّ عَصْرٍ.",
+              "fullIndonesian": "Perpustakaan adalah tempat yang di dalamnya berkumpul ilmu dan hikmah dari setiap zaman.",
+              "words": [
+                { "arabic": "الْمَكْتَبَةُ", "transliteration": "al-maktabatu", "meaning": "perpustakaan", "grammarTag": "Mubtada'" },
+                { "arabic": "هِيَ", "transliteration": "hiya", "meaning": "ia (adalah)", "grammarTag": "Dhamir Fashl" },
+                { "arabic": "الْمَكَانُ", "transliteration": "al-makānu", "meaning": "tempat", "grammarTag": "Khabar" },
+                { "arabic": "الَّذِي", "transliteration": "alladzī", "meaning": "yang (lk)", "grammarTag": "Isim Maushul" },
+                { "arabic": "يَجْتَمِعُ", "transliteration": "yajtami'u", "meaning": "berkumpul", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "فِيهِ", "transliteration": "fīhi", "meaning": "di dalamnya", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "الْعِلْمُ", "transliteration": "al-'ilmu", "meaning": "ilmu", "grammarTag": "Fa'il" },
+                { "arabic": "وَالْحِكْمَةُ", "transliteration": "wal-ḥikmatu", "meaning": "dan hikmah", "grammarTag": "Athaf" },
+                { "arabic": "مِنْ", "transliteration": "min", "meaning": "dari", "grammarTag": "Huruf Jarr" },
+                { "arabic": "كُلِّ", "transliteration": "kulli", "meaning": "setiap", "grammarTag": "Mudhaf" },
+                { "arabic": "عَصْرٍ.", "transliteration": "'aṣrin", "meaning": "zaman / era", "grammarTag": "Mudhaf Ilaih" }
+              ]
+            },
+            {
+              "id": "u25p2",
+              "speaker": "Sinopsis Buku",
+              "fullArabic": "اسْتَعَارَ زَيْدٌ كِتَابًا يَحْكِي عَنِ الْعُلَمَاءِ الَّذِينَ بَنَوْا بَيْتَ الْحِكْمَةِ وَتَرْجَمُوا الْكُتُبَ الَّتِي نَفَعَتِ الْبَشَرِيَّةَ.",
+              "fullIndonesian": "Zaid meminjam buku yang berkisah tentang para ulama yang membangun Baitul Hikmah dan menerjemahkan buku-buku yang bermanfaat bagi umat manusia.",
+              "words": [
+                { "arabic": "اسْتَعَارَ", "transliteration": "ista'āra", "meaning": "meminjam", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "زَيْدٌ", "transliteration": "Zaidun", "meaning": "Zaid", "grammarTag": "Fa'il" },
+                { "arabic": "كِتَابًا", "transliteration": "kitāban", "meaning": "sebuah buku", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "يَحْكِي", "transliteration": "yaḥkī", "meaning": "berkisah / menceritakan", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "عَنِ", "transliteration": "'anil", "meaning": "tentang", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْعُلَمَاءِ", "transliteration": "al-'ulamā'i", "meaning": "para ulama", "grammarTag": "Jamak Taksir" },
+                { "arabic": "الَّذِينَ", "transliteration": "alladzīna", "meaning": "yang (jamak lk)", "grammarTag": "Isim Maushul" },
+                { "arabic": "بَنَوْا", "transliteration": "banau", "meaning": "telah membangun", "grammarTag": "Madhi Jamak + وا" },
+                { "arabic": "بَيْتَ الْحِكْمَةِ", "transliteration": "Baita al-Ḥikmati", "meaning": "Baitul Hikmah", "grammarTag": "Idhofah" },
+                { "arabic": "وَتَرْجَمُوا", "transliteration": "wa tarjamū", "meaning": "dan menerjemahkan", "grammarTag": "Madhi Jamak + وا" },
+                { "arabic": "الْكُتُبَ", "transliteration": "al-kutuba", "meaning": "buku-buku", "grammarTag": "Jamak Benda" },
+                { "arabic": "الَّتِي", "transliteration": "allatī", "meaning": "yang (jamak benda)", "grammarTag": "Isim Maushul" },
+                { "arabic": "نَفَعَتِ", "transliteration": "nafa'ati", "meaning": "bermanfaat bagi", "grammarTag": "Madhi Mu'annats" },
+                { "arabic": "الْبَشَرِيَّةَ.", "transliteration": "al-basyariyyata", "meaning": "umat manusia", "grammarTag": "Maf'ul Bih" }
+              ]
+            },
+            {
+              "id": "u25p3",
+              "speaker": "Artikel Perpustakaan",
+              "fullArabic": "لِذٰلِكَ يُحَافِظُ الْقُرَّاءُ عَلَى هُدُوءِ الْمَكْتَبَةِ كَيْ يَسْتَفِيدَ الْجَمِيعُ مِنَ الْمُطَالَعَةِ.",
+              "fullIndonesian": "Oleh karena itu para pembaca menjaga ketenangan perpustakaan agar semua orang memperoleh manfaat dari membaca.",
+              "words": [
+                { "arabic": "لِذٰلِكَ", "transliteration": "lidzālika", "meaning": "oleh karena itu", "grammarTag": "Penghubung" },
+                { "arabic": "يُحَافِظُ", "transliteration": "yuḥāfiẓu", "meaning": "menjaga", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْقُرَّاءُ", "transliteration": "al-qurrā'u", "meaning": "para pembaca", "grammarTag": "Fa'il" },
+                { "arabic": "عَلَى", "transliteration": "'alā", "meaning": "atas", "grammarTag": "Huruf Jarr" },
+                { "arabic": "هُدُوءِ", "transliteration": "hudū'i", "meaning": "ketenangan", "grammarTag": "Mudhaf" },
+                { "arabic": "الْمَكْتَبَةِ", "transliteration": "al-maktabati", "meaning": "perpustakaan", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "كَيْ", "transliteration": "kai", "meaning": "agar", "grammarTag": "Huruf Nashab" },
+                { "arabic": "يَسْتَفِيدَ", "transliteration": "yastafīda", "meaning": "memperoleh manfaat", "grammarTag": "Mudhari' Manshub" },
+                { "arabic": "الْجَمِيعُ", "transliteration": "al-jamī'u", "meaning": "semua orang", "grammarTag": "Fa'il" },
+                { "arabic": "مِنَ الْمُطَالَعَةِ.", "transliteration": "minal-muṭāla'ati", "meaning": "dari membaca", "grammarTag": "Jarr-Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang diceritakan dalam buku yang dipinjam Zaid?",
+            "options": [
+              { "id": "a", "label": "Para ulama yang membangun Baitul Hikmah dan menerjemahkan buku bermanfaat" },
+              { "id": "b", "label": "Cara merawat taman dan kebun buah" },
+              { "id": "c", "label": "Daftar harga pakaian di pasar kota" },
+              { "id": "d", "label": "Jadwal kereta cepat antar provinsi" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "الْعُلَمَاءِ الَّذِينَ بَنَوْا بَيْتَ الْحِكْمَةِ وَتَرْجَمُوا الْكُتُبَ الَّتِي نَفَعَتِ الْبَشَرِيَّةَ."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u25-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Deskripsikan buku favoritmu memakai الَّذِي:",
+          "arabicPhrase": "هٰذَا الْكِتَابُ الَّذِي اسْتَعَرْتُهُ مِنَ الْمَكْتَبَةِ مُفِيدٌ جِدًّا",
+          "transliteration": "Hādzal-kitābul-ladzis-ta'artuhu minal-maktabati mufīdun jiddan",
+          "indonesianMeaning": "Buku yang saya pinjam dari perpustakaan ini sangat bermanfaat",
+          "acceptableNormalized": ["هذا الكتاب الذي استعرته", "من المكتبة مفيد جدا", "الكتاب الذي"],
+          "grammarNote": "Sambungkan الَّذِي langsung ke bunyi hamzah washal اسْتَعَرْتُهُ (alladzis-ta'artuhu)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u25-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Deskripsikan kisah yang kamu sukai memakai الَّتِي:",
+          "arabicPhrase": "أُحِبُّ الْقِصَّةَ الَّتِي كَتَبَهَا هٰذَا الْمُؤَلِّفُ",
+          "transliteration": "Uḥibbul-qiṣṣatal-latī katabahā hādzal-mu'allifu",
+          "indonesianMeaning": "Saya menyukai kisah yang ditulis oleh pengarang ini",
+          "acceptableNormalized": ["احب القصة التي كتبها", "هذا المؤلف", "القصة التي"],
+          "grammarNote": "الْقِصَّةَ (mu'annats) memakai الَّتِي dan dhamir kembali ـهَا."
+        }
+      ]
+    },
+    {
+      "id": "u25-n7",
+      "unitId": "u25",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 25 · 4 Maharah",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٥",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian campuran 4 maharah Unit 25 tanpa hint. Skor ≥80% membuka Unit 26 (Kota & Desa).",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "الْكُتُبُ الَّتِي عَلَى الرَّفِّ الثَّانِي تَتَحَدَّثُ عَنِ التَّارِيخِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Buku-buku yang ada di rak kedua membahas tentang sejarah" },
+            { "id": "b", "label": "Majalah-majalah di ruang tamu membahas olahraga" },
+            { "id": "c", "label": "Kartu perpustakaan saya tertinggal di meja sekolah" },
+            { "id": "d", "label": "Para guru pergi ke pameran buku sore hari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْكُتُبُ (jamak tak berakal) → الَّتِي + تَتَحَدَّثُ (mu'annats)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u25-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Isim Maushul",
+          "prompt": "Pilih kalimat dengan penggunaan الَّذِي، الَّتِي، dan الَّذِينَ yang 100% tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أَحْتَرِمُ الْمُؤَلِّفَ الَّذِي كَتَبَ الْكُتُبَ الَّتِي يَقْرَؤُهَا الطُّلَّابُ الَّذِينَ يُحِبُّونَ الْعِلْمَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَحْتَرِمُ الْمُؤَلِّفَ الَّتِي كَتَبَ الْكُتُبَ الَّذِينَ يَقْرَؤُهَا الطُّلَّابُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "هٰذِهِ الْكُتُبُ الَّذِي اسْتَعَرْتُهَا مِنَ الْمَكْتَبَةِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "هٰؤُلَاءِ الْعُلَمَاءُ الَّذِي بَنَوُا الْمَكْتَبَةَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُؤَلِّفَ → الَّذِي; الْكُتُبَ → الَّتِي; الطُّلَّابُ → الَّذِينَ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u25-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Kitabah Imla'",
+          "prompt": "Dengarkan audio lalu ketik kalimat majemuk berikut tanpa petunjuk:",
+          "audioText": "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ",
+          "acceptableAnswers": ["هذا الكتاب الذي قرأته", "هٰذَا الْكِتَابُ الَّذِي قَرَأْتُهُ"],
+          "grammarNote": "الَّذِي (satu lam) + قَرَأْتُهُ (hamzah أ + ت maftuhah)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u25-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan ungkapan kecintaan pada ilmu & perpustakaan berikut:",
+          "arabicPhrase": "أُحِبُّ الطُّلَّابَ الَّذِينَ يَقْرَؤُونَ فِي الْمَكْتَبَةِ",
+          "transliteration": "Uḥibbuṭ-ṭullābal-ladzīna yaqra'ūna fil-maktabati",
+          "indonesianMeaning": "Saya menyukai para pelajar yang membaca di perpustakaan",
+          "hideHints": true,
+          "acceptableNormalized": ["احب الطلاب الذين يقرؤون", "في المكتبة", "الطلاب الذين"],
+          "grammarNote": "Mumtaz! Unit 25 tuntas dan Unit 26 (Kota & Desa) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}
