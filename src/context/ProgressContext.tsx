@@ -88,21 +88,30 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const isSectionUnlocked = useCallback(
     (sectionId: number) => {
       if (sectionId === 1) return true;
+      if (progress.adminPreviewMode && sectionId === 2) return true;
       if (progress.unlockedSections.includes(sectionId)) return true;
       if (sectionId === 2 && Boolean(progress.completedCheckpoints["cp02"])) {
         return true;
       }
+      if (sectionId === 3 && Boolean(progress.completedCheckpoints["cp04"])) {
+        return true;
+      }
       return false;
     },
-    [progress.unlockedSections, progress.completedCheckpoints]
+    [
+      progress.adminPreviewMode,
+      progress.unlockedSections,
+      progress.completedCheckpoints,
+    ]
   );
 
   const isUnitUnlocked = useCallback(
     (unitId: string) => {
       if (progress.adminPreviewMode) return true;
+      if (unitId === "u15" && isSectionUnlocked(2)) return true;
       return progress.unlockedUnits.includes(unitId);
     },
-    [progress.adminPreviewMode, progress.unlockedUnits]
+    [progress.adminPreviewMode, progress.unlockedUnits, isSectionUnlocked]
   );
 
   const isNodeCompleted = useCallback(
@@ -118,16 +127,12 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const isNodeUnlocked = useCallback(
     (unitId: string, nodeNumber: number) => {
       if (progress.adminPreviewMode) return true;
-      if (!progress.unlockedUnits.includes(unitId)) return false;
+      if (!isUnitUnlocked(unitId)) return false;
       if (nodeNumber === 1) return true;
       const prevNodeId = `${unitId}-n${nodeNumber - 1}`;
       return Boolean(progress.completedNodes[prevNodeId]);
     },
-    [
-      progress.adminPreviewMode,
-      progress.unlockedUnits,
-      progress.completedNodes,
-    ]
+    [progress.adminPreviewMode, isUnitUnlocked, progress.completedNodes]
   );
 
   const isCheckpointUnlocked = useCallback(
@@ -138,6 +143,12 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       }
       if (checkpointId === "cp02") {
         return Boolean(progress.completedNodes["u14-n7"]);
+      }
+      if (checkpointId === "cp03") {
+        return Boolean(progress.completedNodes["u21-n7"]);
+      }
+      if (checkpointId === "cp04") {
+        return Boolean(progress.completedNodes["u28-n7"]);
       }
       return false;
     },
@@ -235,10 +246,18 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           prev.streak,
           prev.lastActivityDate
         );
-        const nextUnlockedUnits =
-          unlockNextUnitId && !prev.unlockedUnits.includes(unlockNextUnitId)
-            ? [...prev.unlockedUnits, unlockNextUnitId]
-            : prev.unlockedUnits;
+
+        const unitsToAdd: string[] = [];
+        if (unlockNextUnitId) unitsToAdd.push(unlockNextUnitId);
+        // Unlocking Section 2 automatically unlocks Unit 15 (first unit of Section 2)
+        if (unlockNextSectionId === 2) unitsToAdd.push("u15");
+
+        const nextUnlockedUnits = [...prev.unlockedUnits];
+        for (const uid of unitsToAdd) {
+          if (!nextUnlockedUnits.includes(uid)) {
+            nextUnlockedUnits.push(uid);
+          }
+        }
 
         const nextUnlockedSections =
           unlockNextSectionId &&

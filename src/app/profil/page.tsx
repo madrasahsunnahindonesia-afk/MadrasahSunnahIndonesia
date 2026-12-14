@@ -26,6 +26,13 @@ import { AppShell } from "@/components/AppShell";
 import { useProgress } from "@/context/ProgressContext";
 import { TOTAL_CURRICULUM_STATS } from "@/data/sections";
 import { SECTION_1_UNITS } from "@/data/section1-units";
+import { SECTION_2_UNITS } from "@/data/section2-units";
+
+type ProfileSectionScope = "all" | 1 | 2;
+
+const ACTIVE_SECTION_1_UNITS = SECTION_1_UNITS.filter((u) => u.hasFullContent);
+const ACTIVE_SECTION_2_UNITS = SECTION_2_UNITS.filter((u) => u.hasFullContent);
+const ALL_ACTIVE_UNITS = [...ACTIVE_SECTION_1_UNITS, ...ACTIVE_SECTION_2_UNITS];
 
 export default function ProfilPage() {
   const {
@@ -41,6 +48,7 @@ export default function ProfilPage() {
     resetProgress,
   } = useProgress();
 
+  const [sectionScope, setSectionScope] = useState<ProfileSectionScope>("all");
   const [confirmReset, setConfirmReset] = useState(false);
   const [backupNotice, setBackupNotice] = useState<{
     type: "success" | "error";
@@ -48,111 +56,129 @@ export default function ProfilPage() {
   } | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const section1Units = SECTION_1_UNITS;
-  const totalSection1Nodes = section1Units.length * 7; // 14 * 7 = 98
+  const scopedUnits = useMemo(() => {
+    if (sectionScope === 1) return ACTIVE_SECTION_1_UNITS;
+    if (sectionScope === 2) return ACTIVE_SECTION_2_UNITS;
+    return ALL_ACTIVE_UNITS;
+  }, [sectionScope]);
 
-  const {
-    completedUnitsCount,
-    completedSection1Nodes,
-    maharahMetrics,
-  } = useMemo(() => {
-    let totalNodes = 0;
-    let unitsDone = 0;
+  const totalScopedNodes = scopedUnits.length * 7;
 
-    let istimaDone = 0;
-    let qiraahDone = 0;
-    let kitabahDone = 0;
-    let kalamDone = 0;
+  const { completedUnitsCount, completedScopedNodes, maharahMetrics } =
+    useMemo(() => {
+      let totalNodes = 0;
+      let unitsDone = 0;
 
-    for (const u of section1Units) {
-      const nDone = getCompletedNodeCount(u.id);
-      totalNodes += nDone;
-      if (isUnitCompleted(u.id)) unitsDone += 1;
+      let istimaDone = 0;
+      let qiraahDone = 0;
+      let kitabahDone = 0;
+      let kalamDone = 0;
 
-      const has = (num: number) => Boolean(progress.completedNodes[`${u.id}-n${num}`]);
-      if (has(1)) istimaDone += 1;
-      if (has(2)) istimaDone += 1;
+      for (const u of scopedUnits) {
+        const nDone = getCompletedNodeCount(u.id);
+        totalNodes += nDone;
+        if (isUnitCompleted(u.id)) unitsDone += 1;
 
-      if (has(3)) qiraahDone += 1;
-      if (has(4)) qiraahDone += 1;
-      if (has(6)) qiraahDone += 1;
+        const has = (num: number) =>
+          Boolean(progress.completedNodes[`${u.id}-n${num}`]);
+        if (has(1)) istimaDone += 1;
+        if (has(2)) istimaDone += 1;
 
-      if (has(5)) kitabahDone += 1;
-      if (has(7)) kitabahDone += 1;
+        if (has(3)) qiraahDone += 1;
+        if (has(4)) qiraahDone += 1;
+        if (has(6)) qiraahDone += 1;
 
-      if (has(6)) kalamDone += 1;
-      if (has(7)) kalamDone += 1;
-    }
+        if (has(5)) kitabahDone += 1;
+        if (has(7)) kitabahDone += 1;
 
-    const istimaMax = section1Units.length * 2; // 28
-    const qiraahMax = section1Units.length * 3; // 42
-    const kitabahMax = section1Units.length * 2; // 28
-    const kalamMax = section1Units.length * 2; // 28
+        if (has(6)) kalamDone += 1;
+        if (has(7)) kalamDone += 1;
+      }
 
-    return {
-      completedUnitsCount: unitsDone,
-      completedSection1Nodes: totalNodes,
-      maharahMetrics: [
-        {
-          id: "istima",
-          label: "Istima'",
-          subtitle: "Menyimak Dialog & Audio",
-          arabic: "الِاسْتِمَاعُ",
-          done: istimaDone,
-          total: istimaMax,
-          pct: Math.round((istimaDone / istimaMax) * 100),
-          icon: Headphones,
-          accent: "bg-[#1b4332]",
-          badgeBg: "bg-[#eaf3ee] text-[#1b4332]",
-        },
-        {
-          id: "kalam",
-          label: "Kalam",
-          subtitle: "Shadowing & Ujian Lisan",
-          arabic: "الْكَلَامُ",
-          done: kalamDone,
-          total: kalamMax,
-          pct: Math.round((kalamDone / kalamMax) * 100),
-          icon: Mic,
-          accent: "bg-[#9a4e1c]",
-          badgeBg: "bg-[#f9efe6] text-[#9a4e1c]",
-        },
-        {
-          id: "qiraah",
-          label: "Qira'ah",
-          subtitle: "Kaidah, Pola & Story",
-          arabic: "الْقِرَاءَةُ",
-          done: qiraahDone,
-          total: qiraahMax,
-          pct: Math.round((qiraahDone / qiraahMax) * 100),
-          icon: BookOpen,
-          accent: "bg-[#1b4332]",
-          badgeBg: "bg-[#eaf3ee] text-[#1b4332]",
-        },
-        {
-          id: "kitabah",
-          label: "Kitabah",
-          subtitle: "Tracing, Imla' & Ta'bir",
-          arabic: "الْكِتَابَةُ",
-          done: kitabahDone,
-          total: kitabahMax,
-          pct: Math.round((kitabahDone / kitabahMax) * 100),
-          icon: PenTool,
-          accent: "bg-[#9a4e1c]",
-          badgeBg: "bg-[#f9efe6] text-[#9a4e1c]",
-        },
-      ],
-    };
-  }, [section1Units, progress.completedNodes, getCompletedNodeCount, isUnitCompleted]);
+      const istimaMax = Math.max(1, scopedUnits.length * 2);
+      const qiraahMax = Math.max(1, scopedUnits.length * 3);
+      const kitabahMax = Math.max(1, scopedUnits.length * 2);
+      const kalamMax = Math.max(1, scopedUnits.length * 2);
 
-  const section1Pct = Math.round(
-    (completedSection1Nodes / totalSection1Nodes) * 100
+      return {
+        completedUnitsCount: unitsDone,
+        completedScopedNodes: totalNodes,
+        maharahMetrics: [
+          {
+            id: "istima",
+            label: "Istima'",
+            subtitle: "Menyimak Dialog & Audio",
+            arabic: "الِاسْتِمَاعُ",
+            done: istimaDone,
+            total: istimaMax,
+            pct: Math.round((istimaDone / istimaMax) * 100),
+            icon: Headphones,
+            accent: "bg-[#1b4332]",
+            badgeBg: "bg-[#eaf3ee] text-[#1b4332]",
+          },
+          {
+            id: "kalam",
+            label: "Kalam",
+            subtitle: "Shadowing & Ujian Lisan",
+            arabic: "الْكَلَامُ",
+            done: kalamDone,
+            total: kalamMax,
+            pct: Math.round((kalamDone / kalamMax) * 100),
+            icon: Mic,
+            accent: "bg-[#9a4e1c]",
+            badgeBg: "bg-[#f9efe6] text-[#9a4e1c]",
+          },
+          {
+            id: "qiraah",
+            label: "Qira'ah",
+            subtitle: "Kaidah, Pola & Story",
+            arabic: "الْقِرَاءَةُ",
+            done: qiraahDone,
+            total: qiraahMax,
+            pct: Math.round((qiraahDone / qiraahMax) * 100),
+            icon: BookOpen,
+            accent: "bg-[#1b4332]",
+            badgeBg: "bg-[#eaf3ee] text-[#1b4332]",
+          },
+          {
+            id: "kitabah",
+            label: "Kitabah",
+            subtitle: "Tracing, Imla' A2 & Ta'bir",
+            arabic: "الْكِتَابَةُ",
+            done: kitabahDone,
+            total: kitabahMax,
+            pct: Math.round((kitabahDone / kitabahMax) * 100),
+            icon: PenTool,
+            accent: "bg-[#9a4e1c]",
+            badgeBg: "bg-[#f9efe6] text-[#9a4e1c]",
+          },
+        ],
+      };
+    }, [
+      scopedUnits,
+      progress.completedNodes,
+      getCompletedNodeCount,
+      isUnitCompleted,
+    ]);
+
+  const scopePct = Math.round(
+    (completedScopedNodes / Math.max(1, totalScopedNodes)) * 100
   );
+
+  const scopeTitle =
+    sectionScope === "all"
+      ? "Semua Section Aktif (A1 + A2 · Unit 1–21)"
+      : sectionScope === 1
+        ? "Section 1 · Level A1 (Unit 1–14)"
+        : "Section 2 · Level A2 Paruh 1 (Unit 15–21)";
 
   const cp1Badge = progress.earnedBadges.find(
     (b) => b.id === "fondasi-paruh-1"
   );
   const cp2Badge = progress.earnedBadges.find((b) => b.id === "fondasi-a1");
+  const cp3Badge = progress.earnedBadges.find(
+    (b) => b.id === "dasar-a2-paruh-1"
+  );
   const section2Unlocked = isSectionUnlocked(2);
 
   const handleExportProgress = () => {
@@ -161,7 +187,7 @@ export default function ProfilPage() {
         {
           app: "lisan-arab-mandiri",
           exportedAt: new Date().toISOString(),
-          version: 3,
+          version: 4,
           progress,
         },
         null,
@@ -235,7 +261,7 @@ export default function ProfilPage() {
         <div className="no-print flex flex-wrap items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-              Analitik 4 Maharah, Lencana &amp; Pengaturan
+              Analitik 4 Maharah Multi-Section, Lencana &amp; Pengaturan
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
               Profil &amp; Progres Belajar
@@ -247,6 +273,32 @@ export default function ProfilPage() {
           >
             التَّقَدُّمُ وَالْإِعْدَادَاتُ
           </p>
+        </div>
+
+        {/* Multi-Section Scope Selector */}
+        <div className="no-print flex flex-wrap items-center gap-2">
+          {[
+            { id: "all" as const, label: "Semua (A1 + A2 · 21 Unit)" },
+            { id: 1 as const, label: "Section 1 · A1 (Unit 1–14)" },
+            { id: 2 as const, label: "Section 2 · A2 (Unit 15–21)" },
+          ].map((tab) => {
+            const active = sectionScope === tab.id;
+            return (
+              <button
+                key={String(tab.id)}
+                id={`profil-section-${tab.id}`}
+                type="button"
+                onClick={() => setSectionScope(tab.id)}
+                className={`px-3.5 py-2 rounded-xl border-[1.5px] text-xs sm:text-sm font-bold transition-colors cursor-pointer ${
+                  active
+                    ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
+                    : "bg-[#ffffff] border-[#d6ccb8] text-[#5c6660] hover:border-[#1b4332] hover:text-[#1f2421]"
+                }`}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
         </div>
 
         {/* Core Stats Strip */}
@@ -272,32 +324,32 @@ export default function ProfilPage() {
           <div className="editorial-card p-4">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#1b4332]">
               <CheckCircle2 className="w-4 h-4" />
-              <span>Node A1 Tuntas</span>
+              <span>Node Tuntas</span>
             </div>
             <p className="text-2xl font-bold text-[#1f2421] mt-1.5 tabular-nums">
-              {completedSection1Nodes}
+              {completedScopedNodes}
               <span className="text-sm font-medium text-[#5c6660]">
                 {" "}
-                / {totalSection1Nodes}
+                / {totalScopedNodes}
               </span>
             </p>
           </div>
           <div className="editorial-card p-4">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#1b4332]">
               <BookOpen className="w-4 h-4" />
-              <span>Unit A1 Tuntas</span>
+              <span>Unit Tuntas</span>
             </div>
             <p className="text-2xl font-bold text-[#1f2421] mt-1.5 tabular-nums">
               {completedUnitsCount}
               <span className="text-sm font-medium text-[#5c6660]">
                 {" "}
-                / 14 Unit
+                / {scopedUnits.length} Unit
               </span>
             </p>
           </div>
         </div>
 
-        {/* Overall Section 1 Progress Bar (X/14 Unit & Y/98 Node) */}
+        {/* Overall Scoped Progress Bar */}
         <section
           id="section-1-overall-progress"
           className="print-certificate-sheet editorial-card p-5 sm:p-6 space-y-4 bg-[#ffffff]"
@@ -305,22 +357,22 @@ export default function ProfilPage() {
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-                Kemajuan Keseluruhan Section 1 (Level A1)
+                Kemajuan · {scopeTitle}
               </p>
               <h2 className="text-lg sm:text-xl font-bold text-[#1f2421] mt-0.5">
-                {completedUnitsCount} / 14 Unit Tuntas ·{" "}
-                {completedSection1Nodes} / {totalSection1Nodes} Node
+                {completedUnitsCount} / {scopedUnits.length} Unit Tuntas ·{" "}
+                {completedScopedNodes} / {totalScopedNodes} Node
               </h2>
             </div>
             <div className="flex items-center gap-2">
               {section2Unlocked && (
                 <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#eaf3ee] border border-[#1b4332] text-xs font-bold text-[#1b4332]">
                   <Unlock className="w-3.5 h-3.5" />
-                  Section 2 (A2) Terbuka
+                  Section 2 (A2) Aktif
                 </span>
               )}
               <span className="px-3 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums">
-                {section1Pct}%
+                {scopePct}%
               </span>
             </div>
           </div>
@@ -328,14 +380,14 @@ export default function ProfilPage() {
           <div className="h-3.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
             <div
               className="h-full bg-[#1b4332] rounded-full transition-all duration-300"
-              style={{ width: `${Math.max(2, section1Pct)}%` }}
+              style={{ width: `${Math.max(2, scopePct)}%` }}
             />
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5c6660]">
             <span>
               Total kurikulum penuh: {TOTAL_CURRICULUM_STATS.totalUnits} Unit (4
-              Section A1–B2)
+              Section A1–B2) · Aktif sekarang: 21 Unit (147 Node)
             </span>
             {cp2Badge && (
               <button
@@ -344,13 +396,13 @@ export default function ProfilPage() {
                 className="no-print inline-flex items-center gap-1.5 font-bold text-[#1b4332] hover:underline cursor-pointer"
               >
                 <Printer className="w-3.5 h-3.5" />
-                <span>Cetak Ringkasan Pencapaian A1</span>
+                <span>Cetak Ringkasan Pencapaian</span>
               </button>
             )}
           </div>
         </section>
 
-        {/* 4 Kartu Penguasaan Maharah (Analitik Nyata dari Progres Node) */}
+        {/* 4 Kartu Penguasaan Maharah (Dihitung Nyata Sesuai Section Dipilih) */}
         <section
           id="maharah-analytics-section"
           className="editorial-card p-5 sm:p-6 space-y-4"
@@ -358,11 +410,11 @@ export default function ProfilPage() {
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h2 className="text-base font-bold text-[#1f2421]">
-                Analitik Penguasaan 4 Maharah (Section 1)
+                Analitik Penguasaan 4 Maharah ({scopeTitle})
               </h2>
               <p className="text-xs text-[#5c6660] mt-0.5">
                 Dihitung otomatis dari ketuntasan Node Istima&apos;, Kalam,
-                Qira&apos;ah, dan Kitabah di Unit 1–14.
+                Qira&apos;ah, dan Kitabah pada cakupan Section yang dipilih.
               </p>
             </div>
             <span className="text-xs font-bold text-[#1b4332]">
@@ -427,17 +479,18 @@ export default function ProfilPage() {
           </div>
         </section>
 
-        {/* Lencana Pencapaian (Fondasi Paruh 1 & Fondasi A1) */}
+        {/* Lencana Pencapaian Checkpoint (CP1, CP2, CP3 & CP4 Preview) */}
         <section className="editorial-card p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-bold text-[#1f2421]">
-              Lencana Pencapaian Checkpoint
+              Lencana Pencapaian Checkpoint (A1 &amp; A2)
             </h2>
             <span className="text-xs font-bold text-[#9a4e1c]">
-              {progress.earnedBadges.length} / 2 Section 1 Diraih
+              {progress.earnedBadges.length} / 3 Aktif Diraih
             </span>
           </div>
           <div className="grid sm:grid-cols-2 gap-3">
+            {/* CP1 */}
             <div
               className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
                 hasBadge("fondasi-paruh-1")
@@ -460,7 +513,7 @@ export default function ProfilPage() {
               </div>
               <div className="min-w-0">
                 <p className="text-sm font-bold text-[#1f2421]">
-                  Fondasi Paruh 1
+                  Fondasi Paruh 1 (CP 1)
                 </p>
                 <p
                   className="font-arabic-compact text-sm font-bold text-[#9a4e1c]"
@@ -470,12 +523,13 @@ export default function ProfilPage() {
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5">
                   {cp1Badge
-                    ? `Lulus Checkpoint 1 dengan skor ${cp1Badge.scorePercent}%`
-                    : "Lulus ujian Checkpoint 1 (≥80%) setelah Unit 7"}
+                    ? `Lulus Checkpoint 1 (${cp1Badge.scorePercent}%)`
+                    : "Lulus Checkpoint 1 (≥80%) setelah Unit 7"}
                 </p>
               </div>
             </div>
 
+            {/* CP2 */}
             <div
               className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
                 hasBadge("fondasi-a1")
@@ -497,7 +551,9 @@ export default function ProfilPage() {
                 )}
               </div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-[#1f2421]">Fondasi A1</p>
+                <p className="text-sm font-bold text-[#1f2421]">
+                  Fondasi A1 (CP 2)
+                </p>
                 <p
                   className="font-arabic-compact text-sm font-bold text-[#1b4332]"
                   dir="rtl"
@@ -507,25 +563,86 @@ export default function ProfilPage() {
                 <p className="text-xs text-[#5c6660] mt-0.5">
                   {cp2Badge
                     ? `Lulus Checkpoint 2 (${cp2Badge.scorePercent}%) · Section 2 Terbuka!`
-                    : "Lulus ujian Checkpoint 2 (≥80%) setelah Unit 14"}
+                    : "Lulus Checkpoint 2 (≥80%) setelah Unit 14"}
+                </p>
+              </div>
+            </div>
+
+            {/* CP3 */}
+            <div
+              id="badge-card-cp3"
+              className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
+                hasBadge("dasar-a2-paruh-1")
+                  ? "bg-[#f9efe6] border-[#9a4e1c]"
+                  : "bg-[#fcfaf5] border-[#d6ccb8]"
+              }`}
+            >
+              <div
+                className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${
+                  hasBadge("dasar-a2-paruh-1")
+                    ? "bg-[#9a4e1c] text-[#fcfaf5]"
+                    : "bg-[#f6f1e6] text-[#7c857f]"
+                }`}
+              >
+                {hasBadge("dasar-a2-paruh-1") ? (
+                  <Award className="w-6 h-6" />
+                ) : (
+                  <Lock className="w-5 h-5" />
+                )}
+              </div>
+              <div className="min-w-0">
+                <p className="text-sm font-bold text-[#1f2421]">
+                  Dasar A2 Paruh 1 (CP 3)
+                </p>
+                <p
+                  className="font-arabic-compact text-sm font-bold text-[#9a4e1c]"
+                  dir="rtl"
+                >
+                  أَسَاسُ الْمُسْتَوَى الثَّانِي
+                </p>
+                <p className="text-xs text-[#5c6660] mt-0.5">
+                  {cp3Badge
+                    ? `Lulus Checkpoint 3 (${cp3Badge.scorePercent}%) · Unit 22 Terbuka!`
+                    : "Lulus Checkpoint 3 (≥80%) setelah Unit 21"}
+                </p>
+              </div>
+            </div>
+
+            {/* CP4 Preview */}
+            <div className="p-4 rounded-2xl border-[1.5px] bg-[#fcfaf5] border-[#d6ccb8] flex items-center gap-3.5 opacity-80">
+              <div className="w-12 h-12 rounded-xl bg-[#f6f1e6] text-[#7c857f] flex items-center justify-center shrink-0">
+                <Lock className="w-5 h-5" />
+              </div>
+              <div className="min-w-0">
+                <p className="text-sm font-bold text-[#1f2421]">
+                  Dasar A2 Penuh (CP 4)
+                </p>
+                <p
+                  className="font-arabic-compact text-sm font-bold text-[#5c6660]"
+                  dir="rtl"
+                >
+                  إِتْقَانُ الْمُسْتَوَى الثَّانِي (A2)
+                </p>
+                <p className="text-xs text-[#5c6660] mt-0.5">
+                  Lulus Checkpoint 4 setelah Unit 28 (Tahap 5)
                 </p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Ketuntasan Seluruh Unit 1–14 */}
+        {/* Ketuntasan Unit Sesuai Section Terpilih */}
         <section className="no-print editorial-card p-5 space-y-4">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-bold text-[#1f2421]">
-              Ketuntasan Unit 1–14 (Section 1 · A1)
+              Ketuntasan Unit ({scopeTitle})
             </h2>
             <span className="text-xs font-bold text-[#1b4332]">
-              {completedUnitsCount}/14 Unit · {section1Pct}%
+              {completedUnitsCount}/{scopedUnits.length} Unit · {scopePct}%
             </span>
           </div>
           <div className="grid sm:grid-cols-2 gap-2.5">
-            {section1Units.map((u) => {
+            {scopedUnits.map((u) => {
               const count = getCompletedNodeCount(u.id);
               const done = isUnitCompleted(u.id);
               return (
@@ -539,7 +656,7 @@ export default function ProfilPage() {
                 >
                   <div className="min-w-0">
                     <p className="text-xs font-bold text-[#9a4e1c]">
-                      Unit {u.unitNumber} · {count}/7 Node
+                      {u.level} · Unit {u.unitNumber} · {count}/7 Node
                     </p>
                     <p className="text-sm font-bold text-[#1f2421] truncate">
                       {u.indonesianTitle}
@@ -574,9 +691,9 @@ export default function ProfilPage() {
                   Mode Pratinjau Admin
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Membuka seluruh Unit 1–14 (98 Node), Checkpoint 1, Checkpoint
-                  2, serta nyawa tak terbatas agar Anda dapat menguji seluruh
-                  alur secara langsung.
+                  Membuka seluruh Section 1 &amp; Section 2 (Unit 1–21 · 147
+                  Node), Checkpoint 1–3, serta nyawa tak terbatas untuk
+                  pengujian langsung.
                 </p>
               </div>
             </div>
@@ -611,9 +728,9 @@ export default function ProfilPage() {
                   Backup &amp; Pulihkan Progres (JSON)
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Unduh seluruh XP, streak, 98 Node, lencana, dan Weak Words ke
-                  file JSON sebelum migrasi cloud Supabase, atau pulihkan dari
-                  backup sebelumnya.
+                  Unduh seluruh XP, streak, 147 Node A1–A2, lencana, dan Weak
+                  Words ke file JSON sebelum migrasi cloud Supabase, atau
+                  pulihkan dari backup sebelumnya.
                 </p>
               </div>
             </div>

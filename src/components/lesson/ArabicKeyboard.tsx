@@ -4,6 +4,20 @@ import React from "react";
 import { Delete, Volume2, Turtle } from "lucide-react";
 import { playArabicAudio, playTapSound } from "@/lib/audio";
 
+const HAMZAH_QUICK_ROW = [
+  { char: "أ", label: "Hamzah Qatha' Atas (أ)" },
+  { char: "إ", label: "Hamzah Qatha' Bawah (إ)" },
+  { char: "آ", label: "Alif Madd (آ)" },
+  { char: "ء", label: "Hamzah Satr (ء)" },
+  { char: "ؤ", label: "Hamzah di atas Wawu (ؤ)" },
+  { char: "ئ", label: "Hamzah di atas Ya' (ئ)" },
+];
+
+const TA_PAIR_ROW = [
+  { char: "ة", label: "Ta' Marbuthah (ة)", short: "ة" },
+  { char: "ت", label: "Ta' Maftuhah (ت)", short: "ت" },
+];
+
 const KEYBOARD_ROWS: string[][] = [
   ["ض", "ص", "ث", "ق", "ف", "غ", "ع", "ه", "خ", "ح", "ج", "د"],
   ["ش", "س", "ي", "ب", "ل", "ا", "ت", "ن", "م", "ك", "ط"],
@@ -18,8 +32,7 @@ const HARAKAT_ROW = [
   { char: "ّ", label: "Syaddah" },
   { char: "ً", label: "Fathatain" },
   { char: "ٌ", label: "Dammatain" },
-  { char: "أ", label: "Alif Hamzah Atas" },
-  { char: "إ", label: "Alif Hamzah Bawah" },
+  { char: "ٍ", label: "Kasratain" },
 ];
 
 export interface ArabicKeyboardProps {
@@ -31,6 +44,7 @@ export interface ArabicKeyboardProps {
   hideHints?: boolean;
   hideInput?: boolean;
   showPunctuation?: boolean;
+  strictSpelling?: boolean;
   audioMuted?: boolean;
   disabled?: boolean;
   inputId?: string;
@@ -44,8 +58,9 @@ const PUNCTUATION_KEYS = [
 ];
 
 /**
- * Reusable on-screen Arabic Keyboard component with full Hijaiyah letters,
- * core harakat, backspace, space, clear, and 1x / 0.75x audio playback controls.
+ * Reusable on-screen Arabic Keyboard component with Level A2 quick-access bar
+ * for Hamzah variants (أ إ آ ء ؤ ئ) & Ta' Marbuthah vs Maftuhah (ة vs ت),
+ * core harakat, full Hijaiyah layout, and 1x / 0.75x audio playback controls.
  */
 export function ArabicKeyboard({
   value,
@@ -56,6 +71,7 @@ export function ArabicKeyboard({
   hideHints = false,
   hideInput = false,
   showPunctuation = false,
+  strictSpelling = false,
   audioMuted = false,
   disabled = false,
   inputId = "arabic-imla-input",
@@ -129,8 +145,14 @@ export function ArabicKeyboard({
             >
               Ketik Jawaban Arab (Keyboard Virtual / Fisik)
             </label>
-            <span className="text-[11px] text-[#5c6660]">
-              Harakat opsional · Ejaan tetap dinilai
+            <span
+              className={`text-[11px] font-semibold ${
+                strictSpelling ? "text-[#9a4e1c]" : "text-[#5c6660]"
+              }`}
+            >
+              {strictSpelling
+                ? "Mode Imla' A2 · Perhatikan Hamzah (أ/إ/آ), ة vs ت & Mad"
+                : "Harakat opsional · Ejaan tetap dinilai"}
             </span>
           </div>
           <input
@@ -148,10 +170,60 @@ export function ArabicKeyboard({
 
       {/* On-Screen Virtual Arabic Keyboard */}
       <div
-        className="editorial-card p-2.5 sm:p-4 bg-[#f6f1e6] space-y-2"
+        className="editorial-card p-2.5 sm:p-4 bg-[#f6f1e6] space-y-2.5"
         aria-label="Keyboard Arab Virtual"
       >
-        {/* Harakat & Hamzah Helper Row */}
+        {/* Level A2 Quick-Access Strip: Hamzah Variants (أ إ آ ء ؤ ئ) & ة vs ت */}
+        <div
+          id="keyboard-a2-quickbar"
+          className="p-2 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8] flex flex-wrap items-center justify-center gap-2"
+        >
+          <div className="flex items-center gap-1 flex-wrap justify-center">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-[#9a4e1c] mr-1">
+              Hamzah:
+            </span>
+            <div className="flex items-center gap-1" dir="rtl">
+              {HAMZAH_QUICK_ROW.map((h) => (
+                <button
+                  key={h.char}
+                  type="button"
+                  disabled={disabled}
+                  title={h.label}
+                  aria-label={h.label}
+                  onClick={() => appendChar(h.char)}
+                  className="min-w-[34px] sm:min-w-[38px] h-9 px-2 rounded-lg bg-[#f9efe6] border border-[#dfbfa6] border-b-2 text-lg font-arabic-compact font-bold text-[#9a4e1c] hover:bg-[#ffffff] hover:border-[#9a4e1c] cursor-pointer disabled:opacity-50"
+                >
+                  {h.char}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <span className="hidden sm:inline-block h-6 w-[1.5px] bg-[#d6ccb8]" />
+
+          <div className="flex items-center gap-1 flex-wrap justify-center">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-[#1b4332] mr-1">
+              ة vs ت:
+            </span>
+            <div className="flex items-center gap-1" dir="rtl">
+              {TA_PAIR_ROW.map((t) => (
+                <button
+                  key={t.char}
+                  type="button"
+                  disabled={disabled}
+                  title={t.label}
+                  aria-label={t.label}
+                  onClick={() => appendChar(t.char)}
+                  className="min-w-[38px] h-9 px-2.5 rounded-lg bg-[#eaf3ee] border border-[#a8c9b8] border-b-2 text-lg font-arabic-compact font-bold text-[#1b4332] hover:bg-[#ffffff] hover:border-[#1b4332] cursor-pointer disabled:opacity-50"
+                >
+                  {t.short}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Harakat Helper Row */}
         <div className="flex flex-wrap justify-center gap-1 sm:gap-1.5" dir="rtl">
           {HARAKAT_ROW.map((h) => (
             <button
@@ -160,9 +232,9 @@ export function ArabicKeyboard({
               disabled={disabled}
               title={h.label}
               onClick={() => appendChar(h.char)}
-              className="min-w-[34px] sm:min-w-[38px] h-9 px-2 rounded-lg bg-[#f9efe6] border border-[#dfbfa6] border-b-2 text-lg font-arabic-compact font-bold text-[#9a4e1c] hover:bg-[#ffffff] cursor-pointer disabled:opacity-50"
+              className="min-w-[34px] sm:min-w-[38px] h-8 px-2 rounded-lg bg-[#f9efe6] border border-[#dfbfa6] border-b-2 text-base font-arabic-compact font-bold text-[#9a4e1c] hover:bg-[#ffffff] cursor-pointer disabled:opacity-50"
             >
-              {h.char.match(/[\u064B-\u0652]/) ? `ـ${h.char}` : h.char}
+              {`ـ${h.char}`}
             </button>
           ))}
         </div>

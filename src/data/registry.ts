@@ -18,12 +18,21 @@ import unit11Raw from "@/data/unit-11.json";
 import unit12Raw from "@/data/unit-12.json";
 import unit13Raw from "@/data/unit-13.json";
 import unit14Raw from "@/data/unit-14.json";
+import unit15Raw from "@/data/unit-15.json";
+import unit16Raw from "@/data/unit-16.json";
+import unit17Raw from "@/data/unit-17.json";
+import unit18Raw from "@/data/unit-18.json";
+import unit19Raw from "@/data/unit-19.json";
+import unit20Raw from "@/data/unit-20.json";
+import unit21Raw from "@/data/unit-21.json";
 import checkpoint01Raw from "@/data/checkpoint-01.json";
 import checkpoint02Raw from "@/data/checkpoint-02.json";
+import checkpoint03Raw from "@/data/checkpoint-03.json";
 
 export interface GlossaryEntry {
   id: string;
   unitId: string;
+  sectionId: number;
   unitNumber: number;
   unitTitle: string;
   arabic: string;
@@ -34,8 +43,9 @@ export interface GlossaryEntry {
 
 /**
  * Modular Unit & Checkpoint Content Loader.
- * Each unit lives in its own JSON file (`unit-01.json` .. `unit-14.json`).
- * Adding Section 2–4 (Units 15–56) requires only adding `unit-XX.json` and registering it here.
+ * Section 1 (A1): unit-01.json .. unit-14.json + cp01, cp02
+ * Section 2 (A2 Paruh 1): unit-15.json .. unit-21.json + cp03
+ * Adding Units 22–56 requires only adding `unit-XX.json` and registering it here.
  */
 const UNIT_CONTENT_REGISTRY: Record<string, UnitContent> = {
   u01: unit01Raw as unknown as UnitContent,
@@ -52,11 +62,19 @@ const UNIT_CONTENT_REGISTRY: Record<string, UnitContent> = {
   u12: unit12Raw as unknown as UnitContent,
   u13: unit13Raw as unknown as UnitContent,
   u14: unit14Raw as unknown as UnitContent,
+  u15: unit15Raw as unknown as UnitContent,
+  u16: unit16Raw as unknown as UnitContent,
+  u17: unit17Raw as unknown as UnitContent,
+  u18: unit18Raw as unknown as UnitContent,
+  u19: unit19Raw as unknown as UnitContent,
+  u20: unit20Raw as unknown as UnitContent,
+  u21: unit21Raw as unknown as UnitContent,
 };
 
 const CHECKPOINT_REGISTRY: Record<string, CheckpointExamContent> = {
   cp01: checkpoint01Raw as unknown as CheckpointExamContent,
   cp02: checkpoint02Raw as unknown as CheckpointExamContent,
+  cp03: checkpoint03Raw as unknown as CheckpointExamContent,
 };
 
 export function getUnitContent(unitId: string): UnitContent | null {
@@ -90,6 +108,12 @@ export function getAllRegisteredUnits(): UnitContent[] {
   );
 }
 
+export function getRegisteredUnitsBySection(sectionId?: number): UnitContent[] {
+  const all = getAllRegisteredUnits();
+  if (!sectionId) return all;
+  return all.filter((u) => u.sectionId === sectionId);
+}
+
 export function getAllUnitNodeParams(): Array<{
   unitId: string;
   nodeId: string;
@@ -105,15 +129,18 @@ export function getAllUnitNodeParams(): Array<{
 
 /**
  * Collects curated spiral-review WeakWordSeed items across registered units
- * (optionally filtered by unitId) so Muraja'ah always has rich cross-unit drills.
+ * (optionally filtered by unitId and/or sectionId) so Muraja'ah always has rich cross-unit drills.
  */
-export function getUnitWeakWordSeeds(unitId?: string): WeakWordSeed[] {
+export function getUnitWeakWordSeeds(
+  unitId?: string,
+  sectionId?: number
+): WeakWordSeed[] {
   const seen = new Set<string>();
   const seeds: WeakWordSeed[] = [];
 
   const targetUnits = unitId
     ? [getUnitContent(unitId)].filter((u): u is UnitContent => Boolean(u))
-    : getAllRegisteredUnits();
+    : getRegisteredUnitsBySection(sectionId);
 
   for (const unit of targetUnits) {
     for (const node of unit.nodes) {
@@ -132,16 +159,19 @@ export function getUnitWeakWordSeeds(unitId?: string): WeakWordSeed[] {
 }
 
 /**
- * Collects all guidebook phrases + unique weakWord seeds across Units 1–14
- * for instant Arabic/Indonesian search inside the Muraja'ah tab.
+ * Collects all guidebook phrases across registered units (Units 1–21)
+ * optionally filtered by unitId and/or sectionId for live search in Muraja'ah.
  */
-export function getAllGlossaryEntries(unitId?: string): GlossaryEntry[] {
+export function getAllGlossaryEntries(
+  unitId?: string,
+  sectionId?: number
+): GlossaryEntry[] {
   const entries: GlossaryEntry[] = [];
   const seenArabic = new Set<string>();
 
   const targetUnits = unitId
     ? [getUnitContent(unitId)].filter((u): u is UnitContent => Boolean(u))
-    : getAllRegisteredUnits();
+    : getRegisteredUnitsBySection(sectionId);
 
   for (const unit of targetUnits) {
     unit.guidebook.phrases.forEach((phrase, idx) => {
@@ -151,6 +181,7 @@ export function getAllGlossaryEntries(unitId?: string): GlossaryEntry[] {
         entries.push({
           id: `${unit.unitId}-gb-${idx}`,
           unitId: unit.unitId,
+          sectionId: unit.sectionId,
           unitNumber: unit.unitNumber,
           unitTitle: unit.indonesianTitle,
           arabic: phrase.arabic,

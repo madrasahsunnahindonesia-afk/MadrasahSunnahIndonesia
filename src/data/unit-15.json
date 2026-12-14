@@ -1,0 +1,716 @@
+{
+  "unitId": "u15",
+  "unitNumber": 15,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "السَّكَنُ وَالْإِيجَارُ",
+  "indonesianTitle": "Tempat Tinggal & Sewa",
+  "guidebook": {
+    "unitId": "u15",
+    "arabicTitle": "السَّكَنُ وَالْإِيجَارُ",
+    "indonesianTitle": "Panduan Unit 15 · Tempat Tinggal & Sewa",
+    "overview": "Selamat datang di Section 2 (Level A2)! Unit 15 membahas pencarian tempat tinggal dan negosiasi sewa apartemen (الشَّقَّةُ، الْإِيجَارُ) sekaligus memperkenalkan bentuk bilangan dua atau Mutsanna (ـَانِ untuk marfu' dan ـَيْنِ untuk manshub/majrur) serta kata tunjuk dual (هٰذَانِ untuk mudzakkar, هَاتَانِ untuk mu'annats).",
+    "phrases": [
+      {
+        "arabic": "فِي الشَّقَّةِ غُرْفَتَانِ وَاسِعَتَانِ",
+        "transliteration": "Fisy-syaqqati ghurfatāni wāsi'atāni",
+        "indonesian": "Di dalam apartemen itu ada dua kamar yang luas",
+        "usage": "غُرْفَةٌ (1 kamar) → غُرْفَتَانِ (2 kamar; ة terbuka menjadi ت + انِ)"
+      },
+      {
+        "arabic": "هٰذَانِ مِفْتَاحَانِ لِلْبَابِ الْأَمَامِيِّ",
+        "transliteration": "Hādzāni miftāḥāni lil-bābil-amāmiyyi",
+        "indonesian": "Ini adalah dua kunci untuk pintu depan",
+        "usage": "هٰذَانِ = ini berdua (mudzakkar)"
+      },
+      {
+        "arabic": "هَاتَانِ نَافِذَتَانِ مُطِلَّتَانِ عَلَى الْحَدِيقَةِ",
+        "transliteration": "Hātāni nāfidzatāni muṭillatāni 'alal-ḥadīqati",
+        "indonesian": "Ini adalah dua jendela yang menghadap ke taman",
+        "usage": "هَاتَانِ = ini berdua (mu'annats)"
+      },
+      {
+        "arabic": "أُرِيدُ أَنْ أَسْتَأْجِرَ شَقَّةً بِغُرْفَتَيْنِ",
+        "transliteration": "Urīdu an asta'jira syaqqatan bighurfataini",
+        "indonesian": "Saya ingin menyewa apartemen dengan dua kamar",
+        "usage": "Setelah huruf jarr بِـ, akhiran ـَانِ berubah menjadi ـَيْنِ (بِغُرْفَتَيْنِ)"
+      },
+      {
+        "arabic": "الْإِيجَارُ الشَّهْرِيُّ مُنَاسِبٌ وَالْمَوْقِعُ قَرِيبٌ مِنَ الْمَسْجِدِ",
+        "transliteration": "Al-ījārusy-syahriyyu munāsibun wal-mauqi'u qarībun minal-masjidi",
+        "indonesian": "Sewa bulanannya cocok dan lokasinya dekat dari masjid",
+        "usage": "الْإِيجَارُ = biaya sewa, الشَّقَّةُ = apartemen, الدَّوْرُ = lantai"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Mutsanna (ـَانِ / ـَيْنِ) & Isyarah Dual (هٰذَانِ / هَاتَانِ)",
+      "explanation": "Bahasa Arab punya bentuk khusus untuk jumlah TEPAT DUA (Mutsanna). Tambahkan ـَانِ di akhir kata benda marfu' (subjek/khabar) atau ـَيْنِ jika menjadi objek/setelah huruf jarr. Bila kata tunggal berakhiran Ta' Marbuthah (ة), buka ة menjadi ت sebelum menambah ـَانِ/ـَيْنِ: غُرْفَةٌ → غُرْفَتَانِ.",
+      "colLeftHeader": "Tunggal (Mufrad)",
+      "colRightHeader": "Dual (Mutsanna: ـَانِ / ـَيْنِ)",
+      "rows": [
+        {
+          "label": "Rumah (Mudzakkar)",
+          "masculine": "بَيْتٌ (هٰذَا بَيْتٌ)",
+          "masculineMeaning": "sebuah rumah",
+          "feminine": "بَيْتَانِ / بَيْتَيْنِ (هٰذَانِ بَيْتَانِ)",
+          "feminineMeaning": "dua rumah"
+        },
+        {
+          "label": "Kamar (Mu'annats)",
+          "masculine": "غُرْفَةٌ (هٰذِهِ غُرْفَةٌ)",
+          "masculineMeaning": "sebuah kamar",
+          "feminine": "غُرْفَتَانِ / غُرْفَتَيْنِ (هَاتَانِ غُرْفَتَانِ)",
+          "feminineMeaning": "dua kamar (ة → ت)"
+        },
+        {
+          "label": "Jendela (Mu'annats)",
+          "masculine": "نَافِذَةٌ",
+          "masculineMeaning": "sebuah jendela",
+          "feminine": "نَافِذَتَانِ / نَافِذَتَيْنِ",
+          "feminineMeaning": "dua jendela"
+        },
+        {
+          "label": "Setelah Huruf Jarr",
+          "masculine": "فِي بَيْتٍ / بِغُرْفَةٍ",
+          "masculineMeaning": "di 1 rumah / dengan 1 kamar",
+          "feminine": "فِي بَيْتَيْنِ / بِغُرْفَتَيْنِ",
+          "feminineMeaning": "di 2 rumah / dengan 2 kamar"
+        }
+      ],
+      "memoryTip": "Ingat rumus dual: هٰذَانِ (lk berdua) & هَاتَانِ (pr berdua). Jika kata berakhir ة, wajib dibuka menjadi ت: غُرْفَةٌ ← غُرْفَتَانِ (bukan غُرْفَةَانِ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 15 (Imla' A2)",
+      "letters": ["غُرْفَتَانِ", "بَيْتَانِ", "هَاتَانِ", "نَافِذَتَانِ"],
+      "joinExample": "غُرْفَةٌ ← غُرْفَتَانِ · نَافِذَةٌ ← نَافِذَتَانِ",
+      "note": "Latih mengubah kata tunggal menjadi Mutsanna dengan Keyboard Arab A2. Perhatikan perubahan ة menjadi ت dan huruf mad alif (ا) pada ـَانِ."
+    },
+    "culturalNote": "Dalam iklan sewa rumah di dunia Arab (لِلْإِيجَارِ), fasilitas selalu disebut rinci: jumlah kamar tidur (غُرَفُ النَّوْمِ), ruang tamu (صَالَةٌ), dan lantai (الدَّوْرُ)."
+  },
+  "nodes": [
+    {
+      "id": "u15-n1",
+      "unitId": "u15",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Sewa Apartemen",
+      "arabicTitle": "الِاسْتِمَاعُ: إِيجَارُ الشَّقَّةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan menyewa apartemen 2 kamar yang dekat dari masjid + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u15-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Mencari Apartemen Dua Kamar di Dekat Masjid",
+          "subtitle": "Perhatikan bentuk Mutsanna (غُرْفَتَانِ، حَمَّامَانِ، شَهْرَيْنِ) dan Isyarah dual (هَاتَانِ).",
+          "posterImage": "/images/unit15-sakan.jpg",
+          "durationLabel": "0:54",
+          "dialogLines": [
+            {
+              "id": "u15d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ، أَبْحَثُ عَنْ شَقَّةٍ لِلْإِيجَارِ قَرِيبَةٍ مِنَ الْمَسْجِدِ.",
+              "transliteration": "As-salāmu 'alaikum, abḥatsu 'an syaqqatin lil-ījāri qarībatin minal-masjidi.",
+              "indonesian": "Assalamu'alaikum, saya sedang mencari apartemen untuk disewa yang dekat dari masjid.",
+              "durationSec": 5,
+              "highlightToken": "لِلْإِيجَارِ"
+            },
+            {
+              "id": "u15d2",
+              "speaker": "Pemilik Rumah",
+              "speakerRole": "male",
+              "arabic": "وَعَلَيْكُمُ السَّلَامُ! عِنْدَنَا شَقَّةٌ جَمِيلَةٌ فِي الدَّوْرِ الثَّانِي، فِيهَا غُرْفَتَانِ وَحَمَّامَانِ.",
+              "transliteration": "Wa 'alaikumus-salām! 'Indanā syaqqatun jamīlatun fid-daurits-tsānī, fīhā ghurfatāni wa ḥammāmāni.",
+              "indonesian": "Wa'alaikumussalam! Kami punya apartemen bagus di lantai dua, di dalamnya ada dua kamar dan dua kamar mandi.",
+              "durationSec": 6,
+              "highlightToken": "غُرْفَتَانِ"
+            },
+            {
+              "id": "u15d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "مَا شَاءَ اللّٰهُ! وَهَاتَانِ نَافِذَتَانِ وَاسِعَتَانِ، بِكَمِ الْإِيجَارُ الشَّهْرِيُّ؟",
+              "transliteration": "Mā syā'allāh! Wa hātāni nāfidzatāni wāsi'atāni, bikamil-ījārusy-syahriyyu?",
+              "indonesian": "MasyaAllah! Dan ini dua jendela yang luas, berapa sewa bulanannya?",
+              "durationSec": 5,
+              "highlightToken": "هَاتَانِ"
+            },
+            {
+              "id": "u15d4",
+              "speaker": "Pemilik Rumah",
+              "speakerRole": "male",
+              "arabic": "الْإِيجَارُ أَلْفَا رِيَالٍ، وَيُمْكِنُ الدَّفْعُ كُلَّ شَهْرَيْنِ.",
+              "transliteration": "Al-ījāru alfā riyālin, wa yumkinud-daf'u kulla syahraini.",
+              "indonesian": "Sewanya dua ribu riyal, dan pembayaran bisa dilakukan setiap dua bulan.",
+              "durationSec": 5,
+              "highlightToken": "شَهْرَيْنِ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Fasilitas ganda apa saja yang terdapat di apartemen lantai dua tersebut?",
+          "arabicPrompt": "فِيهَا غُرْفَتَانِ وَحَمَّامَانِ",
+          "audioText": "فِيهَا غُرْفَتَانِ وَحَمَّامَانِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Dua kamar dan dua kamar mandi" },
+            { "id": "b", "label": "Satu kamar dan satu dapur" },
+            { "id": "c", "label": "Tiga kamar dan satu taman" },
+            { "id": "d", "label": "Dua gedung dan dua sekolah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غُرْفَتَانِ (2 kamar) dan حَمَّامَانِ (2 kamar mandi) memakai akhiran Mutsanna ـَانِ.",
+          "weakWordRef": {
+            "id": "ww-u15-ghurfatani",
+            "unitId": "u15",
+            "arabic": "غُرْفَتَانِ / غُرْفَتَيْنِ",
+            "transliteration": "Ghurfatāni / Ghurfataini",
+            "meaning": "Dua kamar (Mutsanna marfu' / manshub-majrur)",
+            "grammarNote": "Saat mengubah غُرْفَةٌ menjadi Mutsanna, huruf ة terbuka menjadi ت + انِ / يْنِ.",
+            "distractorMeanings": ["Satu kamar kecil", "Para penghuni apartemen", "Kamar di lantai tiga"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Kapan pembayaran sewa bisa dilakukan menurut pemilik rumah?",
+          "audioText": "يُمْكِنُ الدَّفْعُ كُلَّ شَهْرَيْنِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Setiap dua bulan sekali (كُلَّ شَهْرَيْنِ)" },
+            { "id": "b", "label": "Setiap hari di pagi hari" },
+            { "id": "c", "label": "Setiap dua tahun sekali" },
+            { "id": "d", "label": "Hanya di musim dingin" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "شَهْرٌ (1 bulan) → شَهْرَيْنِ (2 bulan, majrur sebagai mudhaf ilaih setelah كُلَّ)."
+        }
+      ]
+    },
+    {
+      "id": "u15-n2",
+      "unitId": "u15",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ السَّكَنِ وَالْمُثَنَّى",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata tempat tinggal bentuk Mutsanna & susun kalimat deskripsi fasilitas RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "هٰذَانِ مِفْتَاحَانِ",
+          "audioText": "هٰذَانِ مِفْتَاحَانِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ini adalah dua buah kunci" },
+            { "id": "b", "label": "Ini adalah dua buah jendela" },
+            { "id": "c", "label": "Itu adalah sebuah apartemen" },
+            { "id": "d", "label": "Ini adalah dua orang tetangga" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مِفْتَاحٌ (kunci, mudzakkar) → مِفْتَاحَانِ, ditunjuk dengan هٰذَانِ.",
+          "weakWordRef": {
+            "id": "ww-u15-hadzani",
+            "unitId": "u15",
+            "arabic": "هٰذَانِ / هَاتَانِ",
+            "transliteration": "Hādzāni / Hātāni",
+            "meaning": "Ini berdua (mudzakkar / mu'annats)",
+            "grammarNote": "هٰذَانِ untuk dua benda mudzakkar (بَيْتَانِ); هَاتَانِ untuk dua benda mu'annats (غُرْفَتَانِ).",
+            "distractorMeanings": ["Mereka semua", "Itu di sana", "Berapa harganya?"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u15-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat deskripsi kamar berikut dari kanan ke kiri:",
+          "sourceSentence": "Di apartemen itu ada dua kamar yang luas.",
+          "audioText": "فِي الشَّقَّةِ غُرْفَتَانِ وَاسِعَتَانِ",
+          "correctTokens": ["فِي", "الشَّقَّةِ", "غُرْفَتَانِ", "وَاسِعَتَانِ"],
+          "distractorTokens": ["غُرْفَةٌ", "وَاسِعَانِ", "هٰذَانِ"],
+          "grammarNote": "غُرْفَتَانِ (mu'annats dual) berpasangan dengan sifat وَاسِعَتَانِ (juga mu'annats dual)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari شَقَّةٌ بِغُرْفَتَيْنِ فِي الدَّوْرِ الثَّانِي?",
+          "arabicPrompt": "شَقَّةٌ بِغُرْفَتَيْنِ فِي الدَّوْرِ الثَّانِي",
+          "audioText": "شَقَّةٌ بِغُرْفَتَيْنِ فِي الدَّوْرِ الثَّانِي",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Apartemen dengan dua kamar di lantai dua" },
+            { "id": "b", "label": "Rumah dengan satu kamar di lantai satu" },
+            { "id": "c", "label": "Pasar dengan dua toko di kota" },
+            { "id": "d", "label": "Dua apartemen di dekat bandara" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بِغُرْفَتَيْنِ (memakai ـَيْنِ karena didahului huruf jarr بِـ), الدَّوْرُ الثَّانِي = lantai 2."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u15-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat Isyarah dual mu'annats berikut:",
+          "sourceSentence": "Ini adalah dua jendela yang besar.",
+          "audioText": "هَاتَانِ نَافِذَتَانِ كَبِيرَتَانِ",
+          "correctTokens": ["هَاتَانِ", "نَافِذَتَانِ", "كَبِيرَتَانِ"],
+          "distractorTokens": ["هٰذَانِ", "نَافِذَةٌ", "كَبِيرَانِ"],
+          "grammarNote": "هَاتَانِ + نَافِذَتَانِ + كَبِيرَتَانِ semuanya selaras mu'annats dual."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio berikut lalu pilih maknanya:",
+          "arabicPrompt": "اشْتَرَيْتُ كُرْسِيَّيْنِ جَدِيدَيْنِ",
+          "audioText": "اشْتَرَيْتُ كُرْسِيَّيْنِ جَدِيدَيْنِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya telah membeli dua kursi baru" },
+            { "id": "b", "label": "Saya menyewa dua rumah lama" },
+            { "id": "c", "label": "Di kamar ini ada dua meja" },
+            { "id": "d", "label": "Saya menjual satu kursi baru" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كُرْسِيَّيْنِ جَدِيدَيْنِ memakai ـَيْنِ karena menjadi objek (maf'ul bih manshub)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Kosakata · 6/6",
+          "prompt": "Apakah arti kata الْمُسْتَأْجِرُ dan الْمَالِكُ dalam kontrak sewa?",
+          "options": [
+            { "id": "a", "label": "Penyewa dan Pemilik properti" },
+            { "id": "b", "label": "Dokter dan Pasien" },
+            { "id": "c", "label": "Pilot dan Penumpang" },
+            { "id": "d", "label": "Guru dan Kepala Sekolah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُسْتَأْجِرُ = penyewa, الْمَالِكُ = pemilik, الْعَقْدُ = akad/kontrak sewa."
+        }
+      ]
+    },
+    {
+      "id": "u15-n3",
+      "unitId": "u15",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْمُثَنَّى وَأَسْمَاءُ الْإِشَارَةِ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Bedah kapan memakai ـَانِ vs ـَيْنِ serta pasangan هٰذَانِ dan هَاتَانِ.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u15-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 15 (A2)",
+          "title": "Mutsanna (ـَانِ / ـَيْنِ) & Isyarah Dual (هٰذَانِ / هَاتَانِ)",
+          "arabicTitle": "الْمُثَنَّى: ـَانِ وَـَيْنِ",
+          "posterImage": "/images/unit15-sakan.jpg",
+          "videoLines": [
+            {
+              "id": "u15g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "لِلدَّلَالَةِ عَلَى اثْنَيْنِ نَزِيدُ «انِ» فِي الرَّفْعِ: بَيْتٌ ← بَيْتَانِ، وَغُرْفَةٌ ← غُرْفَتَانِ.",
+              "transliteration": "Lid-dalālati 'alats-naini nazīdu 'āni' fir-raf'i: baitun -> baitāni, wa ghurfatun -> ghurfatāni.",
+              "indonesian": "Untuk menunjukkan jumlah dua, kita tambah 'āni' saat marfu': rumah -> dua rumah, kamar -> dua kamar.",
+              "durationSec": 5,
+              "highlightToken": "غُرْفَتَانِ"
+            },
+            {
+              "id": "u15g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "أَمَّا فِي النَّصْبِ وَالْجَرِّ فَنَزِيدُ «يْنِ»: رَأَيْتُ بَيْتَيْنِ، وَسَكَنْتُ فِي شَقَّةٍ بِغُرْفَتَيْنِ.",
+              "transliteration": "Ammā fin-nashbi wal-jarri fanazīdu 'aini': ra'aitu baitaini, wa sakantu fī syaqqatin bighurfataini.",
+              "indonesian": "Adapun saat manshub (objek) dan majrur (setelah huruf jarr) kita tambah 'aini': saya melihat dua rumah, tinggal di apartemen dua kamar.",
+              "durationSec": 6,
+              "highlightToken": "بِغُرْفَتَيْنِ"
+            }
+          ],
+          "ruleTitle": "Aturan Emas Mutsanna (Bentuk Dual)",
+          "ruleSummary": "1) Marfu' (subjek/khabar) → tambah ـَانِ (هٰذَانِ بَيْتَانِ، هَاتَانِ غُرْفَتَانِ). 2) Manshub (objek) atau Majrur (sesudah فِي/بِـ/مِنْ/إِلَى) → tambah ـَيْنِ (فِي بَيْتَيْنِ، أَشْتَرِي كِتَابَيْنِ). 3) Huruf ة pada mu'annats WAJIB berubah jadi ت sebelum disambung: غُرْفَةٌ → غُرْفَتَانِ.",
+          "colLeftHeader": "Marfu' (ـَانِ · Subjek/Khabar)",
+          "colRightHeader": "Manshub / Majrur (ـَيْنِ · Objek/Jarr)",
+          "comparisons": [
+            {
+              "label": "Mudzakkar (2 rumah)",
+              "masculine": "هٰذَانِ بَيْتَانِ جَمِيلَانِ",
+              "masculineMeaning": "ini dua rumah indah",
+              "feminine": "رَأَيْتُ بَيْتَيْنِ جَمِيلَيْنِ",
+              "feminineMeaning": "saya melihat dua rumah indah"
+            },
+            {
+              "label": "Mu'annats (2 kamar)",
+              "masculine": "هَاتَانِ غُرْفَتَانِ نَظِيفَتَانِ",
+              "masculineMeaning": "ini dua kamar bersih",
+              "feminine": "الشَّقَّةُ بِغُرْفَتَيْنِ نَظِيفَتَيْنِ",
+              "feminineMeaning": "apartemen dengan dua kamar bersih"
+            },
+            {
+              "label": "Waktu (2 bulan)",
+              "masculine": "مَرَّ شَهْرَانِ سَرِيعَانِ",
+              "masculineMeaning": "telah berlalu dua bulan cepat",
+              "feminine": "أَدْفَعُ الْإِيجَارَ كُلَّ شَهْرَيْنِ",
+              "feminineMeaning": "saya bayar sewa tiap dua bulan"
+            }
+          ],
+          "keyTakeaway": "Tiga hal kunci: (1) هٰذَانِ untuk mudzakkar, هَاتَانِ untuk mu'annats; (2) Subjek pakai ـَانِ, objek/jarr pakai ـَيْنِ; (3) Ta' marbuthah (ة) selalu terbuka jadi ت!"
+        }
+      ]
+    },
+    {
+      "id": "u15-n4",
+      "unitId": "u15",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْمُثَنَّى",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Terapkan pemilihan ـَانِ vs ـَيْنِ dan هٰذَانِ vs هَاتَانِ secara akurat.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi Isyarah dual untuk kata mudzakkar: «___ مِفْتَاحَانِ جَدِيدَانِ.»",
+          "arabicPrompt": "___ مِفْتَاحَانِ جَدِيدَانِ.",
+          "options": [
+            { "id": "a", "label": "Dual mudzakkar", "arabic": "هٰذَانِ" },
+            { "id": "b", "label": "Dual mu'annats", "arabic": "هَاتَانِ" },
+            { "id": "c", "label": "Tunggal mudzakkar", "arabic": "هٰذَا" },
+            { "id": "d", "label": "Jamak", "arabic": "هٰؤُلَاءِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مِفْتَاحَانِ adalah mudzakkar dual marfu', sehingga memakai هٰذَانِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Lengkapi objek (manshub) dual: «اِسْتَأْجَرْتُ ___ قَرِيبَتَيْنِ مِنَ السُّوقِ.» (dua apartemen)",
+          "arabicPrompt": "اِسْتَأْجَرْتُ ___ قَرِيبَتَيْنِ مِنَ السُّوقِ.",
+          "options": [
+            { "id": "a", "label": "Manshub ـَيْنِ", "arabic": "شَقَّتَيْنِ" },
+            { "id": "b", "label": "Marfu' ـَانِ", "arabic": "شَقَّتَانِ" },
+            { "id": "c", "label": "Tunggal", "arabic": "شَقَّةٌ" },
+            { "id": "d", "label": "Salah eja ة", "arabic": "شَقَّةَيْنِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Sebagai maf'ul bih (objek), Mutsanna memakai ـَيْنِ dan membuka ة menjadi ت: شَقَّتَيْنِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Pilih Isyarah dual yang tepat untuk «___ غُرْفَتَانِ نَظِيفَتَانِ»:",
+          "arabicPrompt": "___ غُرْفَتَانِ نَظِيفَتَانِ.",
+          "options": [
+            { "id": "a", "label": "Dual mu'annats", "arabic": "هَاتَانِ" },
+            { "id": "b", "label": "Dual mudzakkar", "arabic": "هٰذَانِ" },
+            { "id": "c", "label": "Tunggal mu'annats", "arabic": "هٰذِهِ" },
+            { "id": "d", "label": "Jauh tunggal", "arabic": "تِلْكَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غُرْفَةٌ adalah mu'annats, sehingga bentuk dualnya memakai هَاتَانِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Lengkapi kalimat dengan huruf jarr فِي: «نَسْكُنُ فِي ___ كَبِيرَيْنِ.» (dua kamar/rumah → rumah)",
+          "arabicPrompt": "نَسْكُنُ فِي ___ كَبِيرَيْنِ.",
+          "options": [
+            { "id": "a", "label": "Majrur ـَيْنِ", "arabic": "بَيْتَيْنِ" },
+            { "id": "b", "label": "Marfu' ـَانِ", "arabic": "بَيْتَانِ" },
+            { "id": "c", "label": "Tunggal", "arabic": "بَيْتٌ" },
+            { "id": "d", "label": "Mu'annats", "arabic": "غُرْفَتَانِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Setelah huruf jarr فِي, Mutsanna wajib majrur dengan ya': بَيْتَيْنِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Manakah kalimat iklan apartemen yang 100% tepat kaidah Mutsanna-nya?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "هَاتَانِ غُرْفَتَانِ وَاسِعَتَانِ فِي شَقَّةٍ بِحَمَّامَيْنِ." },
+            { "id": "b", "label": "Opsi B", "arabic": "هٰذَانِ غُرْفَتَانِ وَاسِعَانِ فِي شَقَّةٍ بِحَمَّامَانِ." },
+            { "id": "c", "label": "Opsi C", "arabic": "هَاتَانِ غُرْفَتَيْنِ وَاسِعَتَيْنِ فِي شَقَّةٍ." },
+            { "id": "d", "label": "Opsi D", "arabic": "هٰذَانِ شَقَّةَانِ كَبِيرَتَانِ." }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هَاتَانِ غُرْفَتَانِ وَاسِعَتَانِ (marfu' mu'annats dual) + بِحَمَّامَيْنِ (majrur setelah بِـ)."
+        }
+      ]
+    },
+    {
+      "id": "u15-n5",
+      "unitId": "u15",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah A2 · Imla' Mutsanna",
+      "arabicTitle": "الْكِتَابَةُ: تَحْوِيلُ الْمُثَنَّى",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Ubah kata benda tunggal ke bentuk Mutsanna memakai Keyboard Arab A2 (perhatikan ت vs ة dan huruf mad ا).",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u15-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Transformasi Mutsanna · 1/3",
+          "prompt": "Ubah kata tunggal غُرْفَةٌ (satu kamar) menjadi bentuk Mutsanna marfu' (dua kamar). Perhatikan ة terbuka menjadi ت!",
+          "audioText": "غُرْفَتَانِ",
+          "indonesianHint": "غُرْفَةٌ ← ... (dua kamar, marfu' dengan انِ)",
+          "strictSpelling": true,
+          "expectedArabic": "غُرْفَتَانِ",
+          "acceptableAnswers": ["غرفتان", "غُرْفَتَانِ"],
+          "grammarNote": "غُرْفَةٌ → غُرْفَتَانِ: huruf ة berubah menjadi ت maftuhah lalu ditambah huruf mad ا dan ن."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u15-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Transformasi Mutsanna · 2/3",
+          "prompt": "Ubah frasa «هٰذَا بَيْتٌ» (ini satu rumah) menjadi bentuk dual (ini dua rumah):",
+          "audioText": "هٰذَانِ بَيْتَانِ",
+          "indonesianHint": "هٰذَا بَيْتٌ ← ... (2 kata)",
+          "strictSpelling": true,
+          "expectedArabic": "هٰذَانِ بَيْتَانِ",
+          "acceptableAnswers": ["هذان بيتان", "هٰذان بيتان", "هٰذَانِ بَيْتَانِ"],
+          "grammarNote": "هٰذَا → هٰذَانِ dan بَيْتٌ → بَيْتَانِ (mudzakkar dual marfu')."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u15-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Transformasi Mutsanna · 3/3",
+          "prompt": "Ubah frasa «هٰذِهِ نَافِذَةٌ» (ini satu jendela) menjadi bentuk dual (ini dua jendela):",
+          "audioText": "هَاتَانِ نَافِذَتَانِ",
+          "indonesianHint": "هٰذِهِ نَافِذَةٌ ← ... (2 kata, perhatikan هَاتَانِ dan ت)",
+          "strictSpelling": true,
+          "expectedArabic": "هَاتَانِ نَافِذَتَانِ",
+          "acceptableAnswers": ["هاتان نافذتان", "هَاتَانِ نَافِذَتَانِ"],
+          "grammarNote": "هٰذِهِ → هَاتَانِ dan نَافِذَةٌ → نَافِذَتَانِ (mu'annats dual marfu')."
+        }
+      ]
+    },
+    {
+      "id": "u15-n6",
+      "unitId": "u15",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Iklan Sewa & Roleplay Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: إِعْلَانُ سَكَنٍ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca iklan sewa rumah 2 kamar lalu praktikkan roleplay mendeskripsikan fasilitas pakai Mutsanna.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u15-n6-s1",
+          "title": "Iklan Sewa Rumah Dua Kamar",
+          "arabicTitle": "إِعْلَانٌ: شَقَّةٌ لِلْإِيجَارِ بِغُرْفَتَيْنِ",
+          "posterImage": "/images/unit15-sakan.jpg",
+          "contextNote": "Klik kata mana saja untuk melihat arti, i'rab singkat, dan dengarkan audio 1x atau 0.75x.",
+          "paragraphs": [
+            {
+              "id": "u15-p1",
+              "speaker": "Iklan Properti",
+              "fullArabic": "لِلْإِيجَارِ شَقَّةٌ هَادِئَةٌ فِي حَيِّ السَّلَامِ، قَرِيبَةٌ مِنَ الْمَسْجِدِ وَالْمَحَطَّةِ.",
+              "fullIndonesian": "Disewakan sebuah apartemen tenang di distrik As-Salam, dekat dari masjid dan stasiun.",
+              "words": [
+                { "arabic": "لِلْإِيجَارِ", "transliteration": "Lil-ījāri", "meaning": "untuk disewakan", "grammarTag": "Jarr Majrur" },
+                { "arabic": "شَقَّةٌ", "transliteration": "syaqqatun", "meaning": "sebuah apartemen", "grammarTag": "Mubtada'" },
+                { "arabic": "هَادِئَةٌ", "transliteration": "hādi'atun", "meaning": "yang tenang", "grammarTag": "Na'at" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di", "grammarTag": "Harf Jarr" },
+                { "arabic": "حَيِّ", "transliteration": "ḥayyi", "meaning": "distrik / komplek", "grammarTag": "Mudhaf" },
+                { "arabic": "السَّلَامِ،", "transliteration": "as-salāmi,", "meaning": "As-Salam,", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "قَرِيبَةٌ", "transliteration": "qarībatun", "meaning": "dekat", "grammarTag": "Na'at" },
+                { "arabic": "مِنَ", "transliteration": "mina", "meaning": "dari", "grammarTag": "Harf Jarr" },
+                { "arabic": "الْمَسْجِدِ", "transliteration": "al-masjidi", "meaning": "masjid", "grammarTag": "Majrur" },
+                { "arabic": "وَالْمَحَطَّةِ.", "transliteration": "wal-maḥaṭṭati.", "meaning": "dan stasiun.", "grammarTag": "Athaf" }
+              ]
+            },
+            {
+              "id": "u15-p2",
+              "speaker": "Rincian Fasilitas",
+              "fullArabic": "تَتَكَوَّنُ الشَّقَّةُ مِنْ غُرْفَتَيْنِ لِلنَّوْمِ، وَحَمَّامَيْنِ نَظِيفَيْنِ، وَمَطْبَخٍ مُجَهَّزٍ.",
+              "fullIndonesian": "Apartemen terdiri atas dua kamar tidur, dua kamar mandi bersih, dan satu dapur lengkap.",
+              "words": [
+                { "arabic": "تَتَكَوَّنُ", "transliteration": "Tatakawwanu", "meaning": "terdiri dari", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الشَّقَّةُ", "transliteration": "asy-syaqqatu", "meaning": "apartemen itu", "grammarTag": "Fa'il" },
+                { "arabic": "مِنْ", "transliteration": "min", "meaning": "dari", "grammarTag": "Harf Jarr" },
+                { "arabic": "غُرْفَتَيْنِ", "transliteration": "ghurfataini", "meaning": "dua kamar", "grammarTag": "Mutsanna Majrur" },
+                { "arabic": "لِلنَّوْمِ،", "transliteration": "lin-naumi,", "meaning": "untuk tidur,", "grammarTag": "Jarr Majrur" },
+                { "arabic": "وَحَمَّامَيْنِ", "transliteration": "wa ḥammāmaini", "meaning": "dan dua kamar mandi", "grammarTag": "Mutsanna Majrur" },
+                { "arabic": "نَظِيفَيْنِ،", "transliteration": "naẓīfaini,", "meaning": "yang bersih,", "grammarTag": "Na'at Dual" },
+                { "arabic": "وَمَطْبَخٍ", "transliteration": "wa mathbakhin", "meaning": "dan sebuah dapur", "grammarTag": "Majrur" },
+                { "arabic": "مُجَهَّزٍ.", "transliteration": "mujahhazin.", "meaning": "yang lengkap/siap pakai.", "grammarTag": "Na'at" }
+              ]
+            },
+            {
+              "id": "u15-p3",
+              "speaker": "Ketentuan Sewa",
+              "fullArabic": "فِي الصَّالَةِ نَافِذَتَانِ كَبِيرَتَانِ، وَالْإِيجَارُ يُدْفَعُ كُلَّ شَهْرَيْنِ.",
+              "fullIndonesian": "Di ruang tamu terdapat dua jendela besar, dan sewanya dibayar setiap dua bulan.",
+              "words": [
+                { "arabic": "فِي", "transliteration": "Fī", "meaning": "di dalam", "grammarTag": "Harf Jarr" },
+                { "arabic": "الصَّالَةِ", "transliteration": "ash-shālati", "meaning": "ruang tamu", "grammarTag": "Majrur" },
+                { "arabic": "نَافِذَتَانِ", "transliteration": "nāfidzatāni", "meaning": "dua jendela", "grammarTag": "Mutsanna Marfu'" },
+                { "arabic": "كَبِيرَتَانِ،", "transliteration": "kabīratāni,", "meaning": "yang besar,", "grammarTag": "Na'at Dual" },
+                { "arabic": "وَالْإِيجَارُ", "transliteration": "wal-ījāru", "meaning": "dan biaya sewanya", "grammarTag": "Mubtada'" },
+                { "arabic": "يُدْفَعُ", "transliteration": "yudfa'u", "meaning": "dibayarkan", "grammarTag": "Mudhari' Pasif" },
+                { "arabic": "كُلَّ", "transliteration": "kulla", "meaning": "setiap", "grammarTag": "Dzarf" },
+                { "arabic": "شَهْرَيْنِ.", "transliteration": "syahraini.", "meaning": "dua bulan.", "grammarTag": "Mutsanna Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Berdasarkan iklan di atas, fasilitas apa yang jumlahnya dua (Mutsanna) di dalam ruang tamu (الصَّالَةُ)?",
+            "options": [
+              { "id": "a", "label": "Dua jendela besar (نَافِذَتَانِ كَبِيرَتَانِ)" },
+              { "id": "b", "label": "Dua dapur lengkap" },
+              { "id": "c", "label": "Dua stasiun kereta" },
+              { "id": "d", "label": "Dua masjid besar" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«فِي الصَّالَةِ نَافِذَتَانِ كَبِيرَتَانِ» = di ruang tamu ada dua jendela besar."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u15-n6-s2",
+          "prompt": "Roleplay Kalam: Jelaskan fasilitas apartemen memakai Mutsanna dengan lantang:",
+          "arabicPhrase": "هَاتَانِ غُرْفَتَانِ وَاسِعَتَانِ، وَفِي الشَّقَّةِ حَمَّامَانِ نَظِيفَانِ",
+          "transliteration": "Hātāni ghurfatāni wāsi'atāni, wa fisy-syaqqati ḥammāmāni naẓīfāni",
+          "indonesianMeaning": "Ini adalah dua kamar yang luas, dan di apartemen ada dua kamar mandi yang bersih",
+          "acceptableNormalized": ["هاتان غرفتان واسعتان", "وفي الشقة حمامان نظيفان", "غرفتان واسعتان", "حمامان نظيفان"],
+          "grammarNote": "Bagus! Perhatikan panjang bacaan mad alif pada ـتَانِ dan ـمَانِ."
+        }
+      ]
+    },
+    {
+      "id": "u15-n7",
+      "unitId": "u15",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 15 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الْخَامِسَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 15 tanpa hint mencakup 4 maharah (Mutsanna & sewa). Skor ≥80% membuka Unit 16.",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio iklan sewa berikut tanpa teks lalu pilih pernyataan yang benar:",
+          "audioText": "الشَّقَّةُ فِي الدَّوْرِ الثَّانِي وَتَتَكَوَّنُ مِنْ غُرْفَتَيْنِ وَحَمَّامَيْنِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Apartemen di lantai 2 dengan 2 kamar dan 2 kamar mandi" },
+            { "id": "b", "label": "Apartemen di lantai 1 dengan 3 kamar" },
+            { "id": "c", "label": "Rumah dijual dengan 2 kebun" },
+            { "id": "d", "label": "Toko disewa setiap 2 minggu" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مِنْ غُرْفَتَيْنِ وَحَمَّامَيْنِ memakai ـَيْنِ karena majrur setelah مِنْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u15-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah Mutsanna",
+          "prompt": "Pilih kalimat dengan Isyarah dual dan Mutsanna yang 100% tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "هٰذَانِ مِفْتَاحَانِ وَهَاتَانِ غُرْفَتَانِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "هَاتَانِ مِفْتَاحَانِ وَهٰذَانِ غُرْفَتَانِ" },
+            { "id": "c", "label": "Opsi C", "arabic": "هٰذَانِ مِفْتَاحَيْنِ وَهَاتَانِ غُرْفَتَيْنِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "هٰذَا مِفْتَاحَانِ وَهٰذِهِ غُرْفَةَانِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هٰذَانِ (mudzakkar) + مِفْتَاحَانِ, dan هَاتَانِ (mu'annats) + غُرْفَتَانِ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u15-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla' A2",
+          "prompt": "Ubah kata شَقَّةٌ (satu apartemen) menjadi bentuk Mutsanna marfu' (dua apartemen) tanpa hint:",
+          "audioText": "شَقَّتَانِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "شَقَّتَانِ",
+          "acceptableAnswers": ["شقتان", "شَقَّتَانِ"],
+          "grammarNote": "شَقَّةٌ → شَقَّتَانِ (ة terbuka menjadi ت + انِ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u15-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Saya ingin menyewa apartemen dengan dua kamar.",
+          "hideHints": true,
+          "correctTokens": ["أُرِيدُ", "أَنْ", "أَسْتَأْجِرَ", "شَقَّةً", "بِغُرْفَتَيْنِ"],
+          "distractorTokens": ["غُرْفَتَانِ", "شَقَّتَانِ", "هٰذَانِ"],
+          "grammarNote": "أُرِيدُ أَنْ أَسْتَأْجِرَ + شَقَّةً + بِغُرْفَتَيْنِ (majrur setelah بِـ)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u15-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan kalimat negosiasi sewa berikut:",
+          "arabicPhrase": "أُرِيدُ شَقَّةً بِغُرْفَتَيْنِ قَرِيبَةً مِنَ الْمَسْجِدِ",
+          "transliteration": "Urīdu syaqqatan bighurfataini qarībatan minal-masjidi",
+          "indonesianMeaning": "Saya ingin apartemen dengan dua kamar yang dekat dari masjid",
+          "hideHints": true,
+          "acceptableNormalized": ["اريد شقة بغرفتين", "قريبة من المسجد", "بغرفتين"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Unit 16: Kesehatan & Rumah Sakit."
+        }
+      ]
+    }
+  ]
+}

@@ -23,40 +23,16 @@ export const SECTIONS: SectionMeta[] = [
     title: "Section 2 · Harian",
     shortLabel: "A2 Harian",
     arabicTitle: "الْحَيَاةُ الْيَوْمِيَّةُ",
-    subtitle: "Rutinitas, Belanja, Transportasi, Fi'il Madhi & Mudhari'",
+    subtitle: "Sewa Rumah, Kesehatan, Transportasi, Inna/Kana, Mashdar & Nafi",
     description:
-      "Mengembangkan kemandirian percakapan sehari-hari: menceritakan jadwal, transaksi di pasar, arah jalan, kesehatan, dan mulai mengetik kalimat imla' langsung dengan keyboard Arab virtual.",
+      "Mengembangkan kemandirian percakapan sehari-hari: menyewa tempat tinggal, konsultasi kesehatan, transportasi, hobi, transaksi pasar, surat-menyurat, dan adab bertamu dilengkapi keyboard Arab A2 & detektor ejaan hamzah/ta' marbuthah.",
     unitCount: 14,
     checkpointCount: 2,
     kitabahTier: "A2_KEYBOARD",
-    kitabahSummary: "Keyboard Arab Virtual On-Screen untuk Imla' & Ketik Kalimat",
-    status: "preview",
-    previewUnits: [
-      {
-        unitNumber: 15,
-        arabicTitle: "رُوتِينِي الْيَوْمِيُّ",
-        indonesianTitle: "Rutinitas Harian & Waktu",
-        focus: "Fi'il Mudhari' (أَنَا / أَنْتَ / هُوَ) + Keterangan Waktu",
-      },
-      {
-        unitNumber: 16,
-        arabicTitle: "فِي السُّوقِ التَّقْلِيدِيِّ",
-        indonesianTitle: "Berbelanja di Pasar",
-        focus: "Bilangan 11–100 & Ungkapan Harga (بِكَمْ هَذَا؟)",
-      },
-      {
-        unitNumber: 17,
-        arabicTitle: "الْمُوَاصَلَاتُ وَالِاتِّجَاهَاتُ",
-        indonesianTitle: "Transportasi & Petunjuk Arah",
-        focus: "Fi'il Amr (Kalimat Perintah Halus) & Zharaf Makan",
-      },
-      {
-        unitNumber: 18,
-        arabicTitle: "فِي الْعِيَادَةِ الطِّبِّيَّةِ",
-        indonesianTitle: "Kesehatan & Klinik",
-        focus: "Mengungkapkan Keluhan Fisik + Huruf Jar (بِـ / مِنْ)",
-      },
-    ],
+    kitabahSummary:
+      "Keyboard Arab A2 (Hamzah & ة/ت), Detektor Ejaan Imla' & Ta'bir Awal",
+    status: "active",
+    previewUnits: [],
   },
   {
     id: 3,

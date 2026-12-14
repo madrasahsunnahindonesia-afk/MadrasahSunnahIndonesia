@@ -1,0 +1,727 @@
+{
+  "unitId": "u21",
+  "unitNumber": 21,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الْعَادَاتُ وَالتَّقَالِيدُ",
+  "indonesianTitle": "Adab & Kebiasaan",
+  "guidebook": {
+    "unitId": "u21",
+    "arabicTitle": "الْعَادَاتُ وَالتَّقَالِيدُ",
+    "indonesianTitle": "Panduan Unit 21 · Adab & Kebiasaan",
+    "overview": "Unit penutup Paruh 1 Section 2 membahas adab bertamu, akhlak mulia, dan hadits pendek (إِكْرَامُ الضَّيْفِ، الِاحْتِرَامُ، الِاسْتِئْذَانُ) melalui penguasaan sistem Nafi lengkap (مَا untuk lampau, لَا untuk kini/kebiasaan, لَنْ untuk masa depan manshub) serta pembedaan ejaan Hamzah Washal (ا) vs Hamzah Qatha' (أ / إ).",
+    "phrases": [
+      {
+        "arabic": "مَا نَسِيتُ الِاحْتِرَامَ لِلْكَبِيرِ وَالضَّيْفِ",
+        "transliteration": "Mā nasītul-iḥtirāma lil-kabīri waḍ-ḍaifi",
+        "indonesian": "Saya tidak melupakan rasa hormat kepada yang lebih tua dan tamu",
+        "usage": "مَا + Fi'il Madhi = menyangkal perbuatan lampau; الِاحْتِرَامُ memakai hamzah washal (ا)"
+      },
+      {
+        "arabic": "لَا أَتْرُكُ إِكْرَامَ الضَّيْفِ وَالتَّرْحِيبَ بِهِ",
+        "transliteration": "Lā atruku ikrāmaḍ-ḍaifi wat-tarḥība bihi",
+        "indonesian": "Saya tidak meninggalkan pemuliaan tamu dan penyambutannya",
+        "usage": "لَا + Fi'il Mudhari' = menyangkal kebiasaan/kini; إِكْرَامُ memakai hamzah qatha' (إ)"
+      },
+      {
+        "arabic": "لَنْ أُخْلِفَ الْوَعْدَ وَلَنْ أَتَأَخَّرَ عَنِ الْمَوْعِدِ",
+        "transliteration": "Lan ukhlifal-wa'da wa lan ata'akhkhara 'anil-mau'idi",
+        "indonesian": "Saya tidak akan mengingkari janji dan tidak akan terlambat dari janji temu",
+        "usage": "لَنْ + Fi'il Mudhari' MANSHUB (fathah: أُخْلِفَ، أَتَأَخَّرَ) = tidak akan (masa depan)"
+      },
+      {
+        "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+        "transliteration": "Man kāna yu'minu billāhi wal-yaumil-ākhiri falyukrim ḍaifahu",
+        "indonesian": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya",
+        "usage": "Hadits pendek adab bertamu (alif madd آ pada الْآخِرِ)"
+      },
+      {
+        "arabic": "مِنْ آدَابِ الزِّيَارَةِ الِاسْتِئْذَانُ قَبْلَ الدُّخُولِ",
+        "transliteration": "Min ādābiz-ziyāratil-isti'dzānu qablad-dukhūli",
+        "indonesian": "Di antara adab berkunjung adalah meminta izin sebelum masuk",
+        "usage": "آدَابٌ = adab-adab (alif madd آ); الِاسْتِئْذَانُ = meminta izin (hamzah washal ا + ئ)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Nafi Lengkap (مَا / لَا / لَنْ) & Hamzah Washal vs Qatha'",
+      "explanation": "Bahasa Arab membedakan kata sangkal ('tidak') berdasarkan waktunya: (1) مَا + Fi'il Madhi untuk lampau; (2) لَا + Fi'il Mudhari' (dhammah) untuk kini/kebiasaan; (3) لَنْ + Fi'il Mudhari' MANSHUB (fathah) untuk masa depan ('tidak akan'). Di sisi ejaan, Hamzah Qatha' (أ / إ) tetap tertulis & terbaca saat disambung (إِكْرَام، أُخْلِفَ، أَتْرُكُ), sedangkan Hamzah Washal (ا tanpa tanda hamzah) luluh saat disambung (اِحْتِرَام، اِسْتِئْذَان، اِسْم).",
+      "colLeftHeader": "Dimensi Nafi (Sangkal)",
+      "colRightHeader": "Pola & Contoh + Ejaan Hamzah",
+      "rows": [
+        {
+          "label": "Lampau (مَا + Madhi)",
+          "masculine": "مَا نَسِيتُ / مَا تَأَخَّرْتُ",
+          "masculineMeaning": "saya tidak lupa / tidak terlambat",
+          "feminine": "مَا نَسِيتُ الِاحْتِرَامَ",
+          "feminineMeaning": "الِاحْتِرَامَ = hamzah washal (ا)"
+        },
+        {
+          "label": "Kini (لَا + Mudhari' U)",
+          "masculine": "لَا أَتْرُكُ / لَا أَكْذِبُ",
+          "masculineMeaning": "saya tidak meninggalkan / berbohong",
+          "feminine": "لَا أَتْرُكُ إِكْرَامَ الضَّيْفِ",
+          "feminineMeaning": "إِكْرَامَ = hamzah qatha' (إ)"
+        },
+        {
+          "label": "Depan (لَنْ + Mudhari' A)",
+          "masculine": "لَنْ أُخْلِفَ / لَنْ أَنْسَى",
+          "masculineMeaning": "saya tidak akan mengingkari / lupa",
+          "feminine": "لَنْ أُخْلِفَ الْوَعْدَ",
+          "feminineMeaning": "أُخْلِفَ manshub fathah setelah لَنْ!"
+        },
+        {
+          "label": "Uji Washal vs Qatha'",
+          "masculine": "وَ + اِحْتِرَام → وَاحْتِرَام (luluh ✓)",
+          "masculineMeaning": "Washal: tanpa tanda ء (ا)",
+          "feminine": "وَ + إِكْرَام → وَإِكْرَام (terbaca ✓)",
+          "feminineMeaning": "Qatha': wajib tulis أ atau إ"
+        }
+      ],
+      "memoryTip": "Trik uji Hamzah dalam 2 detik: Tambahkan «وَ» di depannya lalu baca cepat! Jika bunyi alifnya HILANG (وَاحْتِرَام / وَاسْمُ) → tulis polos ا (Washal). Jika tetap BUNYI (وَإِكْرَام / وَأَتْرُكُ) → wajib tulis أ/إ (Qatha')!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 21 (Imla' A2 · Nafi & Hamzah)",
+      "letters": ["أُخْلِفَ", "إِكْرَامَ", "الِاحْتِرَامَ", "لَنْ"],
+      "joinExample": "لَنْ أُخْلِفَ الْوَعْدَ · مَا نَسِيتُ الِاحْتِرَامَ",
+      "note": "Latih mengetik kalimat nafi dengan ketelitian Hamzah Qatha' (أ/إ) vs Hamzah Washal (ا) memakai baris cepat Hamzah Keyboard Arab A2."
+    },
+    "culturalNote": "Menyambut tamu dengan kopi Arab (الْقَهْوَةُ الْعَرَبِيَّةُ) dan kurma (التَّمْرُ) seraya mengucapkan «أَهْلًا وَسَهْلًا، تَفَضَّلُوا» merupakan simbol kemuliaan adab di seluruh negeri Arab."
+  },
+  "nodes": [
+    {
+      "id": "u21-n1",
+      "unitId": "u21",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Adab Bertamu & Hadits",
+      "arabicTitle": "الِاسْتِمَاعُ: آدَابُ الضِّيَافَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan tentang adab memuliakan tamu, hadits pendek, dan pola nafi مَا / لَا / لَنْ + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u21-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Adab Memuliakan Tamu & Hadits Pendek",
+          "subtitle": "Perhatikan pola sangkal مَا (lampau), لَا (kini), dan لَنْ (masa depan) dalam nasihat adab.",
+          "posterImage": "/images/unit21-adat.svg",
+          "durationLabel": "0:58",
+          "dialogLines": [
+            {
+              "id": "u21d1",
+              "speaker": "Ayah (الْوَالِدُ)",
+              "speakerRole": "male",
+              "arabic": "يَا خَالِدُ، مِنْ أَجْمَلِ عَادَاتِنَا إِكْرَامُ الضَّيْفِ وَحُسْنُ الِاسْتِقْبَالِ.",
+              "transliteration": "Yā Khālidu, min ajmali 'ādātinā ikrāmuḍ-ḍaifi wa ḥusnul-istiqbāli.",
+              "indonesian": "Wahai Khalid, di antara tradisi terindah kita adalah memuliakan tamu dan sambutan yang ramah.",
+              "durationSec": 5,
+              "highlightToken": "إِكْرَامُ"
+            },
+            {
+              "id": "u21d2",
+              "speaker": "Ayah (الْوَالِدُ)",
+              "speakerRole": "male",
+              "arabic": "فِي الْحَدِيثِ الشَّرِيفِ: «مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ».",
+              "transliteration": "Fil-ḥadītsisy-syarīfi: 'Man kāna yu'minu billāhi wal-yaumil-ākhiri falyukrim ḍaifahu'.",
+              "indonesian": "Dalam hadits mulia: 'Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya'.",
+              "durationSec": 6,
+              "highlightToken": "فَلْيُكْرِمْ"
+            },
+            {
+              "id": "u21d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "مَا نَسِيتُ نَصِيحَتَكَ يَا أَبِي، وَلَا أَتْرُكُ الِاسْتِئْذَانَ قَبْلَ دُخُولِ الْبُيُوتِ.",
+              "transliteration": "Mā nasītu naṣīḥataka yā abī, wa lā atrukul-isti'dzāna qabla dukhūlil-buyūti.",
+              "indonesian": "Saya tidak melupakan nasihat Ayah, dan saya tidak pernah meninggalkan minta izin sebelum masuk rumah.",
+              "durationSec": 6,
+              "highlightToken": "مَا نَسِيتُ"
+            },
+            {
+              "id": "u21d4",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "وَلَنْ أُخْلِفَ الْوَعْدَ مَعَ جِيرَانِنَا وَضُيُوفِنَا أَبَدًا.",
+              "transliteration": "Wa lan ukhlifal-wa'da ma'a jīrāninā wa ḍuyūfinā abadan.",
+              "indonesian": "Dan saya tidak akan pernah mengingkari janji kepada tetangga dan tamu kita.",
+              "durationSec": 5,
+              "highlightToken": "لَنْ أُخْلِفَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa pesan utama dari hadits pendek yang dibacakan sang Ayah?",
+          "arabicPrompt": "مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+          "audioText": "مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Hendaklah orang beriman memuliakan tamunya" },
+            { "id": "b", "label": "Hendaklah bepergian dengan kereta di pagi hari" },
+            { "id": "c", "label": "Hendaklah menyewa rumah dengan dua jendela" },
+            { "id": "d", "label": "Hendaklah membeli barang dengan diskon" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "فَلْيُكْرِمْ ضَيْفَهُ = maka hendaklah ia memuliakan tamunya.",
+          "weakWordRef": {
+            "id": "ww-u21-nafi",
+            "unitId": "u21",
+            "arabic": "مَا نَسِيتُ · لَا أَتْرُكُ · لَنْ أُخْلِفَ",
+            "transliteration": "Mā nasītu · Lā atruku · Lan ukhlifa",
+            "meaning": "Tidak lupa (lampau) · Tidak meninggalkan (kini) · Tidak akan mengingkari (depan)",
+            "grammarNote": "مَا + Madhi, لَا + Mudhari' (dhammah), لَنْ + Mudhari' manshub (fathah).",
+            "distractorMeanings": ["Saya selalu lupa", "Jangan pergi sekarang", "Semoga tamu datang"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Partikel sangkal apakah yang bermakna 'tidak akan' (masa depan) pada «لَنْ أُخْلِفَ الْوَعْدَ»?",
+          "audioText": "لَنْ أُخْلِفَ الْوَعْدَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "لَنْ (diikuti mudhari' berfathah)", "arabic": "لَنْ" },
+            { "id": "b", "label": "مَا (lampau)", "arabic": "مَا" },
+            { "id": "c", "label": "لَعَلَّ (semoga)", "arabic": "لَعَلَّ" },
+            { "id": "d", "label": "بِكَمْ (berapa harga)", "arabic": "بِكَمْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَنْ menafikan masa depan dan menashabkan fi'il mudhari' sesudahnya: لَنْ أُخْلِفَ."
+        }
+      ]
+    },
+    {
+      "id": "u21-n2",
+      "unitId": "u21",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الْآدَابِ وَالنَّفْيِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kuasai kosakata adab bertamu & susun kalimat nafi مَا / لَا / لَنْ RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الِاسْتِئْذَانُ وَالِاحْتِرَامُ",
+          "audioText": "الِاسْتِئْذَانُ وَالِاحْتِرَامُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Meminta izin dan rasa hormat" },
+            { "id": "b", "label": "Membeli tiket dan bepergian" },
+            { "id": "c", "label": "Berenang dan menggambar" },
+            { "id": "d", "label": "Sakit kepala dan demam" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الِاسْتِئْذَانُ = meminta izin, الِاحْتِرَامُ = penghormatan — keduanya memakai Hamzah Washal (ا).",
+          "weakWordRef": {
+            "id": "ww-u21-hamzah",
+            "unitId": "u21",
+            "arabic": "إِكْرَامُ الضَّيْفِ / الِاحْتِرَامُ",
+            "transliteration": "Ikrāmuḍ-ḍaifi / Al-iḥtirāmu",
+            "meaning": "Memuliakan tamu (Qatha' إ) / Rasa hormat (Washal ا)",
+            "grammarNote": "إِكْرَام (wazan إِفْعَال) selalu Hamzah Qatha' (إ); اِحْتِرَام (wazan اِفْتِعَال) selalu Hamzah Washal (ا).",
+            "distractorMeanings": ["Jadwal kereta", "Diskon pasar", "Kontrak apartemen"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u21-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat nafi masa depan berikut dari kanan ke kiri:",
+          "sourceSentence": "Saya tidak akan mengingkari janji.",
+          "audioText": "لَنْ أُخْلِفَ الْوَعْدَ",
+          "correctTokens": ["لَنْ", "أُخْلِفَ", "الْوَعْدَ"],
+          "distractorTokens": ["أُخْلِفُ", "مَا", "الْوَعْدُ"],
+          "grammarNote": "لَنْ + أُخْلِفَ (fathah karena manshub) + الْوَعْدَ (maf'ul bih)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari «مَا تَأَخَّرَ الضَّيْفُ عَنِ الْمَوْعِدِ»?",
+          "arabicPrompt": "مَا تَأَخَّرَ الضَّيْفُ عَنِ الْمَوْعِدِ",
+          "audioText": "مَا تَأَخَّرَ الضَّيْفُ عَنِ الْمَوْعِدِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Tamu itu tidak terlambat dari jadwal temu" },
+            { "id": "b", "label": "Tamu itu tidak akan datang besok" },
+            { "id": "c", "label": "Tuan rumah lupa menyajikan kopi" },
+            { "id": "d", "label": "Kereta itu terlambat dua jam" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَا + تَأَخَّرَ (Fi'il Madhi) menyangkal kejadian lampau."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u21-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat nafi kebiasaan berikut:",
+          "sourceSentence": "Orang beriman tidak berbohong dalam perkataannya.",
+          "audioText": "لَا يَكْذِبُ الْمُؤْمِنُ فِي كَلَامِهِ",
+          "correctTokens": ["لَا", "يَكْذِبُ", "الْمُؤْمِنُ", "فِي", "كَلَامِهِ"],
+          "distractorTokens": ["لَنْ", "يَكْذِبَ", "مَا"],
+          "grammarNote": "لَا Nafi + يَكْذِبُ (tetap marfu' dhammah) menyatakan kebiasaan/prinsip."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio sajian tamu berikut lalu pilih artinya:",
+          "arabicPrompt": "قَدَّمْنَا الْقَهْوَةَ وَالتَّمْرَ لِلضُّيُوفِ",
+          "audioText": "قَدَّمْنَا الْقَهْوَةَ وَالتَّمْرَ لِلضُّيُوفِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kami menghidangkan kopi dan kurma untuk para tamu" },
+            { "id": "b", "label": "Kami membeli buku dan pena di toko" },
+            { "id": "c", "label": "Para tamu pergi ke bandara pagi ini" },
+            { "id": "d", "label": "Saya tidak minum kopi pada malam hari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قَدَّمْنَا = kami menghidangkan, التَّمْرَ = kurma, الضُّيُوفُ = para tamu."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Hamzah · 6/6",
+          "prompt": "Manakah pasangan kata dengan ejaan Hamzah Qatha' (أ/إ) vs Hamzah Washal (ا) yang BENAR?",
+          "options": [
+            { "id": "a", "label": "Qatha' (إِكْرَام) & Washal (اِحْتِرَام)", "arabic": "إِكْرَامٌ · اِحْتِرَامٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "اكْرَامٌ · إِحْتِرَامٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أِكْرَامٌ · أِحْتِرَامٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "اكرام · إستئذان" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِكْرَامٌ (wazan إِفْعَال → Qatha' إ); اِحْتِرَامٌ dan اِسْتِئْذَانٌ (5–6 huruf → Washal ا polos)."
+        }
+      ]
+    },
+    {
+      "id": "u21-n3",
+      "unitId": "u21",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: النَّفْيُ وَهَمْزَةُ الْوَصْلِ وَالْقَطْعِ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Bedah perbedaan مَا / لَا / لَنْ serta rumus pasti membedakan Hamzah Washal (ا) dan Qatha' (أ/إ).",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u21-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 21 (A2)",
+          "title": "Nafi Lengkap (مَا / لَا / لَنْ) & Hamzah Washal vs Qatha'",
+          "arabicTitle": "أَدَوَاتُ النَّفْيِ وَالْهَمْزَةُ فِي أَوَّلِ الْكَلِمَةِ",
+          "posterImage": "/images/unit21-adat.svg",
+          "videoLines": [
+            {
+              "id": "u21g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "لِلنَّفْيِ ثَلَاثُ أَدَوَاتٍ رَئِيسِيَّةٍ: «مَا» لِلْمَاضِي، وَ«لَا» لِلْحَالِ وَالْعَادَةِ، وَ«لَنْ» لِلْمُسْتَقْبَلِ وَتَنْصِبُ الْمُضَارِعَ.",
+              "transliteration": "Lin-nafyi tsalātsu adawātin ra'īsiyyatin: 'mā' lil-māḍī, wa 'lā' lil-ḥāli wal-'ādati, wa 'lan' lil-mustaqbali wa tanshibul-muḍāri'a.",
+              "indonesian": "Untuk penyangkalan ada tiga alat utama: 'mā' untuk lampau, 'lā' untuk kini/kebiasaan, dan 'lan' untuk masa depan sekaligus menashabkan mudhari'.",
+              "durationSec": 6,
+              "highlightToken": "لَنْ"
+            },
+            {
+              "id": "u21g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "وَلِلتَّفْرِيقِ بَيْنَ هَمْزَةِ الْوَصْلِ وَالْقَطْعِ، ضَعْ «وَ» قَبْلَ الْكَلِمَةِ: وَاحْتِرَام (وَصْل)، وَإِكْرَام (قَطْع)!",
+              "transliteration": "Wa lit-tafrīqi baina hamzatil-waṣli wal-qaṭ'i, ḍa' 'wa' qablal-kalimati: waḥtirām (waṣl), wa ikrām (qaṭ')!",
+              "indonesian": "Untuk membedakan hamzah washal dan qatha', letakkan 'wa' sebelum kata itu: waḥtirām (luluh = washal ا), wa ikrām (tetap bunyi = qatha' إ)!",
+              "durationSec": 6,
+              "highlightToken": "وَإِكْرَام"
+            }
+          ],
+          "ruleTitle": "Matriks Nafi 3 Waktu & Uji Cepat Hamzah",
+          "ruleSummary": "Padukan alat nafi sesuai konteks waktunya: مَا ذَهَبْتُ أَمْسِ (lampau), لَا أَذْهَبُ الْيَوْمَ (kini), لَنْ أَذْهَبَ غَدًا (masa depan, berfathah!). Untuk ejaan Hamzah: semua fi'il mudhari' subjek أَنَا (أَتْرُكُ، أُخْلِفُ، أُحِبُّ) dan kata berpola إِفْعَال (إِكْرَام، إِسْلَام، إِيجَار) PASTI Hamzah Qatha' (أ/إ).",
+          "colLeftHeader": "Waktu / Jenis Hamzah",
+          "colRightHeader": "Bentuk Baku & Harakat",
+          "comparisons": [
+            {
+              "label": "Nafi Lampau (مَا)",
+              "masculine": "مَا نَسِيتُ الْوَعْدَ أَمْسِ",
+              "masculineMeaning": "kemarin saya tidak lupa janji",
+              "feminine": "مَا تَأَخَّرْنَا عَنِ الزِّيَارَةِ",
+              "feminineMeaning": "kami tidak terlambat berkunjung"
+            },
+            {
+              "label": "Nafi Kini (لَا)",
+              "masculine": "لَا أَتْرُكُ السَّلَامَ",
+              "masculineMeaning": "saya tidak meninggalkan salam (U)",
+              "feminine": "لَا يَرْفَعُ صَوْتَهُ",
+              "feminineMeaning": "ia tidak meninggikan suaranya (U)"
+            },
+            {
+              "label": "Nafi Depan (لَنْ)",
+              "masculine": "لَنْ أُخْلِفَ الْوَعْدَ غَدًا",
+              "masculineMeaning": "besok saya tidak akan ingkar janji (A)",
+              "feminine": "لَنْ أَنْسَى إِكْرَامَكَ",
+              "feminineMeaning": "saya tidak akan lupa kebaikanmu"
+            },
+            {
+              "label": "Qatha' vs Washal",
+              "masculine": "أُخْلِفَ · إِكْرَام · إِنَّ (Qatha')",
+              "masculineMeaning": "wajib tulis tanda ء (أ / إ)",
+              "feminine": "اِحْتِرَام · اِسْتِئْذَان · اِسْم (Washal)",
+              "feminineMeaning": "ditulis alif polos ا tanpa ء"
+            }
+          ],
+          "keyTakeaway": "Tiga kata kunci: مَا (lampau) · لَا (kini, ujung dhammah) · لَنْ (masa depan, ujung FATHAH!). Dan uji hamzah selalu pakai awalan «وَ»."
+        }
+      ]
+    },
+    {
+      "id": "u21-n4",
+      "unitId": "u21",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ النَّفْيِ وَالْهَمْزَةِ",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Terapkan pemilihan مَا / لَا / لَنْ serta i'rab manshub setelah لَنْ dan ejaan Hamzah.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi harakat fi'il sesudah لَنْ: «لَنْ ___ الْوَعْدَ أَبَدًا.» (saya mengingkari)",
+          "arabicPrompt": "لَنْ ___ الْوَعْدَ أَبَدًا.",
+          "options": [
+            { "id": "a", "label": "Manshub fathah", "arabic": "أُخْلِفَ" },
+            { "id": "b", "label": "Marfu' dhammah", "arabic": "أُخْلِفُ" },
+            { "id": "c", "label": "Sukun", "arabic": "أُخْلِفْ" },
+            { "id": "d", "label": "Fi'il Madhi", "arabic": "أَخْلَفْتُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَنْ adalah huruf nashb: fi'il mudhari' sesudahnya wajib berharakat fathah (أُخْلِفَ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Pilih alat nafi yang paling tepat untuk kejadian lampau (أَمْسِ): «___ ذَهَبْتُ إِلَى الْحَفْلِ أَمْسِ.»",
+          "arabicPrompt": "___ ذَهَبْتُ إِلَى الْحَفْلِ أَمْسِ.",
+          "options": [
+            { "id": "a", "label": "مَا (lampau + madhi)", "arabic": "مَا" },
+            { "id": "b", "label": "لَنْ (masa depan)", "arabic": "لَنْ" },
+            { "id": "c", "label": "سَوْفَ (akan)", "arabic": "سَوْفَ" },
+            { "id": "d", "label": "لَعَلَّ (semoga)", "arabic": "لَعَلَّ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Untuk menyangkal Fi'il Madhi (ذَهَبْتُ أَمْسِ), gunakan مَا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Lengkapi sangkal kebiasaan: «الْمُؤْمِنُ لَا ___ جَارَهُ.» (menyakiti)",
+          "arabicPrompt": "الْمُؤْمِنُ لَا ___ جَارَهُ.",
+          "options": [
+            { "id": "a", "label": "Mudhari' marfu'", "arabic": "يُؤْذِي" },
+            { "id": "b", "label": "Fi'il Amr", "arabic": "آذِ" },
+            { "id": "c", "label": "Mashdar", "arabic": "إِيذَاءً" },
+            { "id": "d", "label": "Dengan لَنْ", "arabic": "لَنْ آذَى" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا Nafi masuk ke Fi'il Mudhari' tanpa mengubah harakat marfu'-nya."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Manakah kata yang memakai Hamzah Washal (ا polos tanpa tanda ء)?",
+          "options": [
+            { "id": "a", "label": "Meminta izin & Penghormatan", "arabic": "اِسْتِئْذَانٌ · اِحْتِرَامٌ" },
+            { "id": "b", "label": "Pemuliaan & Sewa", "arabic": "إِكْرَامٌ · إِيجَارٌ" },
+            { "id": "c", "label": "Saya cinta & Saya tinggal", "arabic": "أُحِبُّ · أَسْكُنُ" },
+            { "id": "d", "label": "Sesungguhnya & Kepada", "arabic": "إِنَّ · إِلَى" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Uji dengan وَ: وَاسْتِئْذَان، وَاحْتِرَام (alif luluh → Hamzah Washal ا)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Manakah rangkaian 3 nafi (lampau, kini, depan) yang 100% tepat?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَا كَذَبْتُ أَمْسِ، وَلَا أَكْذِبُ الْيَوْمَ، وَلَنْ أَكْذِبَ غَدًا." },
+            { "id": "b", "label": "Opsi B", "arabic": "لَنْ كَذَبْتُ أَمْسِ، وَمَا أَكْذِبُ غَدًا." },
+            { "id": "c", "label": "Opsi C", "arabic": "مَا أَكْذِبَ أَمْسِ، وَلَنْ أَكْذِبُ غَدًا." },
+            { "id": "d", "label": "Opsi D", "arabic": "لَا كَذَبْتُ غَدًا، وَلَنْ أَكْذِبْ أَمْسِ." }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَا كَذَبْتُ (Madhi) · لَا أَكْذِبُ (Mudhari' dhammah) · لَنْ أَكْذِبَ (Mudhari' fathah)."
+        }
+      ]
+    },
+    {
+      "id": "u21-n5",
+      "unitId": "u21",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah A2 · Imla' Nafi & Hamzah",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ النَّفْيِ وَالْهَمْزَةِ",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Ketik kalimat nafi (مَا/لَا/لَنْ) dengan pembedaan Hamzah Washal (ا) vs Hamzah Qatha' (أ/إ).",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u21-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Imla' Nafi Depan & Qatha' · 1/3",
+          "prompt": "Dengarkan audio lalu ketik kalimat nafi masa depan berikut (perhatikan hamzah qatha' أ pada أُخْلِفَ!):",
+          "audioText": "لَنْ أُخْلِفَ الْوَعْدَ",
+          "indonesianHint": "Saya tidak akan mengingkari janji (لَنْ أُخْلِفَ الْوَعْدَ)",
+          "strictSpelling": true,
+          "expectedArabic": "لَنْ أُخْلِفَ الْوَعْدَ",
+          "acceptableAnswers": ["لن أخلف الوعد", "لَنْ أُخْلِفَ الْوَعْدَ"],
+          "grammarNote": "لَنْ أُخْلِفَ الْوَعْدَ — أُخْلِفَ diawali hamzah qatha' (أ) dan berfathah setelah لَنْ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u21-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Imla' Nafi Lampau & Washal · 2/3",
+          "prompt": "Dengarkan audio lalu ketik kalimat nafi lampau berikut (perhatikan hamzah washal ا polos pada الِاحْتِرَامَ!):",
+          "audioText": "مَا نَسِيتُ الِاحْتِرَامَ",
+          "indonesianHint": "Saya tidak melupakan penghormatan (مَا نَسِيتُ الِاحْتِرَامَ)",
+          "strictSpelling": true,
+          "expectedArabic": "مَا نَسِيتُ الِاحْتِرَامَ",
+          "acceptableAnswers": ["ما نسيت الاحترام", "مَا نَسِيتُ الِاحْتِرَامَ"],
+          "grammarNote": "الِاحْتِرَامَ memakai hamzah washal (ا tanpa tanda ء), dan نَسِيتُ memakai ت maftuhah."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u21-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Imla' Nafi Kini & Qatha' · 3/3",
+          "prompt": "Dengarkan audio lalu ketik kalimat berikut (perhatikan أ pada أَتْرُكُ dan إ pada إِكْرَامَ!):",
+          "audioText": "لَا أَتْرُكُ إِكْرَامَ الضَّيْفِ",
+          "indonesianHint": "Saya tidak meninggalkan pemuliaan tamu (لَا أَتْرُكُ إِكْرَامَ الضَّيْفِ)",
+          "strictSpelling": true,
+          "expectedArabic": "لَا أَتْرُكُ إِكْرَامَ الضَّيْفِ",
+          "acceptableAnswers": ["لا أترك إكرام الضيف", "لَا أَتْرُكُ إِكْرَامَ الضَّيْفِ"],
+          "grammarNote": "أَتْرُكُ (qatha' atas أ) dan إِكْرَامَ (wazan إِفْعَال → qatha' bawah إ)."
+        }
+      ]
+    },
+    {
+      "id": "u21-n6",
+      "unitId": "u21",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Adab Pergaulan & Kalam Nafi",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: حُسْنُ الْخُلُقِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca teks adab pergaulan dan bertamu, lalu praktikkan tanggapan negatif مَا / لَا / لَنْ secara lisan.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u21-n6-s1",
+          "title": "Adab Bertamu & Pergaulan yang Baik",
+          "arabicTitle": "آدَابُ الزِّيَارَةِ وَحُسْنُ الْمُعَامَلَةِ",
+          "posterImage": "/images/unit21-adat.svg",
+          "contextNote": "Klik kata untuk arti, tata bahasa Nafi/Hamzah, serta audio 1x atau 0.75x.",
+          "paragraphs": [
+            {
+              "id": "u21-p1",
+              "speaker": "Bacaan Adab",
+              "fullArabic": "إِذَا زُرْنَا بَيْتَ صَدِيقٍ، نَبْدَأُ بِالِاسْتِئْذَانِ وَالسَّلَامِ، وَلَا نَدْخُلُ قَبْلَ الْإِذْنِ.",
+              "fullIndonesian": "Apabila kita mengunjungi rumah teman, kita mulai dengan meminta izin dan salam, dan kita tidak masuk sebelum diizinkan.",
+              "words": [
+                { "arabic": "إِذَا", "transliteration": "Idzā", "meaning": "apabila", "grammarTag": "Syarat" },
+                { "arabic": "زُرْنَا", "transliteration": "zurnā", "meaning": "kita mengunjungi", "grammarTag": "Madhi (نَحْنُ)" },
+                { "arabic": "بَيْتَ", "transliteration": "baita", "meaning": "rumah", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "صَدِيقٍ،", "transliteration": "shadīqin,", "meaning": "seorang teman,", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "نَبْدَأُ", "transliteration": "nabda'u", "meaning": "kita mulai", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "بِالِاسْتِئْذَانِ", "transliteration": "bil-isti'dzāni", "meaning": "dengan meminta izin", "grammarTag": "Hamzah Washal" },
+                { "arabic": "وَالسَّلَامِ،", "transliteration": "was-salāmi,", "meaning": "dan salam,", "grammarTag": "Athaf" },
+                { "arabic": "وَلَا", "transliteration": "wa lā", "meaning": "dan tidak", "grammarTag": "Nafi Kini" },
+                { "arabic": "نَدْخُلُ", "transliteration": "nadkhulu", "meaning": "kita masuk", "grammarTag": "Mudhari' Marfu'" },
+                { "arabic": "قَبْلَ", "transliteration": "qabla", "meaning": "sebelum", "grammarTag": "Dzarf" },
+                { "arabic": "الْإِذْنِ.", "transliteration": "al-idzni.", "meaning": "izin.", "grammarTag": "Hamzah Qatha'" }
+              ]
+            },
+            {
+              "id": "u21-p2",
+              "speaker": "Bacaan Adab",
+              "fullArabic": "وَعِنْدَمَا يَأْتِي الضَّيْفُ، نَرْحِّبُ بِهِ بِابْتِسَامَةٍ وَنُقَدِّمُ لَهُ الْقَهْوَةَ وَالتَّمْرَ.",
+              "fullIndonesian": "Dan ketika tamu datang, kita menyambutnya dengan senyuman serta menghidangkan kopi dan kurma untuknya.",
+              "words": [
+                { "arabic": "وَعِنْدَمَا", "transliteration": "Wa 'indamā", "meaning": "dan ketika", "grammarTag": "Penghubung" },
+                { "arabic": "يَأْتِي", "transliteration": "ya'tī", "meaning": "datang", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الضَّيْفُ،", "transliteration": "aḍ-ḍaifu,", "meaning": "tamu itu,", "grammarTag": "Fa'il" },
+                { "arabic": "نَرْحِّبُ", "transliteration": "nuraḥḥibu", "meaning": "kita menyambut", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "بِهِ", "transliteration": "bihi", "meaning": "kepadanya", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "بِابْتِسَامَةٍ", "transliteration": "bibtisāmatin", "meaning": "dengan senyuman", "grammarTag": "Hamzah Washal" },
+                { "arabic": "وَنُقَدِّمُ", "transliteration": "wa nuqaddimu", "meaning": "dan kita sajikan", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "لَهُ", "transliteration": "lahu", "meaning": "untuknya", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "الْقَهْوَةَ", "transliteration": "al-qahwata", "meaning": "kopi", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "وَالتَّمْرَ.", "transliteration": "wat-tamra.", "meaning": "dan kurma.", "grammarTag": "Athaf" }
+              ]
+            },
+            {
+              "id": "u21-p3",
+              "speaker": "Bacaan Adab",
+              "fullArabic": "مَا ضَاعَ الْمَعْرُوفُ بَيْنَ النَّاسِ، وَلَنْ يَنْسَى الْجَارُ حُسْنَ إِكْرَامِكَ أَبَدًا.",
+              "fullIndonesian": "Kebaikan tidak pernah sia-sia di antara manusia, dan tetangga tidak akan pernah melupakan indahnya pemuliaanmu.",
+              "words": [
+                { "arabic": "مَا", "transliteration": "Mā", "meaning": "tidak (lampau)", "grammarTag": "Nafi Madhi" },
+                { "arabic": "ضَاعَ", "transliteration": "ḍā'a", "meaning": "sia-sia / hilang", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "الْمَعْرُوفُ", "transliteration": "al-ma'rūfu", "meaning": "kebaikan", "grammarTag": "Fa'il" },
+                { "arabic": "بَيْنَ", "transliteration": "baina", "meaning": "di antara", "grammarTag": "Dzarf" },
+                { "arabic": "النَّاسِ،", "transliteration": "an-nāsi,", "meaning": "manusia,", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "وَلَنْ", "transliteration": "wa lan", "meaning": "dan tidak akan", "grammarTag": "Nafi Depan" },
+                { "arabic": "يَنْسَى", "transliteration": "yansā", "meaning": "melupakan", "grammarTag": "Mudhari' Manshub" },
+                { "arabic": "الْجَارُ", "transliteration": "al-jāru", "meaning": "tetangga", "grammarTag": "Fa'il" },
+                { "arabic": "حُسْنَ", "transliteration": "ḥusna", "meaning": "keindahan", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "إِكْرَامِكَ", "transliteration": "ikrāmika", "meaning": "pemuliaanmu", "grammarTag": "Hamzah Qatha'" },
+                { "arabic": "أَبَدًا.", "transliteration": "abadan.", "meaning": "selamanya.", "grammarTag": "Dzarf" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang pertama kali dilakukan saat mengunjungi rumah teman menurut bacaan di atas?",
+            "options": [
+              { "id": "a", "label": "Meminta izin dan mengucapkan salam (الِاسْتِئْذَانُ وَالسَّلَامُ)" },
+              { "id": "b", "label": "Langsung masuk sebelum mendapat izin" },
+              { "id": "c", "label": "Menanyakan harga sewa rumahnya" },
+              { "id": "d", "label": "Membaca koran di teras rumah" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«نَبْدَأُ بِالِاسْتِئْذَانِ وَالسَّلَامِ، وَلَا نَدْخُلُ قَبْلَ الْإِذْنِ»."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u21-n6-s2",
+          "prompt": "Kalam: Ucapkan komitmen adab memakai ketiga pola nafi (مَا / لَا / لَنْ):",
+          "arabicPhrase": "مَا تَأَخَّرْتُ أَمْسِ، وَلَا أَتْرُكُ الِاحْتِرَامَ، وَلَنْ أُخْلِفَ الْوَعْدَ",
+          "transliteration": "Mā ta'akhkhartu amsi, wa lā atrukul-iḥtirāma, wa lan ukhlifal-wa'da",
+          "indonesianMeaning": "Saya tidak terlambat kemarin, saya tidak meninggalkan rasa hormat, dan saya tidak akan mengingkari janji",
+          "acceptableNormalized": ["ما تاخرت امس", "ولا اترك الاحترام", "ولن اخلف الوعد", "اخلف الوعد"],
+          "grammarNote": "Mumtaz! Anda telah melafalkan 3 bentuk Nafi sekaligus dengan fasih."
+        }
+      ]
+    },
+    {
+      "id": "u21-n7",
+      "unitId": "u21",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 21 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الْحَادِيَةِ وَالْعِشْرِينَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 21 tanpa hint (Nafi & Hamzah Washal/Qatha'). Skor ≥80% membuka Checkpoint 3!",
+      "xpReward": 60,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio adab berikut tanpa teks lalu pilih maknanya:",
+          "audioText": "مَا نَسِيتُ الِاسْتِئْذَانَ وَلَنْ أَتَأَخَّرَ عَنِ الْمَوْعِدِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Saya tidak lupa meminta izin dan tidak akan terlambat dari janji" },
+            { "id": "b", "label": "Saya lupa menyapa tamu di ruang makan" },
+            { "id": "c", "label": "Tamu akan terlambat sampai besok pagi" },
+            { "id": "d", "label": "Saya tidak menyukai kopi dan kurma" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَا نَسِيتُ (lampau) + لَنْ أَتَأَخَّرَ (masa depan manshub)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u21-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah Nafi & Hamzah",
+          "prompt": "Pilih kalimat yang tepat harakat Nafi serta ejaan Hamzah-nya:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "لَا أَتْرُكُ إِكْرَامَ الضَّيْفِ، وَلَنْ أُخْلِفَ الْوَعْدَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "لَا أَتْرُكَ اكْرَامَ الضَّيْفِ، وَلَنْ أُخْلِفُ الْوَعْدَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "لَنْ تَرَكْتُ إِكْرَامَ الضَّيْفِ أَمْسِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَا أُخْلِفَ الْوَعْدَ غَدًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا أَتْرُكُ (dhammah) + إِكْرَامَ (Qatha' إ) + لَنْ أُخْلِفَ (fathah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u21-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla' A2",
+          "prompt": "Ketik kalimat nafi masa depan «لَنْ أُخْلِفَ الْوَعْدَ» tanpa petunjuk:",
+          "audioText": "لَنْ أُخْلِفَ الْوَعْدَ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "لَنْ أُخْلِفَ الْوَعْدَ",
+          "acceptableAnswers": ["لن أخلف الوعد", "لَنْ أُخْلِفَ الْوَعْدَ"],
+          "grammarNote": "لَنْ أُخْلِفَ الْوَعْدَ = Saya tidak akan mengingkari janji."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u21-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Kami tidak masuk sebelum meminta izin.",
+          "hideHints": true,
+          "correctTokens": ["لَا", "نَدْخُلُ", "قَبْلَ", "الِاسْتِئْذَانِ"],
+          "distractorTokens": ["لَنْ", "دَخَلْنَا", "بَعْدَ"],
+          "grammarNote": "لَا نَدْخُلُ قَبْلَ الِاسْتِئْذَانِ (aturan adab bertamu)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u21-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan hadits pendek adab bertamu berikut:",
+          "arabicPhrase": "مَنْ كَانَ يُؤْمِنُ بِاللّٰهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+          "transliteration": "Man kāna yu'minu billāhi wal-yaumil-ākhiri falyukrim ḍaifahu",
+          "indonesianMeaning": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya",
+          "hideHints": true,
+          "acceptableNormalized": ["من كان يؤمن بالله", "واليوم الاخر", "فليكرم ضيفه", "ضيفه"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Checkpoint 3: Ujian Paruh Section 2 (Unit 15–21)!"
+        }
+      ]
+    }
+  ]
+}

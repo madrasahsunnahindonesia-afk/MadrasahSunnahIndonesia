@@ -20,6 +20,7 @@ import {
   getUnitWeakWordSeeds,
 } from "@/data/registry";
 import { SECTION_1_UNITS } from "@/data/section1-units";
+import { SECTION_2_UNITS } from "@/data/section2-units";
 import {
   normalizeArabic,
   playArabicAudio,
@@ -33,13 +34,19 @@ interface DrillCard extends WeakWordSeed {
   sourceTag: "weak" | "spiral";
 }
 
-const UNIT_FILTERS = [
-  { id: "all", label: "Semua Unit (1–14)" },
-  ...SECTION_1_UNITS.filter((u) => u.hasFullContent).map((u) => ({
-    id: u.id,
-    label: `Unit ${u.unitNumber}`,
-  })),
+type SectionScope = "all" | 1 | 2;
+
+const ALL_PLAYABLE_UNITS = [
+  ...SECTION_1_UNITS.filter((u) => u.hasFullContent),
+  ...SECTION_2_UNITS.filter((u) => u.hasFullContent),
 ];
+
+function getUnitSectionId(unitId: string): number {
+  const found = ALL_PLAYABLE_UNITS.find((u) => u.id === unitId);
+  if (found) return found.sectionId;
+  const num = Number(unitId.replace("u", ""));
+  return num >= 15 ? 2 : 1;
+}
 
 function getUnitLabel(unitId: string): string {
   const num = Number(unitId.replace("u", ""));
@@ -70,6 +77,7 @@ export default function MurajaahPage() {
   const { progress, markWeakWordMastered, addBonusXp, refillHearts } =
     useProgress();
 
+  const [sectionScope, setSectionScope] = useState<SectionScope>("all");
   const [selectedUnitFilter, setSelectedUnitFilter] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [showAllGlossary, setShowAllGlossary] = useState(false);
@@ -83,16 +91,47 @@ export default function MurajaahPage() {
   const [drillXp, setDrillXp] = useState(0);
   const [drillCorrectCount, setDrillCorrectCount] = useState(0);
 
+  const scopedPlayableUnits = useMemo(() => {
+    if (sectionScope === "all") return ALL_PLAYABLE_UNITS;
+    return ALL_PLAYABLE_UNITS.filter((u) => u.sectionId === sectionScope);
+  }, [sectionScope]);
+
+  const unitFilters = useMemo(
+    () => [
+      {
+        id: "all",
+        label:
+          sectionScope === "all"
+            ? "Semua Unit (1–21)"
+            : sectionScope === 1
+              ? "Semua Unit A1 (1–14)"
+              : "Semua Unit A2 (15–21)",
+      },
+      ...scopedPlayableUnits.map((u) => ({
+        id: u.id,
+        label: `Unit ${u.unitNumber}`,
+      })),
+    ],
+    [sectionScope, scopedPlayableUnits]
+  );
+
   const allActiveWeak = useMemo(
     () => progress.weakWords.filter((w) => !w.masteredInReview),
     [progress.weakWords]
   );
 
+  const sectionActiveWeak = useMemo(() => {
+    if (sectionScope === "all") return allActiveWeak;
+    return allActiveWeak.filter(
+      (w) => getUnitSectionId(w.unitId) === sectionScope
+    );
+  }, [allActiveWeak, sectionScope]);
+
   const filteredActiveWeak = useMemo(() => {
     const byUnit =
       selectedUnitFilter === "all"
-        ? allActiveWeak
-        : allActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
+        ? sectionActiveWeak
+        : sectionActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
     return byUnit.filter((w) =>
       matchesSearchQuery(
         searchQuery,
@@ -102,14 +141,18 @@ export default function MurajaahPage() {
         w.grammarNote
       )
     );
-  }, [allActiveWeak, selectedUnitFilter, searchQuery]);
+  }, [sectionActiveWeak, selectedUnitFilter, searchQuery]);
 
   const filteredMasteredWeak = useMemo(() => {
     const mastered = progress.weakWords.filter((w) => w.masteredInReview);
+    const bySec =
+      sectionScope === "all"
+        ? mastered
+        : mastered.filter((w) => getUnitSectionId(w.unitId) === sectionScope);
     const byUnit =
       selectedUnitFilter === "all"
-        ? mastered
-        : mastered.filter((w) => w.unitId === selectedUnitFilter);
+        ? bySec
+        : bySec.filter((w) => w.unitId === selectedUnitFilter);
     return byUnit.filter((w) =>
       matchesSearchQuery(
         searchQuery,
@@ -119,14 +162,15 @@ export default function MurajaahPage() {
         w.grammarNote
       )
     );
-  }, [progress.weakWords, selectedUnitFilter, searchQuery]);
+  }, [progress.weakWords, sectionScope, selectedUnitFilter, searchQuery]);
 
   const allGlossary = useMemo(
     () =>
       getAllGlossaryEntries(
-        selectedUnitFilter === "all" ? undefined : selectedUnitFilter
+        selectedUnitFilter === "all" ? undefined : selectedUnitFilter,
+        sectionScope === "all" ? undefined : sectionScope
       ),
-    [selectedUnitFilter]
+    [selectedUnitFilter, sectionScope]
   );
 
   const filteredGlossary = useMemo(() => {
@@ -147,11 +191,17 @@ export default function MurajaahPage() {
       : filteredGlossary.slice(0, 12);
 
   const countByUnit = useMemo(() => {
-    const counts: Record<string, number> = { all: allActiveWeak.length };
-    for (const w of allActiveWeak) {
+    const counts: Record<string, number> = { all: sectionActiveWeak.length };
+    for (const w of sectionActiveWeak) {
       counts[w.unitId] = (counts[w.unitId] ?? 0) + 1;
     }
     return counts;
+  }, [sectionActiveWeak]);
+
+  const countBySection = useMemo(() => {
+    const s1 = allActiveWeak.filter((w) => getUnitSectionId(w.unitId) === 1).length;
+    const s2 = allActiveWeak.filter((w) => getUnitSectionId(w.unitId) === 2).length;
+    return { all: allActiveWeak.length, s1, s2 };
   }, [allActiveWeak]);
 
   const currentCard = drillDeck[drillIdx];
@@ -165,10 +215,16 @@ export default function MurajaahPage() {
     return [...all].sort((a, b) => a.localeCompare(b));
   }, [currentCard]);
 
+  const handleSelectSection = (nextScope: SectionScope) => {
+    setSectionScope(nextScope);
+    setSelectedUnitFilter("all");
+    setShowAllGlossary(false);
+  };
+
   /**
    * Builds a 5–8 question mixed review quiz automatically prioritizing
-   * the user's recorded Weak Words across Units 1–14 (or the active unit filter)
-   * and blending cross-unit spiral seeds when fewer than 6 mistakes exist.
+   * Weak Words within the active Section/Unit filter and topping up
+   * with spiral seeds from the matching Section(s).
    */
   const startWeakWordsQuiz = () => {
     const chosen: DrillCard[] = [];
@@ -176,11 +232,11 @@ export default function MurajaahPage() {
 
     const unitActiveWeak =
       selectedUnitFilter === "all"
-        ? allActiveWeak
-        : allActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
+        ? sectionActiveWeak
+        : sectionActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
 
     const prioritizedWeak =
-      unitActiveWeak.length > 0 ? unitActiveWeak : allActiveWeak;
+      unitActiveWeak.length > 0 ? unitActiveWeak : sectionActiveWeak;
 
     for (const w of prioritizedWeak) {
       if (chosen.length >= 8) break;
@@ -192,13 +248,19 @@ export default function MurajaahPage() {
 
     const targetMin = 6;
     if (chosen.length < targetMin) {
+      const secArg = sectionScope === "all" ? undefined : sectionScope;
       const unitSeeds = getUnitWeakWordSeeds(
-        selectedUnitFilter === "all" ? undefined : selectedUnitFilter
+        selectedUnitFilter === "all" ? undefined : selectedUnitFilter,
+        secArg
       );
-      const fallbackAllSeeds =
-        unitSeeds.length < targetMin ? getUnitWeakWordSeeds() : unitSeeds;
+      const sectionSeeds =
+        unitSeeds.length < targetMin
+          ? getUnitWeakWordSeeds(undefined, secArg)
+          : unitSeeds;
+      const allFallback =
+        sectionSeeds.length < targetMin ? getUnitWeakWordSeeds() : sectionSeeds;
 
-      for (const seed of [...unitSeeds, ...fallbackAllSeeds]) {
+      for (const seed of [...unitSeeds, ...sectionSeeds, ...allFallback]) {
         if (chosen.length >= targetMin) break;
         if (!seenIds.has(seed.id)) {
           seenIds.add(seed.id);
@@ -255,14 +317,14 @@ export default function MurajaahPage() {
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-              Retensi Spaced &amp; Muraja&apos;ah Lintas Unit (1–14)
+              Retensi Spaced &amp; Muraja&apos;ah Multi-Section (A1 &amp; A2)
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
-              Muraja&apos;ah &amp; Bank Kosakata A1
+              Muraja&apos;ah &amp; Bank Kosakata
             </h1>
             <p className="text-sm text-[#5c6660] mt-1">
-              Saring catatan kesalahan dari Unit 1–14, cari kosakata
-              Arab/Indonesia, atau jalankan kuis otomatis 5–8 soal Weak Words.
+              Saring berdasarkan Section 1 (A1) atau Section 2 (A2), cari
+              kosakata Arab/Indonesia Unit 1–21, atau latih kesalahan Anda.
             </p>
           </div>
           <p
@@ -466,20 +528,73 @@ export default function MurajaahPage() {
           )
         ) : (
           <>
+            {/* Multi-Section Selector (Semua / Section 1 A1 / Section 2 A2) */}
+            <div className="flex flex-wrap items-center gap-2">
+              {[
+                {
+                  id: "all" as const,
+                  label: "Semua Section (A1 + A2)",
+                  count: countBySection.all,
+                },
+                {
+                  id: 1 as const,
+                  label: "Section 1 · A1 (Unit 1–14)",
+                  count: countBySection.s1,
+                },
+                {
+                  id: 2 as const,
+                  label: "Section 2 · A2 (Unit 15–21)",
+                  count: countBySection.s2,
+                },
+              ].map((tab) => {
+                const active = sectionScope === tab.id;
+                return (
+                  <button
+                    key={String(tab.id)}
+                    id={`murajaah-section-${tab.id}`}
+                    type="button"
+                    onClick={() => handleSelectSection(tab.id)}
+                    className={`px-3.5 py-2 rounded-xl border-[1.5px] text-xs sm:text-sm font-bold transition-colors cursor-pointer inline-flex items-center gap-2 ${
+                      active
+                        ? "bg-[#9a4e1c] border-[#723813] text-[#fcfaf5]"
+                        : "bg-[#ffffff] border-[#d6ccb8] text-[#5c6660] hover:border-[#9a4e1c] hover:text-[#1f2421]"
+                    }`}
+                  >
+                    <span>{tab.label}</span>
+                    {tab.count > 0 && (
+                      <span
+                        className={`px-1.5 py-0.5 rounded-full text-[10px] ${
+                          active
+                            ? "bg-[#723813] text-[#fcfaf5]"
+                            : "bg-[#f9efe6] text-[#9a4e1c]"
+                        }`}
+                      >
+                        {tab.count}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
             {/* CTA Hero Banner */}
             <div className="editorial-card p-5 sm:p-6 bg-[#f6f1e6] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="space-y-1">
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4332]">
                   <Sparkles className="w-4 h-4" />
                   <span>
-                    {allActiveWeak.length > 0
-                      ? `${allActiveWeak.length} Kata Lemah Lintas Unit Siap Dilatih`
-                      : "Sesi Kuis Otomatis 6 Soal Lintas Unit 1–14"}
+                    {sectionActiveWeak.length > 0
+                      ? `${sectionActiveWeak.length} Kata Lemah Siap Dilatih`
+                      : `Sesi Kuis Otomatis 6 Soal (${
+                          sectionScope === "all"
+                            ? "Section 1 & 2"
+                            : `Section ${sectionScope}`
+                        })`}
                   </span>
                 </div>
                 <p className="text-sm text-[#5c6660]">
-                  Menyusun kuis 5–8 soal otomatis dari jawaban yang pernah salah
-                  di unit mana pun, sekaligus memulihkan nyawa menjadi 5{" "}
+                  Menyusun kuis 5–8 soal otomatis dari kesalahan Anda pada
+                  cakupan Section/Unit terpilih sekaligus memulihkan 5{" "}
                   <Heart className="w-3.5 h-3.5 inline text-[#b42318] fill-[#b42318]" />
                   .
                 </p>
@@ -503,7 +618,7 @@ export default function MurajaahPage() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Cari kosakata Arab (dengan/tanpa harakat) atau arti Indonesia... mis. liburan, مطر, buku, بكم"
+                placeholder="Cari kosakata Arab (dengan/tanpa harakat) atau arti Indonesia... mis. apartemen, شفاء, hobi, مطر"
                 className="w-full pl-10 pr-10 py-3 rounded-2xl bg-[#ffffff] border-[1.5px] border-[#d6ccb8] focus:border-[#1b4332] focus:outline-none text-sm text-[#1f2421] placeholder:text-[#7c857f]"
               />
               {searchQuery && (
@@ -518,9 +633,9 @@ export default function MurajaahPage() {
               )}
             </div>
 
-            {/* Filter per Unit (Semua / Unit 1–14) */}
+            {/* Filter per Unit (dynamic by Section) */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
-              {UNIT_FILTERS.map((uf) => {
+              {unitFilters.map((uf) => {
                 const active = selectedUnitFilter === uf.id;
                 const count = countByUnit[uf.id] ?? 0;
                 return (
@@ -568,12 +683,12 @@ export default function MurajaahPage() {
                     {searchQuery.trim()
                       ? `Tidak ada catatan kesalahan yang cocok dengan "${searchQuery}".`
                       : selectedUnitFilter === "all"
-                        ? "Belum ada catatan kesalahan aktif."
+                        ? "Belum ada catatan kesalahan aktif pada cakupan ini."
                         : `Tidak ada kesalahan aktif pada ${getUnitLabel(selectedUnitFilter)}.`}
                   </p>
                   <p className="text-xs text-[#5c6660] max-w-md mx-auto leading-relaxed">
-                    Saat Anda menjawab keliru di Unit 1–14 maupun Checkpoint
-                    1–2, kata tersebut otomatis tercatat di sini. Gunakan Bank
+                    Saat Anda menjawab keliru di Unit 1–21 maupun Checkpoint
+                    1–3, kata tersebut otomatis tercatat di sini. Gunakan Bank
                     Kosakata di bawah untuk muraja&apos;ah mandiri kapan saja.
                   </p>
                 </div>
@@ -590,6 +705,7 @@ export default function MurajaahPage() {
                             Keliru {word.mistakes}×
                           </span>
                           <span className="px-2 py-0.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] text-[10px] font-bold text-[#1b4332]">
+                            S{getUnitSectionId(word.unitId)} ·{" "}
                             {getUnitLabel(word.unitId)}
                           </span>
                         </div>
@@ -663,6 +779,7 @@ export default function MurajaahPage() {
                     >
                       <div>
                         <span className="text-[10px] font-bold uppercase text-[#1b4332]">
+                          S{getUnitSectionId(word.unitId)} ·{" "}
                           {getUnitLabel(word.unitId)}
                         </span>
                         <p className="text-sm font-bold text-[#122e22]">
@@ -684,14 +801,18 @@ export default function MurajaahPage() {
               </section>
             )}
 
-            {/* Searchable Glossary / Bank Kosakata & Frasa Inti Unit 1–14 */}
+            {/* Searchable Multi-Section Glossary */}
             <section className="space-y-3 pt-2 border-t border-[#e6dfd0]">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-sm font-bold uppercase tracking-wider text-[#5c6660]">
                   Bank Kosakata &amp; Frasa Inti{" "}
-                  {selectedUnitFilter === "all"
-                    ? "Unit 1–14"
-                    : getUnitLabel(selectedUnitFilter)}{" "}
+                  {selectedUnitFilter !== "all"
+                    ? getUnitLabel(selectedUnitFilter)
+                    : sectionScope === "all"
+                      ? "Section 1 & 2 (Unit 1–21)"
+                      : sectionScope === 1
+                        ? "Section 1 · A1 (Unit 1–14)"
+                        : "Section 2 · A2 (Unit 15–21)"}{" "}
                   ({filteredGlossary.length})
                 </h2>
                 {searchQuery.trim() && (
@@ -705,8 +826,8 @@ export default function MurajaahPage() {
                 <div className="editorial-card p-6 text-center text-sm text-[#5c6660]">
                   Tidak ada kosakata yang cocok dengan kata kunci &ldquo;
                   {searchQuery}&rdquo;. Coba kata lain seperti{" "}
-                  <strong>pasar</strong>, <strong>hujan</strong>,{" "}
-                  <strong>سفر</strong>, atau <strong>كتاب</strong>.
+                  <strong>apartemen</strong>, <strong>kesehatan</strong>,{" "}
+                  <strong>شفاء</strong>, atau <strong>وعد</strong>.
                 </div>
               ) : (
                 <>
@@ -718,7 +839,8 @@ export default function MurajaahPage() {
                       >
                         <div className="flex items-start justify-between gap-3">
                           <span className="px-2 py-0.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] text-[10px] font-bold text-[#9a4e1c] shrink-0">
-                            Unit {entry.unitNumber} · {entry.unitTitle}
+                            {entry.sectionId === 2 ? "A2" : "A1"} · U
+                            {entry.unitNumber} · {entry.unitTitle}
                           </span>
                           <div className="flex items-center gap-1 shrink-0">
                             <button

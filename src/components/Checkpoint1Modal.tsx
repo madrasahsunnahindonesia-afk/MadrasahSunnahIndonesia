@@ -18,10 +18,9 @@ import {
 } from "lucide-react";
 import { CheckpointExamContent, LessonStep } from "@/types/curriculum";
 import { SECTION_1_UNITS } from "@/data/section1-units";
+import { SECTION_2_UNITS } from "@/data/section2-units";
 import { useProgress } from "@/context/ProgressContext";
 import {
-  hasArabicHarakat,
-  normalizeArabic,
   playArabicAudio,
   playCompleteSound,
   playCorrectSound,
@@ -29,8 +28,23 @@ import {
   playWrongSound,
   stopArabicAudio,
 } from "@/lib/audio";
+import {
+  ArabicSpellingErrorCategory,
+  evaluateArabicImla,
+} from "@/lib/arabic-validator";
 import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
+
+const ALL_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS];
+
+function getSpellingBadgeLabel(
+  cat?: ArabicSpellingErrorCategory
+): string | undefined {
+  if (cat === "hamzah") return "Detektor Ejaan: Hamzah (أ / إ / آ / ا)";
+  if (cat === "ta_marbuthah") return "Detektor Ejaan: ة vs ت";
+  if (cat === "madd") return "Detektor Ejaan: Huruf Mad (ا / و / ي)";
+  return undefined;
+}
 
 interface CheckpointExamModalProps {
   exam: CheckpointExamContent;
@@ -72,6 +86,7 @@ export function CheckpointExamModal({
   const [feedback, setFeedback] = useState<{
     status: "idle" | "correct" | "wrong";
     note: string;
+    spellingBadge?: string;
     correctDisplay?: string;
     isArabic?: boolean;
   }>({ status: "idle", note: "" });
@@ -96,6 +111,14 @@ export function CheckpointExamModal({
   const completedSection1Units = useMemo(
     () => SECTION_1_UNITS.filter((u) => isUnitCompleted(u.id)).length,
     [isUnitCompleted]
+  );
+
+  const unlockedUnitMeta = useMemo(
+    () =>
+      exam.unlocksUnitId
+        ? ALL_UNITS.find((u) => u.id === exam.unlocksUnitId) ?? null
+        : null,
+    [exam.unlocksUnitId]
   );
 
   const resetStep = () => {
@@ -137,6 +160,7 @@ export function CheckpointExamModal({
 
     let isCorrect = false;
     let note = "";
+    let spellingBadge: string | undefined;
     let correctDisplay: string | undefined;
     let isArabic = false;
 
@@ -174,16 +198,16 @@ export function CheckpointExamModal({
       }
       case "typing-imla":
       case "arabic_keyboard": {
-        const normIn = normalizeArabic(keyboardInput);
-        const candidates = [
-          currentStep.expectedArabic,
-          ...(currentStep.acceptableAnswers ?? []),
-        ].map((c) => normalizeArabic(c));
-        isCorrect = normIn.length > 0 && candidates.includes(normIn);
-        note =
-          isCorrect && !hasArabicHarakat(keyboardInput)
-            ? `Ejaan huruf tepat! Penulisan berharakat lengkap: ${currentStep.expectedArabic}. ${currentStep.grammarNote}`
-            : currentStep.grammarNote;
+        const evalRes = evaluateArabicImla({
+          input: keyboardInput,
+          expectedArabic: currentStep.expectedArabic,
+          acceptableAnswers: currentStep.acceptableAnswers,
+          strictSpelling: currentStep.strictSpelling,
+          grammarNote: currentStep.grammarNote,
+        });
+        isCorrect = evalRes.isCorrect;
+        note = evalRes.feedbackNote;
+        spellingBadge = getSpellingBadgeLabel(evalRes.errorCategory);
         correctDisplay = currentStep.expectedArabic;
         isArabic = true;
         break;
@@ -206,6 +230,7 @@ export function CheckpointExamModal({
       setFeedback({
         status: "wrong",
         note,
+        spellingBadge,
         correctDisplay,
         isArabic,
       });
@@ -507,7 +532,9 @@ export function CheckpointExamModal({
                     dir="rtl"
                   >
                     {passed
-                      ? "مَبْرُوكٌ! أَتْمَمْتَ النِّصْفَ الْأَوَّلَ"
+                      ? exam.checkpointNumber === 3
+                        ? "مَبْرُوكٌ! أَتْمَمْتَ نِصْفَ الْمُسْتَوَى الثَّانِي"
+                        : "مَبْرُوكٌ! أَتْمَمْتَ النِّصْفَ الْأَوَّلَ"
                       : "حَاوِلْ مَرَّةً أُخْرَى"}
                   </p>
                   <h2 className="text-2xl font-bold text-[#1f2421] mt-2">
@@ -544,7 +571,7 @@ export function CheckpointExamModal({
                       </div>
                     </div>
 
-                    {exam.unlocksUnitId && (
+                    {unlockedUnitMeta && (
                       <div className="p-4 rounded-2xl bg-[#1b4332] text-[#fcfaf5] flex items-center gap-3.5">
                         <div className="w-11 h-11 rounded-xl bg-[#122e22] flex items-center justify-center shrink-0">
                           <Unlock className="w-5 h-5" />
@@ -554,8 +581,10 @@ export function CheckpointExamModal({
                             Akses Paruh Kedua Terbuka
                           </p>
                           <p className="text-sm font-bold">
-                            Unit 8 (الطَّعَامُ وَالشَّرَابُ — Makanan &amp;
-                            Minuman) kini terbuka di Jalur Belajar!
+                            Unit {unlockedUnitMeta.unitNumber} (
+                            {unlockedUnitMeta.arabicTitle} —{" "}
+                            {unlockedUnitMeta.indonesianTitle}) kini terbuka di
+                            Jalur Belajar!
                           </p>
                         </div>
                       </div>
@@ -779,6 +808,7 @@ export function CheckpointExamModal({
                       onChange={setKeyboardInput}
                       audioText={currentStep.audioText}
                       hideHints={currentStep.hideHints}
+                      strictSpelling={currentStep.strictSpelling}
                       audioMuted={progress.audioMuted}
                       disabled={feedback.status !== "idle"}
                     />
@@ -909,20 +939,27 @@ export function CheckpointExamModal({
                   ) : (
                     <XCircle className="w-6 h-6 text-[#b42318] shrink-0 mt-0.5" />
                   )}
-                  <div className="text-xs sm:text-sm">
-                    <p
-                      className={`font-bold ${
-                        feedback.status === "correct"
-                          ? "text-[#122e22]"
-                          : "text-[#b42318]"
-                      }`}
-                    >
-                      {feedback.status === "correct"
-                        ? "Mumtaz! Jawaban Tepat"
-                        : "Kurang Tepat"}
-                    </p>
+                  <div className="text-xs sm:text-sm space-y-1">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <p
+                        className={`font-bold ${
+                          feedback.status === "correct"
+                            ? "text-[#122e22]"
+                            : "text-[#b42318]"
+                        }`}
+                      >
+                        {feedback.status === "correct"
+                          ? "Mumtaz! Jawaban Tepat"
+                          : "Kurang Tepat"}
+                      </p>
+                      {feedback.status === "wrong" && feedback.spellingBadge && (
+                        <span className="px-2 py-0.5 rounded-full bg-[#ffffff] border border-[#eab7b2] text-[10px] font-bold text-[#9a4e1c]">
+                          {feedback.spellingBadge}
+                        </span>
+                      )}
+                    </div>
                     {feedback.status === "wrong" && feedback.correctDisplay && (
-                      <p className="text-[#1f2421] mt-0.5">
+                      <p className="text-[#1f2421]">
                         Jawaban benar:{" "}
                         <strong
                           className={
@@ -936,7 +973,7 @@ export function CheckpointExamModal({
                         </strong>
                       </p>
                     )}
-                    <p className="text-[#1f2421]/90 mt-0.5">{feedback.note}</p>
+                    <p className="text-[#1f2421]/90">{feedback.note}</p>
                   </div>
                 </div>
                 <button

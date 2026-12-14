@@ -1,0 +1,723 @@
+{
+  "unitId": "u19",
+  "unitNumber": 19,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "السُّوقُ وَالتِّجَارَةُ",
+  "indonesianTitle": "Pasar & Transaksi",
+  "guidebook": {
+    "unitId": "u19",
+    "arabicTitle": "السُّوقُ وَالتِّجَارَةُ",
+    "indonesianTitle": "Panduan Unit 19 · Pasar & Transaksi",
+    "overview": "Unit 19 memperdalam narasi perdagangan dan transaksi di pasar (التِّجَارَةُ، التَّاجِرُ، الزَّبُونُ، الْفَاتُورَةُ) dengan menguasai Tashrif Lughawi Fi'il Madhi lengkap untuk seluruh subjek inti (أَنَا، أَنْتَ، أَنْتِ، هُوَ، هِيَ، نَحْنُ، هُمْ) serta membedakan secara tegas ejaan ت maftuhah (pada kata kerja) vs ة marbuthah (pada kata benda mu'annats).",
+    "phrases": [
+      {
+        "arabic": "دَفَعْتُ الثَّمَنَ وَأَخَذْتُ الْفَاتُورَةَ",
+        "transliteration": "Dafa'tuts-tsamana wa akhadztul-fātūrata",
+        "indonesian": "Saya telah membayar harga dan mengambil struk/faktur",
+        "usage": "Akhiran ـتُ = saya (أَنَا) pada fi'il madhi"
+      },
+      {
+        "arabic": "هَلْ دَفَعْتَ النُّقُودَ أَمْ دَفَعْتِ بِالْبِطَاقَةِ؟",
+        "transliteration": "Hal dafa'tan-nuqūda am dafa'ti bil-bithāqati?",
+        "indonesian": "Apakah kamu (lk) bayar tunai atau kamu (pr) bayar dengan kartu?",
+        "usage": "ـتَ = kamu (lk), ـتِ = kamu (pr) — semuanya memakai ت maftuhah!"
+      },
+      {
+        "arabic": "بَاعَ التَّاجِرُ الْبِضَاعَةَ وَاشْتَرَتْ فَاطِمَةُ حَقِيبَةً",
+        "transliteration": "Bā'at-tājirul-biḍā'ata wasytarat Fāṭimatu ḥaqībatan",
+        "indonesian": "Pedagang menjual barang dagangan dan Fatimah membeli sebuah tas",
+        "usage": "هُوَ بَاعَ / هِيَ اشْتَرَتْ (تْ maftuhah), sedangkan حَقِيبَةً memakai ة marbuthah"
+      },
+      {
+        "arabic": "ذَهَبْنَا إِلَى السُّوقِ الْمَرْكَزِيِّ وَرَجَعْنَا مَسَاءً",
+        "transliteration": "Dzahabnā ilas-sūqil-markaziyyi wa raja'nā masā'an",
+        "indonesian": "Kami pergi ke pasar sentral dan pulang pada sore hari",
+        "usage": "Akhiran ـنَا = kami (نَحْنُ) pada fi'il madhi"
+      },
+      {
+        "arabic": "الزَّبَائِنُ دَخَلُوا الدُّكَّانَ وَاشْتَرَوْا هَدَايَا كَثِيرَةً",
+        "transliteration": "Az-zabā'inu dakhalud-dukkāna wasytarau hadāyā katsīratan",
+        "indonesian": "Para pelanggan masuk ke toko dan membeli banyak hadiah",
+        "usage": "Akhiran ـوا = mereka lk (هُمْ) disertai alif fariqah di belakang wawu"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Tashrif Lughawi Fi'il Madhi Lengkap & Ejaan ت vs ة",
+      "explanation": "Fi'il Madhi selalu mengalami perubahan di AKHIR kata sesuai pelakunya: هُوَ (ـَ), هِيَ (ـتْ), أَنْتَ (ـتَ), أَنْتِ (ـتِ), أَنَا (ـتُ), نَحْنُ (ـنَا), هُمْ (ـوا). Ingat kaidah ejaan emas: SEMUA kata kerja yang berakhir bunyi 't' (دَفَعْتُ، اشْتَرَتْ، بَاعَتْ) WAJIB memakai Ta' Maftuhah (ت), TIDAK PERNAH Ta' Marbuthah (ة)!",
+      "colLeftHeader": "Subjek (Dhamir)",
+      "colRightHeader": "Tashrif Fi'il Madhi (دَفَعَ · membayar)",
+      "rows": [
+        {
+          "label": "أَنَا / أَنْتَ / أَنْتِ",
+          "masculine": "دَفَعْتُ / دَفَعْتَ",
+          "masculineMeaning": "saya / kamu (lk) membayar",
+          "feminine": "دَفَعْتِ",
+          "feminineMeaning": "kamu (pr) membayar"
+        },
+        {
+          "label": "هُوَ / هِيَ",
+          "masculine": "دَفَعَ / بَاعَ",
+          "masculineMeaning": "dia (lk) membayar / menjual",
+          "feminine": "دَفَعَتْ / بَاعَتْ",
+          "feminineMeaning": "dia (pr) membayar / menjual"
+        },
+        {
+          "label": "نَحْنُ (kami)",
+          "masculine": "دَفَعْنَا / ذَهَبْنَا",
+          "masculineMeaning": "kami membayar / pergi",
+          "feminine": "اشْتَرَيْنَا",
+          "feminineMeaning": "kami telah membeli"
+        },
+        {
+          "label": "هُمْ (mereka lk)",
+          "masculine": "دَفَعُوا / ذَهَبُوا",
+          "masculineMeaning": "mereka membayar / pergi",
+          "feminine": "بَاعُوا / اشْتَرَوْا",
+          "feminineMeaning": "mereka menjual / membeli"
+        }
+      ],
+      "memoryTip": "Bedakan ت vs ة dalam 1 detik: Kata kerja lampau (اشْتَرَتْ، بَاعَتْ، ذَهَبْتُ) → selalu ت terbuka; Kata benda mu'annats (حَقِيبَة، فَاتُورَة، تِجَارَة) → selalu ة bulat!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 19 (Imla' A2 · ت vs ة)",
+      "letters": ["بَاعَتْ", "اشْتَرَتْ", "حَقِيبَةً", "التِّجَارَةِ"],
+      "joinExample": "بَاعَتِ السَّاعَةَ · اشْتَرَتْ حَقِيبَةً",
+      "note": "Gunakan pasangan tombol cepat ة vs ت pada Keyboard Arab A2. Detektor ejaan akan langsung mengingatkan jika ت dan ة tertukar!"
+    },
+    "culturalNote": "Dalam etika dagang Islam (آدَابُ التِّجَارَةِ), kejujuran dalam timbangan (الْمِيزَانُ) dan keramahan (سَمَاحَةُ الْبَيْعِ وَالشِّرَاءِ) sangat dijunjung tinggi."
+  },
+  "nodes": [
+    {
+      "id": "u19-n1",
+      "unitId": "u19",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Cerita Belanja Pasar",
+      "arabicTitle": "الِاسْتِمَاعُ: قِصَّةُ السُّوقِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak kisah pengalaman belanja keluarga di pasar tradisional dengan beragam subjek fi'il madhi + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u19-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Kisah Belanja Keluarga di Pasar Tradisional",
+          "subtitle": "Perhatikan perubahan ujung Fi'il Madhi untuk نَحْنُ (ـنَا), هِيَ (ـتْ), أَنَا (ـتُ), dan هُمْ (ـوا).",
+          "posterImage": "/images/unit19-tijarah.jpg",
+          "durationLabel": "0:55",
+          "dialogLines": [
+            {
+              "id": "u19d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "أَمْسِ ذَهَبْنَا إِلَى السُّوقِ التَّقْلِيدِيِّ لِشِرَاءِ لَوَازِمِ الْبَيْتِ.",
+              "transliteration": "Amsi dzahabnā ilas-sūqit-taqlīdiyyi lisyirā'i lawāzimil-baiti.",
+              "indonesian": "Kemarin kami pergi ke pasar tradisional untuk membeli kebutuhan rumah.",
+              "durationSec": 5,
+              "highlightToken": "ذَهَبْنَا"
+            },
+            {
+              "id": "u19d2",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "اِشْتَرَتْ أُمِّي تَوَابِلَ وَفَوَاكِهَ طَازَجَةً، وَسَأَلَتِ التَّاجِرَ عَنِ الْخَصْمِ.",
+              "transliteration": "Isytarat ummī tawābila wa fawākiha ṭāzajatan, wa sa'alatit-tājira 'anil-khashmi.",
+              "indonesian": "Ibuku membeli rempah-rempah dan buah segar, lalu menanyakan diskon kepada pedagang.",
+              "durationSec": 6,
+              "highlightToken": "اِشْتَرَتْ"
+            },
+            {
+              "id": "u19d3",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "وَأَنْتَ مَاذَا فَعَلْتَ هُنَاكَ يَا خَالِدُ؟ هَلْ دَفَعْتَ بِالْبِطَاقَةِ؟",
+              "transliteration": "Wa anta mādzā fa'alta hunāka yā Khālidu? Hal dafa'ta bil-bithāqati?",
+              "indonesian": "Dan kamu sendiri apa yang kamu lakukan di sana Khalid? Apakah kamu bayar pakai kartu?",
+              "durationSec": 5,
+              "highlightToken": "دَفَعْتَ"
+            },
+            {
+              "id": "u19d4",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "لَا، دَفَعْتُ نَقْدًا وَأَخَذْتُ الْفَاتُورَةَ، وَالتُّجَّارُ رَحَّبُوا بِنَا بِلُطْفٍ.",
+              "transliteration": "Lā, dafa'tu naqdan wa akhadztul-fātūrata, wat-tujjāru raḥḥabū binā biluṭfin.",
+              "indonesian": "Tidak, saya membayar tunai dan mengambil struk, dan para pedagang menyambut kami dengan ramah.",
+              "durationSec": 6,
+              "highlightToken": "رَحَّبُوا"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Bagaimana cara Khalid membayar belanjaannya di pasar?",
+          "arabicPrompt": "دَفَعْتُ نَقْدًا وَأَخَذْتُ الْفَاتُورَةَ",
+          "audioText": "دَفَعْتُ نَقْدًا وَأَخَذْتُ الْفَاتُورَةَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Membayar tunai (نَقْدًا) dan mengambil struk/faktur" },
+            { "id": "b", "label": "Membayar dengan kartu kredit" },
+            { "id": "c", "label": "Membayar di bulan depan" },
+            { "id": "d", "label": "Ia tidak jadi membeli apa pun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "دَفَعْتُ = saya telah membayar, نَقْدًا = secara tunai, الْفَاتُورَةُ = struk/nota.",
+          "weakWordRef": {
+            "id": "ww-u19-madhi",
+            "unitId": "u19",
+            "arabic": "دَفَعْتُ / دَفَعَتْ / دَفَعْنَا / دَفَعُوا",
+            "transliteration": "Dafa'tu / Dafa'at / Dafa'nā / Dafa'ū",
+            "meaning": "Saya / Dia (pr) / Kami / Mereka (lk) telah membayar",
+            "grammarNote": "Tashrif Fi'il Madhi berubah di akhir kata; semua akhiran 't' pada fi'il wajib memakai ت maftuhah.",
+            "distractorMeanings": ["Saya akan membayar besok", "Bayarlah sekarang!", "Harga diskon di toko"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Pelaku dari kata kerja «رَحَّبُوا» (menyambut) adalah:",
+          "audioText": "التُّجَّارُ رَحَّبُوا بِنَا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Mereka laki-laki (هُمْ · para pedagang)" },
+            { "id": "b", "label": "Dia perempuan (هِيَ)" },
+            { "id": "c", "label": "Saya sendiri (أَنَا)" },
+            { "id": "d", "label": "Kami berdua (نَحْنُ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Akhiran ـوا (wawu jama'ah + alif fariqah) menandai pelaku هُمْ (mereka laki-laki)."
+        }
+      ]
+    },
+    {
+      "id": "u19-n2",
+      "unitId": "u19",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ التِّجَارَةِ وَالْمَاضِي",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata jual beli & susun kalimat lampau berbagai subjek RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الْخَصْمُ وَالْفَاتُورَةُ",
+          "audioText": "الْخَصْمُ وَالْفَاتُورَةُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Potongan harga (diskon) dan faktur/struk" },
+            { "id": "b", "label": "Bandara dan paspor" },
+            { "id": "c", "label": "Hobi dan waktu luang" },
+            { "id": "d", "label": "Apartemen dan dua kunci" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْخَصْمُ = diskon, الْفَاتُورَةُ = struk/faktur, الْبِضَاعَةُ = barang dagangan.",
+          "weakWordRef": {
+            "id": "ww-u19-tijarah",
+            "unitId": "u19",
+            "arabic": "التَّاجِرُ · الزَّبُونُ · الْبِضَاعَةُ",
+            "transliteration": "At-tājiru · Az-zabūnu · Al-biḍā'atu",
+            "meaning": "Pedagang · Pelanggan · Barang dagangan",
+            "grammarNote": "Tiga istilah pokok dunia perdagangan (التِّجَارَةُ).",
+            "distractorMeanings": ["Dokter · Pasien · Obat", "Penyewa · Pemilik · Kamar", "Penulis · Pembaca · Klub"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u19-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat lampau subjek 'kami' dari kanan ke kiri:",
+          "sourceSentence": "Kami pergi ke pasar kemarin.",
+          "audioText": "ذَهَبْنَا إِلَى السُّوقِ أَمْسِ",
+          "correctTokens": ["ذَهَبْنَا", "إِلَى", "السُّوقِ", "أَمْسِ"],
+          "distractorTokens": ["ذَهَبُوا", "ذَهَبْتُ", "غَدًا"],
+          "grammarNote": "ذَهَبْنَا (ـنَا = kami) + إِلَى السُّوقِ + أَمْسِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari «هَلِ اشْتَرَيْتِ هٰذِهِ السَّاعَةَ؟»?",
+          "arabicPrompt": "هَلِ اشْتَرَيْتِ هٰذِهِ السَّاعَةَ؟",
+          "audioText": "هَلِ اشْتَرَيْتِ هٰذِهِ السَّاعَةَ؟",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Apakah kamu (pr) telah membeli jam tangan ini?" },
+            { "id": "b", "label": "Apakah mereka telah menjual toko ini?" },
+            { "id": "c", "label": "Apakah saya telah membayar struk ini?" },
+            { "id": "d", "label": "Pukul berapa pasar buka hari ini?" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اشْتَرَيْتِ berharakat kasrah di akhir (ـتِ) khusus untuk lawan bicara perempuan (أَنْتِ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u19-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat lampau subjek 'mereka' (هُمْ) berikut:",
+          "sourceSentence": "Para pelanggan masuk ke toko dan membayar harga.",
+          "audioText": "دَخَلَ الزَّبَائِنُ الدُّكَّانَ وَدَفَعُوا الثَّمَنَ",
+          "correctTokens": ["دَخَلَ", "الزَّبَائِنُ", "الدُّكَّانَ", "وَدَفَعُوا", "الثَّمَنَ"],
+          "distractorTokens": ["دَفَعَتْ", "دَفَعْنَا", "الثَّمَنُ"],
+          "grammarNote": "Setelah subjek jamak disebut (الزَّبَائِنُ), kata kerja kedua menyesuaikan jamak: وَدَفَعُوا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio lalu pilih maknanya:",
+          "arabicPrompt": "بَاعَ التَّاجِرُ الْقُمَاشَ بِسِعْرٍ عَادِلٍ",
+          "audioText": "بَاعَ التَّاجِرُ الْقُمَاشَ بِسِعْرٍ عَادِلٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pedagang menjual kain dengan harga yang adil" },
+            { "id": "b", "label": "Pelanggan meminjam uang dari pasar" },
+            { "id": "c", "label": "Pedagang menutup toko sejak pagi" },
+            { "id": "d", "label": "Kain itu terlalu mahal bagi kami" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بَاعَ = telah menjual, الْقُمَاشُ = kain, بِسِعْرٍ عَادِلٍ = dengan harga yang adil."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Ejaan ت vs ة · 6/6",
+          "prompt": "Manakah penulisan pasangan kata kerja & kata benda yang BENAR ejaan ت vs ة-nya?",
+          "options": [
+            { "id": "a", "label": "Opsi A (Fi'il pakai ت, Isim pakai ة)", "arabic": "اِشْتَرَتْ فَاطِمَةُ حَقِيبَةً" },
+            { "id": "b", "label": "Opsi B", "arabic": "اِشْتَرَةْ فَاطِمَتُ حَقِيبَتً" },
+            { "id": "c", "label": "Opsi C", "arabic": "اِشْتَرَتْ فَاطِمَتُ حَقِيبَةً" },
+            { "id": "d", "label": "Opsi D", "arabic": "اِشْتَرَةْ فَاطِمَةُ حَقِيبَةً" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اِشْتَرَتْ (fi'il → ت maftuhah); فَاطِمَةُ dan حَقِيبَةً (isim mu'annats → ة marbuthah)."
+        }
+      ]
+    },
+    {
+      "id": "u19-n3",
+      "unitId": "u19",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: تَصْرِيفُ الْمَاضِي وَالتَّاءُ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Kuasai Tashrif Lughawi Fi'il Madhi lengkap & aturan membedakan ت vs ة.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u19-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 19 (A2)",
+          "title": "Tashrif Lughawi Fi'il Madhi Lengkap & ت vs ة",
+          "arabicTitle": "تَصْرِيفُ الْفِعْلِ الْمَاضِي مَعَ الضَّمَائِرِ",
+          "posterImage": "/images/unit19-tijarah.jpg",
+          "videoLines": [
+            {
+              "id": "u19g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "فِي الْمَاضِي نُغَيِّرُ آخِرَ الْفِعْلِ حَسَبَ الْفَاعِلِ: كَتَبْتُ، كَتَبْتَ، كَتَبْتِ، كَتَبَ، كَتَبَتْ، كَتَبْنَا، كَتَبُوا.",
+              "transliteration": "Fil-māḍī nughayyiru ākhiral-fi'li ḥasabal-fā'ili: katabtu, katabta, katabti, kataba, katabat, katabnā, katabū.",
+              "indonesian": "Pada Fi'il Madhi kita ubah akhir kata kerja sesuai subjeknya: saya, kamu (lk/pr), dia (lk/pr), kami, mereka.",
+              "durationSec": 6,
+              "highlightToken": "كَتَبْنَا، كَتَبُوا"
+            },
+            {
+              "id": "u19g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "وَتَذَكَّرْ دَائِمًا: التَّاءُ فِي آخِرِ الْأَفْعَالِ مَفْتُوحَةٌ (ت) مِثْلُ: بَاعَتْ، اشْتَرَتْ، دَفَعْتُ.",
+              "transliteration": "Wa tadzakkar dā'iman: at-tā'u fī ākhiril-af'āli maftūḥatun (ت) mitslu: bā'at, isytarat, dafa'tu.",
+              "indonesian": "Dan ingat selalu: huruf Ta' di akhir kata kerja selalu Ta' Maftuhah (ت) seperti: bā'at, isytarat, dafa'tu.",
+              "durationSec": 6,
+              "highlightToken": "بَاعَتْ، اشْتَرَتْ"
+            }
+          ],
+          "ruleTitle": "Peta Akhiran Fi'il Madhi (7 Dhamir Inti)",
+          "ruleSummary": "Tambahkan dhamir rafa' muttashil di akhir fi'il madhi: أَنَا (ـتُ), أَنْتَ (ـتَ), أَنْتِ (ـتِ), هِيَ (ـتْ), نَحْنُ (ـنَا), هُمْ (ـوا). Saat wakaf/berhenti membaca, ت tetap dibaca 't', sedangkan ة pada isim (تِجَارَة، سَاعَة، حَقِيبَة) berubah bunyi menjadi 'h'!",
+          "colLeftHeader": "Dhamir Subjek",
+          "colRightHeader": "Akhiran & Contoh",
+          "comparisons": [
+            {
+              "label": "Tunggal (1 & 2)",
+              "masculine": "أَنَا: دَفَعْتُ · أَنْتَ: دَفَعْتَ",
+              "masculineMeaning": "saya / kamu (lk) bayar",
+              "feminine": "أَنْتِ: دَفَعْتِ",
+              "feminineMeaning": "kamu (pr) bayar"
+            },
+            {
+              "label": "Orang Ketiga",
+              "masculine": "هُوَ: بَاعَ / اشْتَرَى",
+              "masculineMeaning": "dia (lk) jual / beli",
+              "feminine": "هِيَ: بَاعَتْ / اشْتَرَتْ",
+              "feminineMeaning": "dia (pr) jual / beli"
+            },
+            {
+              "label": "Jamak (نَحْنُ / هُمْ)",
+              "masculine": "نَحْنُ: ذَهَبْنَا / بِعْنَا",
+              "masculineMeaning": "kami pergi / menjual",
+              "feminine": "هُمْ: ذَهَبُوا / بَاعُوا",
+              "feminineMeaning": "mereka pergi / menjual"
+            }
+          ],
+          "keyTakeaway": "Trik uji ت vs ة: Coba matikan huruf akhirnya (wakaf)! Kalau tetap bunyi 't' (ذَهَبْتْ، بَاعَتْ) → tulis ت. Kalau jadi bunyi 'h' (سَاعَه، حَقِيبَه) → tulis ة!"
+        }
+      ]
+    },
+    {
+      "id": "u19-n4",
+      "unitId": "u19",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ تَصْرِيفِ الْمَاضِي",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Cocokkan Fi'il Madhi dengan subjek أَنَا/أَنْتِ/هِيَ/نَحْنُ/هُمْ dan uji ejaan ت vs ة.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi Fi'il Madhi untuk subjek «نَحْنُ»: «نَحْنُ ___ إِلَى السُّوقِ صَبَاحًا.» (telah pergi)",
+          "arabicPrompt": "نَحْنُ ___ إِلَى السُّوقِ صَبَاحًا.",
+          "options": [
+            { "id": "a", "label": "Akhiran ـنَا (kami)", "arabic": "ذَهَبْنَا" },
+            { "id": "b", "label": "Akhiran ـوا (mereka)", "arabic": "ذَهَبُوا" },
+            { "id": "c", "label": "Akhiran ـتُ (saya)", "arabic": "ذَهَبْتُ" },
+            { "id": "d", "label": "Akhiran ـتْ (dia pr)", "arabic": "ذَهَبَتْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Subjek نَحْنُ pada Fi'il Madhi memakai akhiran ـنَا: ذَهَبْنَا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Lengkapi untuk subjek «هُمْ» (para pedagang): «التُّجَّارُ ___ الْبِضَاعَةَ بِسُرْعَةٍ.» (menjual)",
+          "arabicPrompt": "التُّجَّارُ ___ الْبِضَاعَةَ بِسُرْعَةٍ.",
+          "options": [
+            { "id": "a", "label": "Akhiran ـوا (mereka)", "arabic": "بَاعُوا" },
+            { "id": "b", "label": "Untuk هُوَ", "arabic": "بَاعَ" },
+            { "id": "c", "label": "Untuk هِيَ", "arabic": "بَاعَتْ" },
+            { "id": "d", "label": "Untuk نَحْنُ", "arabic": "بِعْنَا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "التُّجَّارُ (jamak mudzakkar) → بَاعُوا (memakai wawu + alif fariqah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Bertanya kepada teman perempuan (أَنْتِ): «هَلْ ___ الْفَاتُورَةَ يَا خَوْلَةُ؟» (mengambil)",
+          "arabicPrompt": "هَلْ ___ الْفَاتُورَةَ يَا خَوْلَةُ؟",
+          "options": [
+            { "id": "a", "label": "Akhiran ـتِ (kamu pr)", "arabic": "أَخَذْتِ" },
+            { "id": "b", "label": "Akhiran ـتَ (kamu lk)", "arabic": "أَخَذْتَ" },
+            { "id": "c", "label": "Akhiran ـتُ (saya)", "arabic": "أَخَذْتُ" },
+            { "id": "d", "label": "Salah eja ة", "arabic": "أَخَذْةِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Lawan bicara perempuan (أَنْتِ) memakai ـتِ berkasrah dengan ت maftuhah."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Lengkapi subjek perempuan «فَاطِمَةُ»: «___ فَاطِمَةُ السَّاعَةَ الْجَدِيدَةَ.» (membeli)",
+          "arabicPrompt": "___ فَاطِمَةُ السَّاعَةَ الْجَدِيدَةَ.",
+          "options": [
+            { "id": "a", "label": "Madhi mu'annats (ـتْ)", "arabic": "اِشْتَرَتْ" },
+            { "id": "b", "label": "Madhi mudzakkar", "arabic": "اِشْتَرَى" },
+            { "id": "c", "label": "Salah eja ة", "arabic": "اِشْتَرَةْ" },
+            { "id": "d", "label": "Jamak", "arabic": "اِشْتَرَوْا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اِشْتَرَتْ memakai ت maftuhah dan hamzah washal (ا tanpa tanda hamzah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Manakah kata yang WAJIB ditulis dengan Ta' Marbuthah (ة), bukan Ta' Maftuhah (ت)?",
+          "options": [
+            { "id": "a", "label": "Perdagangan & Faktur (Isim Mu'annats)", "arabic": "التِّجَارَةُ · الْفَاتُورَةُ" },
+            { "id": "b", "label": "Ia (pr) menjual & membayar", "arabic": "بَاعَتْ · دَفَعَتْ" },
+            { "id": "c", "label": "Saya pergi & kamu pulang", "arabic": "ذَهَبْتُ · رَجَعْتَ" },
+            { "id": "d", "label": "Rumah (isim mudzakkar) & waktu", "arabic": "بَيْتٌ · وَقْتٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "التِّجَارَةُ dan الْفَاتُورَةُ adalah isim mu'annats yang berakhir bunyi 'h' saat wakaf → wajib ة."
+        }
+      ]
+    },
+    {
+      "id": "u19-n5",
+      "unitId": "u19",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah A2 · Tashrif Madhi & ت vs ة",
+      "arabicTitle": "الْكِتَابَةُ: الْمَاضِي وَالتَّاءُ الْمَفْتُوحَةُ وَالْمَرْبُوطَةُ",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Ubah fi'il madhi sesuai subjek dan latih pembedaan ejaan ت maftuhah vs ة marbuthah.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u19-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Tashrif & ت vs ة · 1/3",
+          "prompt": "Ubah «بَاعَ التَّاجِرُ السَّاعَةَ» menjadi subjek perempuan (هِيَ): ketik «بَاعَتِ السَّاعَةَ» (perhatikan ت pada بَاعَتْ dan ة pada السَّاعَةَ!):",
+          "audioText": "بَاعَتِ السَّاعَةَ",
+          "indonesianHint": "Dia (pr) telah menjual jam itu (2 kata: بَاعَتِ السَّاعَةَ)",
+          "strictSpelling": true,
+          "expectedArabic": "بَاعَتِ السَّاعَةَ",
+          "acceptableAnswers": ["باعت الساعة", "بَاعَتِ السَّاعَةَ"],
+          "grammarNote": "بَاعَتْ memakai ت maftuhah (kata kerja), sedangkan السَّاعَةَ memakai ة marbuthah (kata benda)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u19-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Tashrif & ت vs ة · 2/3",
+          "prompt": "Ketik kalimat «دَفَعْتُ الْفَاتُورَةَ» (saya telah membayar faktur — perhatikan ت pada دَفَعْتُ dan ة pada الْفَاتُورَةَ):",
+          "audioText": "دَفَعْتُ الْفَاتُورَةَ",
+          "indonesianHint": "Saya telah membayar faktur (2 kata: دَفَعْتُ الْفَاتُورَةَ)",
+          "strictSpelling": true,
+          "expectedArabic": "دَفَعْتُ الْفَاتُورَةَ",
+          "acceptableAnswers": ["دفعت الفاتورة", "دَفَعْتُ الْفَاتُورَةَ"],
+          "grammarNote": "دَفَعْتُ (fi'il madhi أَنَا → ت), الْفَاتُورَةَ (isim mu'annats → ة)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u19-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Tashrif Jamak · 3/3",
+          "prompt": "Ubah «ذَهَبَ إِلَى التِّجَارَةِ» menjadi subjek 'kami' (نَحْنُ): ketik «ذَهَبْنَا إِلَى التِّجَارَةِ» (perhatikan إ dan ة):",
+          "audioText": "ذَهَبْنَا إِلَى التِّجَارَةِ",
+          "indonesianHint": "Kami pergi ke perdagangan/bisnis (3 kata: ذَهَبْنَا إِلَى التِّجَارَةِ)",
+          "strictSpelling": true,
+          "expectedArabic": "ذَهَبْنَا إِلَى التِّجَارَةِ",
+          "acceptableAnswers": ["ذهبنا إلى التجارة", "ذَهَبْنَا إِلَى التِّجَارَةِ"],
+          "grammarNote": "ذَهَبْنَا (ـنَا = kami), إِلَى (hamzah qatha' bawah إ), التِّجَارَةِ (ta' marbuthah ة)."
+        }
+      ]
+    },
+    {
+      "id": "u19-n6",
+      "unitId": "u19",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Transaksi Pasar & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: فِي السُّوقِ الْقَدِيمِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca narasi transaksi pasar beragam subjek lalu ceritakan aktivitas lampau Anda secara lisan.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u19-n6-s1",
+          "title": "Pagi Ramai di Pasar Rempah",
+          "arabicTitle": "صَبَاحٌ نَشِيطٌ فِي سُوقِ التَّوَابِلِ",
+          "posterImage": "/images/unit19-tijarah.jpg",
+          "contextNote": "Klik kata untuk arti, tashrif fi'il, dan audio normal (1x) / lambat (0.75x).",
+          "paragraphs": [
+            {
+              "id": "u19-p1",
+              "speaker": "Narasi",
+              "fullArabic": "فِي الصَّبَاحِ الْبَاكِرِ فَتَحَ التُّجَّارُ دَكَاكِينَهُمْ، وَدَخَلَ الزَّبَائِنُ وَبَحَثُوا عَنِ التَّوَابِلِ وَالْقُمَاشِ.",
+              "fullIndonesian": "Di pagi buta para pedagang membuka toko mereka, lalu pelanggan masuk dan mencari rempah serta kain.",
+              "words": [
+                { "arabic": "فِي", "transliteration": "Fī", "meaning": "pada", "grammarTag": "Harf Jarr" },
+                { "arabic": "الصَّبَاحِ", "transliteration": "ash-shabāḥi", "meaning": "pagi", "grammarTag": "Majrur" },
+                { "arabic": "الْبَاكِرِ", "transliteration": "al-bākiri", "meaning": "dini / awal", "grammarTag": "Na'at" },
+                { "arabic": "فَتَحَ", "transliteration": "fataḥa", "meaning": "membuka", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "التُّجَّارُ", "transliteration": "at-tujjāru", "meaning": "para pedagang", "grammarTag": "Fa'il" },
+                { "arabic": "دَكَاكِينَهُمْ،", "transliteration": "dakākīnahum,", "meaning": "toko-toko mereka,", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "وَدَخَلَ", "transliteration": "wa dakhala", "meaning": "dan masuk", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "الزَّبَائِنُ", "transliteration": "az-zabā'inu", "meaning": "para pelanggan", "grammarTag": "Fa'il" },
+                { "arabic": "وَبَحَثُوا", "transliteration": "wa baḥatsū", "meaning": "dan mereka mencari", "grammarTag": "Madhi (هُمْ)" },
+                { "arabic": "عَنِ", "transliteration": "'ani", "meaning": "tentang", "grammarTag": "Harf Jarr" },
+                { "arabic": "التَّوَابِلِ", "transliteration": "at-tawābili", "meaning": "rempah-rempah", "grammarTag": "Majrur" },
+                { "arabic": "وَالْقُمَاشِ.", "transliteration": "wal-qumāsyi.", "meaning": "dan kain.", "grammarTag": "Athaf" }
+              ]
+            },
+            {
+              "id": "u19-p2",
+              "speaker": "Narasi",
+              "fullArabic": "وَصَلْنَا إِلَى دُكَّانِ الْعَمِّ سَالِمٍ، فَاخْتَارَتْ أُخْتِي سَلَّةً جَمِيلَةً، وَدَفَعْتُ أَنَا الثَّمَنَ نَقْدًا.",
+              "fullIndonesian": "Kami tiba di toko Paman Salim, lalu saudariku memilih sebuah keranjang indah, dan saya membayar harganya tunai.",
+              "words": [
+                { "arabic": "وَصَلْنَا", "transliteration": "Waṣalnā", "meaning": "kami telah tiba", "grammarTag": "Madhi (نَحْنُ)" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "ke", "grammarTag": "Harf Jarr" },
+                { "arabic": "دُكَّانِ", "transliteration": "dukkāni", "meaning": "toko", "grammarTag": "Mudhaf" },
+                { "arabic": "الْعَمِّ", "transliteration": "al-'ammi", "meaning": "Paman", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "سَالِمٍ،", "transliteration": "Sālimin,", "meaning": "Salim,", "grammarTag": "Badal" },
+                { "arabic": "فَاخْتَارَتْ", "transliteration": "fakhtārat", "meaning": "lalu ia (pr) memilih", "grammarTag": "Madhi (هِيَ)" },
+                { "arabic": "أُخْتِي", "transliteration": "ukhtī", "meaning": "saudariku", "grammarTag": "Fa'il" },
+                { "arabic": "سَلَّةً", "transliteration": "sallatan", "meaning": "keranjang", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "جَمِيلَةً،", "transliteration": "jamīlatan,", "meaning": "yang indah,", "grammarTag": "Na'at" },
+                { "arabic": "وَدَفَعْتُ", "transliteration": "wa dafa'tu", "meaning": "dan saya membayar", "grammarTag": "Madhi (أَنَا)" },
+                { "arabic": "أَنَا", "transliteration": "anā", "meaning": "saya (penegas)", "grammarTag": "Dhamir" },
+                { "arabic": "الثَّمَنَ", "transliteration": "ats-tsamana", "meaning": "harganya", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "نَقْدًا.", "transliteration": "naqdan.", "meaning": "secara tunai.", "grammarTag": "Hal" }
+              ]
+            },
+            {
+              "id": "u19-p3",
+              "speaker": "Narasi",
+              "fullArabic": "أَعْطَانَا التَّاجِرُ خَصْمًا طَيِّبًا وَفَاتُورَةً وَاضِحَةً، فَشَكَرْنَاهُ وَرَجَعْنَا مَسْرُورِينَ.",
+              "fullIndonesian": "Pedagang memberi kami diskon yang baik dan faktur yang jelas, maka kami berterima kasih padanya dan pulang dengan gembira.",
+              "words": [
+                { "arabic": "أَعْطَانَا", "transliteration": "A'ṭānā", "meaning": "ia memberi kami", "grammarTag": "Madhi + Objek" },
+                { "arabic": "التَّاجِرُ", "transliteration": "at-tājiru", "meaning": "pedagang", "grammarTag": "Fa'il" },
+                { "arabic": "خَصْمًا", "transliteration": "khashman", "meaning": "diskon", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "طَيِّبًا", "transliteration": "ṭayyiban", "meaning": "yang baik", "grammarTag": "Na'at" },
+                { "arabic": "وَفَاتُورَةً", "transliteration": "wa fātūratan", "meaning": "dan faktur", "grammarTag": "Athaf" },
+                { "arabic": "وَاضِحَةً،", "transliteration": "wāḍiḥatan,", "meaning": "yang jelas,", "grammarTag": "Na'at" },
+                { "arabic": "فَشَكَرْنَاهُ", "transliteration": "fasyakarnāhu", "meaning": "maka kami berterima kasih padanya", "grammarTag": "Madhi (نَحْنُ)" },
+                { "arabic": "وَرَجَعْنَا", "transliteration": "wa raja'nā", "meaning": "dan kami pulang", "grammarTag": "Madhi (نَحْنُ)" },
+                { "arabic": "مَسْرُورِينَ.", "transliteration": "masrūrīna.", "meaning": "dengan gembira.", "grammarTag": "Hal Jamak" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang dipilih oleh saudari narator (أُخْتِي) di toko Paman Salim?",
+            "options": [
+              { "id": "a", "label": "Sebuah keranjang yang indah (سَلَّةً جَمِيلَةً)" },
+              { "id": "b", "label": "Dua buah kunci apartemen" },
+              { "id": "c", "label": "Obat flu dan resep dokter" },
+              { "id": "d", "label": "Tiket kereta cepat" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«فَاخْتَارَتْ أُخْتِي سَلَّةً جَمِيلَةً» = lalu saudariku memilih sebuah keranjang indah."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u19-n6-s2",
+          "prompt": "Kalam: Ceritakan aktivitas belanja lampau dengan beragam subjek:",
+          "arabicPhrase": "ذَهَبْنَا إِلَى السُّوقِ، فَاِشْتَرَتْ أُمِّي فَوَاكِهَ وَدَفَعْتُ أَنَا الْفَاتُورَةَ",
+          "transliteration": "Dzahabnā ilas-sūqi, fasytarat ummī fawākiha wa dafa'tu anal-fātūrata",
+          "indonesianMeaning": "Kami pergi ke pasar, lalu ibuku membeli buah-buahan dan saya membayar fakturnya",
+          "acceptableNormalized": ["ذهبنا الى السوق", "فاشترت امي فواكه", "ودفعت انا الفاتورة", "الفاتورة"],
+          "grammarNote": "Hebat! Anda merangkai نَحْنُ (ذَهَبْنَا), هِيَ (اشْتَرَتْ), dan أَنَا (دَفَعْتُ) dalam satu kalimat."
+        }
+      ]
+    },
+    {
+      "id": "u19-n7",
+      "unitId": "u19",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 19 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ التَّاسِعَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 19 tanpa hint (Tashrif Fi'il Madhi & ت vs ة). Skor ≥80% membuka Unit 20.",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu tentukan siapa pelakunya:",
+          "audioText": "دَخَلُوا الدُّكَّانَ وَاشْتَرَوْا بَضَائِعَ كَثِيرَةً",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Mereka (هُمْ) masuk toko dan membeli banyak barang" },
+            { "id": "b", "label": "Saya (أَنَا) masuk toko dan menjual buku" },
+            { "id": "c", "label": "Dia perempuan (هِيَ) pulang dari pasar" },
+            { "id": "d", "label": "Kami (نَحْنُ) membuka toko pagi ini" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "دَخَلُوا dan اشْتَرَوْا keduanya berakhiran ـوا (pelaku هُمْ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u19-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah Tashrif Madhi",
+          "prompt": "Pilih kalimat dengan Tashrif Fi'il Madhi dan ejaan ت/ة yang tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "نَحْنُ ذَهَبْنَا إِلَى السُّوقِ، وَخَوْلَةُ اشْتَرَتْ حَقِيبَةً" },
+            { "id": "b", "label": "Opsi B", "arabic": "نَحْنُ ذَهَبُوا إِلَى السُّوقِ، وَخَوْلَةُ اشْتَرَةْ حَقِيبَتً" },
+            { "id": "c", "label": "Opsi C", "arabic": "نَحْنُ ذَهَبْتُ إِلَى السُّوقِ، وَخَوْلَةُ اشْتَرَى حَقِيبَةً" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَنْتِ دَفَعْتَ الْفَاتُورَتَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَحْنُ ذَهَبْنَا + خَوْلَةُ اشْتَرَتْ (ت maftuhah) + حَقِيبَةً (ة marbuthah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u19-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla' A2 (ت vs ة)",
+          "prompt": "Ketik kalimat «اِشْتَرَتْ حَقِيبَةً» (dia perempuan membeli tas — perhatikan ت dan ة tanpa hint):",
+          "audioText": "اِشْتَرَتْ حَقِيبَةً",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "اِشْتَرَتْ حَقِيبَةً",
+          "acceptableAnswers": ["اشترت حقيبة", "اِشْتَرَتْ حَقِيبَةً"],
+          "grammarNote": "اِشْتَرَتْ (hamzah washal ا + ت maftuhah) + حَقِيبَةً (ة marbuthah)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u19-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Pedagang itu menjual kain dan mengambil uang.",
+          "hideHints": true,
+          "correctTokens": ["بَاعَ", "التَّاجِرُ", "الْقُمَاشَ", "وَأَخَذَ", "النُّقُودَ"],
+          "distractorTokens": ["بَاعَتْ", "بَاعُوا", "النُّقُودُ"],
+          "grammarNote": "بَاعَ + التَّاجِرُ + الْقُمَاشَ + وَأَخَذَ + النُّقُودَ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u19-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan kalimat transaksi berikut:",
+          "arabicPhrase": "دَفَعْنَا الثَّمَنَ وَأَخَذْنَا الْفَاتُورَةَ مِنَ التَّاجِرِ",
+          "transliteration": "Dafa'nats-tsamana wa akhadznal-fātūrata minat-tājiri",
+          "indonesianMeaning": "Kami telah membayar harganya dan mengambil faktur dari pedagang",
+          "hideHints": true,
+          "acceptableNormalized": ["دفعنا الثمن", "واخذنا الفاتورة", "من التاجر", "الفاتورة"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Unit 20: Surat & Komunikasi."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <!-- Warm ivory room background -->
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="365" width="960" height="175" fill="#f1e8d6"/>
+  <line x1="0" y1="365" x2="960" y2="365" stroke="#d6ccb8" stroke-width="2"/>
+
+  <!-- Sunlit decorative Arabesque arched window -->
+  <path d="M350 315 V170 C350 92 412 52 480 52 C548 52 610 92 610 170 V315 Z" fill="#f6f1e6" stroke="#1b4332" stroke-width="4"/>
+  <path d="M372 315 V174 C372 110 422 76 480 76 C538 76 588 110 588 174 V315 Z" fill="#fcfaf5" stroke="#d6ccb8" stroke-width="2.5"/>
+  <line x1="480" y1="76" x2="480" y2="315" stroke="#d6ccb8" stroke-width="2.5"/>
+  <line x1="372" y1="205" x2="588" y2="205" stroke="#d6ccb8" stroke-width="2.5"/>
+  <!-- Soft botanical leaves outside arch -->
+  <ellipse cx="426" cy="260" rx="22" ry="11" transform="rotate(-25 426 260)" fill="#a8c9b8"/>
+  <ellipse cx="448" cy="238" rx="18" ry="9" transform="rotate(20 448 238)" fill="#1b4332" opacity="0.28"/>
+  <ellipse cx="534" cy="254" rx="24" ry="11" transform="rotate(22 534 254)" fill="#a8c9b8"/>
+  <ellipse cx="514" cy="228" rx="16" ry="8" transform="rotate(-18 514 228)" fill="#1b4332" opacity="0.25"/>
+
+  <!-- Side woven majlis floor cushions -->
+  <rect x="82" y="340" width="175" height="62" rx="18" fill="#1b4332" stroke="#122e22" stroke-width="3"/>
+  <path d="M108 371 L126 355 L144 371 L126 387 Z M156 371 L174 355 L192 371 L174 387 Z M204 371 L222 355 L240 371 L222 387 Z" fill="#f6f1e6" opacity="0.4"/>
+  <rect x="92" y="294" width="128" height="48" rx="14" fill="#9a4e1c" stroke="#723813" stroke-width="3"/>
+
+  <rect x="703" y="340" width="175" height="62" rx="18" fill="#1b4332" stroke="#122e22" stroke-width="3"/>
+  <path d="M729 371 L747 355 L765 371 L747 387 Z M777 371 L795 355 L813 371 L795 387 Z M825 371 L843 355 L861 371 L843 387 Z" fill="#f6f1e6" opacity="0.4"/>
+  <rect x="740" y="294" width="128" height="48" rx="14" fill="#9a4e1c" stroke="#723813" stroke-width="3"/>
+
+  <!-- Geometric woven carpet -->
+  <rect x="195" y="428" width="570" height="72" rx="10" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2.5"/>
+  <rect x="215" y="440" width="530" height="48" rx="6" fill="none" stroke="#1b4332" stroke-width="2" stroke-dasharray="10 8"/>
+
+  <!-- Low carved wooden majlis hospitality table -->
+  <rect x="305" y="378" width="350" height="22" rx="6" fill="#9a4e1c" stroke="#5b2d0f" stroke-width="3"/>
+  <rect x="332" y="400" width="20" height="58" rx="4" fill="#723813"/>
+  <rect x="608" y="400" width="20" height="58" rx="4" fill="#723813"/>
+  <path d="M352 408 Q480 434 608 408" stroke="#723813" stroke-width="5" fill="none"/>
+
+  <!-- Brass serving tray -->
+  <ellipse cx="480" cy="376" rx="135" ry="12" fill="#e6d3b3" stroke="#9a4e1c" stroke-width="2.5"/>
+
+  <!-- Traditional Arabic coffee pot (Dallah) -->
+  <path d="M404 372 C394 344 398 314 416 302 C412 288 418 274 428 268 C438 274 444 288 440 302 C458 314 462 344 452 372 Z" fill="#c78a47" stroke="#723813" stroke-width="3"/>
+  <!-- Dallah lid finial -->
+  <path d="M428 248 L434 268 L422 268 Z" fill="#9a4e1c" stroke="#723813" stroke-width="2"/>
+  <!-- Dallah spout -->
+  <path d="M403 324 C378 314 366 292 362 276 C375 288 388 298 408 308" fill="#c78a47" stroke="#723813" stroke-width="2.5"/>
+  <!-- Dallah handle -->
+  <path d="M452 308 C474 304 478 346 454 352" fill="none" stroke="#723813" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Two traditional finjan coffee cups -->
+  <path d="M492 350 H520 L515 373 H497 Z" fill="#fcfaf5" stroke="#1b4332" stroke-width="2.5"/>
+  <line x1="494" y1="358" x2="518" y2="358" stroke="#9a4e1c" stroke-width="2"/>
+  <path d="M532 350 H560 L555 373 H537 Z" fill="#fcfaf5" stroke="#1b4332" stroke-width="2.5"/>
+  <line x1="534" y1="358" x2="558" y2="358" stroke="#9a4e1c" stroke-width="2"/>
+
+  <!-- Small plate of dates -->
+  <ellipse cx="590" cy="370" rx="28" ry="7" fill="#fcfaf5" stroke="#1b4332" stroke-width="2"/>
+  <ellipse cx="582" cy="364" rx="8" ry="4.5" fill="#723813"/>
+  <ellipse cx="595" cy="363" rx="8" ry="4.5" fill="#9a4e1c"/>
+  <ellipse cx="588" cy="358" rx="7.5" ry="4" fill="#5b2d0f"/>
+
+  <!-- Hanging lantern accents -->
+  <line x1="210" y1="0" x2="210" y2="96" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M194 114 L210 96 L226 114 L222 152 H198 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2.5"/>
+  <circle cx="210" cy="130" r="8" fill="#9a4e1c" opacity="0.35"/>
+
+  <line x1="750" y1="0" x2="750" y2="96" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M734 114 L750 96 L766 114 L762 152 H738 Z" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2.5"/>
+  <circle cx="750" cy="130" r="8" fill="#9a4e1c" opacity="0.35"/>
+</svg>

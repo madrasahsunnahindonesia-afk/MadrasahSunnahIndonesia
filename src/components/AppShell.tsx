@@ -203,11 +203,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                           const selected = sec.id === activeSection.id;
                           const secUnlocked = isSectionUnlocked(sec.id);
                           const statusLabel =
-                            sec.status === "active"
-                              ? "AKTIF"
+                            sec.status === "preview"
+                              ? "PRATINJAU"
                               : secUnlocked
-                                ? "TERBUKA"
-                                : "PRATINJAU";
+                                ? "AKTIF"
+                                : "TERKUNCI";
                           return (
                             <button
                               key={sec.id}
@@ -229,9 +229,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                                 </span>
                                 <span
                                   className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                                    sec.status === "active" || secUnlocked
+                                    sec.status === "active" && secUnlocked
                                       ? "bg-[#1b4332] text-[#fcfaf5]"
-                                      : "bg-[#f6f1e6] text-[#5c6660] border border-[#d6ccb8]"
+                                      : sec.status === "active"
+                                        ? "bg-[#f9efe6] text-[#9a4e1c] border border-[#dfbfa6]"
+                                        : "bg-[#f6f1e6] text-[#5c6660] border border-[#d6ccb8]"
                                   }`}
                                 >
                                   {statusLabel}

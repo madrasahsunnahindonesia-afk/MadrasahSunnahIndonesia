@@ -1,0 +1,720 @@
+{
+  "unitId": "u17",
+  "unitNumber": 17,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الرِّحْلَةُ وَالْمُوَاصَلَاتُ",
+  "indonesianTitle": "Perjalanan & Transportasi",
+  "guidebook": {
+    "unitId": "u17",
+    "arabicTitle": "الرِّحْلَةُ وَالْمُوَاصَلَاتُ",
+    "indonesianTitle": "Panduan Unit 17 · Perjalanan & Transportasi",
+    "overview": "Unit 17 membawa Anda ke suasana bandara, stasiun kereta, dan transportasi umum (الْمَحَطَّةُ، الْقِطَارُ، الرَّصِيفُ، التَّذْكِرَةُ) dengan membedah kaidah Kana wa Akhawatuha (كَانَ 'dahulu/tadi', لَيْسَ 'bukan/tidak', أَصْبَحَ 'menjadi') yang merupakan kebalikan tepat dari Inna.",
+    "phrases": [
+      {
+        "arabic": "كَانَ الْقِطَارُ سَرِيعًا وَمُرِيحًا",
+        "transliteration": "Kānal-qithāru sarī'an wa murīḥan",
+        "indonesian": "Kereta itu tadi cepat dan nyaman",
+        "usage": "كَانَ membiarkan subjek dhammah (الْقِطَارُ) & menashabkan predikat (سَرِيعًا)"
+      },
+      {
+        "arabic": "لَيْسَ الْمَطَارُ بَعِيدًا عَنِ الْمَدِينَةِ",
+        "transliteration": "Laisal-mathāru ba'īdan 'anil-madīnati",
+        "indonesian": "Bandara itu tidak jauh dari kota",
+        "usage": "لَيْسَ = bukan/tidak (menyangkal kalimat nominal; predikat berfathah)"
+      },
+      {
+        "arabic": "أَصْبَحَ السَّفَرُ سَهْلًا بِالْقِطَارِ السَّرِيعِ",
+        "transliteration": "Ashbaḥas-safaru sahlan bil-qithāris-sarī'i",
+        "indonesian": "Perjalanan kini menjadi mudah dengan kereta cepat",
+        "usage": "أَصْبَحَ = menjadi (diawali hamzah qatha' atas أ)"
+      },
+      {
+        "arabic": "لَيْسَتِ التَّذْكِرَةُ غَالِيَةً الْيَوْمَ",
+        "transliteration": "Laisatit-tadzkiratu ghāliyatan al-yauma",
+        "indonesian": "Tiket itu tidak mahal hari ini",
+        "usage": "Untuk subjek mu'annats (التَّذْكِرَةُ), gunakan لَيْسَتْ / كَانَتْ / أَصْبَحَتْ"
+      },
+      {
+        "arabic": "يُغَادِرُ الْقِطَارُ مِنَ الرَّصِيفِ الرَّابِعِ فِي الْمَوْعِدِ",
+        "transliteration": "Yughādirul-qithāru minar-rashīfir-rābi'i fil-mau'idi",
+        "indonesian": "Kereta berangkat dari peron keempat tepat waktu",
+        "usage": "الرَّصِيفُ = peron, الْبَوَّابَةُ = gerbang (gate), الْمَوْعِدُ = jadwal"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Kana wa Akhawatuha (كَانَ، لَيْسَ، أَصْبَحَ)",
+      "explanation": "Kana wa Akhawatuha (كَانَ 'tadi/dahulu', لَيْسَ 'bukan/tidak', أَصْبَحَ 'menjadi') bekerja berkebalikan dari Inna: kata pertama (Isim) tetap DHAMMAH (U), sedangkan kata kedua (Khabar) berubah menjadi FATHAH (A). Untuk subjek mu'annats, tambah تْ di ujungnya: كَانَتْ، لَيْسَتْ، أَصْبَحَتْ.",
+      "colLeftHeader": "Kalimat Asal (U · U)",
+      "colRightHeader": "Sesudah كَانَ / لَيْسَ / أَصْبَحَ (U · A)",
+      "rows": [
+        {
+          "label": "كَانَ (lampau)",
+          "masculine": "الْقِطَارُ سَرِيعٌ",
+          "masculineMeaning": "kereta itu cepat",
+          "feminine": "كَانَ الْقِطَارُ سَرِيعًا",
+          "feminineMeaning": "kereta itu tadi cepat"
+        },
+        {
+          "label": "لَيْسَ (sangkal)",
+          "masculine": "الْمَطَارُ بَعِيدٌ",
+          "masculineMeaning": "bandara itu jauh",
+          "feminine": "لَيْسَ الْمَطَارُ بَعِيدًا",
+          "feminineMeaning": "bandara itu tidak jauh"
+        },
+        {
+          "label": "أَصْبَحَ (menjadi)",
+          "masculine": "السَّفَرُ سَهْلٌ",
+          "masculineMeaning": "perjalanan mudah",
+          "feminine": "أَصْبَحَ السَّفَرُ سَهْلًا",
+          "feminineMeaning": "perjalanan menjadi mudah"
+        },
+        {
+          "label": "Mu'annats (ـتْ)",
+          "masculine": "الرِّحْلَةُ مُتْعِبَةٌ",
+          "masculineMeaning": "perjalanan melelahkan",
+          "feminine": "لَيْسَتِ الرِّحْلَةُ مُتْعِبَةً",
+          "feminineMeaning": "perjalanan itu tidak melelahkan"
+        }
+      ],
+      "memoryTip": "Hafalkan pasangan kontras A2: إِنَّ = A–U (إِنَّ الطَّبِيبَ مَاهِرٌ), sedangkan كَانَ / لَيْسَ / أَصْبَحَ = U–A (كَانَ الْقِطَارُ سَرِيعًا)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 17 (Imla' A2)",
+      "letters": ["كَانَ", "لَيْسَ", "أَصْبَحَ", "سَرِيعًا"],
+      "joinExample": "كَانَ الْقِطَارُ سَرِيعًا · لَيْسَ الْمَطَارُ بَعِيدًا",
+      "note": "Perhatikan hamzah atas (أ) pada أَصْبَحَ, huruf mad ya' pada سَرِيعًا/بَعِيدًا, serta alif tanwin fathah di akhir khabar mudzakkar."
+    },
+    "culturalNote": "Pengumuman di bandara dan kereta cepat di Timur Tengah (seperti Haramain High-Speed Railway) selalu disampaikan dalam Bahasa Arab Fusha yang jernih."
+  },
+  "nodes": [
+    {
+      "id": "u17-n1",
+      "unitId": "u17",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Pengumuman Stasiun & Bandara",
+      "arabicTitle": "الِاسْتِمَاعُ: فِي الْمَحَطَّةِ وَالْمَطَارِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak pengumuman stasiun dan percakapan penumpang memakai كَانَ، لَيْسَ، أَصْبَحَ + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u17-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Pengumuman Kereta Cepat & Terminal Bandara",
+          "subtitle": "Perhatikan penggunaan كَانَ، لَيْسَ، أَصْبَحَ dan khabar fathah-nya.",
+          "posterImage": "/images/unit17-rihlah.jpg",
+          "durationLabel": "0:56",
+          "dialogLines": [
+            {
+              "id": "u17d1",
+              "speaker": "Pengumuman Stasiun",
+              "speakerRole": "narrator",
+              "arabic": "أَيُّهَا الْمُسَافِرُونَ الْكِرَامُ، يُغَادِرُ الْقِطَارُ السَّرِيعُ إِلَى الْمَدِينَةِ مِنَ الرَّصِيفِ الثَّالِثِ.",
+              "transliteration": "Ayyuhal-musāfirūnal-kirāmu, yughādirul-qithārus-sarī'u ilal-Madīnati minar-rashīfits-tsālitsi.",
+              "indonesian": "Para penumpang yang terhormat, kereta cepat menuju Madinah berangkat dari peron ketiga.",
+              "durationSec": 6,
+              "highlightToken": "الرَّصِيفِ"
+            },
+            {
+              "id": "u17d2",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "الْحَمْدُ لِلّٰهِ، لَيْسَ الرَّصِيفُ بَعِيدًا عَنِ الْبَوَّابَةِ الرَّئِيسِيَّةِ.",
+              "transliteration": "Al-ḥamdulillāh, laisar-rashīfu ba'īdan 'anil-bawwābatir-ra'īsiyyati.",
+              "indonesian": "Alhamdulillah, peronnya tidak jauh dari gerbang utama.",
+              "durationSec": 5,
+              "highlightToken": "لَيْسَ"
+            },
+            {
+              "id": "u17d3",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "فِي الْمَاضِي كَانَ السَّفَرُ طَوِيلًا، أَمَّا الْيَوْمَ فَقَدْ أَصْبَحَ السَّفَرُ سَهْلًا وَمُرِيحًا.",
+              "transliteration": "Fil-māḍī kānas-safaru thawīlan, ammal-yauma faqad ashbaḥas-safaru sahlan wa murīḥan.",
+              "indonesian": "Dahulu perjalanan itu panjang, adapun hari ini perjalanan telah menjadi mudah dan nyaman.",
+              "durationSec": 6,
+              "highlightToken": "أَصْبَحَ"
+            },
+            {
+              "id": "u17d4",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "صَحِيحٌ، وَكَانَتِ الْحَافِلَةُ إِلَى الْمَطَارِ مُنْتَظِمَةً جِدًّا.",
+              "transliteration": "Shaḥīḥun, wa kānatil-ḥāfilatu ilal-mathāri muntaẓimatan jiddan.",
+              "indonesian": "Benar, dan bus menuju bandara tadi juga sangat tepat waktu.",
+              "durationSec": 5,
+              "highlightToken": "كَانَتِ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Dari peron berapakah kereta cepat menuju Madinah berangkat?",
+          "arabicPrompt": "مِنَ الرَّصِيفِ الثَّالِثِ",
+          "audioText": "يُغَادِرُ الْقِطَارُ السَّرِيعُ مِنَ الرَّصِيفِ الثَّالِثِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Peron ketiga (الرَّصِيفُ الثَّالِثُ)" },
+            { "id": "b", "label": "Peron pertama" },
+            { "id": "c", "label": "Gerbang kelima" },
+            { "id": "d", "label": "Lantai kedua" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الرَّصِيفُ = peron stasiun, الثَّالِثُ = ketiga.",
+          "weakWordRef": {
+            "id": "ww-u17-laisa",
+            "unitId": "u17",
+            "arabic": "لَيْسَ الْمَطَارُ بَعِيدًا",
+            "transliteration": "Laisal-mathāru ba'īdan",
+            "meaning": "Bandara itu tidak jauh",
+            "grammarNote": "لَيْسَ menafikan kalimat nominal dengan pola U–A (الْمَطَارُ dhammah, بَعِيدًا fathah).",
+            "distractorMeanings": ["Bandara itu sangat jauh", "Sungguh bandara itu dekat", "Kami telah tiba di stasiun"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa arti dari «أَصْبَحَ السَّفَرُ سَهْلًا»?",
+          "arabicPrompt": "أَصْبَحَ السَّفَرُ سَهْلًا",
+          "audioText": "أَصْبَحَ السَّفَرُ سَهْلًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Perjalanan telah menjadi mudah" },
+            { "id": "b", "label": "Perjalanan tidak sulit" },
+            { "id": "c", "label": "Saya berangkat pagi hari" },
+            { "id": "d", "label": "Tiket kereta sangat murah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَصْبَحَ = menjadi (termasuk saudara كَانَ sehingga سَهْلًا berfathah tanwin)."
+        }
+      ]
+    },
+    {
+      "id": "u17-n2",
+      "unitId": "u17",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ السَّفَرِ وَالْمُوَاصَلَاتِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kuasai kosakata transportasi & susun kalimat berpola كَانَ / لَيْسَ / أَصْبَحَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio transportasi berikut lalu pilih artinya:",
+          "arabicPrompt": "الْحَافِلَةُ وَالْقِطَارُ",
+          "audioText": "الْحَافِلَةُ وَالْقِطَارُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Bus dan kereta api" },
+            { "id": "b", "label": "Sepeda dan perahu" },
+            { "id": "c", "label": "Paspor dan koper" },
+            { "id": "d", "label": "Apotek dan rumah sakit" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْحَافِلَةُ = bus, الْقِطَارُ = kereta api, الطَّائِرَةُ = pesawat, سَيَّارَةُ الْأُجْرَةِ = taksi.",
+          "weakWordRef": {
+            "id": "ww-u17-asbaha",
+            "unitId": "u17",
+            "arabic": "أَصْبَحَ السَّفَرُ سَهْلًا",
+            "transliteration": "Ashbaḥas-safaru sahlan",
+            "meaning": "Perjalanan menjadi mudah",
+            "grammarNote": "أَصْبَحَ (hamzah qatha' أ) bermakna 'menjadi' dan menashabkan khabar-nya.",
+            "distractorMeanings": ["Perjalanan telah batal", "Pagi yang cerah", "Kereta berhenti di peron"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u17-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat sangkal dengan لَيْسَ dari kanan ke kiri:",
+          "sourceSentence": "Bandara itu tidak jauh dari kota.",
+          "audioText": "لَيْسَ الْمَطَارُ بَعِيدًا عَنِ الْمَدِينَةِ",
+          "correctTokens": ["لَيْسَ", "الْمَطَارُ", "بَعِيدًا", "عَنِ", "الْمَدِينَةِ"],
+          "distractorTokens": ["بَعِيدٌ", "لَيْسَتْ", "الْمَطَارَ"],
+          "grammarNote": "لَيْسَ + الْمَطَارُ (dhammah) + بَعِيدًا (fathah tanwin) + عَنِ الْمَدِينَةِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari مَوْعِدُ الْإِقْلَاعِ وَالْوُصُولِ?",
+          "arabicPrompt": "مَوْعِدُ الْإِقْلَاعِ وَالْوُصُولِ",
+          "audioText": "مَوْعِدُ الْإِقْلَاعِ وَالْوُصُولِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jadwal lepas landas (keberangkatan) dan kedatangan" },
+            { "id": "b", "label": "Harga tiket dan biaya hotel" },
+            { "id": "c", "label": "Nama pengemudi dan nomor kursi" },
+            { "id": "d", "label": "Ruang tunggu dan kafe bandara" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْإِقْلَاعُ = lepas landas, الْوُصُولُ = kedatangan, رَقْمُ الْمَقْعَدِ = nomor kursi."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u17-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat mu'annats dengan لَيْسَتْ berikut:",
+          "sourceSentence": "Tiket itu tidak mahal.",
+          "audioText": "لَيْسَتِ التَّذْكِرَةُ غَالِيَةً",
+          "correctTokens": ["لَيْسَتِ", "التَّذْكِرَةُ", "غَالِيَةً"],
+          "distractorTokens": ["لَيْسَ", "غَالِيَةٌ", "التَّذْكِرَةَ"],
+          "grammarNote": "التَّذْكِرَةُ mu'annats → pakai لَيْسَتْ, dan khabar-nya manshub غَالِيَةً."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio berikut lalu pilih artinya:",
+          "arabicPrompt": "كَانَتِ الرِّحْلَةُ مُمْتِعَةً",
+          "audioText": "كَانَتِ الرِّحْلَةُ مُمْتِعَةً",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Perjalanan itu tadi menyenangkan" },
+            { "id": "b", "label": "Perjalanan itu tidak aman" },
+            { "id": "c", "label": "Pesawat itu terlambat dua jam" },
+            { "id": "d", "label": "Koper saya tertinggal di stasiun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَانَتْ (mu'annats) + الرِّحْلَةُ (dhammah) + مُمْتِعَةً (fathah tanwin)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Kosakata · 6/6",
+          "prompt": "Di bandara, tempat masuk penumpang menuju pesawat (Boarding Gate) disebut:",
+          "options": [
+            { "id": "a", "label": "Gerbang keberangkatan", "arabic": "بَوَّابَةُ الصُّعُودِ" },
+            { "id": "b", "label": "Kamar tidur", "arabic": "غُرْفَةُ النَّوْمِ" },
+            { "id": "c", "label": "Resep dokter", "arabic": "الْوَصْفَةُ الطِّبِّيَّةُ" },
+            { "id": "d", "label": "Jadwal pelajaran", "arabic": "جَدْوَلُ الدُّرُوسِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بَوَّابَةُ الصُّعُودِ = boarding gate, حَقِيبَةُ السَّفَرِ = koper perjalanan."
+        }
+      ]
+    },
+    {
+      "id": "u17-n3",
+      "unitId": "u17",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: كَانَ وَأَخَوَاتُهَا",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Bedah kontras كَانَ، لَيْسَ، أَصْبَحَ (U–A) dibandingkan إِنَّ (A–U).",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u17-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 17 (A2)",
+          "title": "Kana wa Akhawatuha (كَانَ، لَيْسَ، أَصْبَحَ)",
+          "arabicTitle": "كَانَ، لَيْسَ، أَصْبَحَ — تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ",
+          "posterImage": "/images/unit17-rihlah.jpg",
+          "videoLines": [
+            {
+              "id": "u17g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "عَمَلُ «كَانَ وَأَخَوَاتِهَا» عَكْسُ «إِنَّ»: تَرْفَعُ الِاسْمَ بِالضَّمَّةِ وَتَنْصِبُ الْخَبَرَ بِالْفَتْحَةِ.",
+              "transliteration": "'Amalu 'kāna wa akhawātihā' 'aksu 'inna': tarfa'ul-isma biḍ-ḍammati wa tanshibul-khabara bil-fatḥati.",
+              "indonesian": "Cara kerja Kana wa Akhawatuha adalah kebalikan Inna: merafa'kan isim (dhammah) dan menashabkan khabar (fathah).",
+              "durationSec": 6,
+              "highlightToken": "تَنْصِبُ الْخَبَرَ"
+            },
+            {
+              "id": "u17g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "نَقُولُ: كَانَ الْقِطَارُ سَرِيعًا، وَلَيْسَ الْمَطَارُ بَعِيدًا، وَأَصْبَحَتِ الْمُوَاصَلَاتُ مُرِيحَةً.",
+              "transliteration": "Naqūlu: kānal-qithāru sarī'an, wa laisal-mathāru ba'īdan, wa ashbaḥatil-muwāshalātu murīḥatan.",
+              "indonesian": "Kita ucapkan: kereta itu tadi cepat, bandara tidak jauh, dan transportasi telah menjadi nyaman.",
+              "durationSec": 6,
+              "highlightToken": "أَصْبَحَتِ"
+            }
+          ],
+          "ruleTitle": "Pola U–A & Penyesuaian Gender (ـتْ)",
+          "ruleSummary": "كَانَ menyatakan waktu lampau, لَيْسَ menyangkal keadaan ('tidak/bukan'), dan أَصْبَحَ menyatakan perubahan keadaan ('menjadi'). Semuanya termasuk Fi'il Nasikh sehingga berubah bentuk mengikuti subjek: كَانَ / كَانَتْ / كُنْتُ، لَيْسَ / لَيْسَتْ / لَسْتُ، أَصْبَحَ / أَصْبَحَتْ.",
+          "colLeftHeader": "Mudzakkar (هُوَ)",
+          "colRightHeader": "Mu'annats (هِيَ + تْ)",
+          "comparisons": [
+            {
+              "label": "كَانَ (lampau)",
+              "masculine": "كَانَ الْقِطَارُ سَرِيعًا",
+              "masculineMeaning": "kereta itu cepat",
+              "feminine": "كَانَتِ الطَّائِرَةُ سَرِيعَةً",
+              "feminineMeaning": "pesawat itu cepat"
+            },
+            {
+              "label": "لَيْسَ (sangkal)",
+              "masculine": "لَيْسَ الرَّصِيفُ بَعِيدًا",
+              "masculineMeaning": "peron itu tidak jauh",
+              "feminine": "لَيْسَتِ الْمَحَطَّةُ بَعِيدَةً",
+              "feminineMeaning": "stasiun itu tidak jauh"
+            },
+            {
+              "label": "أَصْبَحَ (menjadi)",
+              "masculine": "أَصْبَحَ السَّفَرُ سَهْلًا",
+              "masculineMeaning": "perjalanan menjadi mudah",
+              "feminine": "أَصْبَحَتِ الرِّحْلَةُ سَهْلَةً",
+              "feminineMeaning": "wisata itu menjadi mudah"
+            }
+          ],
+          "keyTakeaway": "Perhatikan alif tanwin fathah pada khabar mudzakkar (سَرِيعًا، بَعِيدًا، سَهْلًا), sedangkan pada mu'annats bertak marbuthah TIDAK ditambah alif (سَرِيعَةً، بَعِيدَةً)!"
+        }
+      ]
+    },
+    {
+      "id": "u17-n4",
+      "unitId": "u17",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ كَانَ وَلَيْسَ وَأَصْبَحَ",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Latih i'rab U–A dan keselarasan gender pada كَانَ، لَيْسَ، dan أَصْبَحَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi Khabar لَيْسَ: «لَيْسَ الطَّرِيقُ ___ الْيَوْمَ.» (macet/ramai)",
+          "arabicPrompt": "لَيْسَ الطَّرِيقُ ___ الْيَوْمَ.",
+          "options": [
+            { "id": "a", "label": "Manshub fathah tanwin", "arabic": "مُزْدَحِمًا" },
+            { "id": "b", "label": "Dhammah tanwin", "arabic": "مُزْدَحِمٌ" },
+            { "id": "c", "label": "Kasrah tanwin", "arabic": "مُزْدَحِمٍ" },
+            { "id": "d", "label": "Mu'annats", "arabic": "مُزْدَحِمَةً" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Khabar لَيْسَ wajib manshub: لَيْسَ الطَّرِيقُ مُزْدَحِمًا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Pilih bentuk yang sesuai untuk subjek mu'annats: «___ الْحَافِلَةُ نَظِيفَةً.»",
+          "arabicPrompt": "___ الْحَافِلَةُ نَظِيفَةً.",
+          "options": [
+            { "id": "a", "label": "Mu'annats (ـتْ)", "arabic": "كَانَتِ" },
+            { "id": "b", "label": "Mudzakkar", "arabic": "كَانَ" },
+            { "id": "c", "label": "Huruf nasikh", "arabic": "إِنَّ" },
+            { "id": "d", "label": "Untuk saya", "arabic": "كُنْتُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْحَافِلَةُ (bus) adalah mu'annats sehingga memakai كَانَتْ (dibaca كَانَتِ saat sambung)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Bandingkan إِنَّ dan أَصْبَحَ! Manakah pasangan kalimat yang KEDUANYA tepat?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "إِنَّ الْقِطَارَ سَرِيعٌ · أَصْبَحَ الْقِطَارُ سَرِيعًا" },
+            { "id": "b", "label": "Opsi B", "arabic": "إِنَّ الْقِطَارُ سَرِيعًا · أَصْبَحَ الْقِطَارَ سَرِيعٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "إِنَّ الْقِطَارُ سَرِيعٌ · أَصْبَحَ الْقِطَارُ سَرِيعٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "إِنَّ الْقِطَارَ سَرِيعًا · أَصْبَحَ الْقِطَارَ سَرِيعًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِنَّ = A–U (الْقِطَارَ سَرِيعٌ); أَصْبَحَ = U–A (الْقِطَارُ سَرِيعًا)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Lengkapi sangkal mu'annats: «___ التَّذْكِرَةُ غَالِيَةً.» (tidak)",
+          "arabicPrompt": "___ التَّذْكِرَةُ غَالِيَةً.",
+          "options": [
+            { "id": "a", "label": "Tidak (mu'annats)", "arabic": "لَيْسَتِ" },
+            { "id": "b", "label": "Tidak (mudzakkar)", "arabic": "لَيْسَ" },
+            { "id": "c", "label": "Semoga", "arabic": "لَعَلَّ" },
+            { "id": "d", "label": "Akan tetapi", "arabic": "لٰكِنَّ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "التَّذْكِرَةُ mu'annats → لَيْسَتِ التَّذْكِرَةُ غَالِيَةً."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Apa arti dari «أَصْبَحَ الْمَطَارُ قَرِيبًا بِالْقِطَارِ»?",
+          "arabicPrompt": "أَصْبَحَ الْمَطَارُ قَرِيبًا بِالْقِطَارِ",
+          "options": [
+            { "id": "a", "label": "Bandara kini menjadi dekat dengan kereta" },
+            { "id": "b", "label": "Bandara bukan di dekat stasiun kereta" },
+            { "id": "c", "label": "Bandara tutup pada pagi hari" },
+            { "id": "d", "label": "Kereta itu sangat mahal harganya" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَصْبَحَ = menjadi, الْمَطَارُ = bandara (dhammah), قَرِيبًا = dekat (fathah)."
+        }
+      ]
+    },
+    {
+      "id": "u17-n5",
+      "unitId": "u17",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah A2 · Imla' كَانَ & لَيْسَ",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ كَانَ وَلَيْسَ",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Ketik kalimat كَانَ، لَيْسَ، dan أَصْبَحَ memakai Keyboard Arab A2 (perhatikan hamzah أ dan mad ي/ا).",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u17-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Imla' كَانَ · 1/3",
+          "prompt": "Dengarkan audio lalu ketik kalimat dengan كَانَ berikut (perhatikan mad ا pada كَانَ dan الْقِطَارُ serta mad ي pada سَرِيعًا):",
+          "audioText": "كَانَ الْقِطَارُ سَرِيعًا",
+          "indonesianHint": "Kereta itu tadi cepat (كَانَ الْقِطَارُ سَرِيعًا)",
+          "strictSpelling": true,
+          "expectedArabic": "كَانَ الْقِطَارُ سَرِيعًا",
+          "acceptableAnswers": ["كان القطار سريعا", "كَانَ الْقِطَارُ سَرِيعًا"],
+          "grammarNote": "كَانَ الْقِطَارُ سَرِيعًا — khabar mudzakkar manshub ditutup alif tanwin (سَرِيعًا)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u17-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Imla' لَيْسَ · 2/3",
+          "prompt": "Dengarkan audio kalimat sangkal dengan لَيْسَ lalu ketik tepat:",
+          "audioText": "لَيْسَ الْمَطَارُ بَعِيدًا",
+          "indonesianHint": "Bandara itu tidak jauh (لَيْسَ الْمَطَارُ بَعِيدًا)",
+          "strictSpelling": true,
+          "expectedArabic": "لَيْسَ الْمَطَارُ بَعِيدًا",
+          "acceptableAnswers": ["ليس المطار بعيدا", "لَيْسَ الْمَطَارُ بَعِيدًا"],
+          "grammarNote": "لَيْسَ الْمَطَارُ بَعِيدًا — perhatikan huruf mad ي pada بَعِيدًا."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u17-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Imla' أَصْبَحَ · 3/3",
+          "prompt": "Dengarkan audio lalu ketik kalimat dengan أَصْبَحَ (perhatikan hamzah qatha' atas أ pada أَصْبَحَ!):",
+          "audioText": "أَصْبَحَ السَّفَرُ سَهْلًا",
+          "indonesianHint": "Perjalanan menjadi mudah (أَصْبَحَ السَّفَرُ سَهْلًا)",
+          "strictSpelling": true,
+          "expectedArabic": "أَصْبَحَ السَّفَرُ سَهْلًا",
+          "acceptableAnswers": ["أصبح السفر سهلا", "أَصْبَحَ السَّفَرُ سَهْلًا"],
+          "grammarNote": "أَصْبَحَ wajib ditulis dengan hamzah qatha' atas (أ), bukan alif polos."
+        }
+      ]
+    },
+    {
+      "id": "u17-n6",
+      "unitId": "u17",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Tiket & Catatan Wisata + Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: تَذْكِرَةُ الْقِطَارِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca catatan tiket & perjalanan wisata lalu ceritakan ulang pengalaman pakai كَانَ / لَيْسَ.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u17-n6-s1",
+          "title": "Tiket Kereta Cepat & Catatan Wisata",
+          "arabicTitle": "تَذْكِرَةُ السَّفَرِ وَمُذَكِّرَاتُ الرِّحْلَةِ",
+          "posterImage": "/images/unit17-rihlah.jpg",
+          "contextNote": "Klik tiap kata Arab untuk melihat arti dan i'rabnya serta mendengarkan audio 1x/0.75x.",
+          "paragraphs": [
+            {
+              "id": "u17-p1",
+              "speaker": "Data Tiket",
+              "fullArabic": "رِحْلَةُ الْقِطَارِ رَقْمُ سَبْعِينَ: الْإِقْلَاعُ السَّاعَةَ الثَّامِنَةَ مِنَ الرَّصِيفِ الثَّانِي.",
+              "fullIndonesian": "Perjalanan kereta nomor 70: keberangkatan pukul 08:00 dari peron kedua.",
+              "words": [
+                { "arabic": "رِحْلَةُ", "transliteration": "Riḥlatu", "meaning": "perjalanan", "grammarTag": "Mudhaf" },
+                { "arabic": "الْقِطَارِ", "transliteration": "al-qithāri", "meaning": "kereta api", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "رَقْمُ", "transliteration": "raqmu", "meaning": "nomor", "grammarTag": "Mudhaf" },
+                { "arabic": "سَبْعِينَ:", "transliteration": "sab'īna:", "meaning": "tujuh puluh (70):", "grammarTag": "Bilangan" },
+                { "arabic": "الْإِقْلَاعُ", "transliteration": "al-iqlā'u", "meaning": "keberangkatan", "grammarTag": "Mubtada'" },
+                { "arabic": "السَّاعَةَ", "transliteration": "as-sā'ata", "meaning": "pada pukul", "grammarTag": "Dzarf Zaman" },
+                { "arabic": "الثَّامِنَةَ", "transliteration": "ats-tsāminata", "meaning": "delapan", "grammarTag": "Na'at" },
+                { "arabic": "مِنَ", "transliteration": "mina", "meaning": "dari", "grammarTag": "Harf Jarr" },
+                { "arabic": "الرَّصِيفِ", "transliteration": "ar-rashīfi", "meaning": "peron", "grammarTag": "Majrur" },
+                { "arabic": "الثَّانِي.", "transliteration": "ats-tsānī.", "meaning": "kedua.", "grammarTag": "Na'at" }
+              ]
+            },
+            {
+              "id": "u17-p2",
+              "speaker": "Catatan Khālid",
+              "fullArabic": "كَانَتِ الْمَحَطَّةُ نَظِيفَةً جِدًّا، وَلَيْسَتِ التَّذْكِرَةُ غَالِيَةً، وَكَانَ الْمَقْعَدُ مُرِيحًا.",
+              "fullIndonesian": "Stasiunnya sangat bersih, tiketnya tidak mahal, dan kursinya sangat nyaman.",
+              "words": [
+                { "arabic": "كَانَتِ", "transliteration": "Kānati", "meaning": "tadi adalah", "grammarTag": "Fi'il Nasikh" },
+                { "arabic": "الْمَحَطَّةُ", "transliteration": "al-maḥaṭṭatu", "meaning": "stasiun itu", "grammarTag": "Isim Kāna" },
+                { "arabic": "نَظِيفَةً", "transliteration": "naẓīfatan", "meaning": "bersih", "grammarTag": "Khabar Kāna" },
+                { "arabic": "جِدًّا،", "transliteration": "jiddan,", "meaning": "sangat,", "grammarTag": "Penegas" },
+                { "arabic": "وَلَيْسَتِ", "transliteration": "wa laisati", "meaning": "dan tidak", "grammarTag": "Saudara Kāna" },
+                { "arabic": "التَّذْكِرَةُ", "transliteration": "at-tadzkiratu", "meaning": "tiket itu", "grammarTag": "Isim Laisa" },
+                { "arabic": "غَالِيَةً،", "transliteration": "ghāliyatan,", "meaning": "mahal,", "grammarTag": "Khabar Laisa" },
+                { "arabic": "وَكَانَ", "transliteration": "wa kāna", "meaning": "dan tadi", "grammarTag": "Fi'il Nasikh" },
+                { "arabic": "الْمَقْعَدُ", "transliteration": "al-maq'adu", "meaning": "kursinya", "grammarTag": "Isim Kāna" },
+                { "arabic": "مُرِيحًا.", "transliteration": "murīḥan.", "meaning": "nyaman.", "grammarTag": "Khabar Kāna" }
+              ]
+            },
+            {
+              "id": "u17-p3",
+              "speaker": "Catatan Khālid",
+              "fullArabic": "وَصَلْنَا فِي سَاعَتَيْنِ فَقَطْ، وَأَصْبَحَ السَّفَرُ بَيْنَ الْمَدِينَتَيْنِ سَهْلًا لِلْجَمِيعِ.",
+              "fullIndonesian": "Kami tiba hanya dalam dua jam, dan perjalanan antara dua kota itu menjadi mudah bagi semua orang.",
+              "words": [
+                { "arabic": "وَصَلْنَا", "transliteration": "Waṣalnā", "meaning": "kami telah tiba", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "dalam", "grammarTag": "Harf Jarr" },
+                { "arabic": "سَاعَتَيْنِ", "transliteration": "sā'ataini", "meaning": "dua jam", "grammarTag": "Mutsanna Majrur" },
+                { "arabic": "فَقَطْ،", "transliteration": "faqaṭ,", "meaning": "saja,", "grammarTag": "Keterangan" },
+                { "arabic": "وَأَصْبَحَ", "transliteration": "wa ashbaḥa", "meaning": "dan menjadi", "grammarTag": "Saudara Kāna" },
+                { "arabic": "السَّفَرُ", "transliteration": "as-safaru", "meaning": "perjalanan", "grammarTag": "Isim Ashbaḥa" },
+                { "arabic": "بَيْنَ", "transliteration": "baina", "meaning": "di antara", "grammarTag": "Dzarf Makan" },
+                { "arabic": "الْمَدِينَتَيْنِ", "transliteration": "al-madīnataini", "meaning": "dua kota itu", "grammarTag": "Mutsanna Majrur" },
+                { "arabic": "سَهْلًا", "transliteration": "sahlan", "meaning": "mudah", "grammarTag": "Khabar Ashbaḥa" },
+                { "arabic": "لِلْجَمِيعِ.", "transliteration": "lil-jamī'i.", "meaning": "bagi semua orang.", "grammarTag": "Jarr Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Berapa lama perjalanan kereta nomor 70 tersebut hingga tiba di tujuan?",
+            "options": [
+              { "id": "a", "label": "Hanya dua jam (فِي سَاعَتَيْنِ فَقَطْ)" },
+              { "id": "b", "label": "Delapan jam penuh" },
+              { "id": "c", "label": "Satu hari penuh" },
+              { "id": "d", "label": "Tujuh puluh menit" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«وَصَلْنَا فِي سَاعَتَيْنِ فَقَطْ» = kami tiba dalam dua jam saja (Mutsanna majrur!)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u17-n6-s2",
+          "prompt": "Kalam: Ceritakan pengalaman perjalanan Anda memakai كَانَ dan لَيْسَ:",
+          "arabicPhrase": "كَانَ الْقِطَارُ سَرِيعًا وَلَيْسَتِ الرِّحْلَةُ مُتْعِبَةً، فَأَصْبَحَ السَّفَرُ مُمْتِعًا",
+          "transliteration": "Kānal-qithāru sarī'an wa laisatir-riḥlatu mut'ibatan, fa'ashbaḥas-safaru mumti'an",
+          "indonesianMeaning": "Kereta itu cepat dan perjalanannya tidak melelahkan, sehingga perjalanan menjadi menyenangkan",
+          "acceptableNormalized": ["كان القطار سريعا", "وليست الرحلة متعبة", "فاصبح السفر ممتعا", "السفر ممتعا"],
+          "grammarNote": "Mumtaz! Anda memadukan كَانَ، لَيْسَتْ، dan أَصْبَحَ dalam satu cerita utuh."
+        }
+      ]
+    },
+    {
+      "id": "u17-n7",
+      "unitId": "u17",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 17 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ السَّابِعَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 17 tanpa hint (Kana, Laisa, Ashbaha & transportasi). Skor ≥80% membuka Unit 18.",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio pengumuman perjalanan berikut tanpa teks lalu pilih artinya:",
+          "audioText": "لَيْسَ الْمَطَارُ بَعِيدًا، وَأَصْبَحَتِ الْحَافِلَةُ سَرِيعَةً",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Bandara tidak jauh, dan bus kini menjadi cepat" },
+            { "id": "b", "label": "Bandara sangat jauh dan bus terlambat" },
+            { "id": "c", "label": "Tiket pesawat habis di peron kedua" },
+            { "id": "d", "label": "Dokter pergi ke stasiun pagi hari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَيْسَ الْمَطَارُ بَعِيدًا + أَصْبَحَتِ الْحَافِلَةُ سَرِيعَةً."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u17-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah Kana",
+          "prompt": "Pilih kalimat dengan i'rab كَانَ / لَيْسَ yang benar:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "كَانَتِ الْمَحَطَّةُ نَظِيفَةً وَلَيْسَ الطَّرِيقُ مُزْدَحِمًا" },
+            { "id": "b", "label": "Opsi B", "arabic": "كَانَ الْمَحَطَّةَ نَظِيفَةٌ وَلَيْسَ الطَّرِيقَ مُزْدَحِمٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "كَانَتِ الْمَحَطَّةِ نَظِيفَةٍ وَلَيْسَتْ الطَّرِيقُ مُزْدَحِمًا" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَصْبَحَ التَّذْكِرَةُ رَخِيصًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمَحَطَّةُ (mu'annats → كَانَتْ + نَظِيفَةً); الطَّرِيقُ (mudzakkar → لَيْسَ + مُزْدَحِمًا)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u17-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla' A2",
+          "prompt": "Dengarkan audio lalu ketik kalimat penyangkalan dengan لَيْسَ tanpa petunjuk:",
+          "audioText": "لَيْسَ السَّفَرُ صَعْبًا",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "لَيْسَ السَّفَرُ صَعْبًا",
+          "acceptableAnswers": ["ليس السفر صعبا", "لَيْسَ السَّفَرُ صَعْبًا"],
+          "grammarNote": "لَيْسَ السَّفَرُ صَعْبًا = Perjalanan itu tidak sulit."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u17-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Kereta itu tadi cepat dan nyaman.",
+          "hideHints": true,
+          "correctTokens": ["كَانَ", "الْقِطَارُ", "سَرِيعًا", "وَمُرِيحًا"],
+          "distractorTokens": ["الْقِطَارَ", "سَرِيعٌ", "كَانَتْ"],
+          "grammarNote": "كَانَ + الْقِطَارُ (marfu') + سَرِيعًا وَمُرِيحًا (manshub)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u17-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan kalimat pengalaman perjalanan berikut:",
+          "arabicPhrase": "أَصْبَحَ السَّفَرُ بِالْقِطَارِ سَهْلًا وَلَيْسَتِ التَّذْكِرَةُ غَالِيَةً",
+          "transliteration": "Ashbaḥas-safaru bil-qithāri sahlan wa laisatit-tadzkiratu ghāliyatan",
+          "indonesianMeaning": "Perjalanan dengan kereta menjadi mudah dan tiketnya tidak mahal",
+          "hideHints": true,
+          "acceptableNormalized": ["اصبح السفر بالقطار سهلا", "وليست التذكرة غالية", "التذكرة غالية"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Unit 18: Hobi & Waktu Luang."
+        }
+      ]
+    }
+  ]
+}

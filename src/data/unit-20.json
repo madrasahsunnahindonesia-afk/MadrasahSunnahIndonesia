@@ -1,0 +1,712 @@
+{
+  "unitId": "u20",
+  "unitNumber": 20,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الرِّسَالَةُ وَالتَّوَاصُلُ",
+  "indonesianTitle": "Surat & Komunikasi",
+  "guidebook": {
+    "unitId": "u20",
+    "arabicTitle": "الرِّسَالَةُ وَالتَّوَاصُلُ",
+    "indonesianTitle": "Panduan Unit 20 · Surat & Komunikasi",
+    "overview": "Unit 20 melatih percakapan telepon keluarga, mengirim salam, dan menulis surat/pesan singkat (الرِّسَالَةُ، الْمُكَالَمَةُ، التَّوَاصُلُ) melalui kaidah Dhamir Muttashil Objek (kata ganti objek yang langsung menempel di akhir kata kerja: سَأَلَنِي، رَأَيْتُهُ، أَخْبَرْتُكَ، أَرْسَلْتُهَا).",
+    "phrases": [
+      {
+        "arabic": "سَأَلَنِي أَبِي عَنْ أَخْبَارِ الدِّرَاسَةِ",
+        "transliteration": "Sa'alanī abī 'an akhbārid-dirāsati",
+        "indonesian": "Ayahku bertanya kepadaku tentang kabar kuliah/belajar",
+        "usage": "ـنِي = kepadaku/diriku (wajib ada نُـ وِقَايَة sebelum ي saat menempel di fi'il!)"
+      },
+      {
+        "arabic": "رَأَيْتُهُ فِي الْمَسْجِدِ وَسَلَّمْتُ عَلَيْهِ",
+        "transliteration": "Ra'aituhu fil-masjidi wa sallamtu 'alaihi",
+        "indonesian": "Saya melihatnya (lk) di masjid dan mengucapkan salam kepadanya",
+        "usage": "رَأَيْتُ (saya melihat) + ـهُ (dia lk) = رَأَيْتُهُ"
+      },
+      {
+        "arabic": "كَتَبْتُ الرِّسَالَةَ وَأَرْسَلْتُهَا بِالْبَرِيدِ الْإِلِكْتُرُونِيِّ",
+        "transliteration": "Katabtur-risālata wa arsaltuhā bil-barīdil-ilikturūniyyi",
+        "indonesian": "Saya menulis surat itu dan mengirimkannya lewat email",
+        "usage": "ـهَا merujuk pada الرِّسَالَةَ (mu'annats)"
+      },
+      {
+        "arabic": "أَخْبَرْتُكَ بِالْمَوْعِدِ، فَهَلْ وَصَلَتْكَ رِسَالَتِي؟",
+        "transliteration": "Akhbartuka bil-mau'idi, fahal waṣalatka risālatī?",
+        "indonesian": "Saya telah memberitahumu (lk) jadwalnya, apakah pesanku sampai kepadamu?",
+        "usage": "ـكَ = kamu (lk) sebagai objek; ـكِ = kamu (pr) sebagai objek"
+      },
+      {
+        "arabic": "بَلِّغْ سَلَامِي إِلَى الْوَالِدَيْنِ وَالْأُسْرَةِ الْكَرِيمَةِ",
+        "transliteration": "Balligh salāmī ilal-wālidaini wal-usratil-karīmati",
+        "indonesian": "Sampaikan salamku kepada kedua orang tua dan keluarga tercinta",
+        "usage": "الْوَالِدَيْنِ = kedua orang tua (Mutsanna majrur!)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Dhamir Muttashil Objek (ـنِي، ـكَ، ـكِ، ـهُ، ـهَا، ـنَا)",
+      "explanation": "Dalam Bahasa Arab, kata ganti objek langsung MENEMPEL di akhir kata kerja (Dhamir Muttashil Nashb). Perhatikan satu kekhususan penting: objek 'saya' pada kata kerja selalu memakai ـنِي (dengan huruf ن penghubung: سَأَلَنِي 'ia bertanya padaku', bukan سَأَلِي), berbeda dengan kepemilikan pada kata benda (كِتَابِي 'bukuku').",
+      "colLeftHeader": "Kata Ganti Objek",
+      "colRightHeader": "Menempel di Akhir Fi'il (Contoh)",
+      "rows": [
+        {
+          "label": "Saya (ـنِي)",
+          "masculine": "سَأَلَ + نِي → سَأَلَنِي",
+          "masculineMeaning": "ia bertanya kepadaku",
+          "feminine": "زَارَنِي / سَاعَدَنِي",
+          "feminineMeaning": "ia mengunjungiku / menolongku"
+        },
+        {
+          "label": "Kamu (ـكَ / ـكِ)",
+          "masculine": "أَخْبَرْتُكَ / شَكَرْتُكَ",
+          "masculineMeaning": "saya memberitahumu / berterima kasih (lk)",
+          "feminine": "أَخْبَرْتُكِ / شَكَرْتُكِ",
+          "feminineMeaning": "saya memberitahumu / berterima kasih (pr)"
+        },
+        {
+          "label": "Dia (ـهُ / ـهَا)",
+          "masculine": "رَأَيْتُهُ / قَرَأْتُهُ",
+          "masculineMeaning": "saya melihatnya / membacanya (lk)",
+          "feminine": "أَرْسَلْتُهَا / قَرَأْتُهَا",
+          "feminineMeaning": "saya mengirimnya / membacanya (pr)"
+        },
+        {
+          "label": "Kami / Mereka (ـنَا / ـهُمْ)",
+          "masculine": "زَارَنَا / أَكْرَمَنَا",
+          "masculineMeaning": "ia mengunjungi / memuliakan kami",
+          "feminine": "رَأَيْتُهُمْ / دَعَوْتُهُمْ",
+          "feminineMeaning": "saya melihat / mengundang mereka"
+        }
+      ],
+      "memoryTip": "Satu kata Arab bisa menjadi satu kalimat utuh! Contoh: «أَرْسَلْتُهَا» = أَرْسَلْ (kirim) + تُ (saya) + هَا (surat itu) → 'Saya telah mengirimkannya'!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 20 (Ta'bir A2 · Pesan Sahabat)",
+      "letters": ["سَأَلَنِي", "أَخْبَرْتُكَ", "أَرْسَلْتُهَا", "رَأَيْتُهُ"],
+      "joinExample": "كَتَبْتُ لَكَ هٰذِهِ الرِّسَالَةَ وَأَرْسَلْتُهَا الْيَوْمَ.",
+      "note": "Di Node 5 Unit 20 Anda menulis pesan 3 kalimat kepada sahabat menggunakan Dhamir Muttashil Objek via TabirEditor A2."
+    },
+    "culturalNote": "Surat pribadi Bahasa Arab Fusha lazim dibuka dengan «صَدِيقِي الْعَزِيزُ / أُخْتِي الْكَرِيمَةُ» dan «السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ»، lalu ditutup dengan «مَعَ خَالِصِ التَّحِيَّةِ» (dengan salam tulus)."
+  },
+  "nodes": [
+    {
+      "id": "u20-n1",
+      "unitId": "u20",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Telepon Keluarga",
+      "arabicTitle": "الِاسْتِمَاعُ: مُكَالَمَةٌ هَاتِفِيَّةٌ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan telepon hangat keluarga yang penuh dengan dhamir objek menempel + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u20-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Percakapan Telepon & Titip Salam untuk Keluarga",
+          "subtitle": "Perhatikan dhamir objek yang menempel di akhir fi'il: سَأَلَنِي، رَأَيْتُهُ، أَخْبَرْتُهُ، أَرْسَلْتُهَا.",
+          "posterImage": "/images/unit20-risalah.jpg",
+          "durationLabel": "0:55",
+          "dialogLines": [
+            {
+              "id": "u20d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ يَا أُمِّي! اِتَّصَلْتُ بِكِ لِأَطْمَئِنَّ عَلَى صِحَّتِكُمْ.",
+              "transliteration": "As-salāmu 'alaikum yā ummī! Ittaṣaltu biki li'aṭma'inna 'alā shiḥḥatikum.",
+              "indonesian": "Assalamu'alaikum Ibu! Saya menelepon Ibu untuk memastikan kesehatan kalian semua.",
+              "durationSec": 5,
+              "highlightToken": "اِتَّصَلْتُ"
+            },
+            {
+              "id": "u20d2",
+              "speaker": "Ibu (الأم)",
+              "speakerRole": "female",
+              "arabic": "وَعَلَيْكُمُ السَّلَامُ يَا بُنَيَّ! سَأَلَنِي أَبُوكَ عَنْكَ صَبَاحًا، هَلْ وَصَلَتْكَ رِسَالَتُنَا؟",
+              "transliteration": "Wa 'alaikumus-salām yā bunayya! Sa'alanī abūka 'anka shabāḥan, hal waṣalatka risālatunā?",
+              "indonesian": "Wa'alaikumussalam anakku! Ayahmu bertanya kepadaku tentangmu tadi pagi, apakah pesan kami sudah sampai padamu?",
+              "durationSec": 6,
+              "highlightToken": "سَأَلَنِي"
+            },
+            {
+              "id": "u20d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "نَعَمْ، قَرَأْتُهَا وَفَرِحْتُ كَثِيرًا! وَرَأَيْتُ عَمِّي أَمْسِ وَأَخْبَرْتُهُ بِمَوْعِدِ عَوْدَتِي.",
+              "transliteration": "Na'am, qara'tuhā wa fariḥtu katsīran! Wa ra'aitu 'ammī amsi wa akhbartuhu bimau'idi 'audatī.",
+              "indonesian": "Ya, saya sudah membacanya dan sangat gembira! Dan kemarin saya bertemu pamanku lalu saya memberitahunya jadwal kepulanganku.",
+              "durationSec": 6,
+              "highlightToken": "رَأَيْتُ"
+            },
+            {
+              "id": "u20d4",
+              "speaker": "Ibu (الأم)",
+              "speakerRole": "female",
+              "arabic": "حَفِظَكَ اللّٰهُ يَا وَلَدِي، بَلِّغْ سَلَامِي إِلَى أَصْدِقَائِكَ وَنَنْتَظِرُكَ بِشَوْقٍ.",
+              "transliteration": "Ḥafiẓakallāhu yā waladī, balligh salāmī ilā ashdiqā'ika wa nantaẓiruka bisyauqin.",
+              "indonesian": "Semoga Allah menjagamu anakku, sampaikan salamku kepada teman-temanmu dan kami menantimu dengan rindu.",
+              "durationSec": 6,
+              "highlightToken": "نَنْتَظِرُكَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa arti dari kata «سَأَلَنِي» yang diucapkan sang Ibu?",
+          "arabicPrompt": "سَأَلَنِي أَبُوكَ عَنْكَ",
+          "audioText": "سَأَلَنِي أَبُوكَ عَنْكَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ia bertanya kepadaku (Ayahmu bertanya kepadaku)" },
+            { "id": "b", "label": "Saya bertanya kepadanya" },
+            { "id": "c", "label": "Kami bertanya kepada mereka" },
+            { "id": "d", "label": "Ia mengirim surat untukmu" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَأَلَ (dia lk bertanya) + نِي (kepadaku) = سَأَلَنِي.",
+          "weakWordRef": {
+            "id": "ww-u20-saalani",
+            "unitId": "u20",
+            "arabic": "سَأَلَنِي / رَأَيْتُهُ / قَرَأْتُهَا",
+            "transliteration": "Sa'alanī / Ra'aituhu / Qara'tuhā",
+            "meaning": "Ia bertanya padaku / Saya melihatnya (lk) / Saya membacanya (pr)",
+            "grammarNote": "Dhamir objek menempel di akhir fi'il: ـنِي (aku), ـهُ (dia lk), ـهَا (dia pr), ـكَ/ـكِ (kamu).",
+            "distractorMeanings": ["Saya bertanya padamu", "Kami mengunjungi pasar", "Mereka lupa pesan itu"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Dalam kalimat «قَرَأْتُهَا», dhamir «ـهَا» merujuk pada kata benda apa?",
+          "audioText": "قَرَأْتُهَا وَفَرِحْتُ كَثِيرًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Surat / pesan (رِسَالَتُنَا — mu'annats)" },
+            { "id": "b", "label": "Paman (عَمِّي — mudzakkar)" },
+            { "id": "c", "label": "Jadwal kepulangan (مَوْعِدُ)" },
+            { "id": "d", "label": "Teman-teman (أَصْدِقَاءُ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "رِسَالَةٌ adalah mu'annats sehingga kata ganti objeknya adalah ـهَا (قَرَأْتُهَا = saya membacanya)."
+        }
+      ]
+    },
+    {
+      "id": "u20-n2",
+      "unitId": "u20",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ التَّوَاصُلِ وَالضَّمَائِرِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata komunikasi & susun kalimat dengan Dhamir Muttashil Objek RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "أَرْسَلْتُهَا بِالْبَرِيدِ",
+          "audioText": "أَرْسَلْتُهَا بِالْبَرِيدِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya telah mengirimkannya (surat/pesan) lewat pos/email" },
+            { "id": "b", "label": "Saya menerima telepon dari guru" },
+            { "id": "c", "label": "Ia menulis surat kepada ayah" },
+            { "id": "d", "label": "Kami membeli amplop di pasar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَرْسَلْتُ (saya mengirim) + هَا (nya/surat itu) + بِالْبَرِيدِ (via pos/email).",
+          "weakWordRef": {
+            "id": "ww-u20-akhbartuka",
+            "unitId": "u20",
+            "arabic": "أَخْبَرْتُكَ / وَصَلَتْكَ",
+            "transliteration": "Akhbartuka / Waṣalatka",
+            "meaning": "Saya telah memberitahumu / Sampai kepadamu",
+            "grammarNote": "Akhiran ـكَ adalah dhamir objek untuk lawan bicara laki-laki (ـكِ untuk perempuan).",
+            "distractorMeanings": ["Saya bertanya padaku", "Dia pergi ke stasiun", "Kami membaca buku"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u20-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat komunikasi berikut dari kanan ke kiri:",
+          "sourceSentence": "Saya melihatnya (lk) kemarin dan memberitahunya jadwalnya.",
+          "audioText": "رَأَيْتُهُ أَمْسِ وَأَخْبَرْتُهُ بِالْمَوْعِدِ",
+          "correctTokens": ["رَأَيْتُهُ", "أَمْسِ", "وَأَخْبَرْتُهُ", "بِالْمَوْعِدِ"],
+          "distractorTokens": ["رَأَيْتُهَا", "سَأَلَنِي", "غَدًا"],
+          "grammarNote": "رَأَيْتُهُ (saya melihatnya lk) + أَمْسِ + وَأَخْبَرْتُهُ (dan saya memberitahunya lk)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari «بَلِّغْ سَلَامِي إِلَى أُسْرَتِكَ»?",
+          "arabicPrompt": "بَلِّغْ سَلَامِي إِلَى أُسْرَتِكَ",
+          "audioText": "بَلِّغْ سَلَامِي إِلَى أُسْرَتِكَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sampaikan salamku kepada keluargamu" },
+            { "id": "b", "label": "Kirimkan foto keluargamu kepadaku" },
+            { "id": "c", "label": "Tulislah alamat rumahmu di amplop" },
+            { "id": "d", "label": "Teleponlah saya besok malam" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بَلِّغْ = sampaikanlah (fi'il amr), سَلَامِي = salamku."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u20-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat berikut:",
+          "sourceSentence": "Guruku bertanya kepadaku tentang pelajaran.",
+          "audioText": "سَأَلَنِي أُسْتَاذِي عَنِ الدَّرْسِ",
+          "correctTokens": ["سَأَلَنِي", "أُسْتَاذِي", "عَنِ", "الدَّرْسِ"],
+          "distractorTokens": ["سَأَلْتُهُ", "سَأَلَكَ", "فِي"],
+          "grammarNote": "سَأَلَنِي (ia bertanya padaku) + أُسْتَاذِي (guruku) + عَنِ الدَّرْسِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio doa berikut lalu pilih maknanya:",
+          "arabicPrompt": "حَفِظَكَ اللّٰهُ وَجَزَاكَ خَيْرًا",
+          "audioText": "حَفِظَكَ اللّٰهُ وَجَزَاكَ خَيْرًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Semoga Allah menjagamu dan membalasmu dengan kebaikan" },
+            { "id": "b", "label": "Semoga perjalananmu lancar sampai tujuan" },
+            { "id": "c", "label": "Semoga suratmu segera sampai besok" },
+            { "id": "d", "label": "Terima kasih atas diskonnya" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "حَفِظَـكَ (menjagamu) dan جَزَاكَ (membalasmu) keduanya memakai dhamir objek ـكَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Kosakata · 6/6",
+          "prompt": "Apa arti dari «الرَّدُّ» dan «الْعُنْوَانُ» dalam surat-menyurat?",
+          "options": [
+            { "id": "a", "label": "Balasan (surat/pesan) dan Alamat" },
+            { "id": "b", "label": "Diskon dan Struk belanja" },
+            { "id": "c", "label": "Peron dan Gerbang bandara" },
+            { "id": "d", "label": "Pusing dan Demam" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الرَّدُّ = balasan, الْعُنْوَانُ = alamat, الْبَرِيدُ الْإِلِكْتُرُونِيُّ = email."
+        }
+      ]
+    },
+    {
+      "id": "u20-n3",
+      "unitId": "u20",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: ضَمَائِرُ النَّصْبِ الْمُتَّصِلَةُ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Bedah cara menyambung Dhamir Muttashil Objek (ـنِي، ـكَ، ـكِ، ـهُ، ـهَا) pada kata kerja.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u20-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 20 (A2)",
+          "title": "Dhamir Muttashil Objek (سَأَلَنِي، رَأَيْتُهُ، أَخْبَرْتُكَ)",
+          "arabicTitle": "الضَّمَائِرُ الْمُتَّصِلَةُ بِالْفِعْلِ (مَفْعُولٌ بِهِ)",
+          "posterImage": "/images/unit20-risalah.jpg",
+          "videoLines": [
+            {
+              "id": "u20g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "إِذَا جَاءَ الْمَفْعُولُ بِهِ ضَمِيرًا، فَإِنَّهُ يَتَّصِلُ بِآخِرِ الْفِعْلِ مُبَاشَرَةً: رَأَيْتُهُ، قَرَأْتُهَا، أَخْبَرْتُكَ.",
+              "transliteration": "Idzā jā'al-maf'ūlu bihi ḍamīran, fa'innahu yattaṣilu bi'ākhiril-fi'li mubāsyaratan: ra'aituhu, qara'tuhā, akhbartuka.",
+              "indonesian": "Apabila objek berupa kata ganti, ia langsung menempel di akhir kata kerja: saya melihatnya (lk), membacanya (pr), memberitahumu.",
+              "durationSec": 6,
+              "highlightToken": "رَأَيْتُهُ"
+            },
+            {
+              "id": "u20g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "وَمَعَ يَاءِ الْمُتَكَلِّمِ نَزِيدُ نُونَ الْوِقَايَةِ قَبْلَ الْيَاءِ: سَأَلَ + نِي = سَأَلَنِي، وَشَكَرَ + نِي = شَكَرَنِي.",
+              "transliteration": "Wa ma'a yā'il-mutakallimi nazīdu nūnal-wiqāyati qablal-yā'i: sa'ala + nī = sa'alanī, wa syakara + nī = syakaranī.",
+              "indonesian": "Dan bersama ya' 'aku', kita tambahkan Nun Wiqayah sebelum ya': sa'ala + nī = sa'alanī (bertanya padaku), syakaranī (berterima kasih padaku).",
+              "durationSec": 6,
+              "highlightToken": "سَأَلَنِي"
+            }
+          ],
+          "ruleTitle": "Membedah Struktur: Fi'il + Fa'il + Maf'ul Bih dalam 1 Kata",
+          "ruleSummary": "Contoh: «شَكَرْتُكَ» terdiri atas 3 bagian sekaligus: شَكَرْ (berterima kasih) + تُ (saya = subjek) + كَ (kamu lk = objek). Sedangkan untuk objek 'saya', selalu tambahkan ن sebelum ي → سَأَلَنِي / سَاعَدَنِي / زَارَنِي.",
+          "colLeftHeader": "Bentuk Terpisah",
+          "colRightHeader": "Bentuk Sambung (Dhamir Objek)",
+          "comparisons": [
+            {
+              "label": "Objek 'aku' (ـنِي)",
+              "masculine": "سَأَلَ خَالِدٌ أَنَا ❌",
+              "masculineMeaning": "tidak natural jika dipisah",
+              "feminine": "سَأَلَنِي خَالِدٌ ✓",
+              "feminineMeaning": "Khalid bertanya kepadaku"
+            },
+            {
+              "label": "Objek 'dia lk' (ـهُ)",
+              "masculine": "رَأَيْتُ خَالِدًا",
+              "masculineMeaning": "saya melihat Khalid",
+              "feminine": "رَأَيْتُهُ",
+              "feminineMeaning": "saya melihatnya (lk)"
+            },
+            {
+              "label": "Objek 'dia pr' (ـهَا)",
+              "masculine": "أَرْسَلْتُ الرِّسَالَةَ",
+              "masculineMeaning": "saya mengirim surat itu",
+              "feminine": "أَرْسَلْتُهَا",
+              "feminineMeaning": "saya mengirimkannya"
+            },
+            {
+              "label": "Objek 'kamu' (ـكَ / ـكِ)",
+              "masculine": "أَخْبَرْتُكَ (lk)",
+              "masculineMeaning": "saya memberitahumu (lk)",
+              "feminine": "أَخْبَرْتُكِ (pr)",
+              "feminineMeaning": "saya memberitahumu (pr)"
+            }
+          ],
+          "keyTakeaway": "Jangan lupa Nun Wiqayah (ـنِي)! Di kata benda cukup ـي (كِتَابِي), tapi di kata kerja WAJIB ـنِي (سَأَلَنِي، زَارَنِي، سَاعَدَنِي)."
+        }
+      ]
+    },
+    {
+      "id": "u20-n4",
+      "unitId": "u20",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ ضَمَائِرِ الْمَفْعُولِ",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Latih mengganti objek kata benda menjadi Dhamir Muttashil (ـنِي، ـكَ، ـهُ، ـهَا).",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Gabungkan «سَأَلَ» (ia bertanya) + objek 'kepadaku' (أَنَا):",
+          "options": [
+            { "id": "a", "label": "Dengan Nun Wiqayah (ـنِي)", "arabic": "سَأَلَنِي" },
+            { "id": "b", "label": "Tanpa Nun", "arabic": "سَأَلِي" },
+            { "id": "c", "label": "Objek dia lk", "arabic": "سَأَلَهُ" },
+            { "id": "d", "label": "Subjek saya", "arabic": "سَأَلْتُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Objek 'saya' di akhir fi'il wajib memakai Nun Wiqayah: سَأَلَنِي."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Ganti «الرِّسَالَةَ» (mu'annats) dalam «قَرَأْتُ الرِّسَالَةَ» dengan dhamir objek:",
+          "options": [
+            { "id": "a", "label": "Objek mu'annats (ـهَا)", "arabic": "قَرَأْتُهَا" },
+            { "id": "b", "label": "Objek mudzakkar (ـهُ)", "arabic": "قَرَأْتُهُ" },
+            { "id": "c", "label": "Objek kamu (ـكَ)", "arabic": "قَرَأْتُكَ" },
+            { "id": "d", "label": "Objek aku (ـنِي)", "arabic": "قَرَأَنِي" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الرِّسَالَةَ adalah mu'annats → diganti ـهَا menjadi قَرَأْتُهَا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Apa makna yang tepat dari satu kata «سَاعَدْتُهُ»?",
+          "arabicPrompt": "سَاعَدْتُهُ",
+          "options": [
+            { "id": "a", "label": "Saya telah menolongnya (lk)" },
+            { "id": "b", "label": "Ia telah menolongku" },
+            { "id": "c", "label": "Saya telah menolongmu (pr)" },
+            { "id": "d", "label": "Kami telah menolong mereka" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَاعَدْ (menolong) + تُ (saya) + هُ (dia lk) = Saya telah menolongnya (lk)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Untuk mengatakan 'Saya memberitahumu (kepada teman perempuan)' yang tepat adalah:",
+          "options": [
+            { "id": "a", "label": "Akhiran ـكِ (perempuan)", "arabic": "أَخْبَرْتُكِ" },
+            { "id": "b", "label": "Akhiran ـكَ (laki-laki)", "arabic": "أَخْبَرْتُكَ" },
+            { "id": "c", "label": "Akhiran ـهُ (dia lk)", "arabic": "أَخْبَرْتُهُ" },
+            { "id": "d", "label": "Akhiran ـنِي (aku)", "arabic": "أَخْبَرَنِي" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ـكِ (kasrah) adalah objek kamu perempuan: أَخْبَرْتُكِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Lengkapi: «هٰذَا الْكِتَابُ مُفِيدٌ، اِشْتَرَيْتُ___ أَمْسِ.» (membelinya — mudzakkar)",
+          "arabicPrompt": "هٰذَا الْكِتَابُ مُفِيدٌ، اِشْتَرَيْتُ___ أَمْسِ.",
+          "options": [
+            { "id": "a", "label": "ـهُ (mudzakkar)", "arabic": "اِشْتَرَيْتُهُ" },
+            { "id": "b", "label": "ـهَا (mu'annats)", "arabic": "اِشْتَرَيْتُهَا" },
+            { "id": "c", "label": "ـنِي (aku)", "arabic": "اِشْتَرَانِي" },
+            { "id": "d", "label": "ـهُمْ (mereka)", "arabic": "اِشْتَرَيْتُهُمْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْكِتَابُ mudzakkar tunggal → diganti dhamir objek ـهُ: اِشْتَرَيْتُهُ."
+        }
+      ]
+    },
+    {
+      "id": "u20-n5",
+      "unitId": "u20",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah A2 · Ta'bir Pesan ke Teman",
+      "arabicTitle": "الْكِتَابَةُ: رِسَالَةٌ إِلَى صَدِيقِي",
+      "maharahLabel": "Kitabah (Ta'bir A2)",
+      "shortDescription": "Tulis pesan pribadi 3 kalimat kepada sahabat memakai Dhamir Muttashil Objek via TabirEditor.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u20-n5-s1",
+          "badge": "Ta'bir Level A2 · Unit 20",
+          "level": "A2",
+          "prompt": "Tulislah pesan singkat 3 kalimat kepada sahabat Anda (sapaan, kabar/informasi memakai dhamir objek seperti أَخْبَرْتُكَ / رَأَيْتُهُ / سَأَلَنِي / أَرْسَلْتُهَا, dan penutup titip salam).",
+          "topicArabic": "رِسَالَةٌ قَصِيرَةٌ إِلَى صَدِيقِي الْعَزِيزِ",
+          "guidelines": [
+            "Tulis minimal 3 kalimat pendek (minimal 10 kata Arab).",
+            "Gunakan minimal 1–2 kata kerja dengan Dhamir Muttashil Objek (mis. سَأَلَنِي، أَخْبَرْتُكَ، رَأَيْتُهُ، قَرَأْتُهَا، أَرْسَلْتُهَا).",
+            "Sertakan sapaan atau penutup surat yang sopan (السَّلَامُ عَلَيْكُمْ / بَلِّغْ سَلَامِي).",
+            "Klik 'Periksa Tulisan (Korektor AI)' dan capai skor ≥70."
+          ],
+          "minWords": 10,
+          "minSentences": 3,
+          "promptHints": [
+            { "arabic": "السَّلَامُ عَلَيْكُمْ يَا صَدِيقِي", "meaning": "Assalamu'alaikum sahabatku" },
+            { "arabic": "وَصَلَتْنِي رِسَالَتُكَ وَقَرَأْتُهَا", "meaning": "Pesanmu sampai padaku dan aku membacanya" },
+            { "arabic": "أَخْبَرْتُكَ بِالْمَوْعِدِ الْجَدِيدِ", "meaning": "Aku memberitahumu jadwal baru" },
+            { "arabic": "رَأَيْتُهُ فِي الْمَسْجِدِ أَمْسِ", "meaning": "Aku melihatnya di masjid kemarin" },
+            { "arabic": "بَلِّغْ سَلَامِي إِلَى أُسْرَتِكَ", "meaning": "Sampaikan salamku ke keluargamu" }
+          ],
+          "targetKeywords": ["رسالة", "رسالتك", "سألني", "رأيته", "أخبرتك", "قرأتها", "أرسلتها", "صديقي", "سلامي", "أسرتك"],
+          "sampleReference": "السَّلَامُ عَلَيْكُمْ يَا صَدِيقِي الْعَزِيزُ، وَصَلَتْنِي رِسَالَتُكَ وَقَرَأْتُهَا بِسُرُورٍ. سَأَلَنِي أُسْتَاذُنَا عَنْكَ أَمْسِ فَأَخْبَرْتُهُ أَنَّكَ بِخَيْرٍ. بَلِّغْ سَلَامِي إِلَى أُسْرَتِكَ وَأَنْتَظِرُ رَدَّكَ قَرِيبًا.",
+          "grammarNote": "Ta'bir surat pribadi A2 ini melatih kealamian merangkai Dhamir Muttashil Objek dalam komunikasi nyata."
+        }
+      ]
+    },
+    {
+      "id": "u20-n6",
+      "unitId": "u20",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Surat Pribadi & Simulasi Salam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: رِسَالَةٌ مِنَ الصَّدِيقِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca teks surat pribadi singkat dan praktikkan simulasi mengirim salam secara lisan.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u20-n6-s1",
+          "title": "Surat dari Sahabat di Luar Kota",
+          "arabicTitle": "رِسَالَةٌ مِنْ صَدِيقٍ فِي الْمَدِينَةِ",
+          "posterImage": "/images/unit20-risalah.jpg",
+          "contextNote": "Klik kata untuk arti, rincian dhamir objek, dan audio 1x / 0.75x.",
+          "paragraphs": [
+            {
+              "id": "u20-p1",
+              "speaker": "Pembuka Surat",
+              "fullArabic": "صَدِيقِي الْعَزِيزُ أَحْمَدُ، السَّلَامُ عَلَيْكُمْ، كَتَبْتُ لَكَ هٰذِهِ الرِّسَالَةَ وَأَرْسَلْتُهَا مِنْ بَانْدُونْج.",
+              "fullIndonesian": "Sahabatku tercinta Ahmad, Assalamu'alaikum, saya menulis surat ini untukmu dan mengirimkannya dari Bandung.",
+              "words": [
+                { "arabic": "صَدِيقِي", "transliteration": "Shadīqī", "meaning": "sahabatku", "grammarTag": "Munada" },
+                { "arabic": "الْعَزِيزُ", "transliteration": "al-'azīzu", "meaning": "yang tercinta", "grammarTag": "Na'at" },
+                { "arabic": "أَحْمَدُ،", "transliteration": "Aḥmadu,", "meaning": "Ahmad,", "grammarTag": "Badal" },
+                { "arabic": "السَّلَامُ", "transliteration": "as-salāmu", "meaning": "keselamatan", "grammarTag": "Salam" },
+                { "arabic": "عَلَيْكُمْ،", "transliteration": "'alaikum,", "meaning": "atas kalian,", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "كَتَبْتُ", "transliteration": "katabtu", "meaning": "saya telah menulis", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "لَكَ", "transliteration": "laka", "meaning": "untukmu", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "هٰذِهِ", "transliteration": "hādzihi", "meaning": "ini", "grammarTag": "Isyarah" },
+                { "arabic": "الرِّسَالَةَ", "transliteration": "ar-risālata", "meaning": "surat", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "وَأَرْسَلْتُهَا", "transliteration": "wa arsaltuhā", "meaning": "dan saya mengirimkannya", "grammarTag": "Fi'il + Objek (هَا)" },
+                { "arabic": "مِنْ", "transliteration": "min", "meaning": "dari", "grammarTag": "Harf Jarr" },
+                { "arabic": "بَانْدُونْج.", "transliteration": "Bāndūnj.", "meaning": "Bandung.", "grammarTag": "Nama Kota" }
+              ]
+            },
+            {
+              "id": "u20-p2",
+              "speaker": "Isi Surat",
+              "fullArabic": "زَارَنِي أَخُوكَ يُوسُفُ أَمْسِ، فَرَحَّبْتُ بِهِ وَأَخْبَرَنِي أَنَّكُمْ بِخَيْرٍ وَعَافِيَةٍ.",
+              "fullIndonesian": "Saudaramu Yusuf mengunjungiku kemarin, maka saya menyambutnya dan ia memberitahuku bahwa kalian sehat walafiat.",
+              "words": [
+                { "arabic": "زَارَنِي", "transliteration": "Zāranī", "meaning": "ia mengunjungiku", "grammarTag": "Fi'il + Objek (نِي)" },
+                { "arabic": "أَخُوكَ", "transliteration": "akhūka", "meaning": "saudaramu", "grammarTag": "Fa'il" },
+                { "arabic": "يُوسُفُ", "transliteration": "Yūsufu", "meaning": "Yusuf", "grammarTag": "Badal" },
+                { "arabic": "أَمْسِ،", "transliteration": "amsi,", "meaning": "kemarin,", "grammarTag": "Dzarf Zaman" },
+                { "arabic": "فَرَحَّبْتُ", "transliteration": "faraḥḥabtu", "meaning": "maka saya menyambut", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "بِهِ", "transliteration": "bihi", "meaning": "dengannya (lk)", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "وَأَخْبَرَنِي", "transliteration": "wa akhbaranī", "meaning": "dan ia memberitahuku", "grammarTag": "Fi'il + Objek (نِي)" },
+                { "arabic": "أَنَّكُمْ", "transliteration": "annakum", "meaning": "bahwa kalian", "grammarTag": "Saudara Inna" },
+                { "arabic": "بِخَيْرٍ", "transliteration": "bikhairin", "meaning": "dalam keadaan baik", "grammarTag": "Jarr Majrur" },
+                { "arabic": "وَعَافِيَةٍ.", "transliteration": "wa 'āfiyatin.", "meaning": "dan sehat walafiat.", "grammarTag": "Athaf" }
+              ]
+            },
+            {
+              "id": "u20-p3",
+              "speaker": "Penutup Surat",
+              "fullArabic": "بَلِّغْ سَلَامِي إِلَى الْوَالِدَيْنِ، وَأَنْتَظِرُ رَدَّكَ قَرِيبًا. أَخُوكَ خَالِدٌ.",
+              "fullIndonesian": "Sampaikan salamku kepada kedua orang tuamu, dan saya menantikan balasanmu segera. Saudaramu, Khalid.",
+              "words": [
+                { "arabic": "بَلِّغْ", "transliteration": "Balligh", "meaning": "sampaikanlah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "سَلَامِي", "transliteration": "salāmī", "meaning": "salamku", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "kepada", "grammarTag": "Harf Jarr" },
+                { "arabic": "الْوَالِدَيْنِ،", "transliteration": "al-wālidaini,", "meaning": "kedua orang tua,", "grammarTag": "Mutsanna Majrur" },
+                { "arabic": "وَأَنْتَظِرُ", "transliteration": "wa antaẓiru", "meaning": "dan saya menanti", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "رَدَّكَ", "transliteration": "raddaka", "meaning": "balasanmu", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "قَرِيبًا.", "transliteration": "qarīban.", "meaning": "segera / dekat.", "grammarTag": "Dzarf" },
+                { "arabic": "أَخُوكَ", "transliteration": "Akhūka", "meaning": "saudaramu", "grammarTag": "Penutup" },
+                { "arabic": "خَالِدٌ.", "transliteration": "Khālidun.", "meaning": "Khalid.", "grammarTag": "Pengirim" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Siapakah yang mengunjungi Khalid kemarin dan memberi kabar tentang keluarga Ahmad?",
+            "options": [
+              { "id": "a", "label": "Saudara Ahmad bernama Yusuf (أَخُوكَ يُوسُفُ)" },
+              { "id": "b", "label": "Dokter dari rumah sakit" },
+              { "id": "c", "label": "Pedagang kain dari pasar" },
+              { "id": "d", "label": "Pemilik apartemen lantai dua" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«زَارَنِي أَخُوكَ يُوسُفُ أَمْسِ وَأَخْبَرَنِي أَنَّكُمْ بِخَيْرٍ»."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u20-n6-s2",
+          "prompt": "Kalam: Ucapkan simulasi kirim salam dan kabar via telepon:",
+          "arabicPhrase": "سَأَلَنِي أَبِي عَنْكَ فَأَخْبَرْتُهُ أَنَّكَ بِخَيْرٍ، بَلِّغْ سَلَامِي إِلَى أُسْرَتِكَ",
+          "transliteration": "Sa'alanī abī 'anka fa'akhbartuhu annaka bikhairin, balligh salāmī ilā usratika",
+          "indonesianMeaning": "Ayahku bertanya kepadaku tentangmu lalu aku memberitahunya bahwa kamu baik-baik saja, sampaikan salamku ke keluargamu",
+          "acceptableNormalized": ["سالني ابي عنك", "فاخبرته انك بخير", "بلغ سلامي الى اسرتك", "بلغ سلامي"],
+          "grammarNote": "Bagus sekali! Perhatikan dhamir ـنِي dan ـهُ yang tersambung mulus."
+        }
+      ]
+    },
+    {
+      "id": "u20-n7",
+      "unitId": "u20",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 20 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الْعِشْرِينَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 20 tanpa hint (Dhamir Muttashil Objek & komunikasi). Skor ≥80% membuka Unit 21.",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio pesan berikut tanpa teks lalu pilih artinya:",
+          "audioText": "وَصَلَتْنِي رِسَالَتُكَ وَقَرَأْتُهَا صَبَاحًا",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Suratmu sudah sampai kepadaku dan saya membacanya di pagi hari" },
+            { "id": "b", "label": "Saya lupa mengirim surat kepada ayah kemarin" },
+            { "id": "c", "label": "Temanmu meneleponku pada malam hari" },
+            { "id": "d", "label": "Kami membeli dua buku baru di toko" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "وَصَلَتْنِي (sampai padaku) + رِسَالَتُكَ + وَقَرَأْتُهَا (dan saya membacanya)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u20-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah Dhamir Objek",
+          "prompt": "Pilih kalimat dengan Dhamir Muttashil Objek yang 100% benar:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "زَارَنِي صَدِيقِي أَمْسِ، فَأَكْرَمْتُهُ وَشَكَرَنِي" },
+            { "id": "b", "label": "Opsi B", "arabic": "زَارِي صَدِيقِي أَمْسِ، فَأَكْرَمْتُهَا وَشَكَرِي" },
+            { "id": "c", "label": "Opsi C", "arabic": "زَارَنِي صَدِيقِي، فَأَكْرَمْتُكِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "قَرَأْتُهُ الرِّسَالَةَ وَأَرْسَلْتُهُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "زَارَنِي (ـنِي dengan Nun Wiqayah) + أَكْرَمْتُهُ (ـهُ untuk صَدِيقِي mudzakkar) + شَكَرَنِي."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u20-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla' A2",
+          "prompt": "Dengarkan audio lalu ketik frasa «سَأَلَنِي وَأَخْبَرْتُهُ» tanpa petunjuk (perhatikan hamzah أ pada keduanya!):",
+          "audioText": "سَأَلَنِي وَأَخْبَرْتُهُ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "سَأَلَنِي وَأَخْبَرْتُهُ",
+          "acceptableAnswers": ["سألني وأخبرته", "سَأَلَنِي وَأَخْبَرْتُهُ"],
+          "grammarNote": "سَأَلَنِي (ia bertanya padaku) + وَأَخْبَرْتُهُ (dan saya memberitahunya)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u20-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Sampaikan salamku kepada kedua orang tuamu.",
+          "hideHints": true,
+          "correctTokens": ["بَلِّغْ", "سَلَامِي", "إِلَى", "وَالِدَيْكَ"],
+          "distractorTokens": ["وَالِدَاكَ", "بَلَّغَ", "مِنْ"],
+          "grammarNote": "بَلِّغْ + سَلَامِي + إِلَى وَالِدَيْكَ (Mutsanna majrur setelah إِلَى!)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u20-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan kalimat penutup surat berikut:",
+          "arabicPhrase": "أَرْسَلْتُهَا الْيَوْمَ وَأَنْتَظِرُ رَدَّكَ قَرِيبًا",
+          "transliteration": "Arsaltuhal-yauma wa antaẓiru raddaka qarīban",
+          "indonesianMeaning": "Saya mengirimkannya hari ini dan saya menantikan balasanmu segera",
+          "hideHints": true,
+          "acceptableNormalized": ["ارسلتها اليوم", "وانتظر ردك قريبا", "ردك قريبا"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Unit 21: Adab & Kebiasaan (Penutup Paruh 1 Section 2)."
+        }
+      ]
+    }
+  ]
+}

@@ -24,10 +24,9 @@ import {
   UnitNodeDefinition,
 } from "@/types/curriculum";
 import { SECTION_1_UNITS } from "@/data/section1-units";
+import { SECTION_2_UNITS } from "@/data/section2-units";
 import { useProgress } from "@/context/ProgressContext";
 import {
-  hasArabicHarakat,
-  normalizeArabic,
   playArabicAudio,
   playCompleteSound,
   playCorrectSound,
@@ -35,6 +34,10 @@ import {
   playWrongSound,
   stopArabicAudio,
 } from "@/lib/audio";
+import {
+  ArabicSpellingErrorCategory,
+  evaluateArabicImla,
+} from "@/lib/arabic-validator";
 import { VideoDialogView } from "@/components/lesson/VideoDialogView";
 import { GrammarGuidebookView } from "@/components/lesson/GrammarGuidebookView";
 import { LetterTracingCanvas } from "@/components/lesson/LetterTracingCanvas";
@@ -42,6 +45,23 @@ import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { TabirEditor } from "@/components/lesson/TabirEditor";
 import { InteractiveStoryView } from "@/components/lesson/InteractiveStoryView";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
+
+const ALL_CURRICULUM_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS];
+
+function getSpellingErrorLabel(
+  category?: ArabicSpellingErrorCategory
+): string | undefined {
+  switch (category) {
+    case "hamzah":
+      return "Detektor Ejaan: Hamzah (أ / إ / آ / ا)";
+    case "ta_marbuthah":
+      return "Detektor Ejaan: Ta' Marbuthah (ة) vs Maftuhah (ت)";
+    case "madd":
+      return "Detektor Ejaan: Huruf Mad (ا / و / ي)";
+    default:
+      return undefined;
+  }
+}
 
 interface LessonEngineProps {
   unit: UnitContent;
@@ -52,6 +72,7 @@ type FeedbackState = {
   status: "idle" | "correct" | "wrong";
   xpGain: number;
   grammarNote: string;
+  spellingBadge?: string;
   correctAnswerDisplay?: string;
   correctAnswerIsArabic?: boolean;
 };
@@ -227,6 +248,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
 
     let isCorrect = false;
     let grammarNote = "";
+    let spellingBadge: string | undefined;
     let correctAnswerDisplay: string | undefined;
     let correctAnswerIsArabic = false;
     let xpGain = 10;
@@ -289,18 +311,16 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
 
       case "typing-imla":
       case "arabic_keyboard": {
-        const normInput = normalizeArabic(keyboardInput);
-        const candidates = [
-          currentStep.expectedArabic,
-          ...(currentStep.acceptableAnswers ?? []),
-        ].map((c) => normalizeArabic(c));
-
-        isCorrect = normInput.length > 0 && candidates.includes(normInput);
-        const typedWithHarakat = hasArabicHarakat(keyboardInput);
-        grammarNote =
-          isCorrect && !typedWithHarakat
-            ? `Ejaan huruf sudah tepat! Penulisan berharakat lengkap: ${currentStep.expectedArabic}. ${currentStep.grammarNote}`
-            : currentStep.grammarNote;
+        const evalResult = evaluateArabicImla({
+          input: keyboardInput,
+          expectedArabic: currentStep.expectedArabic,
+          acceptableAnswers: currentStep.acceptableAnswers,
+          strictSpelling: currentStep.strictSpelling,
+          grammarNote: currentStep.grammarNote,
+        });
+        isCorrect = evalResult.isCorrect;
+        grammarNote = evalResult.feedbackNote;
+        spellingBadge = getSpellingErrorLabel(evalResult.errorCategory);
         correctAnswerDisplay = currentStep.expectedArabic;
         correctAnswerIsArabic = true;
         xpGain = 15;
@@ -357,6 +377,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
         status: "wrong",
         xpGain: 0,
         grammarNote,
+        spellingBadge,
         correctAnswerDisplay,
         correctAnswerIsArabic,
       });
@@ -364,11 +385,14 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
   };
 
   // Next unit metadata when passing Unit Test:
-  // Unit 1..6 -> Unit 2..7; Unit 7 -> Checkpoint 1 (which unlocks Unit 8);
-  // Unit 8..13 -> Unit 9..14; Unit 14 -> Checkpoint 2 (which unlocks Section 2).
+  // Unit 1..6 -> Unit 2..7; Unit 7 -> CP1; Unit 8..13 -> Unit 9..14; Unit 14 -> CP2;
+  // Unit 15..20 -> Unit 16..21; Unit 21 -> CP3 (which unlocks Unit 22).
+  const isCheckpointGateUnit =
+    unit.unitNumber === 7 || unit.unitNumber === 14 || unit.unitNumber === 21;
   const nextUnitMeta =
-    unit.unitNumber >= 1 && unit.unitNumber <= 13 && unit.unitNumber !== 7
-      ? SECTION_1_UNITS.find((u) => u.unitNumber === unit.unitNumber + 1) ?? null
+    unit.unitNumber >= 1 && unit.unitNumber <= 20 && !isCheckpointGateUnit
+      ? ALL_CURRICULUM_UNITS.find((u) => u.unitNumber === unit.unitNumber + 1) ??
+        null
       : null;
 
   const handleContinue = () => {
@@ -475,6 +499,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     const isUnitTest = node.type === "spiral_unit_test";
     const unlocksCheckpoint1 = isUnitTest && unit.unitNumber === 7;
     const unlocksCheckpoint2 = isUnitTest && unit.unitNumber === 14;
+    const unlocksCheckpoint3 = isUnitTest && unit.unitNumber === 21;
 
     return (
       <div className="min-h-screen bg-[#fcfaf5] flex items-center justify-center p-5">
@@ -534,7 +559,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
             </div>
           </div>
 
-          {/* Mastery Unlock Banner (Unit 2..7, 9..14 OR Checkpoint 1 / Checkpoint 2) */}
+          {/* Mastery Unlock Banner */}
           {testPassed && isUnitTest && nextUnitMeta && (
             <div className="p-4 rounded-xl bg-[#1b4332] text-[#fcfaf5] text-left flex items-center gap-3.5">
               <div className="w-11 h-11 rounded-xl bg-[#122e22] flex items-center justify-center shrink-0">
@@ -581,6 +606,23 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 <p className="text-sm font-bold mt-0.5">
                   Checkpoint 2 (Ujian Kenaikan ke Section 2 · 12 Soal 4 Maharah)
                   kini terbuka di Peta Jalur Belajar!
+                </p>
+              </div>
+            </div>
+          )}
+
+          {testPassed && unlocksCheckpoint3 && (
+            <div className="p-4 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] text-left flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#723813] flex items-center justify-center shrink-0">
+                <Flag className="w-5 h-5 text-[#fcfaf5]" />
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-[#f9efe6]">
+                  Paruh Pertama Section 2 (A2) Tuntas!
+                </p>
+                <p className="text-sm font-bold mt-0.5">
+                  Checkpoint 3 (Ujian Paruh Section 2 · 10 Soal 4 Maharah) kini
+                  terbuka di Peta Jalur Belajar!
                 </p>
               </div>
             </div>
@@ -1079,13 +1121,14 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                   audioUrl={currentStep.audioUrl}
                   indonesianHint={currentStep.indonesianHint}
                   hideHints={currentStep.hideHints}
+                  strictSpelling={currentStep.strictSpelling}
                   audioMuted={progress.audioMuted}
                   disabled={feedback.status !== "idle"}
                 />
               </div>
             )}
 
-            {/* 8. TA'BIR EDITOR (Unit 14 A1 & Level B1–B2) */}
+            {/* 8. TA'BIR EDITOR (Unit 14 A1, A2 & Level B1–B2) */}
             {currentStep.kind === "tabir_editor" && (
               <TabirEditor
                 badge={currentStep.badge}
@@ -1168,17 +1211,27 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                   <XCircle className="w-7 h-7 text-[#b42318] shrink-0 mt-0.5" />
                 )}
                 <div className="space-y-1">
-                  <h2
-                    className={`text-base sm:text-lg font-bold ${
-                      feedback.status === "correct"
-                        ? "text-[#122e22]"
-                        : "text-[#b42318]"
-                    }`}
-                  >
-                    {feedback.status === "correct"
-                      ? `Mumtaz! +${feedback.xpGain} XP`
-                      : "Kurang Tepat"}
-                  </h2>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <h2
+                      className={`text-base sm:text-lg font-bold ${
+                        feedback.status === "correct"
+                          ? "text-[#122e22]"
+                          : "text-[#b42318]"
+                      }`}
+                    >
+                      {feedback.status === "correct"
+                        ? `Mumtaz! +${feedback.xpGain} XP`
+                        : "Kurang Tepat"}
+                    </h2>
+                    {feedback.status === "wrong" && feedback.spellingBadge && (
+                      <span
+                        id="spelling-detector-badge"
+                        className="px-2.5 py-0.5 rounded-full bg-[#ffffff] border border-[#eab7b2] text-[11px] font-bold text-[#9a4e1c]"
+                      >
+                        {feedback.spellingBadge}
+                      </span>
+                    )}
+                  </div>
 
                   {feedback.status === "wrong" &&
                     feedback.correctAnswerDisplay && (

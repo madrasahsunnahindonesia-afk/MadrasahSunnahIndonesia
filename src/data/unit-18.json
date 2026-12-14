@@ -1,0 +1,700 @@
+{
+  "unitId": "u18",
+  "unitNumber": 18,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الْهَوَايَاتُ وَأَوْقَاتُ الْفَرَاغِ",
+  "indonesianTitle": "Hobi & Waktu Luang",
+  "guidebook": {
+    "unitId": "u18",
+    "arabicTitle": "الْهَوَايَاتُ وَأَوْقَاتُ الْفَرَاغِ",
+    "indonesianTitle": "Panduan Unit 18 · Hobi & Waktu Luang",
+    "overview": "Unit 18 membahas dunia hobi, klub minat, dan pengelolaan waktu luang (الْهِوَايَاتُ، وَقْتُ الْفَرَاغِ، النَّادِي) sekaligus memperkenalkan Mashdar dasar (kata benda verbal seperti الْقِرَاءَةُ 'membaca', السِّبَاحَةُ 'berenang', الرَّسْمُ 'menggambar') dan pola kalimat أُحِبُّ / أُمَارِسُ + Mashdar.",
+    "phrases": [
+      {
+        "arabic": "أُحِبُّ الْقِرَاءَةَ وَالْكِتَابَةَ فِي وَقْتِ الْفَرَاغِ",
+        "transliteration": "Uḥibbul-qirā'ata wal-kitābata fī waqtil-farāghi",
+        "indonesian": "Saya suka membaca dan menulis di waktu luang",
+        "usage": "أُحِبُّ + Mashdar manshub (الْقِرَاءَةَ dari قَرَأَ; الْكِتَابَةَ dari كَتَبَ)"
+      },
+      {
+        "arabic": "أُمَارِسُ السِّبَاحَةَ وَكُرَةَ الْقَدَمِ كُلَّ أُسْبُوعٍ",
+        "transliteration": "Umārisus-sibāḥata wa kuratal-qadami kulla usbū'in",
+        "indonesian": "Saya berlatih renang dan sepak bola setiap pekan",
+        "usage": "أُمَارِسُ = saya mempraktikkan/berlatih (untuk hobi aktif & olahraga)"
+      },
+      {
+        "arabic": "هَوَايَتِي الْمُفَضَّلَةُ هِيَ الْخَطُّ الْعَرَبِيُّ وَالرَّسْمُ",
+        "transliteration": "Hiwāyatil-mufaḍḍalatu hiyal-khaṭṭul-'arabiyyu war-rasmu",
+        "indonesian": "Hobi favorit saya adalah kaligrafi Arab dan menggambar",
+        "usage": "هَوَايَتِي الْمُفَضَّلَةُ = hobi favoritku"
+      },
+      {
+        "arabic": "اِنْضَمَمْتُ إِلَى نَادِي الْقِرَاءَةِ فِي الْمَدْرَسَةِ",
+        "transliteration": "Inḍamamtu ilā nādil-qirā'ati fil-madrasati",
+        "indonesian": "Saya bergabung dengan klub membaca di sekolah",
+        "usage": "النَّادِي = klub/komunitas, الْعُضْوُ = anggota"
+      },
+      {
+        "arabic": "الْقِرَاءَةُ تُغَذِّي الْعَقْلَ وَالرِّيَاضَةُ تُقَوِّي الْجِسْمَ",
+        "transliteration": "Al-qirā'atu tughadzdzil-'aqla war-riyāḍatu tuqawwil-jisma",
+        "indonesian": "Membaca menutrisi akal dan olahraga menguatkan tubuh",
+        "usage": "Mashdar bisa berdiri di awal kalimat sebagai Mubtada'"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Mashdar Dasar & Pola أُحِبُّ / أُمَارِسُ + Mashdar",
+      "explanation": "Mashdar adalah bentuk kata benda dari suatu perbuatan (seperti 'membaca' / 'berenang' sebagai aktivitas, bukan kata kerja). Saat dipakai sesudah أُحِبُّ ('saya menyukai') atau أُمَارِسُ ('saya menekuni'), Mashdar berfungsi sebagai objek sehingga berakhiran FATHAH: قَرَأَ → أُحِبُّ الْقِرَاءَةَ.",
+      "colLeftHeader": "Fi'il (Kata Kerja)",
+      "colRightHeader": "Mashdar + Pola أُحِبُّ / أُمَارِسُ",
+      "rows": [
+        {
+          "label": "Membaca",
+          "masculine": "قَرَأَ / يَقْرَأُ",
+          "masculineMeaning": "telah / sedang membaca",
+          "feminine": "الْقِرَاءَةُ ← أُحِبُّ الْقِرَاءَةَ",
+          "feminineMeaning": "saya suka membaca"
+        },
+        {
+          "label": "Menulis",
+          "masculine": "كَتَبَ / يَكْتُبُ",
+          "masculineMeaning": "telah / sedang menulis",
+          "feminine": "الْكِتَابَةُ ← أُحِبُّ الْكِتَابَةَ",
+          "feminineMeaning": "saya suka menulis"
+        },
+        {
+          "label": "Berenang",
+          "masculine": "سَبَحَ / يَسْبَحُ",
+          "masculineMeaning": "telah / sedang berenang",
+          "feminine": "السِّبَاحَةُ ← أُمَارِسُ السِّبَاحَةَ",
+          "feminineMeaning": "saya menekuni renang"
+        },
+        {
+          "label": "Menggambar",
+          "masculine": "رَسَمَ / يَرْسُمُ",
+          "masculineMeaning": "telah / sedang menggambar",
+          "feminine": "الرَّسْمُ ← أُحِبُّ الرَّسْمَ",
+          "feminineMeaning": "saya suka menggambar"
+        }
+      ],
+      "memoryTip": "Banyak Mashdar aktivitas berpola فِعَالَة (قِرَاءَة، كِتَابَة، سِبَاحَة، رِيَاضَة) yang diakhiri ة. Sesudah أُحِبُّ atau أُمَارِسُ, harakat ujungnya FATHAH!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 18 (Ta'bir A2)",
+      "letters": ["أُحِبُّ", "أُمَارِسُ", "الْقِرَاءَةَ", "السِّبَاحَةَ"],
+      "joinExample": "أُحِبُّ الْقِرَاءَةَ وَأُمَارِسُ السِّبَاحَةَ فِي وَقْتِ الْفَرَاغِ.",
+      "note": "Di Node 5 Unit 18 Anda menulis 3 kalimat pendek tentang hobi menggunakan TabirEditor A2 dan mendapatkan koreksi Imla', Nahwu-Sharf, serta Saran Fusha."
+    },
+    "culturalNote": "Seni الْخَطُّ الْعَرَبِيُّ (kaligrafi Arab) dan الْقِرَاءَةُ (membaca) merupakan dua hobi klasik yang sangat dihormati di pusat kebudayaan dan sekolah-sekolah Arab."
+  },
+  "nodes": [
+    {
+      "id": "u18-n1",
+      "unitId": "u18",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Diskusi Hobi & Klub",
+      "arabicTitle": "الِاسْتِمَاعُ: نَادِي الْهِوَايَاتِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak diskusi tentang klub membaca, kaligrafi, dan olahraga akhir pekan + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u18-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Berbagi Hobi di Klub Minat Kampus",
+          "subtitle": "Perhatikan bentuk Mashdar (الْقِرَاءَةَ، السِّبَاحَةَ، الرَّسْمَ، الْخَطَّ) sesudah أُحِبُّ dan أُمَارِسُ.",
+          "posterImage": "/images/unit18-hiwayat.jpg",
+          "durationLabel": "0:54",
+          "dialogLines": [
+            {
+              "id": "u18d1",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "مَا هَوَايَتُكَ الْمُفَضَّلَةُ يَا خَالِدُ فِي وَقْتِ الْفَرَاغِ؟",
+              "transliteration": "Mā hiwāyatukal-mufaḍḍalatu yā Khālidu fī waqtil-farāghi?",
+              "indonesian": "Apa hobi favoritmu, wahai Khalid, di waktu luang?",
+              "durationSec": 4,
+              "highlightToken": "وَقْتِ الْفَرَاغِ"
+            },
+            {
+              "id": "u18d2",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "أُحِبُّ الْقِرَاءَةَ وَتَعَلُّمَ الْخَطِّ الْعَرَبِيِّ، وَأُمَارِسُ السِّبَاحَةَ يَوْمَ السَّبْتِ.",
+              "transliteration": "Uḥibbul-qirā'ata wa ta'allumal-khaṭṭil-'arabiyyi, wa umārisus-sibāḥata yaumas-sabti.",
+              "indonesian": "Saya suka membaca dan belajar kaligrafi Arab, dan saya berlatih renang pada hari Sabtu.",
+              "durationSec": 6,
+              "highlightToken": "الْقِرَاءَةَ"
+            },
+            {
+              "id": "u18d3",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "رَائِعٌ! أَمَّا أَنَا فَأُحِبُّ الرَّسْمَ وَالْكِتَابَةَ، وَاِنْضَمَمْتُ إِلَى نَادِي الْأَدَبِ.",
+              "transliteration": "Rā'i'un! Ammā anā fa'uḥibbur-rasma wal-kitābata, wanḍamamtu ilā nādil-adabi.",
+              "indonesian": "Keren! Adapun saya suka menggambar dan menulis, dan saya bergabung dengan klub sastra.",
+              "durationSec": 6,
+              "highlightToken": "الرَّسْمَ"
+            },
+            {
+              "id": "u18d4",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "جَمِيلٌ جِدًّا! الْهِوَايَاتُ النَّافِعَةُ تُنَظِّمُ وَقْتَنَا وَتُجَدِّدُ نَشَاطَنَا.",
+              "transliteration": "Jamīlun jiddan! Al-hiwāyātun-nāfi'atu tunaẓẓimu waqtanā wa tujaddidu nasyāthanā.",
+              "indonesian": "Sangat bagus! Hobi yang bermanfaat menata waktu kita dan menyegarkan semangat kita.",
+              "durationSec": 5,
+              "highlightToken": "الْهِوَايَاتُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Olahraga apa yang ditekuni Khalid setiap hari Sabtu?",
+          "arabicPrompt": "أُمَارِسُ السِّبَاحَةَ يَوْمَ السَّبْتِ",
+          "audioText": "أُمَارِسُ السِّبَاحَةَ يَوْمَ السَّبْتِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Berenang (السِّبَاحَةُ)" },
+            { "id": "b", "label": "Sepak bola (كُرَةُ الْقَدَمِ)" },
+            { "id": "c", "label": "Menggambar (الرَّسْمُ)" },
+            { "id": "d", "label": "Memasak (الطَّبْخُ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "السِّبَاحَةُ = berenang (Mashdar dari سَبَحَ); أُمَارِسُ = saya berlatih/menekuni.",
+          "weakWordRef": {
+            "id": "ww-u18-qiraah",
+            "unitId": "u18",
+            "arabic": "أُحِبُّ الْقِرَاءَةَ وَالسِّبَاحَةَ",
+            "transliteration": "Uḥibbul-qirā'ata was-sibāḥata",
+            "meaning": "Saya suka membaca dan berenang",
+            "grammarNote": "Mashdar sesudah أُحِبُّ berfungsi sebagai maf'ul bih sehingga berharakat fathah.",
+            "distractorMeanings": ["Saya lupa buku di kolam", "Saya pergi ke stasiun", "Kami menyewa apartemen"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Klub apa yang diikuti oleh Khaulah?",
+          "audioText": "اِنْضَمَمْتُ إِلَى نَادِي الْأَدَبِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Klub sastra (نَادِي الْأَدَبِ)" },
+            { "id": "b", "label": "Klub sepak bola" },
+            { "id": "c", "label": "Klub memasak" },
+            { "id": "d", "label": "Klub perjalanan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَادِي الْأَدَبِ = klub sastra (susunan idhofah)."
+        }
+      ]
+    },
+    {
+      "id": "u18-n2",
+      "unitId": "u18",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الْهِوَايَاتِ وَالْمَصْدَرِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kenali berbagai Mashdar hobi & susun kalimat ekspresi minat RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الْخَطُّ الْعَرَبِيُّ وَالرَّسْمُ",
+          "audioText": "الْخَطُّ الْعَرَبِيُّ وَالرَّسْمُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kaligrafi Arab dan menggambar" },
+            { "id": "b", "label": "Berenang dan berlari" },
+            { "id": "c", "label": "Membeli dan menjual" },
+            { "id": "d", "label": "Bepergian dan memotret" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْخَطُّ الْعَرَبِيُّ = kaligrafi Arab, الرَّسْمُ = menggambar/melukis.",
+          "weakWordRef": {
+            "id": "ww-u18-faragh",
+            "unitId": "u18",
+            "arabic": "وَقْتُ الْفَرَاغِ / أُمَارِسُ",
+            "transliteration": "Waqtul-farāghi / Umārisu",
+            "meaning": "Waktu luang / Saya menekuni (berlatih)",
+            "grammarNote": "فِي وَقْتِ الْفَرَاغِ = di waktu luang; أُمَارِسُ biasa dipadukan dengan hobi olahraga/aktivitas.",
+            "distractorMeanings": ["Waktu keberangkatan / Saya menyewa", "Waktu shalat / Saya memasak", "Waktu ujian / Saya tidur"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u18-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat tentang hobi berikut dari kanan ke kiri:",
+          "sourceSentence": "Saya suka membaca di waktu luang.",
+          "audioText": "أُحِبُّ الْقِرَاءَةَ فِي وَقْتِ الْفَرَاغِ",
+          "correctTokens": ["أُحِبُّ", "الْقِرَاءَةَ", "فِي", "وَقْتِ", "الْفَرَاغِ"],
+          "distractorTokens": ["الْقِرَاءَةُ", "قَرَأَ", "وَقْتُ"],
+          "grammarNote": "أُحِبُّ + الْقِرَاءَةَ (mashdar manshub) + فِي وَقْتِ الْفَرَاغِ (jarr + idhofah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari «أُمَارِسُ الرِّيَاضَةَ صَبَاحًا»?",
+          "arabicPrompt": "أُمَارِسُ الرِّيَاضَةَ صَبَاحًا",
+          "audioText": "أُمَارِسُ الرِّيَاضَةَ صَبَاحًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya berolahraga di pagi hari" },
+            { "id": "b", "label": "Saya minum obat di malam hari" },
+            { "id": "c", "label": "Saya membaca koran di stasiun" },
+            { "id": "d", "label": "Saya menulis surat di sore hari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أُمَارِسُ الرِّيَاضَةَ = saya berolahraga (ungakapan baku Fusha)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u18-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat berikut:",
+          "sourceSentence": "Hobi favorit saya adalah berenang dan menggambar.",
+          "audioText": "هَوَايَتِي الْمُفَضَّلَةُ السِّبَاحَةُ وَالرَّسْمُ",
+          "correctTokens": ["هَوَايَتِي", "الْمُفَضَّلَةُ", "السِّبَاحَةُ", "وَالرَّسْمُ"],
+          "distractorTokens": ["السِّبَاحَةَ", "سَبَحَ", "الْمُفَضَّلُ"],
+          "grammarNote": "هَوَايَتِي الْمُفَضَّلَةُ (mubtada' & na'at mu'annats) + السِّبَاحَةُ وَالرَّسْمُ (khabar marfu')."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Manakah arti dari «التَّصْوِيرُ وَالسَّفَرُ»?",
+          "arabicPrompt": "التَّصْوِيرُ وَالسَّفَرُ",
+          "audioText": "التَّصْوِيرُ وَالسَّفَرُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Fotografi dan bepergian" },
+            { "id": "b", "label": "Memasak dan berkebun" },
+            { "id": "c", "label": "Sepak bola dan tenis" },
+            { "id": "d", "label": "Menjahit dan berdagang" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "التَّصْوِيرُ = fotografi/memotret (mashdar dari صَوَّرَ), السَّفَرُ = bepergian."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Mashdar · 6/6",
+          "prompt": "Manakah bentuk Mashdar dari kata kerja كَتَبَ (menulis) dan سَبَحَ (berenang)?",
+          "options": [
+            { "id": "a", "label": "Menulis & Berenang (Mashdar)", "arabic": "الْكِتَابَةُ · السِّبَاحَةُ" },
+            { "id": "b", "label": "Fi'il Mudhari'", "arabic": "يَكْتُبُ · يَسْبَحُ" },
+            { "id": "c", "label": "Fi'il Amr", "arabic": "اُكْتُبْ · اِسْبَحْ" },
+            { "id": "d", "label": "Pelaku (Fa'il)", "arabic": "كَاتِبٌ · سَابِحٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْكِتَابَةُ (kegiatan menulis) dan السِّبَاحَةُ (kegiatan berenang) adalah bentuk Mashdar."
+        }
+      ]
+    },
+    {
+      "id": "u18-n3",
+      "unitId": "u18",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْمَصْدَرُ وَأُحِبُّ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Bedah cara memakai Mashdar sebagai Mubtada' dan objek sesudah أُحِبُّ / أُمَارِسُ.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u18-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 18 (A2)",
+          "title": "Mashdar Dasar & Pola أُحِبُّ + Mashdar",
+          "arabicTitle": "الْمَصْدَرُ الصَّرِيحُ فِي التَّعْبِيرِ عَنِ الْهِوَايَاتِ",
+          "posterImage": "/images/unit18-hiwayat.jpg",
+          "videoLines": [
+            {
+              "id": "u18g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "الْمَصْدَرُ اسْمٌ يَدُلُّ عَلَى الْحَدَثِ مُجَرَّدًا مِنَ الزَّمَنِ، مِثْلُ: الْقِرَاءَةُ، الْكِتَابَةُ، السِّبَاحَةُ، الرَّسْمُ.",
+              "transliteration": "Al-mashdaru ismun yadullu 'alal-ḥadatsi mujarradan minaz-zamani, mitslu: al-qirā'atu, al-kitābatu, as-sibāḥatu, ar-rasmu.",
+              "indonesian": "Mashdar adalah kata benda yang menunjuk suatu aktivitas tanpa terikat waktu, seperti: membaca, menulis, berenang, menggambar.",
+              "durationSec": 6,
+              "highlightToken": "الْمَصْدَرُ"
+            },
+            {
+              "id": "u18g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "نَسْتَخْدِمُهُ بَعْدَ «أُحِبُّ» أَوْ «أُمَارِسُ» مَنْصُوبًا: أُحِبُّ الْقِرَاءَةَ، وَأُمَارِسُ السِّبَاحَةَ.",
+              "transliteration": "Nastakhdimuhu ba'da 'uḥibbu' au 'umārisu' manshūban: uḥibbul-qirā'ata, wa umārisus-sibāḥata.",
+              "indonesian": "Kita menggunakannya setelah 'uḥibbu' atau 'umārisu' dalam keadaan manshub: saya suka membaca, saya berlatih renang.",
+              "durationSec": 6,
+              "highlightToken": "أُحِبُّ"
+            }
+          ],
+          "ruleTitle": "Dua Posisi Utama Mashdar dalam Kalimat",
+          "ruleSummary": "Karena Mashdar adalah Isim (kata benda), ia bisa diberi الـ dan menduduki semua posisi isim: (1) Sebagai Mubtada' di awal kalimat → dhammah (الْقِرَاءَةُ مُفِيدَةٌ); (2) Sebagai Maf'ul Bih sesudah أُحِبُّ / أُمَارِسُ / أُفَضِّلُ → fathah (أُحِبُّ الْقِرَاءَةَ).",
+          "colLeftHeader": "Mashdar sebagai Mubtada' (U)",
+          "colRightHeader": "Mashdar sesudah أُحِبُّ / أُمَارِسُ (A)",
+          "comparisons": [
+            {
+              "label": "Membaca",
+              "masculine": "الْقِرَاءَةُ مُفِيدَةٌ لِلْعَقْلِ",
+              "masculineMeaning": "membaca bermanfaat bagi akal",
+              "feminine": "أُحِبُّ الْقِرَاءَةَ كُلَّ مَسَاءٍ",
+              "feminineMeaning": "saya suka membaca tiap malam"
+            },
+            {
+              "label": "Berenang",
+              "masculine": "السِّبَاحَةُ رِيَاضَةٌ رَائِعَةٌ",
+              "masculineMeaning": "renang olahraga yang hebat",
+              "feminine": "أُمَارِسُ السِّبَاحَةَ فِي النَّادِي",
+              "feminineMeaning": "saya berlatih renang di klub"
+            },
+            {
+              "label": "Menggambar",
+              "masculine": "الرَّسْمُ هَوَايَةٌ جَمِيلَةٌ",
+              "masculineMeaning": "menggambar hobi yang indah",
+              "feminine": "أُفَضِّلُ الرَّسْمَ فِي الْحَدِيقَةِ",
+              "feminineMeaning": "saya lebih suka menggambar di taman"
+            }
+          ],
+          "keyTakeaway": "Jangan gabungkan أُحِبُّ langsung dengan Fi'il Mudhari' tanpa أَنْ! Pakai أُحِبُّ + Mashdar (أُحِبُّ الْقِرَاءَةَ) atau أُحِبُّ أَنْ + Mudhari' (أُحِبُّ أَنْ أَقْرَأَ)."
+        }
+      ]
+    },
+    {
+      "id": "u18-n4",
+      "unitId": "u18",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْمَصْدَرِ وَالْهِوَايَاتِ",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Terapkan harakat Mashdar sebagai Mubtada' vs Maf'ul Bih dan pola أُحِبُّ / أُمَارِسُ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi: «أُحِبُّ ___ فِي الْمَكْتَبَةِ الْهَادِئَةِ.» (membaca — Mashdar)",
+          "arabicPrompt": "أُحِبُّ ___ فِي الْمَكْتَبَةِ الْهَادِئَةِ.",
+          "options": [
+            { "id": "a", "label": "Mashdar manshub", "arabic": "الْقِرَاءَةَ" },
+            { "id": "b", "label": "Mashdar marfu'", "arabic": "الْقِرَاءَةُ" },
+            { "id": "c", "label": "Fi'il Mudhari' tanpa أَنْ", "arabic": "أَقْرَأُ" },
+            { "id": "d", "label": "Fi'il Madhi", "arabic": "قَرَأْتُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Sesudah أُحِبُّ, Mashdar berfungsi sebagai objek sehingga berharakat fathah: أُحِبُّ الْقِرَاءَةَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Lengkapi Mubtada' Mashdar: «___ تُقَوِّي الْجِسْمَ وَتُنَشِّطُ الْعَقْلَ.» (olahraga)",
+          "arabicPrompt": "___ تُقَوِّي الْجِسْمَ وَتُنَشِّطُ الْعَقْلَ.",
+          "options": [
+            { "id": "a", "label": "Mubtada' dhammah", "arabic": "الرِّيَاضَةُ" },
+            { "id": "b", "label": "Manshub fathah", "arabic": "الرِّيَاضَةَ" },
+            { "id": "c", "label": "Majrur kasrah", "arabic": "الرِّيَاضَةِ" },
+            { "id": "d", "label": "Salah eja ت", "arabic": "الرِّيَاضَتُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Sebagai Mubtada' di awal kalimat, Mashdar berharakat dhammah: الرِّيَاضَةُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Lengkapi: «يَوْمَ الْأَحَدِ ___ كُرَةَ الْقَدَمِ مَعَ أَصْدِقَائِي.» (saya berlatih/bermain)",
+          "arabicPrompt": "يَوْمَ الْأَحَدِ ___ كُرَةَ الْقَدَمِ مَعَ أَصْدِقَائِي.",
+          "options": [
+            { "id": "a", "label": "Saya menekuni/berlatih", "arabic": "أُمَارِسُ" },
+            { "id": "b", "label": "Saya meminum", "arabic": "أَشْرَبُ" },
+            { "id": "c", "label": "Saya menyewa", "arabic": "أَسْتَأْجِرُ" },
+            { "id": "d", "label": "Saya mengobati", "arabic": "أُعَالِجُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أُمَارِسُ adalah kata kerja Fusha paling natural untuk menekuni olahraga dan hobi."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Ubah kalimat «أُحِبُّ أَنْ أَكْتُبَ» menjadi pola Mashdar langsung:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أُحِبُّ الْكِتَابَةَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "أُحِبُّ الْكِتَابُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أُحِبُّ كَاتِبٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "أُحِبُّ مَكْتَبَةً" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Mashdar dari كَتَبَ/أَكْتُبَ adalah الْكِتَابَةُ → أُحِبُّ الْكِتَابَةَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Manakah kalimat tentang hobi yang 100% sesuai kaidah Fusha?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أُحِبُّ السِّبَاحَةَ وَأُمَارِسُهَا فِي وَقْتِ الْفَرَاغِ." },
+            { "id": "b", "label": "Opsi B", "arabic": "أُحِبُّ أَسْبَحُ فِي وَقْتُ الْفَرَاغُ." },
+            { "id": "c", "label": "Opsi C", "arabic": "أُحِبُّ السِّبَاحَةُ وَالرَّسْمُ." },
+            { "id": "d", "label": "Opsi D", "arabic": "أُمَارِسُ الْقِرَاءَةِ كُلَّ يَوْمٍ." }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أُحِبُّ السِّبَاحَةَ (manshub) + وَأُمَارِسُهَا + فِي وَقْتِ الْفَرَاغِ (majrur idhofah)."
+        }
+      ]
+    },
+    {
+      "id": "u18-n5",
+      "unitId": "u18",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah A2 · Ta'bir Tentang Hobi",
+      "arabicTitle": "الْكِتَابَةُ: تَعْبِيرٌ عَنْ هِوَايَتِي",
+      "maharahLabel": "Kitabah (Ta'bir A2)",
+      "shortDescription": "Tulis 3 kalimat pendek tentang hobi dan aktivitas waktu luang Anda (أُحِبُّ / أُمَارِسُ) via TabirEditor.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u18-n5-s1",
+          "badge": "Ta'bir Level A2 · Unit 18",
+          "level": "A2",
+          "prompt": "Tulislah 3 kalimat pendek Bahasa Arab tentang hobi favorit Anda dan bagaimana Anda mengisi waktu luang. Gunakan pola أُحِبُّ / أُمَارِسُ + Mashdar!",
+          "topicArabic": "هِوَايَتِي الْمُفَضَّلَةُ فِي وَقْتِ الْفَرَاغِ",
+          "guidelines": [
+            "Tulis minimal 3 kalimat pendek (minimal 10 kata Arab).",
+            "Gunakan pola أُحِبُّ atau أُمَارِسُ diikuti Mashdar (mis. الْقِرَاءَةَ، السِّبَاحَةَ، الرَّسْمَ، الْكِتَابَةَ).",
+            "Sebutkan kapan atau di mana Anda melakukan hobi tersebut (mis. فِي وَقْتِ الْفَرَاغِ / يَوْمَ السَّبْتِ / فِي النَّادِي).",
+            "Klik 'Periksa Tulisan (Korektor AI)' hingga skor mencapai minimal 70."
+          ],
+          "minWords": 10,
+          "minSentences": 3,
+          "promptHints": [
+            { "arabic": "أُحِبُّ الْقِرَاءَةَ فِي وَقْتِ الْفَرَاغِ", "meaning": "Saya suka membaca di waktu luang" },
+            { "arabic": "أُمَارِسُ السِّبَاحَةَ كُلَّ أُسْبُوعٍ", "meaning": "Saya berlatih renang tiap pekan" },
+            { "arabic": "هَوَايَتِي الْمُفَضَّلَةُ الرَّسْمُ", "meaning": "Hobi favorit saya menggambar" },
+            { "arabic": "إِنَّ الرِّيَاضَةَ مُفِيدَةٌ لِلْجِسْمِ", "meaning": "Sungguh olahraga bermanfaat bagi tubuh" }
+          ],
+          "targetKeywords": ["أحب", "أمارس", "القراءة", "السباحة", "الرسم", "الرياضة", "الفراغ", "هوايتي", "الكتابة"],
+          "sampleReference": "هَوَايَتِي الْمُفَضَّلَةُ هِيَ الْقِرَاءَةُ وَالْخَطُّ الْعَرَبِيُّ. أُحِبُّ الْقِرَاءَةَ فِي وَقْتِ الْفَرَاغِ مَسَاءً. وَأُمَارِسُ السِّبَاحَةَ فِي النَّادِي كُلَّ أُسْبُوعٍ لِأَنَّ الرِّيَاضَةَ تُقَوِّي الْجِسْمَ.",
+          "grammarNote": "Ta'bir A2 ini memadukan Mashdar manshub sesudah أُحِبُّ / أُمَارِسُ dengan keterangan waktu luang."
+        }
+      ]
+    },
+    {
+      "id": "u18-n6",
+      "unitId": "u18",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Manfaat Membaca & Paparan Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: فَوَائِدُ الْهِوَايَاتِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca artikel manfaat membaca & olahraga lalu sampaikan paparan hobi Anda secara lisan.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u18-n6-s1",
+          "title": "Manfaat Membaca & Berolahraga",
+          "arabicTitle": "فَوَائِدُ الْقِرَاءَةِ وَالرِّيَاضَةِ",
+          "posterImage": "/images/unit18-hiwayat.jpg",
+          "contextNote": "Klik kata untuk arti, tata bahasa, dan dengar audio 1x atau 0.75x.",
+          "paragraphs": [
+            {
+              "id": "u18-p1",
+              "speaker": "Artikel Ringkas",
+              "fullArabic": "إِنَّ وَقْتَ الْفَرَاغِ نِعْمَةٌ كَبِيرَةٌ، فَيَجِبُ أَنْ نَمْلَأَهُ بِالْهِوَايَاتِ النَّافِعَةِ.",
+              "fullIndonesian": "Sesungguhnya waktu luang adalah nikmat besar, maka kita wajib mengisinya dengan hobi-hobi yang bermanfaat.",
+              "words": [
+                { "arabic": "إِنَّ", "transliteration": "Inna", "meaning": "sesungguhnya", "grammarTag": "Harf Nasikh" },
+                { "arabic": "وَقْتَ", "transliteration": "waqta", "meaning": "waktu", "grammarTag": "Isim Inna" },
+                { "arabic": "الْفَرَاغِ", "transliteration": "al-farāghi", "meaning": "luang / kosong", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "نِعْمَةٌ", "transliteration": "ni'matun", "meaning": "nikmat", "grammarTag": "Khabar Inna" },
+                { "arabic": "كَبِيرَةٌ،", "transliteration": "kabīratun,", "meaning": "yang besar,", "grammarTag": "Na'at" },
+                { "arabic": "فَيَجِبُ", "transliteration": "fayajibu", "meaning": "maka wajib", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "أَنْ", "transliteration": "an", "meaning": "untuk", "grammarTag": "Harf Nashb" },
+                { "arabic": "نَمْلَأَهُ", "transliteration": "namla'ahu", "meaning": "kita mengisinya", "grammarTag": "Mudhari' + Objek" },
+                { "arabic": "بِالْهِوَايَاتِ", "transliteration": "bil-hiwāyāti", "meaning": "dengan hobi-hobi", "grammarTag": "Jamak Mu'annats" },
+                { "arabic": "النَّافِعَةِ.", "transliteration": "an-nāfi'ati.", "meaning": "yang bermanfaat.", "grammarTag": "Na'at" }
+              ]
+            },
+            {
+              "id": "u18-p2",
+              "speaker": "Artikel Ringkas",
+              "fullArabic": "الْقِرَاءَةُ تَفْتَحُ أَبْوَابَ الْمَعْرِفَةِ وَتُغَذِّي الْعَقْلَ بِالْأَفْكَارِ الْجَدِيدَةِ.",
+              "fullIndonesian": "Membaca membuka pintu-pintu pengetahuan dan menutrisi akal dengan gagasan-gagasan baru.",
+              "words": [
+                { "arabic": "الْقِرَاءَةُ", "transliteration": "Al-qirā'atu", "meaning": "membaca", "grammarTag": "Mashdar Mubtada'" },
+                { "arabic": "تَفْتَحُ", "transliteration": "taftaḥu", "meaning": "membuka", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "أَبْوَابَ", "transliteration": "abwāba", "meaning": "pintu-pintu", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "الْمَعْرِفَةِ", "transliteration": "al-ma'rifati", "meaning": "pengetahuan", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "وَتُغَذِّي", "transliteration": "wa tughadzdzī", "meaning": "dan menutrisi", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْعَقْلَ", "transliteration": "al-'aqla", "meaning": "akal", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "بِالْأَفْكَارِ", "transliteration": "bil-afkāri", "meaning": "dengan gagasan", "grammarTag": "Jarr Majrur" },
+                { "arabic": "الْجَدِيدَةِ.", "transliteration": "al-jadīdati.", "meaning": "yang baru.", "grammarTag": "Na'at" }
+              ]
+            },
+            {
+              "id": "u18-p3",
+              "speaker": "Artikel Ringkas",
+              "fullArabic": "وَالسِّبَاحَةُ وَالْمَشْيُ يُقَوِّيَانِ الصِّحَّةَ وَيُبْعِدَانِ الْكَسَلَ عَنِ الْإِنْسَانِ.",
+              "fullIndonesian": "Dan berenang serta berjalan kaki menguatkan kesehatan dan menjauhkan rasa malas dari manusia.",
+              "words": [
+                { "arabic": "وَالسِّبَاحَةُ", "transliteration": "Was-sibāḥatu", "meaning": "dan berenang", "grammarTag": "Mashdar" },
+                { "arabic": "وَالْمَشْيُ", "transliteration": "wal-masyyu", "meaning": "dan berjalan kaki", "grammarTag": "Mashdar" },
+                { "arabic": "يُقَوِّيَانِ", "transliteration": "yuqawwiyāni", "meaning": "keduanya menguatkan", "grammarTag": "Mudhari' Dual" },
+                { "arabic": "الصِّحَّةَ", "transliteration": "ash-shiḥḥata", "meaning": "kesehatan", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "وَيُبْعِدَانِ", "transliteration": "wa yub'idāni", "meaning": "dan menjauhkan", "grammarTag": "Mudhari' Dual" },
+                { "arabic": "الْكَسَلَ", "transliteration": "al-kasala", "meaning": "rasa malas", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "عَنِ", "transliteration": "'ani", "meaning": "dari", "grammarTag": "Harf Jarr" },
+                { "arabic": "الْإِنْسَانِ.", "transliteration": "al-insāni.", "meaning": "manusia.", "grammarTag": "Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa manfaat dari السِّبَاحَةُ وَالْمَشْيُ (berenang dan berjalan kaki) menurut artikel di atas?",
+            "options": [
+              { "id": "a", "label": "Menguatkan kesehatan dan menjauhkan rasa malas" },
+              { "id": "b", "label": "Menambah biaya sewa apartemen" },
+              { "id": "c", "label": "Membuat tidur semakin larut malam" },
+              { "id": "d", "label": "Menunda jadwal keberangkatan kereta" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«يُقَوِّيَانِ الصِّحَّةَ وَيُبْعِدَانِ الْكَسَلَ» = menguatkan kesehatan & menjauhkan kemalasan."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u18-n6-s2",
+          "prompt": "Kalam: Paparkan hobi favorit Anda dengan mantap:",
+          "arabicPhrase": "أُحِبُّ الْقِرَاءَةَ فِي وَقْتِ الْفَرَاغِ، وَأُمَارِسُ السِّبَاحَةَ كُلَّ أُسْبُوعٍ",
+          "transliteration": "Uḥibbul-qirā'ata fī waqtil-farāghi, wa umārisus-sibāḥata kulla usbū'in",
+          "indonesianMeaning": "Saya suka membaca di waktu luang, dan saya berlatih renang setiap pekan",
+          "acceptableNormalized": ["احب القراءة في وقت الفراغ", "وامارس السباحة كل اسبوع", "احب القراءة", "السباحة"],
+          "grammarNote": "Lancar! Perhatikan ketegasan syaddah pada أُحِبُّ dan السِّبَاحَةَ."
+        }
+      ]
+    },
+    {
+      "id": "u18-n7",
+      "unitId": "u18",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 18 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الثَّامِنَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 18 tanpa hint (Mashdar & hobi). Skor ≥80% membuka Unit 19.",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio berikut tanpa teks lalu pilih hobi yang disebutkan:",
+          "audioText": "أُحِبُّ الْخَطَّ الْعَرَبِيَّ وَأُمَارِسُ الرَّسْمَ فِي وَقْتِ الْفَرَاغِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Kaligrafi Arab dan menggambar di waktu luang" },
+            { "id": "b", "label": "Berenang dan memasak di hari Minggu" },
+            { "id": "c", "label": "Bepergian dengan kereta dan membeli tiket" },
+            { "id": "d", "label": "Membaca resep dokter di apotek" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْخَطَّ الْعَرَبِيَّ (kaligrafi Arab) dan الرَّسْمَ (menggambar)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u18-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah Mashdar",
+          "prompt": "Pilih kalimat dengan posisi & harakat Mashdar yang 100% benar:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "الْقِرَاءَةُ مُفِيدَةٌ، وَأَنَا أُحِبُّ الْقِرَاءَةَ وَالْكِتَابَةَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "الْقِرَاءَةَ مُفِيدَةٌ، وَأَنَا أُحِبُّ الْقِرَاءَةُ وَالْكِتَابَةُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أُحِبُّ أَقْرَأُ وَأَكْتُبُ فِي وَقْتُ الْفَرَاغُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "أُمَارِسُ السِّبَاحَةِ كُلَّ أُسْبُوعٍ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْقِرَاءَةُ (Mubtada' dhammah) vs أُحِبُّ الْقِرَاءَةَ وَالْكِتَابَةَ (Maf'ul bih fathah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u18-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla' A2",
+          "prompt": "Dengarkan audio lalu ketik kalimat hobi berikut tanpa petunjuk (perhatikan أ dan ة!):",
+          "audioText": "أُحِبُّ الْقِرَاءَةَ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "أُحِبُّ الْقِرَاءَةَ",
+          "acceptableAnswers": ["أحب القراءة", "أُحِبُّ الْقِرَاءَةَ"],
+          "grammarNote": "أُحِبُّ (hamzah qatha' أ) + الْقِرَاءَةَ (hamzah satr ء + ta' marbuthah ة)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u18-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Saya berlatih olahraga setiap pekan.",
+          "hideHints": true,
+          "correctTokens": ["أُمَارِسُ", "الرِّيَاضَةَ", "كُلَّ", "أُسْبُوعٍ"],
+          "distractorTokens": ["الرِّيَاضَةُ", "الْقِرَاءَةُ", "أَمْسِ"],
+          "grammarNote": "أُمَارِسُ + الرِّيَاضَةَ (manshub) + كُلَّ أُسْبُوعٍ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u18-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan pernyataan manfaat hobi berikut:",
+          "arabicPhrase": "الْقِرَاءَةُ تُغَذِّي الْعَقْلَ وَالرِّيَاضَةُ تُقَوِّي الْجِسْمَ",
+          "transliteration": "Al-qirā'atu tughadzdzil-'aqla war-riyāḍatu tuqawwil-jisma",
+          "indonesianMeaning": "Membaca menutrisi akal dan olahraga menguatkan tubuh",
+          "hideHints": true,
+          "acceptableNormalized": ["القراءة تغذي العقل", "والرياضة تقوي الجسم", "تغذي العقل", "تقوي الجسم"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Unit 19: Pasar & Transaksi."
+        }
+      ]
+    }
+  ]
+}

@@ -44,6 +44,7 @@ export interface CheckpointMeta {
   badgeId?: string;
   badgeTitle?: string;
   unlocksUnitId?: string;
+  unlocksSectionId?: number;
 }
 
 export interface UnitSyllabus {
@@ -222,6 +223,7 @@ export interface TypingImlaStep {
   audioUrl?: string;
   indonesianHint?: string;
   hideHints?: boolean;
+  strictSpelling?: boolean;
   expectedArabic: string;
   acceptableAnswers?: string[];
   grammarNote: string;

@@ -17,37 +17,44 @@ import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { TabirEditor } from "@/components/lesson/TabirEditor";
 import { useProgress } from "@/context/ProgressContext";
 import {
-  hasArabicHarakat,
-  normalizeArabic,
   playArabicAudio,
   playCorrectSound,
   playWrongSound,
 } from "@/lib/audio";
+import { evaluateArabicImla } from "@/lib/arabic-validator";
 
 const IMLA_DICTATION_PROMPTS = [
   {
+    id: "imla-a2-u16",
+    label: "A2 U16 · إِنَّ الصِّحَّةَ نِعْمَةٌ",
+    arabic: "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+    meaning: "Sesungguhnya kesehatan adalah nikmat (Hamzah إ + ة)",
+    strictSpelling: true,
+    note: "Perhatikan hamzah qatha' bawah (إ) pada إِنَّ serta ta' marbuthah (ة).",
+  },
+  {
+    id: "imla-a2-u15",
+    label: "A2 U15 · غُرْفَتَانِ",
+    arabic: "غُرْفَتَانِ",
+    meaning: "Dua kamar (Mutsanna: ة berubah menjadi ت + mad ا)",
+    strictSpelling: true,
+    note: "Huruf ة pada غُرْفَةٌ terbuka menjadi ت saat diubah ke Mutsanna.",
+  },
+  {
+    id: "imla-a2-u21",
+    label: "A2 U21 · لَنْ أُخْلِفَ الْوَعْدَ",
+    arabic: "لَنْ أُخْلِفَ الْوَعْدَ",
+    meaning: "Saya tidak akan mengingkari janji (Hamzah أ + Nafi لَنْ)",
+    strictSpelling: true,
+    note: "أُخْلِفَ memakai hamzah qatha' atas (أ) dan berfathah setelah لَنْ.",
+  },
+  {
     id: "imla-u7-1",
-    label: "Unit 7 · أَذْهَبُ",
+    label: "A1 U7 · أَذْهَبُ",
     arabic: "أَذْهَبُ",
     meaning: "Saya pergi (Fi'il Mudhari')",
-  },
-  {
-    id: "imla-u7-2",
-    label: "Unit 7 · أَقْرَأُ",
-    arabic: "أَقْرَأُ",
-    meaning: "Saya membaca (Fi'il Mudhari')",
-  },
-  {
-    id: "imla-u7-3",
-    label: "Unit 7 · أَكْتُبُ",
-    arabic: "أَكْتُبُ",
-    meaning: "Saya menulis (Fi'il Mudhari')",
-  },
-  {
-    id: "imla-a2-1",
-    label: "Salam · السَّلَامُ عَلَيْكُمْ",
-    arabic: "السَّلَامُ عَلَيْكُمْ",
-    meaning: "Semoga keselamatan atas kalian",
+    strictSpelling: true,
+    note: "Fi'il mudhari' subjek أَنَا selalu diawali hamzah qatha' (أ).",
   },
 ];
 
@@ -93,19 +100,21 @@ export default function HurufPage() {
   };
 
   const handleCheckDictation = () => {
-    const ok =
-      normalizeArabic(dictInput) === normalizeArabic(currentDict.arabic);
-    setDictStatus(ok ? "correct" : "wrong");
-    if (ok) {
+    const res = evaluateArabicImla({
+      input: dictInput,
+      expectedArabic: currentDict.arabic,
+      strictSpelling: currentDict.strictSpelling,
+      grammarNote: currentDict.note,
+    });
+    setDictStatus(res.isCorrect ? "correct" : "wrong");
+    if (res.isCorrect) {
       playCorrectSound(progress.audioMuted);
-      setDictNote(
-        hasArabicHarakat(dictInput)
-          ? `Mumtaz! Ejaan dan harakat tepat: ${currentDict.arabic}`
-          : `Mumtaz! Ejaan huruf sudah tepat (toleran harakat). Penulisan berharakat lengkap: ${currentDict.arabic}`
-      );
+      setDictNote(`Mumtaz! ${res.feedbackNote}`);
     } else {
       playWrongSound(progress.audioMuted);
-      setDictNote(`Belum tepat. Ejaan berharakat yang benar: ${currentDict.arabic}`);
+      setDictNote(
+        `${res.feedbackNote} Ejaan tepat: ${currentDict.arabic}`
+      );
     }
   };
 
@@ -368,6 +377,7 @@ export default function HurufPage() {
               }}
               audioText={currentDict.arabic}
               indonesianHint={currentDict.meaning}
+              strictSpelling={currentDict.strictSpelling}
               audioMuted={progress.audioMuted}
             />
 

@@ -18,9 +18,11 @@ import {
   RotateCcw,
   ShieldCheck,
   Unlock,
+  FileText,
 } from "lucide-react";
 import { SECTIONS, TOTAL_CURRICULUM_STATS } from "@/data/sections";
 import { SECTION_1_UNITS } from "@/data/section1-units";
+import { SECTION_2_UNITS } from "@/data/section2-units";
 import { getCheckpointContent, getUnitContent } from "@/data/registry";
 import { useProgress } from "@/context/ProgressContext";
 import {
@@ -28,8 +30,10 @@ import {
   NodeType,
   UnitGuidebook,
   UnitNodeDefinition,
+  UnitSyllabus,
 } from "@/types/curriculum";
 import { GuidebookModal } from "@/components/GuidebookModal";
+import { SyllabusPreviewModal } from "@/components/SyllabusPreviewModal";
 import { CheckpointExamModal } from "@/components/Checkpoint1Modal";
 
 const NODE_OFFSETS = [0, -42, -60, -20, 32, 56, 8];
@@ -75,28 +79,40 @@ export function WindingPath() {
   const [activeGuidebook, setActiveGuidebook] = useState<UnitGuidebook | null>(
     null
   );
+  const [previewUnit, setPreviewUnit] = useState<UnitSyllabus | null>(null);
   const [activeCheckpointExam, setActiveCheckpointExam] =
     useState<CheckpointExamContent | null>(null);
 
-  // Track manually toggled units; by default expand only the current active unit
   const [manualExpanded, setManualExpanded] = useState<Record<string, boolean>>(
     {}
   );
 
   const activeSection =
     SECTIONS.find((s) => s.id === progress.activeSectionId) ?? SECTIONS[0];
-  const checkpoint1Exam = getCheckpointContent("cp01");
-  const checkpoint2Exam = getCheckpointContent("cp02");
+
+  const sectionUnits = useMemo(() => {
+    if (activeSection.id === 1) return SECTION_1_UNITS;
+    if (activeSection.id === 2) return SECTION_2_UNITS;
+    return [];
+  }, [activeSection.id]);
 
   const playableUnits = useMemo(
-    () => SECTION_1_UNITS.filter((u) => u.hasFullContent),
-    []
+    () => sectionUnits.filter((u) => u.hasFullContent),
+    [sectionUnits]
   );
+  const upcomingUnits = useMemo(
+    () => sectionUnits.filter((u) => !u.hasFullContent),
+    [sectionUnits]
+  );
+
+  const currentSectionUnlocked = isSectionUnlocked(activeSection.id);
 
   const currentActiveUnitSyllabus =
     playableUnits.find(
       (u) => isUnitUnlocked(u.id) && !isUnitCompleted(u.id)
-    ) ?? playableUnits[playableUnits.length - 1];
+    ) ??
+    playableUnits[0] ??
+    SECTION_1_UNITS[0];
 
   const currentActiveUnitContent = getUnitContent(currentActiveUnitSyllabus.id);
   const currentActiveNode =
@@ -106,7 +122,7 @@ export function WindingPath() {
         !isNodeCompleted(n.id)
     ) ?? currentActiveUnitContent?.nodes[0];
 
-  const totalSection1Nodes = playableUnits.length * 7; // 14 * 7 = 98
+  const totalPlayableNodes = Math.max(1, playableUnits.length * 7);
   const totalPlayableNodesDone = playableUnits.reduce(
     (sum, u) => sum + getCompletedNodeCount(u.id),
     0
@@ -118,6 +134,10 @@ export function WindingPath() {
     (w) => !w.masteredInReview
   ).length;
 
+  const checkpoint1Exam = getCheckpointContent("cp01");
+  const checkpoint2Exam = getCheckpointContent("cp02");
+  const checkpoint3Exam = getCheckpointContent("cp03");
+
   const cp1Unlocked = isCheckpointUnlocked("cp01");
   const cp1Completed = isCheckpointCompleted("cp01");
   const hasCp1Badge = hasBadge("fondasi-paruh-1");
@@ -125,7 +145,10 @@ export function WindingPath() {
   const cp2Unlocked = isCheckpointUnlocked("cp02");
   const cp2Completed = isCheckpointCompleted("cp02");
   const hasCp2Badge = hasBadge("fondasi-a1");
-  const section2Unlocked = isSectionUnlocked(2);
+
+  const cp3Unlocked = isCheckpointUnlocked("cp03");
+  const cp3Completed = isCheckpointCompleted("cp03");
+  const hasCp3Badge = hasBadge("dasar-a2-paruh-1");
 
   const isUnitExpanded = (unitId: string) => {
     if (unitId in manualExpanded) return manualExpanded[unitId];
@@ -161,14 +184,17 @@ export function WindingPath() {
         {SECTIONS.map((sec) => {
           const isCurrent = sec.id === activeSection.id;
           const secUnlocked = isSectionUnlocked(sec.id);
-          const isSection2Ready = sec.id === 2 && secUnlocked;
+          const isPreview = sec.status === "preview";
           return (
             <button
               key={sec.id}
               id={`section-tab-${sec.code.toLowerCase()}`}
               type="button"
-              onClick={() => setActiveSectionId(sec.id)}
-              className={`px-3.5 py-2 rounded-xl border-[1.5px] text-xs sm:text-sm font-semibold whitespace-nowrap transition-colors cursor-pointer flex items-center gap-2 ${
+              onClick={() => {
+                setActiveSectionId(sec.id);
+                setSelectedNode(null);
+              }}
+              className={`px-3.5 py-2 rounded-xl border-[1.5px] text-xs sm:text-sm font-semibold whitespace-nowrap transition-colors cursor-pointer flex items-center gap-2 shrink-0 ${
                 isCurrent
                   ? "bg-[#1b4332] text-[#fcfaf5] border-[#122e22]"
                   : "bg-[#ffffff] text-[#5c6660] border-[#d6ccb8] hover:border-[#1b4332] hover:text-[#1f2421]"
@@ -184,19 +210,31 @@ export function WindingPath() {
                 {sec.code}
               </span>
               <span>{sec.shortLabel.replace(`${sec.code} `, "")}</span>
-              {sec.status === "preview" && (
+              {!isPreview && sec.id === 2 && (
                 <span
-                  className={`text-[10px] px-1.5 py-0.5 rounded font-bold ${
-                    isSection2Ready
+                  className={`text-[10px] px-1.5 py-0.5 rounded font-bold inline-flex items-center gap-1 ${
+                    secUnlocked
                       ? isCurrent
                         ? "bg-[#fcfaf5] text-[#1b4332]"
                         : "bg-[#eaf3ee] text-[#1b4332] border border-[#a8c9b8]"
                       : isCurrent
                         ? "bg-[#9a4e1c] text-[#fcfaf5]"
-                        : "bg-[#f6f1e6] text-[#5c6660]"
+                        : "bg-[#f9efe6] text-[#9a4e1c]"
                   }`}
                 >
-                  {isSection2Ready ? "Terbuka · Siap Dimulai" : "Pratinjau"}
+                  {!secUnlocked && <Lock className="w-2.5 h-2.5" />}
+                  {secUnlocked ? "Aktif · U15–21" : "Terkunci"}
+                </span>
+              )}
+              {isPreview && (
+                <span
+                  className={`text-[10px] px-1.5 py-0.5 rounded ${
+                    isCurrent
+                      ? "bg-[#9a4e1c] text-[#fcfaf5]"
+                      : "bg-[#f6f1e6] text-[#5c6660]"
+                  }`}
+                >
+                  Pratinjau
                 </span>
               )}
             </button>
@@ -204,26 +242,15 @@ export function WindingPath() {
         })}
       </div>
 
-      {/* Section 2–4 Roadmap / Unlocked A2 View */}
+      {/* SECTION 3–4 PREVIEW ROADMAP */}
       {activeSection.status === "preview" ? (
         <div className="space-y-6 animate-editorial-enter">
           <div className="editorial-card p-6 sm:p-8 bg-[#ffffff]">
             <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
               <div>
-                {activeSection.id === 2 && section2Unlocked ? (
-                  <div
-                    id="section-2-unlocked-badge"
-                    className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#eaf3ee] border border-[#1b4332] text-xs font-bold text-[#1b4332]"
-                  >
-                    <Unlock className="w-3.5 h-3.5" />
-                    <span>Terbuka · Siap Dimulai · Level A2</span>
-                  </div>
-                ) : (
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f9efe6] border border-[#dfbfa6] text-xs font-bold text-[#9a4e1c]">
-                    <span>Pratinjau Kurikulum · Level {activeSection.code}</span>
-                  </div>
-                )}
-
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f9efe6] border border-[#dfbfa6] text-xs font-bold text-[#9a4e1c]">
+                  <span>Pratinjau Kurikulum · Level {activeSection.code}</span>
+                </div>
                 <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-3">
                   {activeSection.title}
                 </h1>
@@ -238,32 +265,6 @@ export function WindingPath() {
                 {activeSection.arabicTitle}
               </p>
             </div>
-
-            {activeSection.id === 2 && section2Unlocked && (
-              <div className="mt-5 p-4 rounded-2xl bg-[#1b4332] text-[#fcfaf5] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div className="flex items-start gap-3">
-                  <Award className="w-6 h-6 text-[#f6f1e6] shrink-0 mt-0.5" />
-                  <div>
-                    <p className="text-sm font-bold">
-                      Selamat! Lencana Fondasi A1 Anda telah membuka gerbang
-                      Section 2 (Level A2 · Harian).
-                    </p>
-                    <p className="text-xs text-[#f6f1e6]/85 mt-0.5">
-                      Seluruh struktur 14 Unit A2 (Unit 15–28) telah terbuka
-                      untuk Anda jelajahi. Sambil menanti rilis paket JSON Unit
-                      15–28, Anda dapat mengasah Imla&apos; Keyboard A2 &amp;
-                      Ta&apos;bir di Lab Huruf &amp; Khat.
-                    </p>
-                  </div>
-                </div>
-                <Link
-                  href="/huruf"
-                  className="px-4 py-2 rounded-xl bg-[#fcfaf5] text-[#1b4332] text-xs font-bold whitespace-nowrap shrink-0 text-center"
-                >
-                  Buka Lab A2
-                </Link>
-              </div>
-            )}
 
             <div className="mt-6 grid sm:grid-cols-3 gap-3">
               <div className="p-4 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8]">
@@ -285,18 +286,10 @@ export function WindingPath() {
               </div>
               <div className="p-4 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8]">
                 <p className="text-[11px] font-bold uppercase tracking-wider text-[#5c6660]">
-                  Status Akses
+                  Syarat Buka Kunci
                 </p>
-                <p
-                  className={`text-sm font-bold mt-1 ${
-                    isSectionUnlocked(activeSection.id)
-                      ? "text-[#1b4332]"
-                      : "text-[#9a4e1c]"
-                  }`}
-                >
-                  {isSectionUnlocked(activeSection.id)
-                    ? "Terbuka · Siap Dimulai ✓"
-                    : `Tuntaskan Checkpoint Section ${activeSection.id - 1} (≥80%)`}
+                <p className="text-sm font-bold text-[#9a4e1c] mt-1">
+                  Tuntaskan Checkpoint Section {activeSection.id - 1} (≥80%)
                 </p>
               </div>
             </div>
@@ -336,68 +329,134 @@ export function WindingPath() {
             <div className="mt-6 pt-5 border-t border-[#e6dfd0] flex flex-wrap items-center justify-between gap-3">
               <button
                 type="button"
-                onClick={() => setActiveSectionId(1)}
+                onClick={() => setActiveSectionId(2)}
                 className="btn-primary px-5 py-2.5 text-sm"
               >
-                Kembali ke Section 1 (A1 Fondasi)
+                Buka Section 2 (A2 Harian)
               </button>
               <Link
                 href="/huruf"
                 className="btn-secondary px-4 py-2.5 text-sm inline-flex items-center gap-2"
               >
                 <PenTool className="w-4 h-4 text-[#1b4332]" />
-                <span>
-                  Coba Lab Kitabah{" "}
-                  {activeSection.code === "A2"
-                    ? "Keyboard Arab A2"
-                    : "Ta'bir B1–B2"}
-                </span>
+                <span>Coba Lab Ta&apos;bir B1–B2</span>
               </Link>
             </div>
           </div>
         </div>
       ) : (
-        /* SECTION 1 (A1 FONDASI) — FULL PLAYABLE UNITS 1–14 + CHECKPOINT 1 & CHECKPOINT 2 */
+        /* ACTIVE WINDING PATH: SECTION 1 (A1: Units 1–14) & SECTION 2 (A2: Units 15–21 + Preview 22–28) */
         <div className="grid xl:grid-cols-[1fr_310px] gap-8 items-start min-w-0">
           {/* Main Winding Path Column */}
           <div className="space-y-6 min-w-0 w-full">
-            {/* Section 1 Intro Strip */}
+            {/* Section Intro Strip */}
             <div className="flex items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-                  Section 1 dari {TOTAL_CURRICULUM_STATS.sections} · 14 Unit
-                  Aktif Penuh (98 Node) + 2 Checkpoint
+                  {activeSection.id === 1
+                    ? `Section 1 dari ${TOTAL_CURRICULUM_STATS.sections} · 14 Unit Aktif Penuh (98 Node) + 2 Checkpoint`
+                    : `Section 2 dari ${TOTAL_CURRICULUM_STATS.sections} · Unit 15–21 Aktif Penuh (49 Node) + Checkpoint 3`}
                 </p>
                 <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
-                  Jalur Fondasi A1 Lengkap
+                  {activeSection.id === 1
+                    ? "Jalur Fondasi A1 Lengkap"
+                    : "Jalur Harian A2 (Unit 15–28)"}
                 </h1>
               </div>
               <p
                 className="font-arabic-compact text-2xl sm:text-3xl font-bold text-[#1b4332] hidden sm:block"
                 dir="rtl"
               >
-                الْمُسْتَوَى الأَسَاسِيّ
+                {activeSection.arabicTitle}
               </p>
             </div>
 
-            {/* Quick Unit 1–14 + Checkpoint 1 & 2 Jump Strip */}
+            {/* Section 2 Lock / Unlock Status Banner */}
+            {activeSection.id === 2 && !currentSectionUnlocked && (
+              <div
+                id="section-2-locked-banner"
+                className="editorial-card p-5 bg-[#f9efe6] border-[#9a4e1c] flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+              >
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] flex items-center justify-center shrink-0 mt-0.5">
+                    <Lock className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <p className="text-sm font-bold text-[#1f2421]">
+                      Section 2 (Level A2) Terkunci — Mastery Unlock
+                    </p>
+                    <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
+                      Lulus <strong>Checkpoint 2</strong> (≥80%) di akhir
+                      Section 1 untuk membuka Unit 15–21 secara otomatis, atau
+                      aktifkan <strong>Mode Pratinjau Admin</strong> untuk
+                      pengujian langsung. Anda tetap bisa membaca seluruh
+                      Guidebook Unit 15–21 sekarang.
+                    </p>
+                  </div>
+                </div>
+                <div className="flex flex-wrap items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => setActiveSectionId(1)}
+                    className="btn-secondary px-3.5 py-2 text-xs"
+                  >
+                    Ke Section 1
+                  </button>
+                  <button
+                    id="section-2-enable-admin-btn"
+                    type="button"
+                    onClick={toggleAdminPreview}
+                    className="btn-terracotta px-3.5 py-2 text-xs"
+                  >
+                    Aktifkan Mode Admin
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {activeSection.id === 2 && currentSectionUnlocked && (
+              <div
+                id="section-2-unlocked-badge"
+                className="p-4 rounded-2xl bg-[#eaf3ee] border-[1.5px] border-[#1b4332] flex flex-wrap items-center justify-between gap-3"
+              >
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#122e22]">
+                  <Unlock className="w-4 h-4 text-[#1b4332] shrink-0" />
+                  <span>
+                    Section 2 (Level A2 · Harian) Terbuka · Siap Dimulai —
+                    Dilengkapi Keyboard A2 (Hamzah &amp; ة/ت) + Detektor Ejaan!
+                  </span>
+                </div>
+                <span className="px-2.5 py-0.5 rounded-full bg-[#1b4332] text-[#fcfaf5] text-[10px] font-bold">
+                  {progress.adminPreviewMode
+                    ? "Mode Admin Aktif"
+                    : "Lulus Fondasi A1 ✓"}
+                </span>
+              </div>
+            )}
+
+            {/* Quick Unit & Checkpoint Jump Strip */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
-              {playableUnits.map((u) => {
+              {sectionUnits.map((u) => {
                 const unlocked = isUnitUnlocked(u.id);
                 const done = isUnitCompleted(u.id);
-                const isActive = u.id === currentActiveUnitSyllabus.id;
+                const isActive =
+                  u.hasFullContent && u.id === currentActiveUnitSyllabus.id;
                 return (
                   <React.Fragment key={u.id}>
                     <button
                       id={`jump-unit-${u.id}`}
                       type="button"
-                      onClick={() => jumpToUnit(u.id)}
+                      onClick={() =>
+                        u.hasFullContent
+                          ? jumpToUnit(u.id)
+                          : jumpToElement(`unit-preview-section-${u.id}`)
+                      }
                       className={`px-2.5 py-1.5 rounded-xl border text-xs font-bold whitespace-nowrap transition-colors cursor-pointer inline-flex items-center gap-1 shrink-0 ${
                         done
                           ? "bg-[#eaf3ee] border-[#1b4332] text-[#1b4332]"
                           : isActive
                             ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
-                            : unlocked
+                            : unlocked && u.hasFullContent
                               ? "bg-[#ffffff] border-[#1b4332] text-[#1b4332]"
                               : "bg-[#f6f1e6] border-[#d6ccb8] text-[#5c6660] hover:border-[#1b4332]"
                       }`}
@@ -406,39 +465,26 @@ export function WindingPath() {
                       <span>U{u.unitNumber}</span>
                     </button>
 
-                    {u.unitNumber === 7 && (
+                    {u.checkpointAfter && (
                       <button
-                        id="jump-checkpoint-1"
+                        id={`jump-checkpoint-${u.checkpointAfter.checkpointNumber}`}
                         type="button"
-                        onClick={() => jumpToElement("checkpoint-1")}
+                        onClick={() =>
+                          jumpToElement(
+                            `checkpoint-${u.checkpointAfter!.checkpointNumber}`
+                          )
+                        }
                         className={`px-2.5 py-1.5 rounded-xl border text-xs font-bold whitespace-nowrap cursor-pointer inline-flex items-center gap-1 shrink-0 ${
-                          cp1Completed
-                            ? "bg-[#f9efe6] border-[#9a4e1c] text-[#9a4e1c]"
-                            : cp1Unlocked
+                          isCheckpointCompleted(u.checkpointAfter.id)
+                            ? "bg-[#eaf3ee] border-[#1b4332] text-[#1b4332]"
+                            : isCheckpointUnlocked(u.checkpointAfter.id) &&
+                                getCheckpointContent(u.checkpointAfter.id)
                               ? "bg-[#9a4e1c] border-[#723813] text-[#fcfaf5]"
                               : "bg-[#f6f1e6] border-[#d6ccb8] text-[#5c6660]"
                         }`}
                       >
                         <Flag className="w-3 h-3" />
-                        <span>CP1</span>
-                      </button>
-                    )}
-
-                    {u.unitNumber === 14 && (
-                      <button
-                        id="jump-checkpoint-2"
-                        type="button"
-                        onClick={() => jumpToElement("checkpoint-2")}
-                        className={`px-2.5 py-1.5 rounded-xl border text-xs font-bold whitespace-nowrap cursor-pointer inline-flex items-center gap-1 shrink-0 ${
-                          cp2Completed
-                            ? "bg-[#eaf3ee] border-[#1b4332] text-[#1b4332]"
-                            : cp2Unlocked
-                              ? "bg-[#9a4e1c] border-[#723813] text-[#fcfaf5]"
-                              : "bg-[#f6f1e6] border-[#d6ccb8] text-[#5c6660]"
-                        }`}
-                      >
-                        <Award className="w-3 h-3" />
-                        <span>CP2</span>
+                        <span>CP{u.checkpointAfter.checkpointNumber}</span>
                       </button>
                     )}
                   </React.Fragment>
@@ -446,7 +492,7 @@ export function WindingPath() {
               })}
             </div>
 
-            {/* ALL 14 PLAYABLE UNITS (7 NODES EACH) + ACTIVE CHECKPOINTS 1 & 2 */}
+            {/* PLAYABLE UNITS (7 NODES EACH) + ACTIVE CHECKPOINTS */}
             <div className="space-y-6">
               {playableUnits.map((syllabus) => {
                 const content = getUnitContent(syllabus.id);
@@ -808,7 +854,9 @@ export function WindingPath() {
                                           {!unitUnlocked
                                             ? syllabus.unitNumber === 8
                                               ? "Lulus Checkpoint 1"
-                                              : `Tuntaskan Unit ${syllabus.unitNumber - 1}`
+                                              : syllabus.unitNumber === 15
+                                                ? "Lulus Checkpoint 2"
+                                                : `Tuntaskan Unit ${syllabus.unitNumber - 1}`
                                             : `Selesaikan Node ${node.nodeNumber - 1}`}
                                         </span>
                                       )}
@@ -822,7 +870,7 @@ export function WindingPath() {
                       </div>
                     )}
 
-                    {/* ACTIVE CHECKPOINT 1 (after Unit 7) & CHECKPOINT 2 (after Unit 14) */}
+                    {/* ACTIVE CHECKPOINT GATE CARDS (CP1 after U7, CP2 after U14, CP3 after U21) */}
                     {checkpointMeta && checkpointExam && (
                       <div
                         id={`checkpoint-${checkpointMeta.checkpointNumber}`}
@@ -918,14 +966,143 @@ export function WindingPath() {
                 );
               })}
             </div>
+
+            {/* UPCOMING SYLLABUS PREVIEW UNITS (e.g., Section 2 Units 22–28 + Checkpoint 4) */}
+            {upcomingUnits.length > 0 && (
+              <div className="space-y-6 pt-2">
+                {upcomingUnits.map((unit, idx) => {
+                  const unlocked = isUnitUnlocked(unit.id);
+
+                  return (
+                    <React.Fragment key={unit.id}>
+                      <section
+                        id={`unit-preview-section-${unit.id}`}
+                        className="space-y-4 scroll-mt-20"
+                      >
+                        <div className="flex items-center gap-3">
+                          <div className="h-[1.5px] flex-1 bg-[#e6dfd0]" />
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-[#5c6660]">
+                            Unit {unit.unitNumber} · Level {unit.level}
+                          </span>
+                          <div className="h-[1.5px] flex-1 bg-[#e6dfd0]" />
+                        </div>
+
+                        <div className="flex justify-center">
+                          <button
+                            id={`unit-preview-btn-${unit.id}`}
+                            type="button"
+                            onClick={() => setPreviewUnit(unit)}
+                            className={`w-full max-w-md text-left rounded-2xl border-[1.5px] border-b-[4px] p-4 sm:p-5 transition-colors cursor-pointer ${
+                              idx % 2 === 1
+                                ? "sm:translate-x-5"
+                                : "sm:-translate-x-4"
+                            } ${
+                              unlocked
+                                ? "bg-[#ffffff] border-[#1b4332] hover:bg-[#eaf3ee]/50"
+                                : "bg-[#ffffff] border-[#d6ccb8] hover:bg-[#f6f1e6]"
+                            }`}
+                          >
+                            <div className="flex items-start justify-between gap-3">
+                              <div className="flex items-center gap-3 min-w-0">
+                                <div
+                                  className={`w-12 h-12 rounded-full border-[1.5px] border-b-[4px] flex items-center justify-center shrink-0 ${
+                                    unlocked
+                                      ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
+                                      : "bg-[#f6f1e6] border-[#d6ccb8] text-[#7c857f]"
+                                  }`}
+                                >
+                                  {unlocked ? (
+                                    <FileText className="w-5 h-5" />
+                                  ) : (
+                                    <Lock className="w-5 h-5" />
+                                  )}
+                                </div>
+                                <div className="min-w-0">
+                                  <div className="flex items-center gap-2">
+                                    <span className="text-xs font-bold text-[#9a4e1c]">
+                                      Unit {unit.unitNumber}
+                                    </span>
+                                    {unlocked && (
+                                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#eaf3ee] text-[#1b4332] border border-[#a8c9b8]">
+                                        Terbuka!
+                                      </span>
+                                    )}
+                                  </div>
+                                  <h3 className="text-base font-bold text-[#1f2421] truncate">
+                                    {unit.indonesianTitle}
+                                  </h3>
+                                  <p className="text-xs text-[#5c6660] mt-0.5 line-clamp-1">
+                                    {unit.microGrammar}
+                                  </p>
+                                </div>
+                              </div>
+                              <p
+                                className="font-arabic-compact text-xl font-bold text-[#1b4332] shrink-0 text-right"
+                                dir="rtl"
+                              >
+                                {unit.arabicTitle}
+                              </p>
+                            </div>
+
+                            <div className="mt-3 pt-2.5 border-t border-[#e6dfd0] flex items-center justify-between text-xs">
+                              <span className="text-[#5c6660]">
+                                7 Node · Pratinjau Paruh 2 A2
+                              </span>
+                              <span className="font-semibold text-[#1b4332] inline-flex items-center gap-1">
+                                <span>Lihat Silabus</span>
+                                <ChevronRight className="w-3.5 h-3.5" />
+                              </span>
+                            </div>
+                          </button>
+                        </div>
+                      </section>
+
+                      {unit.checkpointAfter && (
+                        <div
+                          id={`checkpoint-${unit.checkpointAfter.checkpointNumber}`}
+                          className="my-6 rounded-2xl bg-[#f6f1e6] border-[1.5px] border-[#d6ccb8] p-5 sm:p-6 scroll-mt-24"
+                        >
+                          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div className="flex items-start gap-3.5">
+                              <div className="w-12 h-12 rounded-xl bg-[#ffffff] border border-[#d6ccb8] text-[#7c857f] flex items-center justify-center shrink-0">
+                                <Flag className="w-6 h-6" />
+                              </div>
+                              <div>
+                                <span className="text-[11px] font-bold uppercase tracking-wider text-[#9a4e1c]">
+                                  {unit.checkpointAfter.unitsCovered}
+                                </span>
+                                <h3 className="text-base sm:text-lg font-bold text-[#1f2421]">
+                                  {unit.checkpointAfter.title}
+                                </h3>
+                                <p className="text-xs sm:text-sm text-[#5c6660] mt-1 leading-relaxed">
+                                  {unit.checkpointAfter.description}
+                                </p>
+                              </div>
+                            </div>
+                            <p
+                              className="font-arabic-compact text-xl font-bold text-[#9a4e1c] text-right shrink-0"
+                              dir="rtl"
+                            >
+                              {unit.checkpointAfter.arabicTitle}
+                            </p>
+                          </div>
+                        </div>
+                      )}
+                    </React.Fragment>
+                  );
+                })}
+              </div>
+            )}
           </div>
 
           {/* Clean Editorial Companion Rail (Desktop XL) */}
           <aside className="no-print hidden xl:block space-y-4 sticky top-24">
-            {/* Overall Section 1 Progress */}
+            {/* Active Section Progress */}
             <div className="editorial-card p-5">
               <p className="text-xs font-bold uppercase tracking-wider text-[#5c6660]">
-                Progres Section 1 (Level A1)
+                {activeSection.id === 1
+                  ? "Progres Section 1 (Level A1)"
+                  : "Progres Section 2 (A2 · U15–21)"}
               </p>
               <h2 className="text-base font-bold text-[#1f2421] mt-1">
                 Unit {currentActiveUnitSyllabus.unitNumber} ·{" "}
@@ -933,10 +1110,11 @@ export function WindingPath() {
               </h2>
               <div className="mt-3 flex items-center justify-between text-xs font-semibold">
                 <span className="text-[#5c6660]">
-                  {completedUnitsCount}/14 Unit · Node Selesai
+                  {completedUnitsCount}/{playableUnits.length} Unit · Node
+                  Selesai
                 </span>
                 <span className="text-[#1b4332]">
-                  {totalPlayableNodesDone} / {totalSection1Nodes}
+                  {totalPlayableNodesDone} / {totalPlayableNodes}
                 </span>
               </div>
               <div className="mt-1.5 h-2.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
@@ -944,101 +1122,139 @@ export function WindingPath() {
                   className="h-full bg-[#1b4332] rounded-full transition-all"
                   style={{
                     width: `${Math.round(
-                      (totalPlayableNodesDone / totalSection1Nodes) * 100
+                      (totalPlayableNodesDone / totalPlayableNodes) * 100
                     )}%`,
                   }}
                 />
               </div>
-              {currentActiveNode && (
-                <Link
-                  href={`/belajar/${currentActiveUnitSyllabus.id}/${currentActiveNode.id}`}
-                  className="mt-4 w-full btn-primary py-2.5 text-sm flex items-center justify-center gap-1.5"
-                >
-                  <span>Lanjutkan Belajar</span>
-                  <ChevronRight className="w-4 h-4" />
-                </Link>
-              )}
+              {currentActiveNode &&
+                isUnitUnlocked(currentActiveUnitSyllabus.id) && (
+                  <Link
+                    href={`/belajar/${currentActiveUnitSyllabus.id}/${currentActiveNode.id}`}
+                    className="mt-4 w-full btn-primary py-2.5 text-sm flex items-center justify-center gap-1.5"
+                  >
+                    <span>Lanjutkan Belajar</span>
+                    <ChevronRight className="w-4 h-4" />
+                  </Link>
+                )}
             </div>
 
-            {/* Checkpoints 1 & 2 Quick Status Card */}
-            <div className="editorial-card p-5 space-y-3.5">
-              <div className="flex items-center justify-between">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-                  Ujian Checkpoint A1
-                </p>
-                <Award className="w-4 h-4 text-[#9a4e1c]" />
-              </div>
+            {/* Checkpoint Quick Card (adapts to Section 1 vs Section 2) */}
+            {activeSection.id === 1 ? (
+              <div className="editorial-card p-5 space-y-3.5">
+                <div className="flex items-center justify-between">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
+                    Ujian Checkpoint A1
+                  </p>
+                  <Award className="w-4 h-4 text-[#9a4e1c]" />
+                </div>
 
-              <div className="p-3 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8] space-y-2">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-bold text-[#1f2421]">
-                    CP 1 · Unit 1–7
-                  </span>
-                  <span
-                    className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                      hasCp1Badge
-                        ? "bg-[#eaf3ee] text-[#1b4332]"
+                <div className="p-3 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8] space-y-2">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-[#1f2421]">
+                      CP 1 · Unit 1–7
+                    </span>
+                    <span
+                      className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                        hasCp1Badge
+                          ? "bg-[#eaf3ee] text-[#1b4332]"
+                          : cp1Unlocked
+                            ? "bg-[#f9efe6] text-[#9a4e1c]"
+                            : "bg-[#f6f1e6] text-[#5c6660]"
+                      }`}
+                    >
+                      {hasCp1Badge
+                        ? "Fondasi Paruh 1 ✓"
                         : cp1Unlocked
-                          ? "bg-[#f9efe6] text-[#9a4e1c]"
-                          : "bg-[#f6f1e6] text-[#5c6660]"
-                    }`}
-                  >
-                    {hasCp1Badge
-                      ? "Fondasi Paruh 1 ✓"
-                      : cp1Unlocked
-                        ? "Terbuka"
-                        : "Terkunci"}
-                  </span>
+                          ? "Terbuka"
+                          : "Terkunci"}
+                    </span>
+                  </div>
+                  {cp1Unlocked && checkpoint1Exam && (
+                    <button
+                      type="button"
+                      onClick={() => setActiveCheckpointExam(checkpoint1Exam)}
+                      className="w-full btn-secondary py-1.5 text-xs"
+                    >
+                      {cp1Completed
+                        ? "Ulangi Checkpoint 1"
+                        : "Mulai Checkpoint 1"}
+                    </button>
+                  )}
                 </div>
-                {cp1Unlocked && checkpoint1Exam && (
-                  <button
-                    type="button"
-                    onClick={() => setActiveCheckpointExam(checkpoint1Exam)}
-                    className="w-full btn-secondary py-1.5 text-xs"
-                  >
-                    {cp1Completed ? "Ulangi Checkpoint 1" : "Mulai Checkpoint 1"}
-                  </button>
-                )}
-              </div>
 
-              <div className="p-3 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8] space-y-2">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-bold text-[#1f2421]">
-                    CP 2 · Kelulusan A1
-                  </span>
-                  <span
-                    className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                      hasCp2Badge
-                        ? "bg-[#1b4332] text-[#fcfaf5]"
+                <div className="p-3 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8] space-y-2">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-[#1f2421]">
+                      CP 2 · Kelulusan A1
+                    </span>
+                    <span
+                      className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                        hasCp2Badge
+                          ? "bg-[#1b4332] text-[#fcfaf5]"
+                          : cp2Unlocked
+                            ? "bg-[#f9efe6] text-[#9a4e1c]"
+                            : "bg-[#f6f1e6] text-[#5c6660]"
+                      }`}
+                    >
+                      {hasCp2Badge
+                        ? "Fondasi A1 ✓"
                         : cp2Unlocked
-                          ? "bg-[#f9efe6] text-[#9a4e1c]"
-                          : "bg-[#f6f1e6] text-[#5c6660]"
-                    }`}
-                  >
-                    {hasCp2Badge
-                      ? "Fondasi A1 ✓"
-                      : cp2Unlocked
-                        ? "Terbuka"
-                        : "Terkunci"}
-                  </span>
+                          ? "Terbuka"
+                          : "Terkunci"}
+                    </span>
+                  </div>
+                  {cp2Unlocked && checkpoint2Exam && (
+                    <button
+                      type="button"
+                      onClick={() => setActiveCheckpointExam(checkpoint2Exam)}
+                      className="w-full btn-terracotta py-1.5 text-xs"
+                    >
+                      {cp2Completed
+                        ? "Ulangi Checkpoint 2"
+                        : "Mulai Checkpoint 2"}
+                    </button>
+                  )}
                 </div>
-                {cp2Unlocked && checkpoint2Exam && (
+              </div>
+            ) : (
+              <div className="editorial-card p-5 space-y-3">
+                <div className="flex items-center justify-between">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
+                    Checkpoint 3 · Level A2
+                  </p>
+                  <Award className="w-4 h-4 text-[#9a4e1c]" />
+                </div>
+                <p className="text-sm font-bold text-[#1f2421]">
+                  {hasCp3Badge
+                    ? "Lencana Dasar A2 Paruh 1 Diraih!"
+                    : cp3Unlocked
+                      ? "Siap Ujian Checkpoint 3"
+                      : "Terkunci (Selesaikan Unit 21)"}
+                </p>
+                <p className="text-xs text-[#5c6660] leading-relaxed">
+                  10 soal 4 maharah (Mutsanna, Inna, Kana, Mashdar, Madhi,
+                  Dhamir Objek, Nafi) untuk membuka Unit 22.
+                </p>
+                {cp3Unlocked && checkpoint3Exam && (
                   <button
                     type="button"
-                    onClick={() => setActiveCheckpointExam(checkpoint2Exam)}
-                    className="w-full btn-terracotta py-1.5 text-xs"
+                    onClick={() => setActiveCheckpointExam(checkpoint3Exam)}
+                    className="w-full btn-terracotta py-2 text-xs"
                   >
-                    {cp2Completed ? "Ulangi Checkpoint 2" : "Mulai Checkpoint 2"}
+                    {cp3Completed
+                      ? "Ulangi Checkpoint 3"
+                      : "Mulai Checkpoint 3"}
                   </button>
                 )}
               </div>
-            </div>
+            )}
 
             {/* Weak Words Muraja'ah Card */}
             <div className="editorial-card p-5">
               <div className="flex items-center justify-between">
                 <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-                  Muraja&apos;ah Unit 1–14
+                  Muraja&apos;ah Multi-Section
                 </p>
                 <RotateCcw className="w-4 h-4 text-[#9a4e1c]" />
               </div>
@@ -1048,8 +1264,8 @@ export function WindingPath() {
                   : "Daftar Kata Lemah Bersih"}
               </p>
               <p className="text-xs text-[#5c6660] mt-1 leading-relaxed">
-                Filter Unit 1–14, cari kosakata Arab/Indonesia, dan latih
-                kesalahan Anda.
+                Saring per Section 1 (A1) / Section 2 (A2) &amp; cari kosakata
+                Arab/Indonesia Unit 1–21.
               </p>
               <Link
                 href="/murajaah"
@@ -1090,8 +1306,8 @@ export function WindingPath() {
                 </button>
               </div>
               <p className="text-[11px] text-[#5c6660] mt-1.5 leading-relaxed">
-                Buka seluruh Unit 1–14 (98 Node), Checkpoint 1, dan Checkpoint 2
-                untuk pengujian langsung.
+                Buka seluruh Section 1 &amp; Section 2 (Unit 1–21 · 147 Node)
+                serta Checkpoint 1–3 untuk pengujian langsung.
               </p>
             </div>
           </aside>
@@ -1103,6 +1319,14 @@ export function WindingPath() {
         <GuidebookModal
           guidebook={activeGuidebook}
           onClose={() => setActiveGuidebook(null)}
+        />
+      )}
+
+      {previewUnit && (
+        <SyllabusPreviewModal
+          unit={previewUnit}
+          isUnlocked={isUnitUnlocked(previewUnit.id)}
+          onClose={() => setPreviewUnit(null)}
         />
       )}
 

@@ -1,0 +1,165 @@
+{
+  "id": "cp03",
+  "checkpointNumber": 3,
+  "title": "Checkpoint 3 · Ujian Paruh Section 2 (Level A2)",
+  "arabicTitle": "نُقْطَةُ التَّقْيِيمِ الثَّالِثَةُ (A2)",
+  "subtitle": "10 soal campuran Unit 15–21 mencakup 4 maharah (termasuk imla' إِنَّ/كَانَ dan nafi) tanpa hint. Skor ≥80% menganugerahkan lencana Dasar A2 Paruh 1 & membuka Unit 22.",
+  "unitsCovered": "Unit 15 – Unit 21 (Paruh 1 Section 2 · Level A2)",
+  "passThresholdPercent": 80,
+  "xpReward": 120,
+  "badgeId": "dasar-a2-paruh-1",
+  "badgeTitle": "Dasar A2 Paruh 1",
+  "badgeArabic": "أَسَاسُ الْمُسْتَوَى الثَّانِي",
+  "unlocksUnitId": "u22",
+  "steps": [
+    {
+      "kind": "multiple_choice",
+      "id": "cp03-s1",
+      "maharah": "istima",
+      "badge": "Soal 1/10 · Istima' (Unit 15)",
+      "prompt": "Dengarkan audio iklan apartemen berikut tanpa teks lalu pilih pernyataan yang benar:",
+      "audioText": "فِي الشَّقَّةِ غُرْفَتَانِ وَاسِعَتَانِ وَحَمَّامَانِ، وَالْإِيجَارُ يُدْفَعُ كُلَّ شَهْرَيْنِ",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Apartemen memiliki 2 kamar luas, 2 kamar mandi, dan sewa dibayar tiap 2 bulan" },
+        { "id": "b", "label": "Rumah memiliki 1 kamar kecil dan sewa dibayar tiap minggu" },
+        { "id": "c", "label": "Stasiun kereta terletak jauh dari apartemen" },
+        { "id": "d", "label": "Dokter membuka klinik di lantai ketiga" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "غُرْفَتَانِ، حَمَّامَانِ (Mutsanna marfu') dan كُلَّ شَهْرَيْنِ (Mutsanna majrur)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp03-s2",
+      "maharah": "istima",
+      "badge": "Soal 2/10 · Istima' (Unit 16 & 20)",
+      "prompt": "Dengarkan audio pesan berikut tanpa teks lalu pilih artinya:",
+      "audioText": "سَأَلَنِي صَدِيقِي عَنْ صِحَّتِي فَأَخْبَرْتُهُ أَنَّ الشِّفَاءَ قَرِيبٌ",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Temanku bertanya tentang kesehatanku lalu aku memberitahunya bahwa kesembuhan sudah dekat" },
+        { "id": "b", "label": "Aku lupa menelepon temanku kemarin sore" },
+        { "id": "c", "label": "Temanku membeli obat di apotek dekat pasar" },
+        { "id": "d", "label": "Kami berenang bersama setiap hari Sabtu" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "سَأَلَنِي (ia bertanya padaku) + أَخْبَرْتُهُ (saya memberitahunya) + أَنَّ الشِّفَاءَ قَرِيبٌ."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp03-s3",
+      "maharah": "qiraah",
+      "badge": "Soal 3/10 · Kaidah Inna vs Kana (Unit 16–17)",
+      "prompt": "Pilih pasangan kalimat dengan i'rab إِنَّ dan كَانَ/لَيْسَ yang 100% tepat:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "إِنَّ الصِّحَّةَ نِعْمَةٌ، وَلَيْسَ الْمَطَارُ بَعِيدًا" },
+        { "id": "b", "label": "Opsi B", "arabic": "إِنَّ الصِّحَّةُ نِعْمَةً، وَلَيْسَ الْمَطَارَ بَعِيدٌ" },
+        { "id": "c", "label": "Opsi C", "arabic": "إِنَّ الصِّحَّةِ نِعْمَةٌ، وَكَانَ الْقِطَارُ سَرِيعٌ" },
+        { "id": "d", "label": "Opsi D", "arabic": "لَعَلَّ الشِّفَاءُ قَرِيبًا، وَأَصْبَحَ السَّفَرَ سَهْلٌ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "إِنَّ = A–U (الصِّحَّةَ نِعْمَةٌ); لَيْسَ = U–A (الْمَطَارُ بَعِيدًا)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp03-s4",
+      "maharah": "qiraah",
+      "badge": "Soal 4/10 · Kaidah Mashdar (Unit 18)",
+      "prompt": "Pilih kalimat hobi dengan Mashdar yang benar harakat dan strukturnya:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "الْقِرَاءَةُ مُفِيدَةٌ، وَأَنَا أُمَارِسُ السِّبَاحَةَ فِي وَقْتِ الْفَرَاغِ" },
+        { "id": "b", "label": "Opsi B", "arabic": "الْقِرَاءَةَ مُفِيدَةٌ، وَأَنَا أُحِبُّ أَسْبَحُ فِي وَقْتُ الْفَرَاغُ" },
+        { "id": "c", "label": "Opsi C", "arabic": "أُحِبُّ الْقِرَاءَةُ وَالرَّسْمُ كُلَّ يَوْمٍ" },
+        { "id": "d", "label": "Opsi D", "arabic": "أُمَارِسُ السِّبَاحَةِ مَعَ أَصْدِقَائِي" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "الْقِرَاءَةُ (Mubtada' dhammah) dan أُمَارِسُ السِّبَاحَةَ (Maf'ul bih fathah)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp03-s5",
+      "maharah": "qiraah",
+      "badge": "Soal 5/10 · Tashrif Madhi & ت vs ة (Unit 19)",
+      "prompt": "Pilih kalimat transaksi pasar dengan Tashrif Madhi & ejaan ت/ة yang tepat:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "ذَهَبْنَا إِلَى السُّوقِ، فَاِشْتَرَتْ أُمِّي حَقِيبَةً وَدَفَعْتُ الْفَاتُورَةَ" },
+        { "id": "b", "label": "Opsi B", "arabic": "ذَهَبُوا نَحْنُ إِلَى السُّوقِ، فَاِشْتَرَةْ أُمِّي حَقِيبَتً" },
+        { "id": "c", "label": "Opsi C", "arabic": "ذَهَبْنَا إِلَى السُّوقِ، فَاِشْتَرَى أُمِّي حَقِيبَةً وَدَفَعَةُ الْفَاتُورَتَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "التُّجَّارُ بَاعَتْ الْقُمَاشَ لِلزَّبَائِنِ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "ذَهَبْنَا (نَحْنُ), اشْتَرَتْ (هِيَ → ت), حَقِيبَةً & الْفَاتُورَةَ (isim → ة)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp03-s6",
+      "maharah": "qiraah",
+      "badge": "Soal 6/10 · Nafi & Hamzah (Unit 21)",
+      "prompt": "Manakah kalimat nafi 3 waktu dengan ejaan Hamzah Washal/Qatha' yang 100% benar?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "مَا نَسِيتُ الِاسْتِئْذَانَ، وَلَا أَتْرُكُ إِكْرَامَ الضَّيْفِ، وَلَنْ أُخْلِفَ الْوَعْدَ" },
+        { "id": "b", "label": "Opsi B", "arabic": "لَنْ نَسِيتُ إِسْتِئْذَانَ، وَمَا أُخْلِفُ الْوَعْدَ غَدًا" },
+        { "id": "c", "label": "Opsi C", "arabic": "لَا أَتْرُكَ اكْرَامَ الضَّيْفِ، وَلَنْ أُخْلِفُ الْوَعْدَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "مَا أَتْرُكُ الْوَعْدَ، وَلَنْ أَخْلَفْتُهُ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "مَا نَسِيتُ (lampau + washal الِاسْتِئْذَانَ) · لَا أَتْرُكُ (kini + qatha' إِكْرَامَ) · لَنْ أُخْلِفَ (depan fathah)."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp03-s7",
+      "maharah": "kitabah",
+      "badge": "Soal 7/10 · Kitabah Imla' إِنَّ (Unit 16)",
+      "prompt": "Dengarkan audio lalu ketik kalimat dengan إِنَّ (perhatikan hamzah قَطْع bawah إ dan ة!):",
+      "audioText": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+      "hideHints": true,
+      "strictSpelling": true,
+      "expectedArabic": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+      "acceptableAnswers": ["إن الصحة نعمة", "إِنَّ الصِّحَّةَ نِعْمَةٌ"],
+      "grammarNote": "إِنَّ (hamzah bawah إ) + الصِّحَّةَ (ة) + نِعْمَةٌ (ة)."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp03-s8",
+      "maharah": "kitabah",
+      "badge": "Soal 8/10 · Kitabah Imla' كَانَ & Nafi (Unit 17 & 21)",
+      "prompt": "Dengarkan audio kalimat nafi masa depan lalu ketik tanpa petunjuk (perhatikan hamzah أ):",
+      "audioText": "لَنْ أُخْلِفَ الْوَعْدَ",
+      "hideHints": true,
+      "strictSpelling": true,
+      "expectedArabic": "لَنْ أُخْلِفَ الْوَعْدَ",
+      "acceptableAnswers": ["لن أخلف الوعد", "لَنْ أُخْلِفَ الْوَعْدَ"],
+      "grammarNote": "لَنْ أُخْلِفَ الْوَعْدَ (أُخْلِفَ hamzah qatha' أ dan manshub fathah)."
+    },
+    {
+      "kind": "word_bank",
+      "id": "cp03-s9",
+      "maharah": "kitabah",
+      "badge": "Soal 9/10 · Susun Kalimat RTL (Unit 15 & 17)",
+      "prompt": "Susun kalimat Bahasa Arab berikut tanpa petunjuk:",
+      "sourceSentence": "Perjalanan itu tidak sulit, dan kereta itu tadi cepat.",
+      "hideHints": true,
+      "correctTokens": ["لَيْسَتِ", "الرِّحْلَةُ", "صَعْبَةً،", "وَكَانَ", "الْقِطَارُ", "سَرِيعًا"],
+      "distractorTokens": ["لَيْسَ", "صَعْبَةٌ", "سَرِيعٌ"],
+      "grammarNote": "لَيْسَتِ الرِّحْلَةُ صَعْبَةً (mu'annats U–A) + وَكَانَ الْقِطَارُ سَرِيعًا (mudzakkar U–A)."
+    },
+    {
+      "kind": "voice_shadowing",
+      "id": "cp03-s10",
+      "prompt": "Soal 10/10 · Kalam (Unit 15–21): Ucapkan rangkuman percakapan Level A2 berikut dengan lantang:",
+      "arabicPhrase": "إِنَّ الصِّحَّةَ نِعْمَةٌ، أُحِبُّ الْقِرَاءَةَ وَلَنْ أُخْلِفَ الْوَعْدَ",
+      "transliteration": "Innash-shiḥḥata ni'matun, uḥibbul-qirā'ata wa lan ukhlifal-wa'da",
+      "indonesianMeaning": "Sesungguhnya kesehatan adalah nikmat, saya suka membaca dan tidak akan mengingkari janji",
+      "hideHints": true,
+      "acceptableNormalized": ["ان الصحة نعمة", "احب القراءة", "ولن اخلف الوعد", "اخلف الوعد"],
+      "grammarNote": "Mumtaz! Anda memadukan إِنَّ (U16), Mashdar (U18), dan Nafi لَنْ (U21) untuk meraih lencana Dasar A2 Paruh 1!"
+    }
+  ]
+}

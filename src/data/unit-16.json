@@ -1,0 +1,718 @@
+{
+  "unitId": "u16",
+  "unitNumber": 16,
+  "sectionId": 2,
+  "level": "A2",
+  "arabicTitle": "الصِّحَّةُ وَالْمُسْتَشْفَى",
+  "indonesianTitle": "Kesehatan & Rumah Sakit",
+  "guidebook": {
+    "unitId": "u16",
+    "arabicTitle": "الصِّحَّةُ وَالْمُسْتَشْفَى",
+    "indonesianTitle": "Panduan Unit 16 · Kesehatan & Rumah Sakit",
+    "overview": "Unit 16 melatih percakapan medis di klinik dan rumah sakit (الْمُسْتَشْفَى، الصَّيْدَلِيَّةُ، الدَّوَاءُ) sekaligus membedah kaidah Inna wa Akhawatuha (إِنَّ 'sungguh', لٰكِنَّ 'akan tetapi', لَعَلَّ 'semoga') yang menashabkan subjek (isim) dan merafa'kan predikat (khabar).",
+    "phrases": [
+      {
+        "arabic": "إِنَّ الصِّحَّةَ نِعْمَةٌ عَظِيمَةٌ",
+        "transliteration": "Innash-shiḥḥata ni'matun 'aẓīmatun",
+        "indonesian": "Sesungguhnya kesehatan adalah nikmat yang agung",
+        "usage": "إِنَّ menashabkan الصِّحَّةَ (fathah) dan membiarkan نِعْمَةٌ tetap dhammah"
+      },
+      {
+        "arabic": "أَشْعُرُ بِصُدَاعٍ، لٰكِنَّ الْحَرَارَةَ خَفِيفَةٌ",
+        "transliteration": "Asy'uru bishudā'in, lākinnal-ḥarārata khafīfatun",
+        "indonesian": "Saya merasa pusing, akan tetapi demamnya ringan",
+        "usage": "صُدَاعٌ = sakit kepala/pusing; لٰكِنَّ = akan tetapi"
+      },
+      {
+        "arabic": "لَعَلَّ الشِّفَاءَ قَرِيبٌ بِإِذْنِ اللّٰهِ",
+        "transliteration": "La'allasy-syifā'a qarībun bi'idznillāhi",
+        "indonesian": "Semoga kesembuhan segera dekat dengan izin Allah",
+        "usage": "لَعَلَّ = semoga/barangkali + الشِّفَاءَ (fathah)"
+      },
+      {
+        "arabic": "إِنَّ الطَّبِيبَ مَاهِرٌ وَرَحِيمٌ",
+        "transliteration": "Innath-thabība māhirun wa raḥīmun",
+        "indonesian": "Sesungguhnya dokter itu mahir dan penyayang",
+        "usage": "Perhatikan hamzah qatha' kasrah (إ) di awal إِنَّ"
+      },
+      {
+        "arabic": "تَنَاوَلِ الدَّوَاءَ بَعْدَ الطَّعَامِ وَاسْتَرِحْ جَيِّدًا",
+        "transliteration": "Tanāwalid-dawā'a ba'dath-tha'āmi wastariḥ jayyidan",
+        "indonesian": "Minumlah obat setelah makan dan beristirahatlah dengan baik",
+        "usage": "الدَّوَاءُ = obat, الرَّاحَةُ = istirahat, الْمَرِيضُ = pasien"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Inna wa Akhawatuha (إِنَّ، لٰكِنَّ، لَعَلَّ)",
+      "explanation": "Ketika إِنَّ ('sesungguhnya'), لٰكِنَّ ('tetapi'), atau لَعَلَّ ('semoga') masuk ke awal Jumlah Ismiyyah, kata benda pertama (Isim) berubah dari dhammah menjadi FATHAH (manshub), sedangkan predikatnya (Khabar) tetap DHAMMAH (marfu'). Contoh: الطَّبِيبُ مَاهِرٌ → إِنَّ الطَّبِيبَ مَاهِرٌ.",
+      "colLeftHeader": "Jumlah Ismiyyah Asal (U · U)",
+      "colRightHeader": "Setelah إِنَّ / لٰكِنَّ / لَعَلَّ (A · U)",
+      "rows": [
+        {
+          "label": "إِنَّ (sungguh)",
+          "masculine": "الصِّحَّةُ نِعْمَةٌ",
+          "masculineMeaning": "kesehatan adalah nikmat",
+          "feminine": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+          "feminineMeaning": "sungguh kesehatan itu nikmat"
+        },
+        {
+          "label": "إِنَّ (dokter)",
+          "masculine": "الطَّبِيبُ مَاهِرٌ",
+          "masculineMeaning": "dokter itu mahir",
+          "feminine": "إِنَّ الطَّبِيبَ مَاهِرٌ",
+          "feminineMeaning": "sungguh dokter itu mahir"
+        },
+        {
+          "label": "لٰكِنَّ (tetapi)",
+          "masculine": "الدَّوَاءُ مُفِيدٌ",
+          "masculineMeaning": "obat itu bermanfaat",
+          "feminine": "لٰكِنَّ الدَّوَاءَ مُفِيدٌ",
+          "feminineMeaning": "tetapi obat itu bermanfaat"
+        },
+        {
+          "label": "لَعَلَّ (semoga)",
+          "masculine": "الشِّفَاءُ قَرِيبٌ",
+          "masculineMeaning": "kesembuhan dekat",
+          "feminine": "لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "feminineMeaning": "semoga kesembuhan dekat"
+        }
+      ],
+      "memoryTip": "Rumus A–U untuk Inna wa Akhawatuha: kata pertama FATHAH (A), kata kedua DHAMMAH (U). Selalu tulis hamzah bawah (إ) pada إِنَّ!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 16 (Imla' A2)",
+      "letters": ["إِنَّ", "الصِّحَّةَ", "لَعَلَّ", "الشِّفَاءَ"],
+      "joinExample": "الصِّحَّةُ نِعْمَةٌ ← إِنَّ الصِّحَّةَ نِعْمَةٌ",
+      "note": "Gunakan baris cepat Hamzah (إ) dan ة pada Keyboard Arab A2. Detektor ejaan akan memeriksa hamzah qatha' pada إِنَّ dan ta' marbuthah pada الصِّحَّةَ / نِعْمَةٌ."
+    },
+    "culturalNote": "Menjenguk orang sakit dan mendoakan «شَفَاكَ اللّٰهُ» (semoga Allah menyembuhkanmu) serta «لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللّٰهُ» adalah adab luhur dalam budaya Arab dan Islam."
+  },
+  "nodes": [
+    {
+      "id": "u16-n1",
+      "unitId": "u16",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Dokter & Pasien",
+      "arabicTitle": "الِاسْتِمَاعُ: عِنْدَ الطَّبِيبِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak konsultasi keluhan demam & pusing antara dokter dan pasien + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u16-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' A2",
+          "title": "Berkonsultasi di Klinik Kesehatan",
+          "subtitle": "Perhatikan penggunaan إِنَّ، لٰكِنَّ، dan لَعَلَّ saat dokter menjelaskan kondisi pasien.",
+          "posterImage": "/images/unit16-sihhah.jpg",
+          "durationLabel": "0:55",
+          "dialogLines": [
+            {
+              "id": "u16d1",
+              "speaker": "Dokter",
+              "speakerRole": "female",
+              "arabic": "أَهْلًا بِكِ يَا خَوْلَةُ، بِمَ تَشْعُرِينَ الْيَوْمَ؟",
+              "transliteration": "Ahlan biki yā Khaulatu, bima tasy'urīnal-yauma?",
+              "indonesian": "Selamat datang Khaulah, apa yang kamu rasakan hari ini?",
+              "durationSec": 4
+            },
+            {
+              "id": "u16d2",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "أَشْعُرُ بِصُدَاعٍ وَأَلَمٍ فِي الْحَلْقِ، لٰكِنَّ الْحَرَارَةَ خَفِيفَةٌ.",
+              "transliteration": "Asy'uru bishudā'in wa alamin fil-ḥalqi, lākinnal-ḥarārata khafīfatun.",
+              "indonesian": "Saya merasa sakit kepala dan nyeri tenggorokan, tetapi demamnya ringan.",
+              "durationSec": 5,
+              "highlightToken": "لٰكِنَّ"
+            },
+            {
+              "id": "u16d3",
+              "speaker": "Dokter",
+              "speakerRole": "female",
+              "arabic": "إِنَّ الزُّكَامَ بَسِيطٌ، تَنَاوَلِي هٰذَا الدَّوَاءَ وَاشْرَبِي مَاءً دَافِئًا.",
+              "transliteration": "Innaz-zukāma basīṭun, tanāwalī hādzad-dawā'a wasyrabī mā'an dāfi'an.",
+              "indonesian": "Sesungguhnya flunya ringan, minumlah obat ini dan minumlah air hangat.",
+              "durationSec": 6,
+              "highlightToken": "إِنَّ"
+            },
+            {
+              "id": "u16d4",
+              "speaker": "Dokter",
+              "speakerRole": "female",
+              "arabic": "خُذِي رَاحَةً كَافِيَةً، لَعَلَّ الشِّفَاءَ قَرِيبٌ إِنْ شَاءَ اللّٰهُ.",
+              "transliteration": "Khudzī rāḥatan kāfiyatan, la'allasy-syifā'a qarībun in syā'allāh.",
+              "indonesian": "Ambillah istirahat yang cukup, semoga kesembuhan segera dekat insyaAllah.",
+              "durationSec": 5,
+              "highlightToken": "لَعَلَّ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Keluhan apa yang dirasakan Khaulah saat bertemu dokter?",
+          "arabicPrompt": "أَشْعُرُ بِصُدَاعٍ وَأَلَمٍ فِي الْحَلْقِ",
+          "audioText": "أَشْعُرُ بِصُدَاعٍ وَأَلَمٍ فِي الْحَلْقِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sakit kepala (pusing) dan nyeri tenggorokan" },
+            { "id": "b", "label": "Sakit gigi dan sakit kaki" },
+            { "id": "c", "label": "Lapar dan haus di perjalanan" },
+            { "id": "d", "label": "Sakit mata karena kurang tidur" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صُدَاعٌ = sakit kepala, أَلَمٌ فِي الْحَلْقِ = nyeri di tenggorokan.",
+          "weakWordRef": {
+            "id": "ww-u16-inna",
+            "unitId": "u16",
+            "arabic": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+            "transliteration": "Innash-shiḥḥata ni'matun",
+            "meaning": "Sesungguhnya kesehatan adalah nikmat",
+            "grammarNote": "إِنَّ menashabkan isimnya (الصِّحَّةَ berfathah) dan memakai hamzah bawah (إ).",
+            "distractorMeanings": ["Obat itu sangat mahal", "Dokter pergi ke klinik", "Semoga rumah itu luas"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa arti dari kata لَعَلَّ dalam kalimat «لَعَلَّ الشِّفَاءَ قَرِيبٌ»?",
+          "arabicPrompt": "لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "audioText": "لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Semoga / barangkali (harapan)" },
+            { "id": "b", "label": "Akan tetapi (pertentangan)" },
+            { "id": "c", "label": "Tidak pernah (penolakan)" },
+            { "id": "d", "label": "Di atas (keterangan tempat)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَعَلَّ menyatakan harapan ('semoga'), termasuk saudara إِنَّ sehingga الشِّفَاءَ berfathah."
+        }
+      ]
+    },
+    {
+      "id": "u16-n2",
+      "unitId": "u16",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الصِّحَّةِ وَالْعِلَاجِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kuasai kosakata kesehatan, keluhan, dan obat lalu susun kalimat berpola إِنَّ / لَعَلَّ.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الصَّيْدَلِيَّةُ وَالدَّوَاءُ",
+          "audioText": "الصَّيْدَلِيَّةُ وَالدَّوَاءُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Apotek dan obat" },
+            { "id": "b", "label": "Stasiun dan tiket" },
+            { "id": "c", "label": "Apartemen dan kunci" },
+            { "id": "d", "label": "Sekolah dan papan tulis" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الصَّيْدَلِيَّةُ = apotek, الدَّوَاءُ = obat, الْوَصْفَةُ الطِّبِّيَّةُ = resep dokter.",
+          "weakWordRef": {
+            "id": "ww-u16-laalla",
+            "unitId": "u16",
+            "arabic": "لٰكِنَّ / لَعَلَّ",
+            "transliteration": "Lākinna / La'alla",
+            "meaning": "Akan tetapi / Semoga (Saudara Inna)",
+            "grammarNote": "Keduanya menashabkan isim sesudahnya (fathah) dan membiarkan khabar dhammah.",
+            "distractorMeanings": ["Kemarin / Besok", "Karena / Supaya", "Dua kamar / Dua jendela"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u16-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat penekanan berikut dari kanan ke kiri:",
+          "sourceSentence": "Sesungguhnya kesehatan adalah nikmat yang agung.",
+          "audioText": "إِنَّ الصِّحَّةَ نِعْمَةٌ عَظِيمَةٌ",
+          "correctTokens": ["إِنَّ", "الصِّحَّةَ", "نِعْمَةٌ", "عَظِيمَةٌ"],
+          "distractorTokens": ["الصِّحَّةُ", "نِعْمَةً", "لَعَلَّ"],
+          "grammarNote": "إِنَّ + الصِّحَّةَ (fathah) + نِعْمَةٌ عَظِيمَةٌ (dhammah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari أَشْعُرُ بِتَعَبٍ شَدِيدٍ?",
+          "arabicPrompt": "أَشْعُرُ بِتَعَبٍ شَدِيدٍ",
+          "audioText": "أَشْعُرُ بِتَعَبٍ شَدِيدٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya merasa sangat lelah" },
+            { "id": "b", "label": "Saya minum air dingin" },
+            { "id": "c", "label": "Saya sedang berolahraga" },
+            { "id": "d", "label": "Saya sudah sembuh total" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَشْعُرُ بِـ = saya merasakan..., تَعَبٌ شَدِيدٌ = kelelahan berat."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u16-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat harapan dengan لَعَلَّ berikut:",
+          "sourceSentence": "Semoga kesembuhan dekat.",
+          "audioText": "لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "correctTokens": ["لَعَلَّ", "الشِّفَاءَ", "قَرِيبٌ"],
+          "distractorTokens": ["الشِّفَاءُ", "قَرِيبًا", "لٰكِنَّ"],
+          "grammarNote": "لَعَلَّ + الشِّفَاءَ (manshub fathah) + قَرِيبٌ (marfu' dhammah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio nasihat dokter berikut lalu pilih maknanya:",
+          "arabicPrompt": "تَنَاوَلِ الدَّوَاءَ بَعْدَ الطَّعَامِ",
+          "audioText": "تَنَاوَلِ الدَّوَاءَ بَعْدَ الطَّعَامِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Minumlah obat setelah makan" },
+            { "id": "b", "label": "Pergilah ke apotek sebelum tidur" },
+            { "id": "c", "label": "Jangan makan makanan manis" },
+            { "id": "d", "label": "Minumlah kopi di pagi hari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَنَاوَلْ = konsumsilah/minumlah (fi'il amr), الدَّوَاءَ = obat, بَعْدَ الطَّعَامِ = sesudah makan."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Kosakata · 6/6",
+          "prompt": "Apa bahasa Arab dari 'demam / suhu tubuh tinggi'?",
+          "options": [
+            { "id": "a", "label": "Demam / suhu panas", "arabic": "الْحُمَّى / ارْتِفَاعُ الْحَرَارَةِ" },
+            { "id": "b", "label": "Sewa bulanan", "arabic": "الْإِيجَارُ الشَّهْرِيُّ" },
+            { "id": "c", "label": "Ruang kelas", "arabic": "غُرْفَةُ الصَّفِّ" },
+            { "id": "d", "label": "Pantai laut", "arabic": "شَاطِئُ الْبَحْرِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْحُمَّى = demam, الْحَرَارَةُ = suhu panas tubuh, الزُّكَامُ = flu/pilek."
+        }
+      ]
+    },
+    {
+      "id": "u16-n3",
+      "unitId": "u16",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: إِنَّ وَأَخَوَاتُهَا",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Pahami cara kerja إِنَّ، لٰكِنَّ، dan لَعَلَّ pada harakat subjek dan predikat.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u16-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 16 (A2)",
+          "title": "Inna wa Akhawatuha (إِنَّ، لٰكِنَّ، لَعَلَّ)",
+          "arabicTitle": "إِنَّ، لٰكِنَّ، لَعَلَّ — تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ",
+          "posterImage": "/images/unit16-sihhah.jpg",
+          "videoLines": [
+            {
+              "id": "u16g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "إِنَّ وَأَخَوَاتُهَا حُرُوفٌ نَاسِخَةٌ تَنْصِبُ الِاسْمَ بِالْفَتْحَةِ وَتَرْفَعُ الْخَبَرَ بِالضَّمَّةِ.",
+              "transliteration": "Inna wa akhawātuhā ḥurūfun nāsikhatun tanshibul-isma bil-fatḥati wa tarfa'ul-khabara biḍ-ḍammati.",
+              "indonesian": "Inna dan saudara-saudaranya adalah huruf nasikh yang menashabkan isim (fathah) dan merafa'kan khabar (dhammah).",
+              "durationSec": 6,
+              "highlightToken": "تَنْصِبُ الِاسْمَ"
+            },
+            {
+              "id": "u16g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "مِثَالٌ: «الطَّبِيبُ مَاهِرٌ» تَصِيرُ: «إِنَّ الطَّبِيبَ مَاهِرٌ»، وَ«الدَّوَاءُ مُرٌّ لٰكِنَّ النَّفْعَ كَبِيرٌ».",
+              "transliteration": "Mitsālun: 'ath-thabību māhirun' tashīru: 'innath-thabība māhirun', wa 'ad-dawā'u murrun lākinnan-naf'a kabīrun'.",
+              "indonesian": "Contoh: 'Dokter itu mahir' menjadi 'Sungguh dokter itu mahir', dan 'Obat itu pahit tetapi manfaatnya besar'.",
+              "durationSec": 6,
+              "highlightToken": "الطَّبِيبَ"
+            }
+          ],
+          "ruleTitle": "Pola A–U: Isim Manshub (Fathah), Khabar Marfu' (Dhammah)",
+          "ruleSummary": "Bedakan tiga makna utamanya: إِنَّ untuk menegaskan ('sesungguhnya'), لٰكِنَّ untuk mempertentangkan dua klausa ('akan tetapi'), dan لَعَلَّ untuk harapan ('semoga'). Secara ejaan, إِنَّ WAJIB memakai hamzah qatha' di bawah alif (إ).",
+          "colLeftHeader": "Kalimat Asal",
+          "colRightHeader": "Setelah Masuk إِنَّ / لٰكِنَّ / لَعَلَّ",
+          "comparisons": [
+            {
+              "label": "Penegasan (إِنَّ)",
+              "masculine": "الْمُسْتَشْفَى نَظِيفٌ",
+              "masculineMeaning": "rumah sakit itu bersih",
+              "feminine": "إِنَّ الْمَرِيضَ مُرْتَاحٌ",
+              "feminineMeaning": "sungguh pasien itu tenang"
+            },
+            {
+              "label": "Pertentangan (لٰكِنَّ)",
+              "masculine": "الدَّوَاءُ مُرٌّ",
+              "masculineMeaning": "obat itu pahit",
+              "feminine": "لٰكِنَّ الدَّوَاءَ نَافِعٌ",
+              "feminineMeaning": "tetapi obat itu bermanfaat"
+            },
+            {
+              "label": "Harapan (لَعَلَّ)",
+              "masculine": "الشِّفَاءُ قَرِيبٌ",
+              "masculineMeaning": "kesembuhan dekat",
+              "feminine": "لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+              "feminineMeaning": "semoga kesembuhan dekat"
+            }
+          ],
+          "keyTakeaway": "Jangan tertukar dengan كَانَ! إِنَّ menashabkan kata PERTAMA (إِنَّ الطَّبِيبَ مَاهِرٌ), sedangkan كَانَ menashabkan kata KEDUA (كَانَ الطَّبِيبُ مَاهِرًا)."
+        }
+      ]
+    },
+    {
+      "id": "u16-n4",
+      "unitId": "u16",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ إِنَّ وَأَخَوَاتِهَا",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Uji ketepatan harakat Isim (fathah) dan Khabar (dhammah) sesudah إِنَّ، لٰكِنَّ، dan لَعَلَّ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi Isim إِنَّ dengan harakat yang benar: «إِنَّ ___ نِعْمَةٌ عَظِيمَةٌ.»",
+          "arabicPrompt": "إِنَّ ___ نِعْمَةٌ عَظِيمَةٌ.",
+          "options": [
+            { "id": "a", "label": "Manshub fathah", "arabic": "الصِّحَّةَ" },
+            { "id": "b", "label": "Dhammah", "arabic": "الصِّحَّةُ" },
+            { "id": "c", "label": "Kasrah", "arabic": "الصِّحَّةِ" },
+            { "id": "d", "label": "Tanwin dhammah", "arabic": "صِحَّةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Isim إِنَّ wajib manshub (fathah): إِنَّ الصِّحَّةَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Pilih kata hubung yang tepat: «الدَّوَاءُ مُرٌّ ___ النَّفْعَ كَبِيرٌ.» (akan tetapi)",
+          "arabicPrompt": "الدَّوَاءُ مُرٌّ ___ النَّفْعَ كَبِيرٌ.",
+          "options": [
+            { "id": "a", "label": "Akan tetapi", "arabic": "لٰكِنَّ" },
+            { "id": "b", "label": "Semoga", "arabic": "لَعَلَّ" },
+            { "id": "c", "label": "Di dalam", "arabic": "فِي" },
+            { "id": "d", "label": "Kemarin", "arabic": "أَمْسِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لٰكِنَّ digunakan untuk mempertentangkan dua pernyataan ('pahit, akan tetapi manfaatnya besar')."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Lengkapi Khabar لَعَلَّ dengan harakat yang tepat: «لَعَلَّ الْمَرِيضَ ___ الْيَوْمَ.» (sembuh/baik)",
+          "arabicPrompt": "لَعَلَّ الْمَرِيضَ ___ الْيَوْمَ.",
+          "options": [
+            { "id": "a", "label": "Marfu' dhammah", "arabic": "سَلِيمٌ" },
+            { "id": "b", "label": "Fathah tanwin", "arabic": "سَلِيمًا" },
+            { "id": "c", "label": "Kasrah tanwin", "arabic": "سَلِيمٍ" },
+            { "id": "d", "label": "Mu'annats", "arabic": "سَلِيمَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Khabar لَعَلَّ tetap marfu' (dhammah): لَعَلَّ الْمَرِيضَ سَلِيمٌ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Jika «الرِّيَاضَةُ مُفِيدَةٌ» dimasuki إِنَّ, bentuk yang tepat adalah:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "إِنَّ الرِّيَاضَةَ مُفِيدَةٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "إِنَّ الرِّيَاضَةُ مُفِيدَةً" },
+            { "id": "c", "label": "Opsi C", "arabic": "إِنَّ الرِّيَاضَةَ مُفِيدَةً" },
+            { "id": "d", "label": "Opsi D", "arabic": "إِنَّ الرِّيَاضَةِ مُفِيدَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِنَّ menashabkan الرِّيَاضَةَ (fathah) dan membiarkan مُفِيدَةٌ (dhammah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Manakah kalimat dengan ejaan Hamzah & kaidah Inna yang benar?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "إِنَّ النَّوْمَ الْمُبَكِّرَ يُقَوِّي الْجِسْمَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "انَّ النَّوْمُ الْمُبَكِّرُ يُقَوِّي الْجِسْمَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "إِنَّ النَّوْمِ الْمُبَكِّرِ يُقَوِّي الْجِسْمَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَعَلَّ الطَّبِيبُ مَاهِرًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِنَّ ditulis dengan hamzah bawah (إ), dan النَّوْمَ الْمُبَكِّرَ keduanya manshub fathah."
+        }
+      ]
+    },
+    {
+      "id": "u16-n5",
+      "unitId": "u16",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah A2 · Tulis Ulang Dengan إِنَّ",
+      "arabicTitle": "الْكِتَابَةُ: إِدْخَالُ إِنَّ",
+      "maharahLabel": "Kitabah (Imla' A2)",
+      "shortDescription": "Masukkan إِنَّ atau لَعَلَّ ke awal kalimat menggunakan Keyboard Arab A2 (perhatikan hamzah إ dan ة).",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u16-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Transformasi إِنَّ · 1/3",
+          "prompt": "Masukkan إِنَّ di awal kalimat «الطَّبِيبُ مَاهِرٌ» lalu ketik ulang dengan hamzah qatha' (إ) yang tepat:",
+          "audioText": "إِنَّ الطَّبِيبَ مَاهِرٌ",
+          "indonesianHint": "الطَّبِيبُ مَاهِرٌ ← إِنَّ الطَّبِيبَ مَاهِرٌ (gunakan tombol إ di baris cepat!)",
+          "strictSpelling": true,
+          "expectedArabic": "إِنَّ الطَّبِيبَ مَاهِرٌ",
+          "acceptableAnswers": ["إن الطبيب ماهر", "إِنَّ الطَّبِيبَ مَاهِرٌ"],
+          "grammarNote": "إِنَّ wajib memakai hamzah bawah (إ), dan الطَّبِيبَ berharakat fathah."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u16-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Transformasi إِنَّ · 2/3",
+          "prompt": "Masukkan إِنَّ di awal «الصِّحَّةُ نِعْمَةٌ» lalu ketik ulang (perhatikan إ dan akhiran ة pada kedua kata benda!):",
+          "audioText": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+          "indonesianHint": "الصِّحَّةُ نِعْمَةٌ ← إِنَّ الصِّحَّةَ نِعْمَةٌ",
+          "strictSpelling": true,
+          "expectedArabic": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+          "acceptableAnswers": ["إن الصحة نعمة", "إِنَّ الصِّحَّةَ نِعْمَةٌ"],
+          "grammarNote": "Perhatikan hamzah qatha' (إ) pada إِنَّ serta ta' marbuthah (ة) pada الصِّحَّةَ dan نِعْمَةٌ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u16-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Transformasi لَعَلَّ · 3/3",
+          "prompt": "Masukkan لَعَلَّ ('semoga') di awal kalimat «الشِّفَاءُ قَرِيبٌ» (perhatikan hamzah satr ء pada الشِّفَاءَ):",
+          "audioText": "لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "indonesianHint": "الشِّفَاءُ قَرِيبٌ ← لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "strictSpelling": true,
+          "expectedArabic": "لَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "acceptableAnswers": ["لعل الشفاء قريب", "لَعَلَّ الشِّفَاءَ قَرِيبٌ"],
+          "grammarNote": "لَعَلَّ الشِّفَاءَ قَرِيبٌ — الشِّفَاءَ diakhiri alif mad + hamzah satr (اء)."
+        }
+      ]
+    },
+    {
+      "id": "u16-n6",
+      "unitId": "u16",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Tips Kesehatan & Roleplay Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: نَصَائِحُ صِحِّيَّةٌ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca teks tips menjaga kesehatan lalu praktikkan roleplay menyampaikan keluhan sakit secara lisan.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u16-n6-s1",
+          "title": "Tiga Kunci Menjaga Kesehatan",
+          "arabicTitle": "نَصَائِحُ لِحِفْظِ الصِّحَّةِ",
+          "posterImage": "/images/unit16-sihhah.jpg",
+          "contextNote": "Klik kata untuk arti, tata bahasa, dan audio kecepatan normal (1x) atau lambat (0.75x).",
+          "paragraphs": [
+            {
+              "id": "u16-p1",
+              "speaker": "Artikel Kesehatan",
+              "fullArabic": "إِنَّ الصِّحَّةَ تَاجٌ عَلَى رُؤُوسِ الْأَصِحَّاءِ، فَحَافِظْ عَلَيْهَا كُلَّ يَوْمٍ.",
+              "fullIndonesian": "Sesungguhnya kesehatan adalah mahkota di atas kepala orang-orang sehat, maka jagalah ia setiap hari.",
+              "words": [
+                { "arabic": "إِنَّ", "transliteration": "Inna", "meaning": "sesungguhnya", "grammarTag": "Harf Nasikh" },
+                { "arabic": "الصِّحَّةَ", "transliteration": "ash-shiḥḥata", "meaning": "kesehatan", "grammarTag": "Isim Inna" },
+                { "arabic": "تَاجٌ", "transliteration": "tājun", "meaning": "mahkota", "grammarTag": "Khabar Inna" },
+                { "arabic": "عَلَى", "transliteration": "'alā", "meaning": "di atas", "grammarTag": "Harf Jarr" },
+                { "arabic": "رُؤُوسِ", "transliteration": "ru'ūsi", "meaning": "kepala-kepala", "grammarTag": "Majrur" },
+                { "arabic": "الْأَصِحَّاءِ،", "transliteration": "al-aṣiḥḥā'i,", "meaning": "orang-orang sehat,", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "فَحَافِظْ", "transliteration": "faḥāfiẓ", "meaning": "maka jagalah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "عَلَيْهَا", "transliteration": "'alaihā", "meaning": "atasnya (kesehatan)", "grammarTag": "Jarr + Dhamir" },
+                { "arabic": "كُلَّ", "transliteration": "kulla", "meaning": "setiap", "grammarTag": "Dzarf" },
+                { "arabic": "يَوْمٍ.", "transliteration": "yaumin.", "meaning": "hari.", "grammarTag": "Mudhaf Ilaih" }
+              ]
+            },
+            {
+              "id": "u16-p2",
+              "speaker": "Artikel Kesehatan",
+              "fullArabic": "اِشْرَبِ الْمَاءَ النَّقِيَّ وَتَنَاوَلِ الْفَوَاكِهَ، لٰكِنَّ السَّهَرَ الطَّوِيلَ مُضِرٌّ لِلْجِسْمِ.",
+              "fullIndonesian": "Minumlah air bersih dan makanlah buah-buahan, akan tetapi begadang terlalu lama berbahaya bagi tubuh.",
+              "words": [
+                { "arabic": "اِشْرَبِ", "transliteration": "Isyrabi", "meaning": "minumlah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "الْمَاءَ", "transliteration": "al-mā'a", "meaning": "air", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "النَّقِيَّ", "transliteration": "an-naqiyya", "meaning": "yang bersih/murni", "grammarTag": "Na'at" },
+                { "arabic": "وَتَنَاوَلِ", "transliteration": "wa tanāwali", "meaning": "dan konsumsilah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "الْفَوَاكِهَ،", "transliteration": "al-fawākiha,", "meaning": "buah-buahan,", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "لٰكِنَّ", "transliteration": "lākinna", "meaning": "akan tetapi", "grammarTag": "Saudara Inna" },
+                { "arabic": "السَّهَرَ", "transliteration": "as-sahara", "meaning": "begadang", "grammarTag": "Isim Lākinna" },
+                { "arabic": "الطَّوِيلَ", "transliteration": "ath-thawīla", "meaning": "yang lama", "grammarTag": "Na'at" },
+                { "arabic": "مُضِرٌّ", "transliteration": "muḍirrun", "meaning": "berbahaya", "grammarTag": "Khabar Lākinna" },
+                { "arabic": "لِلْجِسْمِ.", "transliteration": "lil-jismi.", "meaning": "bagi tubuh.", "grammarTag": "Jarr Majrur" }
+              ]
+            },
+            {
+              "id": "u16-p3",
+              "speaker": "Artikel Kesehatan",
+              "fullArabic": "إِذَا شَعَرْتَ بِأَلَمٍ، فَزُرِ الطَّبِيبَ مُبَكِّرًا، لَعَلَّ الْعِلَاجَ سَهْلٌ وَسَرِيعٌ.",
+              "fullIndonesian": "Apabila kamu merasa sakit, kunjungilah dokter lebih awal, semoga pengobatannya mudah dan cepat.",
+              "words": [
+                { "arabic": "إِذَا", "transliteration": "Idzā", "meaning": "apabila", "grammarTag": "Syarat" },
+                { "arabic": "شَعَرْتَ", "transliteration": "sya'arta", "meaning": "kamu merasa", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "بِأَلَمٍ،", "transliteration": "bi'alamin,", "meaning": "rasa sakit,", "grammarTag": "Jarr Majrur" },
+                { "arabic": "فَزُرِ", "transliteration": "fazuri", "meaning": "maka kunjungilah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "الطَّبِيبَ", "transliteration": "ath-thabība", "meaning": "dokter", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "مُبَكِّرًا،", "transliteration": "mubakkiran,", "meaning": "lebih awal,", "grammarTag": "Hal" },
+                { "arabic": "لَعَلَّ", "transliteration": "la'alla", "meaning": "semoga", "grammarTag": "Saudara Inna" },
+                { "arabic": "الْعِلَاجَ", "transliteration": "al-'ilāja", "meaning": "pengobatan", "grammarTag": "Isim La'alla" },
+                { "arabic": "سَهْلٌ", "transliteration": "sahlun", "meaning": "mudah", "grammarTag": "Khabar" },
+                { "arabic": "وَسَرِيعٌ.", "transliteration": "wa sarī'un.", "meaning": "dan cepat.", "grammarTag": "Athaf" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Kebiasaan apa yang disebut berbahaya bagi tubuh (مُضِرٌّ لِلْجِسْمِ) dalam teks di atas?",
+            "options": [
+              { "id": "a", "label": "Begadang terlalu lama (السَّهَرُ الطَّوِيلُ)" },
+              { "id": "b", "label": "Minum air murni setiap pagi" },
+              { "id": "c", "label": "Mengonsumsi buah-buahan segar" },
+              { "id": "d", "label": "Mengunjungi dokter lebih awal" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«لٰكِنَّ السَّهَرَ الطَّوِيلَ مُضِرٌّ لِلْجِسْمِ» = akan tetapi begadang lama berbahaya bagi tubuh."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u16-n6-s2",
+          "prompt": "Roleplay Kalam: Sampaikan keluhan kesehatan kepada dokter dengan jelas:",
+          "arabicPhrase": "أَشْعُرُ بِصُدَاعٍ خَفِيفٍ، لٰكِنَّ الطَّبِيبَ مَاهِرٌ وَلَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "transliteration": "Asy'uru bishudā'in khafīfin, lākinnath-thabība māhirun wa la'allasy-syifā'a qarībun",
+          "indonesianMeaning": "Saya merasa pusing ringan, tetapi dokternya mahir dan semoga kesembuhan dekat",
+          "acceptableNormalized": ["اشعر بصداع خفيف", "لكن الطبيب ماهر", "لعل الشفاء قريب", "الشفاء قريب"],
+          "grammarNote": "Bagus! Latih artikulasi syaddah (penekanan ganda) pada لٰكِنَّ dan لَعَلَّ."
+        }
+      ]
+    },
+    {
+      "id": "u16-n7",
+      "unitId": "u16",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 16 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ السَّادِسَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 16 tanpa hint (Inna wa Akhawatuha & kesehatan). Skor ≥80% membuka Unit 17.",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio klinik berikut tanpa teks lalu pilih artinya:",
+          "audioText": "إِنَّ الزُّكَامَ خَفِيفٌ، تَنَاوَلِ الدَّوَاءَ بَعْدَ الطَّعَامِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Sungguh flunya ringan, minumlah obat setelah makan" },
+            { "id": "b", "label": "Demamnya sangat tinggi, pergilah ke bandara" },
+            { "id": "c", "label": "Apotek sudah tutup sejak kemarin sore" },
+            { "id": "d", "label": "Saya ingin menyewa dua kamar di klinik" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِنَّ الزُّكَامَ خَفِيفٌ + تَنَاوَلِ الدَّوَاءَ بَعْدَ الطَّعَامِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u16-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah Inna",
+          "prompt": "Pilih kalimat dengan i'rab إِنَّ dan لٰكِنَّ yang 100% tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "إِنَّ الدَّوَاءَ مُرٌّ لٰكِنَّ الصِّحَّةَ غَالِيَةٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "إِنَّ الدَّوَاءُ مُرًّا لٰكِنَّ الصِّحَّةُ غَالِيَةً" },
+            { "id": "c", "label": "Opsi C", "arabic": "إِنَّ الدَّوَاءِ مُرٌّ لٰكِنَّ الصِّحَّةِ غَالِيَةٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَعَلَّ الدَّوَاءُ مُفِيدًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الدَّوَاءَ & الصِّحَّةَ keduanya berfathah (isim إِنَّ / لٰكِنَّ), sedangkan مُرٌّ & غَالِيَةٌ ber-dhammah."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u16-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla' A2",
+          "prompt": "Ketik ulang kalimat «الصِّحَّةُ نِعْمَةٌ» dengan menambahkan إِنَّ di depannya (tanpa hint):",
+          "audioText": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "إِنَّ الصِّحَّةَ نِعْمَةٌ",
+          "acceptableAnswers": ["إن الصحة نعمة", "إِنَّ الصِّحَّةَ نِعْمَةٌ"],
+          "grammarNote": "Perhatikan hamzah bawah (إ) pada إِنَّ dan ta' marbuthah (ة) pada الصِّحَّةَ dan نِعْمَةٌ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u16-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Semoga pengobatannya mudah dan cepat.",
+          "hideHints": true,
+          "correctTokens": ["لَعَلَّ", "الْعِلَاجَ", "سَهْلٌ", "وَسَرِيعٌ"],
+          "distractorTokens": ["الْعِلَاجُ", "سَهْلًا", "لٰكِنَّ"],
+          "grammarNote": "لَعَلَّ + الْعِلَاجَ (manshub fathah) + سَهْلٌ وَسَرِيعٌ (marfu' dhammah)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u16-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan doa dan harapan kesehatan berikut:",
+          "arabicPhrase": "إِنَّ الصِّحَّةَ نِعْمَةٌ، وَلَعَلَّ الشِّفَاءَ قَرِيبٌ",
+          "transliteration": "Innash-shiḥḥata ni'matun, wa la'allasy-syifā'a qarībun",
+          "indonesianMeaning": "Sesungguhnya kesehatan adalah nikmat, dan semoga kesembuhan dekat",
+          "hideHints": true,
+          "acceptableNormalized": ["ان الصحة نعمة", "ولعل الشفاء قريب", "الصحة نعمة", "الشفاء قريب"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Unit 17: Perjalanan & Transportasi."
+        }
+      ]
+    }
+  ]
+}
