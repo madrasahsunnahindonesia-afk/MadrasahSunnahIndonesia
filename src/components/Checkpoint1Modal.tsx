@@ -19,6 +19,7 @@ import {
 import { CheckpointExamContent, LessonStep } from "@/types/curriculum";
 import { SECTION_1_UNITS } from "@/data/section1-units";
 import { SECTION_2_UNITS } from "@/data/section2-units";
+import { SECTION_3_UNITS } from "@/data/section3-units";
 import { useProgress } from "@/context/ProgressContext";
 import {
   playArabicAudio,
@@ -36,7 +37,7 @@ import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { TabirEditor } from "@/components/lesson/TabirEditor";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
 
-const ALL_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS];
+const ALL_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS, ...SECTION_3_UNITS];
 
 function getSpellingBadgeLabel(
   cat?: ArabicSpellingErrorCategory
@@ -611,9 +612,11 @@ export function CheckpointExamModal({
                     dir="rtl"
                   >
                     {passed
-                      ? exam.checkpointNumber === 3
-                        ? "مَبْرُوكٌ! أَتْمَمْتَ نِصْفَ الْمُسْتَوَى الثَّانِي"
-                        : "مَبْرُوكٌ! أَتْمَمْتَ النِّصْفَ الْأَوَّلَ"
+                      ? exam.checkpointNumber === 5
+                        ? "مَبْرُوكٌ! أَتْمَمْتَ نِصْفَ الْمُسْتَوَى الثَّالِثِ"
+                        : exam.checkpointNumber === 3
+                          ? "مَبْرُوكٌ! أَتْمَمْتَ نِصْفَ الْمُسْتَوَى الثَّانِي"
+                          : "مَبْرُوكٌ! أَتْمَمْتَ النِّصْفَ الْأَوَّلَ"
                       : "حَاوِلْ مَرَّةً أُخْرَى"}
                   </p>
                   <h2 className="text-2xl font-bold text-[#1f2421] mt-2">
@@ -894,7 +897,7 @@ export function CheckpointExamModal({
                   </>
                 )}
 
-                {/* Ta'bir Editor (e.g., Checkpoint 4 A2 Graduation) */}
+                {/* Ta'bir Editor (e.g., Checkpoint 4 A2 & Checkpoint 5 B1) */}
                 {currentStep.kind === "tabir_editor" && (
                   <TabirEditor
                     topicArabic={currentStep.topicArabic}
@@ -905,6 +908,7 @@ export function CheckpointExamModal({
                     minSentences={currentStep.minSentences}
                     promptHints={currentStep.promptHints}
                     targetKeywords={currentStep.targetKeywords}
+                    grammarChecklist={currentStep.grammarChecklist}
                     sampleReference={currentStep.sampleReference}
                     level={currentStep.level ?? "A2"}
                     audioMuted={progress.audioMuted}

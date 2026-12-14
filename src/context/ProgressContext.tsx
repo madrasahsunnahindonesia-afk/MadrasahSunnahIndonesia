@@ -88,12 +88,17 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const isSectionUnlocked = useCallback(
     (sectionId: number) => {
       if (sectionId === 1) return true;
-      if (progress.adminPreviewMode && sectionId === 2) return true;
+      if (progress.adminPreviewMode && (sectionId === 2 || sectionId === 3)) {
+        return true;
+      }
       if (progress.unlockedSections.includes(sectionId)) return true;
       if (sectionId === 2 && Boolean(progress.completedCheckpoints["cp02"])) {
         return true;
       }
       if (sectionId === 3 && Boolean(progress.completedCheckpoints["cp04"])) {
+        return true;
+      }
+      if (sectionId === 4 && Boolean(progress.completedCheckpoints["cp06"])) {
         return true;
       }
       return false;
@@ -109,6 +114,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     (unitId: string) => {
       if (progress.adminPreviewMode) return true;
       if (unitId === "u15" && isSectionUnlocked(2)) return true;
+      if (unitId === "u29" && isSectionUnlocked(3)) return true;
       return progress.unlockedUnits.includes(unitId);
     },
     [progress.adminPreviewMode, progress.unlockedUnits, isSectionUnlocked]
@@ -149,6 +155,12 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       }
       if (checkpointId === "cp04") {
         return Boolean(progress.completedNodes["u28-n7"]);
+      }
+      if (checkpointId === "cp05") {
+        return Boolean(progress.completedNodes["u35-n7"]);
+      }
+      if (checkpointId === "cp06") {
+        return Boolean(progress.completedNodes["u42-n7"]);
       }
       return false;
     },
@@ -249,8 +261,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
         const unitsToAdd: string[] = [];
         if (unlockNextUnitId) unitsToAdd.push(unlockNextUnitId);
-        // Unlocking Section 2 automatically unlocks Unit 15 (first unit of Section 2)
+        // Unlocking Section 2 automatically unlocks Unit 15; Section 3 unlocks Unit 29
         if (unlockNextSectionId === 2) unitsToAdd.push("u15");
+        if (unlockNextSectionId === 3) unitsToAdd.push("u29");
 
         const nextUnlockedUnits = [...prev.unlockedUnits];
         for (const uid of unitsToAdd) {

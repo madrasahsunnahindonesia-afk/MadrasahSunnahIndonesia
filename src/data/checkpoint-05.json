@@ -1,0 +1,190 @@
+{
+  "id": "cp05",
+  "checkpointNumber": 5,
+  "title": "Checkpoint 5 · Ujian Paruh Section 3 (Level B1)",
+  "arabicTitle": "نُقْطَةُ التَّقْيِيمِ الْخَامِسَةِ (B1)",
+  "subtitle": "10 soal campuran Unit 29–35 mencakup 4 maharah (transformasi pasif majhul, identifikasi wazan mazid, manshubat B1, musytaq/taukid, dan paragraf mini 4 kalimat) tanpa hint. Skor ≥80% menganugerahkan lencana Menengah B1 Paruh 1 & membuka Unit 36.",
+  "unitsCovered": "Unit 29 – Unit 35 (Paruh 1 Section 3 · Level B1)",
+  "passThresholdPercent": 80,
+  "xpReward": 150,
+  "badgeId": "menengah-b1-paruh-1",
+  "badgeTitle": "Menengah B1 Paruh 1",
+  "badgeArabic": "أَسَاسُ الْمُسْتَوَى الثَّالِثِ (B1)",
+  "unlocksUnitId": "u36",
+  "steps": [
+    {
+      "kind": "multiple_choice",
+      "id": "cp05-s1",
+      "maharah": "istima",
+      "badge": "Soal 1/10 · Istima' (Unit 29 & 30)",
+      "prompt": "Dengarkan audio laporan kampus berikut tanpa teks lalu pilih pernyataan yang paling tepat:",
+      "audioText": "أُقِيمَتِ الْمُسَابَقَةُ الرِّيَاضِيَّةُ فِي الْجَامِعَةِ، وَأَعْلَنَ الْمُدَرِّبُ النَّتِيجَةَ فَشَجَّعَ الطُّلَّابَ عَلَى الرِّيَاضَةِ",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Kompetisi olahraga telah diselenggarakan di universitas, lalu pelatih mengumumkan hasilnya dan menyemangati mahasiswa untuk berolahraga" },
+        { "id": "b", "label": "Pemandu wisata membatalkan kunjungan ke museum karena hujan deras" },
+        { "id": "c", "label": "Perpustakaan kampus membeli ratusan manuskrip astronomi dari Cordoba" },
+        { "id": "d", "label": "Kepala sekolah menunda jadwal ujian akhir pekan hingga bulan depan" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "أُقِيمَتِ الْمُسَابَقَةُ (Pasif Majhul + Na'ibul Fa'il) + أَعْلَنَ (wazan أَفْعَلَ) + شَجَّعَ (wazan فَعَّلَ)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp05-s2",
+      "maharah": "istima",
+      "badge": "Soal 2/10 · Istima' (Unit 32 & 33)",
+      "prompt": "Dengarkan audio perjalanan ilmiah berikut tanpa teks lalu pilih terjemahan yang tepat:",
+      "audioText": "سَافَرْنَا إِلَى قُرْطُبَةَ طَلَبًا لِلْمَعْرِفَةِ، فَدَخَلَ الطُّلَّابُ الْمَتْحَفَ مُتَحَمِّسِينَ وَازْدَادُوا عِلْمًا",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Kami bepergian ke Cordoba demi menuntut pengetahuan, lalu para pelajar memasuki museum dengan penuh semangat dan semakin bertambah ilmunya" },
+        { "id": "b", "label": "Kami menyewa apartemen dua kamar dekat stasiun kereta cepat" },
+        { "id": "c", "label": "Kami mematikan notifikasi ponsel selama ujian bahasa Arab berlangsung" },
+        { "id": "d", "label": "Kami menulis profil singkat Imam Al-Bukhari di laboratorium sains" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "طَلَبًا (Maf'ul li-Ajlih) + مُتَحَمِّسِينَ (Al-Hal) + عِلْمًا (At-Tamyiz setelah ازْدَادُوا)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp05-s3",
+      "maharah": "qiraah",
+      "badge": "Soal 3/10 · Identifikasi Wazan Mazid (Unit 30 & 31)",
+      "prompt": "Manakah pasangan Fi'il Mazid dan wazan + nuansa maknanya yang 100% BENAR?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "أَعْلَنَ (أَفْعَلَ: transitif) · نَظَّمَ (فَعَّلَ: intensif) · اِسْتَخْدَمَ (اِسْتَفْعَلَ: memanfaatkan/meminta)" },
+        { "id": "b", "label": "اِسْتَخْدَمَ (wazan أَفْعَلَ) · تَعَاوَنَ (wazan اِنْفَعَلَ) · قَدَّمَ (wazan فَاعَلَ)" },
+        { "id": "c", "label": "اِنْقَطَعَ (wazan اِفْتَعَلَ: meminta) · سَاعَدَ (wazan تَفَعَّلَ)" },
+        { "id": "d", "label": "اِكْتَشَفَ (wazan تَفَاعَلَ) · أَكْرَمَ (wazan اِسْتَفْعَلَ)" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "أَفْعَلَ (أَعْلَنَ/أَكْرَمَ), فَعَّلَ (نَظَّمَ/قَدَّمَ), فَاعَلَ (سَاعَدَ), اِنْفَعَلَ (اِنْقَطَعَ), اِفْتَعَلَ (اِكْتَشَفَ), اِسْتَفْعَلَ (اِسْتَخْدَمَ)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp05-s4",
+      "maharah": "qiraah",
+      "badge": "Soal 4/10 · Maf'ul Muthlaq vs li-Ajlih (Unit 32)",
+      "prompt": "Perhatikan kalimat «زُرْنَا الْمَسْجِدَ التَّارِيخِيَّ زِيَارَةً مُمْتِعَةً رَغْبَةً فِي مَعْرِفَةِ الْحَضَارَةِ». Manakah analisis yang tepat?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "«زِيَارَةً» = Maf'ul Muthlaq (seakar dengan زُرْنَا, menjelaskan jenis kunjungan) · «رَغْبَةً» = Maf'ul li-Ajlih (alasan mengapa berkunjung)" },
+        { "id": "b", "label": "«زِيَارَةً» = Maf'ul li-Ajlih · «رَغْبَةً» = Maf'ul Muthlaq" },
+        { "id": "c", "label": "Keduanya adalah Na'ibul Fa'il marfu'" },
+        { "id": "d", "label": "Keduanya adalah Taukid Ma'nawi" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "زُرْنَا ← زِيَارَةً (mashdar seakar = Maf'ul Muthlaq); رَغْبَةً (menjawab 'mengapa?' = Maf'ul li-Ajlih)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp05-s5",
+      "maharah": "qiraah",
+      "badge": "Soal 5/10 · Al-Hal vs At-Tamyiz (Unit 33)",
+      "prompt": "Pilih kalimat sejarah peradaban dengan i'rab Al-Hal dan At-Tamyiz yang 100% tepat:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "عَمِلَ الْعُلَمَاءُ صَابِرِينَ فِي بَيْتِ الْحِكْمَةِ، فَازْدَادَتْ بَغْدَادُ عِلْمًا وَازْدِهَارًا" },
+        { "id": "b", "label": "Opsi B", "arabic": "عَمِلَ الْعُلَمَاءُ صَابِرُونَ فِي بَيْتِ الْحِكْمَةِ، فَازْدَادَتْ بَغْدَادُ عِلْمٌ" },
+        { "id": "c", "label": "Opsi C", "arabic": "دَخَلَ الْبَاحِثُ الْمَخْبَرَ الْمُبْتَسِمُ وَامْتَلَأَتِ الْمَكْتَبَةُ كُتُبٌ" },
+        { "id": "d", "label": "Opsi D", "arabic": "أَقْبَلَ الطُّلَّابُ مُتَحَمِّسُونَ فَصَارَتِ الْمَدِينَةُ أَكْثَرَ عِلْمٌ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "صَابِرِينَ (Al-Hal jamak manshub ـِينَ) + عِلْمًا وَازْدِهَارًا (At-Tamyiz nakirah manshub setelah ازْدَادَتْ)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp05-s6",
+      "maharah": "qiraah",
+      "badge": "Soal 6/10 · Musytaq & Taukid Ma'nawi (Unit 34 & 35)",
+      "prompt": "Manakah kalimat dengan Isim Fa'il/Maf'ul mazid dan Taukid Ma'nawi yang 100% BENAR?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "حَضَرَ الْمُؤَلِّفُ نَفْسُهُ فَقَدَّمَ كِتَابًا مُعْتَمَدًا، وَشَكَرَ الْقُرَّاءَ كُلَّهُمْ" },
+        { "id": "b", "label": "Opsi B", "arabic": "حَضَرَ الْمُؤَلَّفُ نَفْسَهُ فَقَدَّمَ كِتَابًا مُعْتَمِدًا، وَشَكَرَ الْقُرَّاءَ كُلُّهُمْ" },
+        { "id": "c", "label": "Opsi C", "arabic": "كَانَ الْإِمَامُ عَالِمٌ مُجْتَهِدٌ وَسَلَّمْتُ عَلَى الطُّلَّابِ جَمِيعُهُمْ" },
+        { "id": "d", "label": "Opsi D", "arabic": "قَرَأْتُ الْكِتَابَ كُلُّهُ وَكِتَابُهُ مَعْرُوفًا" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "الْمُؤَلِّفُ (Fa'il mazid: penulis) + نَفْسُهُ (Taukid marfu') + مُعْتَمَدًا (Maf'ul mazid: rujukan) + الْقُرَّاءَ كُلَّهُمْ (Taukid manshub)."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp05-s7",
+      "maharah": "kitabah",
+      "badge": "Soal 7/10 · Kitabah Transformasi Pasif (Unit 29)",
+      "prompt": "Ubah kalimat aktif «أَعْلَنَ الْمُدَرِّبُ النَّتِيجَةَ» menjadi kalimat PASIF (Fi'il Mabni lil-Majhul + Na'ibul Fa'il) tanpa petunjuk! (Perhatikan hamzah أُ dan ta' ta'nits):",
+      "audioText": "أُعْلِنَتِ النَّتِيجَةُ",
+      "hideHints": true,
+      "strictSpelling": true,
+      "expectedArabic": "أُعْلِنَتِ النَّتِيجَةُ",
+      "acceptableAnswers": ["أعلنت النتيجة", "أُعْلِنَتِ النَّتِيجَةُ", "أُعْلِنَتْ النَّتِيجَةُ"],
+      "grammarNote": "أَعْلَنَ → أُعْلِنَتِ (dhammah awal + kasrah sebelum akhir + ت ta'nits) + النَّتِيجَةُ (Na'ibul Fa'il marfu')."
+    },
+    {
+      "kind": "word_bank",
+      "id": "cp05-s8",
+      "maharah": "kitabah",
+      "badge": "Soal 8/10 · Susun Kalimat Tawabi' (Unit 35)",
+      "prompt": "Susun kalimat manajemen waktu dengan Taukid & 'Athaf berikut tanpa petunjuk:",
+      "sourceSentence": "Seluruh siswa mengatur waktu mereka, kemudian mengulang pelajaran.",
+      "hideHints": true,
+      "correctTokens": ["يُنَظِّمُ", "الطُّلَّابُ", "كُلُّهُمْ", "أَوْقَاتَهُمْ", "ثُمَّ", "يُرَاجِعُونَ", "الدُّرُوسَ"],
+      "distractorTokens": ["كُلَّهُمْ", "كُلِّهِمْ", "بَلْ"],
+      "grammarNote": "الطُّلَّابُ كُلُّهُمْ (Taukid marfu' ikut Fa'il) + ثُمَّ ('Athaf urutan berjeda)."
+    },
+    {
+      "kind": "tabir_editor",
+      "id": "cp05-s9",
+      "badge": "Soal 9/10 · Kitabah Ta'bir Paragraf Mini B1 (4 Kalimat)",
+      "level": "B1",
+      "prompt": "Tulislah paragraf mini 4 kalimat berbahasa Arab Fusha tentang ketekunan menuntut ilmu, meneladani ulama, atau manajemen waktu dengan memadukan minimal 1 Fi'il Mazid (أَفْعَلَ / فَعَّلَ / اِسْتَفْعَلَ) dan minimal 1 pola Manshubat/Taukid B1 (طَلَبًا / مُجْتَهِدًا / عِلْمًا / كُلُّهُمْ / نَفْسُهُ)!",
+      "topicArabic": "تَعْبِيرُ التَّقْيِيمِ الْخَامِسِ (نِصْفُ الْمُسْتَوَى الثَّالِثِ B1)",
+      "guidelines": [
+        "Tulis minimal 4 kalimat padu (≥16 kata Arab) berstruktur Fusha B1.",
+        "Padukan minimal 1 Fi'il Mazid (mis. أَعْلَنَ / نَظَّمَ / يُنَظِّمُ / اسْتَخْدَمَ / تَعَلَّمَ / أَسْهَمَ) dan 1 pola Manshubat/Taukid (طَلَبًا / مُجْتَهِدًا / عِلْمًا / كُلُّهُمْ / كُلَّهُ / نَفْسُهُ).",
+        "Klik «Koreksi Tulisan (AI)» dan capai skor kelayakan ≥70 sebelum menekan PERIKSA."
+      ],
+      "minWords": 16,
+      "minSentences": 4,
+      "grammarChecklist": [
+        {
+          "id": "cp05-mazid",
+          "label": "Fi'il Mazid B1 (نَظَّمَ / يُنَظِّمُ / تَعَلَّمَ / اسْتَخْدَمَ / يَسْتَثْمِرُ / أَسْهَمَ / شَجَّعَ)",
+          "description": "Gunakan minimal 1 kata kerja berpola Fi'il Mazid (Unit 30–31)",
+          "patterns": ["نظم", "ينظم", "انظم", "تعلم", "اتعلم", "استخدم", "نستخدم", "يستثمر", "استثمر", "اسهم", "شجع", "اعلن", "قدم", "اكتشف"]
+        },
+        {
+          "id": "cp05-manshubat-taukid",
+          "label": "Manshubat / Taukid B1 (طَلَبًا / رَغْبَةً / مُجْتَهِدًا / عِلْمًا / كُلُّهُمْ / كُلُّهُ / نَفْسُهُ / جَمِيعُهُمْ)",
+          "description": "Gunakan minimal 1 Maf'ul li-Ajlih, Al-Hal, At-Tamyiz, atau Taukid Ma'nawi (Unit 32–35)",
+          "patterns": ["طلبا", "رغبة", "حبا", "مجتهدا", "مجتهدين", "متحمسين", "صابرين", "علما", "ازدهارا", "كلهم", "كله", "كلها", "نفسه", "جميعهم"]
+        }
+      ],
+      "promptHints": [
+        { "arabic": "أُنَظِّمُ وَقْتِي كُلَّهُ طَلَبًا لِلْعِلْمِ وَالتَّفَوُّقِ", "meaning": "saya mengatur seluruh waktu demi ilmu & prestasi" },
+        { "arabic": "أَسْتَخْدِمُ التِّقْنِيَّةَ بِاعْتِدَالٍ ثُمَّ أَقْرَأُ سِيَرَ الْعُلَمَاءِ", "meaning": "saya memakai teknologi secara seimbang lalu membaca biografi ulama" },
+        { "arabic": "عَمِلَ الْعُلَمَاءُ الْمُسْلِمُونَ مُجْتَهِدِينَ فَازْدَادَتِ الْأُمَّةُ عِلْمًا", "meaning": "ulama Muslim bekerja tekun hingga umat bertambah ilmu" },
+        { "arabic": "وَيَتَّفِقُ الطُّلَّابُ جَمِيعُهُمْ عَلَى أَنَّ الْإِخْلَاصَ سِرُّ النَّجَاحِ", "meaning": "seluruh pelajar sepakat bahwa ikhlas adalah rahasia sukses" }
+      ],
+      "targetKeywords": ["ينظم", "نظم", "الوقت", "طلبا", "مجتهدين", "علما", "كلهم", "جميعهم", "التقنية", "العلماء"],
+      "sampleReference": "أُنَظِّمُ وَقْتِي كُلَّهُ بِانْتِظَامٍ طَلَبًا لِلْعِلْمِ وَالتَّفَوُّقِ. أَسْتَخْدِمُ التِّقْنِيَّةَ الْحَدِيثَةَ فِي التَّعَلُّمِ، ثُمَّ أَقْرَأُ سِيَرَ الْعُلَمَاءِ الْمُجْتَهِدِينَ كَالْإِمَامِ الْبُخَارِيِّ. لَقَدْ عَمِلَ عُلَمَاءُ الْحَضَارَةِ الْإِسْلَامِيَّةِ صَابِرِينَ فَازْدَادَتِ الْأُمَّةُ عِلْمًا وَازْدِهَارًا. وَيَتَّفِقُ الطُّلَّابُ جَمِيعُهُمْ عَلَى أَنَّ الْإِخْلَاصَ وَتَنْظِيمَ الْوَقْتِ سِرُّ النَّجَاحِ.",
+      "grammarNote": "Mumtaz! Paragraf mini B1 Anda merangkum kaidah Unit 29–35 dengan sangat matang."
+    },
+    {
+      "kind": "voice_shadowing",
+      "id": "cp05-s10",
+      "prompt": "Soal 10/10 · Kalam Penutup Paruh 1 B1: Ucapkan kalimat motivasi belajar berikut dengan lantang:",
+      "arabicPhrase": "يُنَظِّمُ الطَّالِبُ الْمُجْتَهِدُ وَقْتَهُ كُلَّهُ طَلَبًا لِلْعِلْمِ وَالتَّفَوُّقِ",
+      "transliteration": "Yunaẓẓimuṭ-ṭālibul-mujtahidu waqtahu kullahu ṭalaban lil-'ilmi wat-tafawwuqi",
+      "indonesianMeaning": "Pelajar yang tekun mengatur seluruh waktunya demi meraih ilmu dan keunggulan",
+      "hideHints": true,
+      "acceptableNormalized": ["ينظم الطالب المجتهد وقته", "كله طلبا للعلم", "طلبا للعلم والتفوق"],
+      "grammarNote": "Mabruk! Anda menuntaskan Checkpoint 5 dan meraih lencana Menengah B1 Paruh 1 serta membuka Unit 36!"
+    }
+  ]
+}

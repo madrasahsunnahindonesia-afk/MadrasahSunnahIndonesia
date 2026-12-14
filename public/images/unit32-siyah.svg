@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="370" width="960" height="170" fill="#efe6d3"/>
+  <line x1="0" y1="370" x2="960" y2="370" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Historic Andalusian/Cordoba double horseshoe arches -->
+  <rect x="110" y="96" width="740" height="274" rx="14" fill="#f6f1e6" stroke="#9a4e1c" stroke-width="3.5"/>
+  <path d="M168 370 V218 C168 158 292 158 292 218 V370 Z" fill="#fcfaf5" stroke="#9a4e1c" stroke-width="3"/>
+  <path d="M358 370 V206 C358 134 602 134 602 206 V370 Z" fill="#eaf3ee" stroke="#1b4332" stroke-width="4"/>
+  <path d="M668 370 V218 C668 158 792 158 792 218 V370 Z" fill="#fcfaf5" stroke="#9a4e1c" stroke-width="3"/>
+  <!-- Alternating stone voussoir accents -->
+  <path d="M398 184 Q480 144 562 184" stroke="#9a4e1c" stroke-width="8" stroke-dasharray="16 14" fill="none"/>
+  <!-- Courtyard fountain & reflection pool -->
+  <rect x="330" y="408" width="300" height="86" rx="14" fill="#eaf3ee" stroke="#1b4332" stroke-width="3"/>
+  <rect x="352" y="424" width="256" height="54" rx="8" fill="#fcfaf5" stroke="#a8c9b8" stroke-width="2"/>
+  <circle cx="480" cy="451" r="18" fill="#1b4332" opacity="0.22"/>
+  <!-- Travel compass & map notebook foreground -->
+  <circle cx="204" cy="446" r="38" fill="#ffffff" stroke="#9a4e1c" stroke-width="3"/>
+  <path d="M204 420 L214 446 L204 472 L194 446 Z" fill="#1b4332"/>
+  <path d="M204 420 L214 446 L194 446 Z" fill="#9a4e1c"/>
+  <!-- Cypress garden accents -->
+  <ellipse cx="756" cy="398" rx="22" ry="52" fill="#1b4332"/>
+  <ellipse cx="814" cy="410" rx="18" ry="42" fill="#2d5e49"/>
+</svg>

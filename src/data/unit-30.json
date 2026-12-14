@@ -1,0 +1,714 @@
+{
+  "unitId": "u30",
+  "unitNumber": 30,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "التَّعْلِيمُ وَالْجَامِعَةُ",
+  "indonesianTitle": "Pendidikan & Universitas",
+  "guidebook": {
+    "unitId": "u30",
+    "arabicTitle": "التَّعْلِيمُ وَالْجَامِعَةُ",
+    "indonesianTitle": "Panduan Unit 30 · Pendidikan & Universitas (Level B1)",
+    "overview": "Unit 30 memperkenalkan kehidupan kampus, fakultas, dan proses belajar di universitas sambil membedah Fi'il Tsulatsi Mazid 1 huruf (tambahan 1 huruf pada akar 3 huruf) dengan 3 wazan utama: أَفْعَلَ (kausatif/transitif), فَعَّلَ (intensif/bertahap), dan فَاعَلَ (saling/interaktif).",
+    "phrases": [
+      {
+        "arabic": "أَعْلَنَتِ الْجَامِعَةُ مَوْعِدَ التَّسْجِيلِ لِلطُّلَّابِ الْجُدُدِ",
+        "transliteration": "A'lanatil-jāmi'atu mau'idat-tasjīli liṭ-ṭullābil-jududi",
+        "indonesian": "Universitas telah mengumumkan jadwal pendaftaran bagi mahasiswa baru",
+        "usage": "أَعْلَنَ (wazan أَفْعَلَ dari ع-ل-ن) = mengumumkan (kausatif/transitif)"
+      },
+      {
+        "arabic": "يُدَرِّسُ الْأُسْتَاذُ عُلُومَ اللُّغَةِ وَيُقَدِّمُ الْمُحَاضَرَةَ بِوُضُوحٍ",
+        "transliteration": "Yudarrisul-ustādzu 'ulūmal-lughati wa yuqaddimul-muḥāḍarata biwuḍūḥin",
+        "indonesian": "Dosen mengajarkan ilmu bahasa dan menyampaikan kuliah dengan jelas",
+        "usage": "دَرَّسَ – يُدَرِّسُ & قَدَّمَ – يُقَدِّمُ (wazan فَعَّلَ = mengajar/menyampaikan secara intensif)"
+      },
+      {
+        "arabic": "نَاقَشَ الطُّلَّابُ مَوْضُوعَ الْبَحْثِ وَشَارَكُوا فِي النَّدْوَةِ",
+        "transliteration": "Nāqasyat-ṭullābu mauḍū'al-baḥtsi wa syārakū fin-nadwati",
+        "indonesian": "Para mahasiswa mendiskusikan topik riset dan berpartisipasi dalam seminar",
+        "usage": "نَاقَشَ & شَارَكَ (wazan فَاعَلَ = saling berdiskusi / berpartisipasi bersama)"
+      },
+      {
+        "arabic": "أَكْمَلَ الطَّالِبُ التَّسْجِيلَ فِي كُلِّيَّةِ الْآدَابِ",
+        "transliteration": "Akmalat-ṭālibut-tasjīla fī kulliyyatil-ādābi",
+        "indonesian": "Mahasiswa telah menuntaskan pendaftaran di Fakultas Adab/Sastra",
+        "usage": "أَكْمَلَ (wazan أَفْعَلَ dari ك-م-ل = menuntaskan/menyempurnakan)"
+      },
+      {
+        "arabic": "يُسَاعِدُ الْمُرْشِدُ الْأَكَادِيمِيُّ الطُّلَّابَ فِي اخْتِيَارِ الْمَوَادِّ",
+        "transliteration": "Yusā'idul-mursyidul-akādīmiyyuṭ-ṭullāba fikhtiyāril-mawāddi",
+        "indonesian": "Pembimbing akademik membantu mahasiswa dalam memilih mata kuliah",
+        "usage": "سَاعَدَ – يُسَاعِدُ (wazan فَاعَلَ = saling membantu / menolong)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Tsulatsi Mazid 1 Huruf (أَفْعَلَ · فَعَّلَ · فَاعَلَ)",
+      "explanation": "Menambah 1 huruf pada akar 3 huruf mengubah nuansa maknanya secara teratur! (1) أَفْعَلَ (tambah hamzah أ di awal): mengubah kata intransitif menjadi transitif/kausatif (خَرَجَ keluar → أَخْرَجَ mengeluarkan; كَمُلَ lengkap → أَكْمَلَ melengkapi); (2) فَعَّلَ (gandakan huruf tengah/tasydid): bermakna mengajar, intensif, atau berulang (دَرَسَ belajar → دَرَّسَ mengajar; عَلِمَ tahu → عَلَّمَ mengajarkan); (3) فَاعَلَ (tambah alif setelah huruf ke-1): bermakna interaksi dua pihak/saling (شَارَكَ berpartisipasi, نَاقَشَ berdiskusi, سَاعَدَ menolong).",
+      "colLeftHeader": "Akar Tsulatsi (3 Huruf)",
+      "colRightHeader": "Mazid 1 Huruf & Pergeseran Makna",
+      "rows": [
+        {
+          "label": "Wazan أَفْعَلَ (Kausatif · أ)",
+          "masculine": "كَمُلَ (lengkap) · عَلَنَ (tampak)",
+          "masculineMeaning": "intransitif / dasar",
+          "feminine": "أَكْمَلَ – يُكْمِلُ · أَعْلَنَ – يُعْلِنُ",
+          "feminineMeaning": "melengkapi · mengumumkan (wajib أ!)"
+        },
+        {
+          "label": "Wazan فَعَّلَ (Intensif/Mengajar · ّ)",
+          "masculine": "دَرَسَ (belajar) · عَلِمَ (tahu)",
+          "masculineMeaning": "pelaku sendiri",
+          "feminine": "دَرَّسَ – يُدَرِّسُ · عَلَّمَ – يُعَلِّمُ",
+          "feminineMeaning": "mengajar · mengajarkan (mudhari' يُفَعِّلُ)"
+        },
+        {
+          "label": "Wazan فَاعَلَ (Interaktif · ا)",
+          "masculine": "شَرِكَ · نَقَشَ · سَعَدَ",
+          "masculineMeaning": "akar dasar",
+          "feminine": "شَارَكَ – يُشَارِكُ · نَاقَشَ – يُنَاقِشُ",
+          "feminineMeaning": "berpartisipasi · berdiskusi bersama"
+        },
+        {
+          "label": "Ciri Mudhari' Mazid 1 Huruf",
+          "masculine": "يُفْعِلُ · يُفَعِّلُ · يُفَاعِلُ",
+          "masculineMeaning": "awalan selalu DHAMMAH (يُـ)!",
+          "feminine": "يُكْمِلُ · يُدَرِّسُ · يُشَارِكُ",
+          "feminineMeaning": "kasrah sebelum huruf akhir (aktif)"
+        }
+      ],
+      "memoryTip": "Ciri jitu Mazid 1 huruf (4 huruf total): Awalan Mudhari'-nya SELALU berharakat DHAMMAH «يُـ» (يُكْمِلُ، يُدَرِّسُ، يُنَاقِشُ) — berbeda dengan 3 huruf yang berfathah «يَـ» (يَدْرُسُ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 30 (Ta'bir B1 · Paragraf Kampus & Mazid)",
+      "letters": ["أَكْمَلَ", "دَرَّسَ", "سَجَّلَ", "شَارَكَ"],
+      "joinExample": "أَكْمَلْتُ التَّسْجِيلَ فِي الْجَامِعَةِ. يُدَرِّسُ الْأَسَاتِذَةُ الْعُلُومَ، وَأُشَارِكُ فِي النَّدَوَاتِ.",
+      "note": "Tulis paragraf mini 4 kalimat tentang belajar di kampus memakai wazan أَفْعَلَ، فَعَّلَ، dan فَاعَلَ melalui TabirEditor dengan checklist kaidah otomatis."
+    },
+    "culturalNote": "Universitas Al-Qarawiyyin (berdiri 859 M di Fez) dan Universitas Al-Azhar di Kairo merupakan dua universitas tertua di dunia yang melestarikan tradisi halaqah, kuliah (مُحَاضَرَة), dan diskusi ilmiah (مُنَاقَشَة)."
+  },
+  "nodes": [
+    {
+      "id": "u30-n1",
+      "unitId": "u30",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Mahasiswa Baru di Kampus",
+      "arabicTitle": "الِاسْتِمَاعُ: الطَّالِبُ الْجَدِيدُ فِي الْجَامِعَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan orientasi mahasiswa baru di kampus yang kaya Fi'il Mazid أَفْعَلَ، فَعَّلَ، فَاعَلَ + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u30-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima' B1",
+          "title": "Orientasi Mahasiswa Baru di Fakultas Bahasa",
+          "subtitle": "Perhatikan wazan أَكْمَلْتُ (أَفْعَلَ), يُدَرِّسُ/سَجَّلْتُ (فَعَّلَ), dan يُسَاعِدُ/نُنَاقِشُ (فَاعَلَ).",
+          "posterImage": "/images/unit30-jamiah.svg",
+          "durationLabel": "1:06",
+          "dialogLines": [
+            {
+              "id": "u30d1",
+              "speaker": "Faris (فَارِس)",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ! هَلْ أَكْمَلْتِ التَّسْجِيلَ فِي كُلِّيَّةِ التَّرْبِيَةِ يَا هُدَى؟",
+              "transliteration": "As-salāmu 'alaikum! Hal akmaltit-tasjīla fī kulliyyatit-tarbiyati yā Hudā?",
+              "indonesian": "Assalamu'alaikum! Apakah kamu sudah menyelesaikan pendaftaran di Fakultas Pendidikan wahai Huda?",
+              "durationSec": 5,
+              "highlightToken": "أَكْمَلْتِ"
+            },
+            {
+              "id": "u30d2",
+              "speaker": "Huda (هُدَى)",
+              "speakerRole": "female",
+              "arabic": "نَعَمْ، سَجَّلْتُ خَمْسَ مَوَادَّ هٰذَا الْفَصْلَ، وَقَدْ سَاعَدَنِي الْمُرْشِدُ الْأَكَادِيمِيُّ فِي تَنْظِيمِ الْجَدْوَلِ.",
+              "transliteration": "Na'am, sajjaltu khamsa mawādda hādzal-faṣla, wa qad sā'adanil-mursyidul-akādīmiyyu fī tanẓīmil-jadwali.",
+              "indonesian": "Ya, saya telah mendaftarkan lima mata kuliah semester ini, dan pembimbing akademik telah membantuku menyusun jadwal.",
+              "durationSec": 6,
+              "highlightToken": "سَجَّلْتُ"
+            },
+            {
+              "id": "u30d3",
+              "speaker": "Faris (فَارِس)",
+              "speakerRole": "male",
+              "arabic": "رَائِعٌ! أَعْلَنَتِ الْكُلِّيَّةُ أَنَّ الدُّكْتُورَ صَالِحًا يُدَرِّسُ مَادَّةَ الْأَدَبِ وَيُقَدِّمُ نَدْوَةً أُسْبُوعِيَّةً.",
+              "transliteration": "Rā'i'un! A'lanatil-kulliyyatu annad-duktūra Ṣāliḥan yudarrisu māddatal-adabi wa yuqaddimu nadwatan usbū'iyyatan.",
+              "indonesian": "Luar biasa! Fakultas mengumumkan bahwa Dr. Shalih mengajar mata kuliah Sastra dan menyajikan seminar mingguan.",
+              "durationSec": 6,
+              "highlightToken": "يُدَرِّسُ"
+            },
+            {
+              "id": "u30d4",
+              "speaker": "Huda (هُدَى)",
+              "speakerRole": "female",
+              "arabic": "سَأُشَارِكُ فِي تِلْكَ النَّدْوَةِ؛ فَفِيهَا نُنَاقِشُ الْأَبْحَاثَ وَنُطَوِّرُ مَهَارَاتِ التَّعْبِيرِ.",
+              "transliteration": "Sa'usyāriku fī tilkan-nadwati; fafīhā nunāqisyul-abḥātsa wa nuṭawwiru mahārātit-ta'bīri.",
+              "indonesian": "Saya akan berpartisipasi dalam seminar itu; di sana kita mendiskusikan riset dan mengembangkan keterampilan mengarang.",
+              "durationSec": 6,
+              "highlightToken": "نُنَاقِشُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Siapa yang membantu Huda menyusun jadwal kuliahnya?",
+          "arabicPrompt": "سَاعَدَنِي الْمُرْشِدُ الْأَكَادِيمِيُّ فِي تَنْظِيمِ الْجَدْوَلِ",
+          "audioText": "سَجَّلْتُ خَمْسَ مَوَادَّ وَسَاعَدَنِي الْمُرْشِدُ الْأَكَادِيمِيُّ فِي تَنْظِيمِ الْجَدْوَلِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pembimbing akademik (الْمُرْشِدُ الْأَكَادِيمِيُّ)" },
+            { "id": "b", "label": "Pelatih olahraga di stadion" },
+            { "id": "c", "label": "Penjaga perpustakaan desa" },
+            { "id": "d", "label": "Pemilik apartemen dekat kampus" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَاعَدَ (wazan فَاعَلَ = membantu) + سَجَّلَ (wazan فَعَّلَ = mendaftarkan).",
+          "weakWordRef": {
+            "id": "ww-u30-sajjala",
+            "unitId": "u30",
+            "arabic": "سَجَّلَ / أَكْمَلَ التَّسْجِيلَ",
+            "transliteration": "sajjala / akmalat-tasjīla",
+            "meaning": "mendaftarkan / menyelesaikan pendaftaran",
+            "grammarNote": "سَجَّلَ (فَعَّلَ) dan أَكْمَلَ (أَفْعَلَ) — keduanya Fi'il Mazid 1 huruf.",
+            "distractorMeanings": [
+              "menunda ujian semester",
+              "menutup gedung kampus",
+              "meminjam buku cerita"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Mengapa Huda ingin mengikuti seminar mingguan Dr. Shalih?",
+          "arabicPrompt": "فَفِيهَا نُنَاقِشُ الْأَبْحَاثَ وَنُطَوِّرُ مَهَارَاتِ التَّعْبِيرِ",
+          "audioText": "سَأُشَارِكُ فِي النَّدْوَةِ فَفِيهَا نُنَاقِشُ الْأَبْحَاثَ وَنُطَوِّرُ مَهَارَاتِ التَّعْبِيرِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Karena di sana mereka mendiskusikan riset dan mengembangkan keterampilan menulis" },
+            { "id": "b", "label": "Karena di sana dibagikan tiket kereta gratis" },
+            { "id": "c", "label": "Karena seminar itu menggantikan seluruh ujian akhir" },
+            { "id": "d", "label": "Karena seminar itu diadakan di taman desa" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نُنَاقِشُ (فَاعَلَ = berdiskusi) + نُطَوِّرُ (فَعَّلَ = mengembangkan).",
+          "weakWordRef": {
+            "id": "ww-u30-naqasya",
+            "unitId": "u30",
+            "arabic": "نَاقَشَ – يُنَاقِشُ الْأَبْحَاثَ",
+            "transliteration": "nāqasya – yunāqisyul-abḥātsa",
+            "meaning": "mendiskusikan riset-riset ilmiah",
+            "grammarNote": "Wazan فَاعَلَ – يُفَاعِلُ bermakna interaksi dua arah (diskusi).",
+            "distractorMeanings": [
+              "menghapus catatan kelas",
+              "menyewa kamar mahasiswa",
+              "membeli alat olahraga"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u30-n2",
+      "unitId": "u30",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Kampus & Susun Kalimat Mazid",
+      "arabicTitle": "الْمُفْرَدَاتُ وَجُمَلُ الْمَزِيدِ بِحَرْفٍ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Kuasai kosakata universitas (كُلِّيَّة، مُحَاضَرَة، نَدْوَة، بَحْث) lalu susun kalimat memakai أَفْعَلَ / فَعَّلَ / فَاعَلَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "أَشْرَفَ الْأُسْتَاذُ عَلَى بَحْثِ التَّخَرُّجِ",
+          "audioText": "أَشْرَفَ الْأُسْتَاذُ عَلَى بَحْثِ التَّخَرُّجِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Dosen membimbing/mengawasi skripsi (riset kelulusan)" },
+            { "id": "b", "label": "Mahasiswa meminjam kamus dari ruang baca" },
+            { "id": "c", "label": "Pelatih mengumumkan pemenang lomba lari" },
+            { "id": "d", "label": "Pustakawan menata rak buku baru" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَشْرَفَ عَلَى (wazan أَفْعَلَ = membimbing/menyelia); بَحْثُ التَّخَرُّجِ = tugas akhir/skripsi.",
+          "weakWordRef": {
+            "id": "ww-u30-asyrafa",
+            "unitId": "u30",
+            "arabic": "أَشْرَفَ عَلَى الْبَحْثِ",
+            "transliteration": "asyrafa 'alal-baḥtsi",
+            "meaning": "membimbing / menyelia penelitian",
+            "grammarNote": "Wazan أَفْعَلَ (Hamzah Qatha' أ) dari akar ش-ر-ف.",
+            "distractorMeanings": [
+              "meninggalkan kelas",
+              "menonton berita sore",
+              "membayar sewa rumah"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan kalimat berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "قَدَّمَ الطَّالِبُ عَرْضًا مُمْتَازًا فِي الْمُحَاضَرَةِ",
+          "audioText": "قَدَّمَ الطَّالِبُ عَرْضًا مُمْتَازًا فِي الْمُحَاضَرَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Mahasiswa menyampaikan presentasi yang sangat baik dalam perkuliahan" },
+            { "id": "b", "label": "Mahasiswa membeli dua buah buku di toko kampus" },
+            { "id": "c", "label": "Dosen membatalkan pertemuan kuliah hari Selasa" },
+            { "id": "d", "label": "Mahasiswa mengunjungi desa pada liburan musim panas" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قَدَّمَ (wazan فَعَّلَ = menyajikan/menyampaikan) + الْمُحَاضَرَةُ (kuliah/ceramah).",
+          "weakWordRef": {
+            "id": "ww-u30-muhadarah",
+            "unitId": "u30",
+            "arabic": "الْمُحَاضَرَةُ وَالنَّدْوَةُ",
+            "transliteration": "al-muḥāḍaratu wan-nadwatu",
+            "meaning": "perkuliahan dan seminar diskusi",
+            "grammarNote": "Dua istilah pokok dunia akademik berbahasa Arab.",
+            "distractorMeanings": [
+              "lapangan dan perlombaan",
+              "stasiun dan jadwal kereta",
+              "apotek dan resep obat"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u30-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Mazid فَعَّلَ",
+          "prompt": "Susun kalimat berikut dengan Fi'il Mazid فَعَّلَ:",
+          "sourceSentence": "Dosen mengajarkan bahasa Arab di universitas.",
+          "audioText": "يُدَرِّسُ الْأُسْتَاذُ اللُّغَةَ الْعَرَبِيَّةَ فِي الْجَامِعَةِ",
+          "correctTokens": ["يُدَرِّسُ", "الْأُسْتَاذُ", "اللُّغَةَ", "الْعَرَبِيَّةَ", "فِي", "الْجَامِعَةِ"],
+          "distractorTokens": ["يَدْرُسُ", "دَرَسَ"],
+          "grammarNote": "يَدْرُسُ = belajar; يُدَرِّسُ (wazan يُفَعِّلُ) = mengajar!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u30-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Mazid فَاعَلَ",
+          "prompt": "Susun kalimat berikut dengan Fi'il Mazid فَاعَلَ:",
+          "sourceSentence": "Para mahasiswa berdiskusi tentang riset ilmiah di seminar.",
+          "audioText": "يُنَاقِشُ الطُّلَّابُ الْبَحْثَ الْعِلْمِيَّ فِي النَّدْوَةِ",
+          "correctTokens": ["يُنَاقِشُ", "الطُّلَّابُ", "الْبَحْثَ", "الْعِلْمِيَّ", "فِي", "النَّدْوَةِ"],
+          "distractorTokens": ["نَاقَشَتْ", "الْبَحْثُ"],
+          "grammarNote": "يُنَاقِشُ (wazan يُفَاعِلُ) selalu berawalan dhammah يُـ."
+        }
+      ]
+    },
+    {
+      "id": "u30-n3",
+      "unitId": "u30",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Fi'il Mazid 1 Huruf",
+      "arabicTitle": "الْقَوَاعِدُ: الثُّلَاثِيُّ الْمَزِيدُ بِحَرْفٍ (أَفْعَلَ، فَعَّلَ، فَاعَلَ)",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Bedah 3 wazan Mazid 1 huruf (أَفْعَلَ، فَعَّلَ، فَاعَلَ) dan pergeseran makna yang dihasilkan tiap tambahan huruf.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u30-n3-s1",
+          "badge": "Kaidah Mikro #30 · Sharf B1",
+          "title": "Fi'il Tsulatsi Mazid 1 Huruf (أَفْعَلَ · فَعَّلَ · فَاعَلَ)",
+          "arabicTitle": "أَوْزَانُ الْمَزِيدِ بِحَرْفٍ وَمَعَانِيهَا",
+          "posterImage": "/images/unit30-jamiah.svg",
+          "videoLines": [
+            {
+              "id": "u30g1",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "عِنْدَمَا نَزِيدُ حَرْفًا وَاحِدًا عَلَى الْفِعْلِ الثُّلَاثِيِّ نَحْصُلُ عَلَى ثَلَاثَةِ أَوْزَانٍ رَئِيسِيَّةٍ: أَفْعَلَ، وَفَعَّلَ، وَفَاعَلَ.",
+              "transliteration": "'Indamā nazīdu ḥarfan wāḥidan 'alal-fi'lits-tsulātsiyyi naḥṣulu 'alā tsalātsati auzānin ra'īsiyyatin: af'ala, fa''ala, fā'ala.",
+              "indonesian": "Ketika kita menambahkan 1 huruf pada fi'il 3 huruf, kita memperoleh 3 wazan utama: أَفْعَلَ, فَعَّلَ, dan فَاعَلَ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u30g2",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "«أَفْعَلَ» يُفِيدُ التَّعْدِيَةَ (كَتَبَ/كَمُلَ ← أَكْمَلَ، عَلَنَ ← أَعْلَنَ)؛ وَ«فَعَّلَ» يُفِيدُ التَّكْثِيرَ أَوِ التَّعْدِيَةَ (دَرَسَ ← دَرَّسَ، عَلِمَ ← عَلَّمَ).",
+              "transliteration": "'Af'ala' yufīdut-ta'diyata (kamula → akmala, 'alana → a'lana); wa 'fa''ala' yufīdut-taktsīra auit-ta'diyata (darasa → darrasa).",
+              "indonesian": "«أَفْعَلَ» memberi makna kausatif/transitif (كَمُلَ → أَكْمَلَ melengkapi); «فَعَّلَ» bermakna intensif/mengajarkan (دَرَسَ belajar → دَرَّسَ mengajar).",
+              "durationSec": 7
+            },
+            {
+              "id": "u30g3",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "أَمَّا «فَاعَلَ» فَيُفِيدُ الْمُشَارَكَةَ بَيْنَ طَرَفَيْنِ: شَارَكَ، نَاقَشَ، سَاعَدَ — وَكُلُّهَا مُضَارِعُهَا يَبْدَأُ بِضَمَّةٍ: يُكْمِلُ، يُدَرِّسُ، يُنَاقِشُ!",
+              "transliteration": "Ammā 'fā'ala' fayufīdul-musyārakata baina ṭarafaini: syāraka, nāqasya, sā'ada — wa kulluhā muḍāri'uhā yabda'u biḍammatin!",
+              "indonesian": "Adapun «فَاعَلَ» bermakna interaksi dua pihak (شَارَكَ, نَاقَشَ, سَاعَدَ) — dan mudhari' ketiganya selalu diawali dhammah: يُكْمِلُ, يُدَرِّسُ, يُنَاقِشُ!",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "3 Wazan Mazid 1 Huruf & Makna Khasnya",
+          "ruleSummary": "Kenali 1 huruf tambahan pada Madhi & dhammah awalan pada Mudhari' (يُـ) untuk membaca makna baru sebuah akar secara instan.",
+          "colLeftHeader": "Wazan & Huruf Tambahan",
+          "colRightHeader": "Makna & Contoh Kampus",
+          "comparisons": [
+            {
+              "label": "أَفْعَلَ – يُفْعِلُ",
+              "masculine": "+ أ (Hamzah Qatha')",
+              "masculineMeaning": "Kausatif / membuat jadi",
+              "feminine": "أَكْمَلَ (menuntaskan) · أَعْلَنَ (mengumumkan)",
+              "feminineMeaning": "Mashdar: إِكْمَالٌ · إِعْلَانٌ"
+            },
+            {
+              "label": "فَعَّلَ – يُفَعِّلُ",
+              "masculine": "+ Tasydid (ّ) huruf tengah",
+              "masculineMeaning": "Intensif / mengajar / menata",
+              "feminine": "دَرَّسَ (mengajar) · نَظَّمَ (menata) · سَجَّلَ",
+              "feminineMeaning": "Mashdar: تَدْرِيسٌ · تَنْظِيمٌ · تَسْجِيلٌ"
+            },
+            {
+              "label": "فَاعَلَ – يُفَاعِلُ",
+              "masculine": "+ Alif (ا) setelah huruf ke-1",
+              "masculineMeaning": "Interaksi / saling melibatkan",
+              "feminine": "شَارَكَ (ikut serta) · نَاقَشَ (berdiskusi) · سَاعَدَ",
+              "feminineMeaning": "Mashdar: مُشَارَكَةٌ · مُنَاقَشَةٌ · مُسَاعَدَةٌ"
+            },
+            {
+              "label": "Bandingkan 3 vs 4 Huruf",
+              "masculine": "دَرَسَ – يَدْرُسُ (belajar)",
+              "masculineMeaning": "Tsulatsi (يَـ fathah)",
+              "feminine": "دَرَّسَ – يُدَرِّسُ (mengajar)",
+              "feminineMeaning": "Mazid 1 huruf (يُـ dhammah)"
+            }
+          ],
+          "keyTakeaway": "Satu akar د-ر-س menghasilkan دَرَسَ (belajar) dan دَرَّسَ (mengajar), sedangkan ع-ل-م menghasilkan عَلِمَ (tahu), أَعْلَمَ (memberitahu), dan عَلَّمَ (mengajarkan)!"
+        }
+      ]
+    },
+    {
+      "id": "u30-n4",
+      "unitId": "u30",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Wazan أَفْعَلَ، فَعَّلَ، فَاعَلَ",
+      "arabicTitle": "تَدْرِيبَاتُ الْمَزِيدِ بِحَرْفٍ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Identifikasi wazan Mazid 1 huruf dan terapkan pergeseran maknanya dalam kalimat akademik.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Apa perbedaan makna antara «دَرَسَ الطَّالِبُ» dan «دَرَّسَ الْأُسْتَاذُ»?",
+          "options": [
+            { "id": "a", "label": "دَرَسَ (Tsulatsi) = belajar; دَرَّسَ (wazan فَعَّلَ) = mengajar" },
+            { "id": "b", "label": "دَرَسَ = mengajar; دَرَّسَ = berdiskusi" },
+            { "id": "c", "label": "Keduanya berarti mendaftar kuliah" },
+            { "id": "d", "label": "دَرَّسَ adalah bentuk pasif dari دَرَسَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Tasydid pada فَعَّلَ (دَرَّسَ / عَلَّمَ) mengubah 'belajar/tahu' menjadi 'mengajar/mengajarkan'!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Manakah kelompok kata kerja yang seluruhnya berwazan «فَاعَلَ» (interaksi dua pihak)?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "شَارَكَ · نَاقَشَ · سَاعَدَ · حَاضَرَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَكْمَلَ · أَعْلَنَ · أَشْرَفَ · أَرْسَلَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "دَرَّسَ · سَجَّلَ · نَظَّمَ · قَدَّمَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "كَتَبَ · قَرَأَ · فَتَحَ · جَلَسَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Alif setelah huruf pertama menandai wazan فَاعَلَ: شَارَكَ، نَاقَشَ، سَاعَدَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Pilih bentuk Mudhari' yang benar untuk «أَعْلَنَ» (wazan أَفْعَلَ):",
+          "arabicPrompt": "الْجَامِعَةُ ___ نَتَائِجَ الْقَبُولِ غَدًا",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "تُعْلِنُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "تَعْلَنُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "تُعَلِّنُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "تُعَالِنُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَفْعَلَ → يُفْعِلُ / تُفْعِلُ (dhammah awalan + kasrah sebelum akhir): أَعْلَنَ → تُعْلِنُ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u30-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat yang memadukan wazan أَفْعَلَ dan فَعَّلَ:",
+          "sourceSentence": "Saya telah menuntaskan pendaftaran dan menyusun jadwal kuliah.",
+          "audioText": "أَكْمَلْتُ التَّسْجِيلَ وَنَظَّمْتُ جَدْوَلَ الْمُحَاضَرَاتِ",
+          "correctTokens": ["أَكْمَلْتُ", "التَّسْجِيلَ", "وَنَظَّمْتُ", "جَدْوَلَ", "الْمُحَاضَرَاتِ"],
+          "distractorTokens": ["كَمُلْتُ", "نَظَمَ"],
+          "grammarNote": "أَكْمَلْتُ (أَفْعَلَ) + نَظَّمْتُ (فَعَّلَ)."
+        }
+      ]
+    },
+    {
+      "id": "u30-n5",
+      "unitId": "u30",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Paragraf Kuliah (Mazid)",
+      "arabicTitle": "الْكِتَابَةُ: تَعْبِيرٌ عَنِ الدِّرَاسَةِ الْجَامِعِيَّةِ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis 4 kalimat tentang proses belajar di kampus memakai wazan أَفْعَلَ، فَعَّلَ، dan فَاعَلَ dengan checklist kaidah otomatis.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u30-n5-s1",
+          "badge": "Kitabah B1 · Paragraf Mini 4 Kalimat (Unit 30)",
+          "level": "B1",
+          "prompt": "Tulislah paragraf mini 4 kalimat tentang pengalaman mendaftar dan belajar di universitas dengan menerapkan wazan Fi'il Mazid 1 huruf (أَفْعَلَ، فَعَّلَ، dan فَاعَلَ)!",
+          "topicArabic": "حَيَاتِي الدِّرَاسِيَّةُ فِي الْجَامِعَةِ",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (≥18 kata Arab) berbahasa Arab Fusha.",
+            "Penuhi seluruh checklist pola Mazid 1 huruf di bawah (أَفْعَلَ, فَعَّلَ, dan فَاعَلَ).",
+            "Gunakan tanda baca titik (.) dan penghubung (وَ، فَـ، ثُمَّ) agar paragraf mengalir."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "mazid-afala",
+              "label": "Wazan أَفْعَلَ (أَكْمَلَ / أَعْلَنَ / أَشْرَفَ)",
+              "description": "Gunakan minimal 1 fi'il berpola أَفْعَلَ / يُفْعِلُ",
+              "patterns": ["اكمل", "يكمل", "اعلن", "يعلن", "اشرف", "يشرف", "احضر"]
+            },
+            {
+              "id": "mazid-faala2",
+              "label": "Wazan فَعَّلَ (دَرَّسَ / سَجَّلَ / نَظَّمَ / قَدَّمَ)",
+              "description": "Gunakan minimal 1 fi'il bertasydid pola فَعَّلَ / يُفَعِّلُ",
+              "patterns": ["درس", "يدرس", "سجل", "يسجل", "نظم", "ينظم", "قدم", "يقدم", "طور", "يطور"]
+            },
+            {
+              "id": "mazid-faala3",
+              "label": "Wazan فَاعَلَ (شَارَكَ / نَاقَشَ / سَاعَدَ)",
+              "description": "Gunakan minimal 1 fi'il interaktif pola فَاعَلَ / يُفَاعِلُ",
+              "patterns": ["شارك", "يشارك", "اشارك", "ناقش", "يناقش", "نناقش", "ساعد", "يساعد"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "أَكْمَلْتُ التَّسْجِيلَ فِي الْجَامِعَةِ", "meaning": "saya menuntaskan pendaftaran di kampus" },
+            { "arabic": "يُدَرِّسُ الْأَسَاتِذَةُ اللُّغَةَ وَالْأَدَبَ", "meaning": "para dosen mengajar bahasa dan sastra" },
+            { "arabic": "سَجَّلْتُ أَرْبَعَ مَوَادَّ وَنَظَّمْتُ جَدْوَلِي", "meaning": "saya mendaftar 4 matkul & menata jadwal" },
+            { "arabic": "أُشَارِكُ فِي النَّدْوَةِ وَأُنَاقِشُ الْأَبْحَاثَ", "meaning": "saya ikut seminar & mendiskusikan riset" }
+          ],
+          "targetKeywords": ["الجامعة", "التسجيل", "يدرس", "اكملت", "اشارك", "المحاضرة"],
+          "sampleReference": "أَكْمَلْتُ التَّسْجِيلَ فِي كُلِّيَّةِ اللُّغَةِ الْعَرَبِيَّةِ هٰذَا الْفَصْلَ. سَجَّلْتُ خَمْسَ مَوَادَّ، وَسَاعَدَنِي الْمُرْشِدُ فِي تَنْظِيمِ جَدْوَلِ الْمُحَاضَرَاتِ. يُدَرِّسُ الْأَسَاتِذَةُ عُلُومَ النَّحْوِ وَالْأَدَبِ وَيُقَدِّمُونَ شَرْحًا وَاضِحًا. وَأُشَارِكُ كُلَّ أُسْبُوعٍ فِي النَّدْوَةِ الْعِلْمِيَّةِ لِأُنَاقِشَ الْأَبْحَاثَ مَعَ زُمَلَائِي.",
+          "grammarNote": "Mumtaz! Paragraf kampus Anda memadukan ketiga wazan Mazid 1 huruf (أَفْعَلَ، فَعَّلَ، فَاعَلَ) secara alami."
+        }
+      ]
+    },
+    {
+      "id": "u30-n6",
+      "unitId": "u30",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Brosur Fakultas (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: دَلِيلُ كُلِّيَّةِ الْآدَابِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca brosur fakultas & jadwal kuliah berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu jelaskan proses belajar memakai Mazid.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u30-n6-s1",
+          "title": "Brosur Fakultas Adab & Jadwal Perkuliahan",
+          "arabicTitle": "دليلُ كليةِ الآدابِ وبرنامجُ الدراسةِ",
+          "posterImage": "/images/unit30-jamiah.svg",
+          "contextNote": "Klik kata Arab untuk melihat Akar (Jadzr) + Wazan Mazid, atau klik «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Brosur fakultas ini tampil dalam harakat parsial. Klik kata kerja Mazid (تُقدِّمُ، يُدرِّسُ، يُشارِكُ) untuk memeriksa Wazan dan Akar 3 Hurufnya!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u30p1",
+              "speaker": "Brosur Fakultas · Profil",
+              "fullArabic": "تُقَدِّمُ كُلِّيَّةُ الْآدَابِ بَرْنَامَجًا مُتَكَامِلًا فِي اللُّغَةِ الْعَرَبِيَّةِ وَالتَّارِيخِ، وَيُدَرِّسُ فِيهَا نُخْبَةٌ مِنَ الْأَسَاتِذَةِ.",
+              "textPartial": "تُقدِّمُ كليةُ الآدابِ برنامجًا متكاملًا في اللغةِ العربيةِ والتاريخِ، ويُدرِّسُ فيها نخبةٌ من الأساتذةِ.",
+              "textFull": "تُقَدِّمُ كُلِّيَّةُ الْآدَابِ بَرْنَامَجًا مُتَكَامِلًا فِي اللُّغَةِ الْعَرَبِيَّةِ وَالتَّارِيخِ، وَيُدَرِّسُ فِيهَا نُخْبَةٌ مِنَ الْأَسَاتِذَةِ.",
+              "fullIndonesian": "Fakultas Adab menyajikan program terpadu dalam Bahasa Arab dan Sejarah, dan di dalamnya mengajar para dosen pilihan.",
+              "words": [
+                { "arabic": "تُقدِّمُ", "arabicFull": "تُقَدِّمُ", "transliteration": "tuqaddimu", "meaning": "menyajikan / menawarkan", "grammarTag": "Mazid 1 Huruf", "root": "ق-د-م", "wazan": "فَعَّلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "كليةُ الآدابِ", "arabicFull": "كُلِّيَّةُ الْآدَابِ", "transliteration": "kulliyyatul-ādābi", "meaning": "Fakultas Adab / Sastra", "grammarTag": "Idhofah", "root": "أ-د-ب", "wazan": "أَفْعَالٌ", "pos": "Isim" },
+                { "arabic": "برنامجًا", "arabicFull": "بَرْنَامَجًا", "transliteration": "barnāmajan", "meaning": "program studi", "grammarTag": "Maf'ul Bih", "root": "ب-ر-م-ج", "wazan": "فَعْلَالٌ", "pos": "Isim" },
+                { "arabic": "متكاملًا", "arabicFull": "مُتَكَامِلًا", "transliteration": "mutakāmilan", "meaning": "yang terpadu", "grammarTag": "Na'at", "root": "ك-م-ل", "wazan": "مُتَفَاعِلٌ", "pos": "Isim Fa'il Mazid" },
+                { "arabic": "ويُدرِّسُ", "arabicFull": "وَيُدَرِّسُ", "transliteration": "wa yudarrisu", "meaning": "dan mengajar", "grammarTag": "Mazid 1 Huruf", "root": "د-ر-س", "wazan": "فَعَّلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "نخبةٌ", "arabicFull": "نُخْبَةٌ", "transliteration": "nukhbatun", "meaning": "pilihan / tokoh unggulan", "grammarTag": "Fa'il", "root": "ن-خ-ب", "wazan": "فُعْلَةٌ", "pos": "Isim" },
+                { "arabic": "من الأساتذةِ.", "arabicFull": "مِنَ الْأَسَاتِذَةِ.", "transliteration": "minal-asātidzati", "meaning": "dari para profesor/dosen", "grammarTag": "Jamak Taksir", "root": "أ-س-ت-ذ", "wazan": "فَعَالِلَةٌ", "pos": "Jamak Taksir" }
+              ]
+            },
+            {
+              "id": "u30p2",
+              "speaker": "Brosur Fakultas · Metode Kuliah",
+              "fullArabic": "فِي كُلِّ فَصْلٍ يُسَجِّلُ الطَّالِبُ خَمْسَ مَوَادَّ، وَيُشَارِكُ فِي حَلَقَاتِ النِّقَاشِ وَيُنَاقِشُ مَشَارِيعَ الْبَحْثِ.",
+              "textPartial": "في كل فصلٍ يُسجِّلُ الطالبُ خمسَ موادَّ، ويُشارِكُ في حلقاتِ النقاشِ ويُناقِشُ مشاريعَ البحثِ.",
+              "textFull": "فِي كُلِّ فَصْلٍ يُسَجِّلُ الطَّالِبُ خَمْسَ مَوَادَّ، وَيُشَارِكُ فِي حَلَقَاتِ النِّقَاشِ وَيُنَاقِشُ مَشَارِيعَ الْبَحْثِ.",
+              "fullIndonesian": "Di setiap semester mahasiswa mendaftarkan lima mata kuliah, berpartisipasi dalam forum diskusi, dan mendiskusikan proyek riset.",
+              "words": [
+                { "arabic": "يُسجِّلُ", "arabicFull": "يُسَجِّلُ", "transliteration": "yusajjilu", "meaning": "mendaftarkan", "grammarTag": "Mazid 1 Huruf", "root": "س-ج-ل", "wazan": "فَعَّلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "الطالبُ", "arabicFull": "الطَّالِبُ", "transliteration": "aṭ-ṭālibu", "meaning": "mahasiswa", "grammarTag": "Fa'il", "root": "ط-ل-ب", "wazan": "فَاعِلٌ", "pos": "Isim Fa'il" },
+                { "arabic": "خمسَ موادَّ،", "arabicFull": "خَمْسَ مَوَادَّ،", "transliteration": "khamsa mawādda", "meaning": "lima mata kuliah", "grammarTag": "Adad-Ma'dud", "root": "م-د-د", "wazan": "فَوَاعِلُ", "pos": "Jamak Taksir" },
+                { "arabic": "ويُشارِكُ", "arabicFull": "وَيُشَارِكُ", "transliteration": "wa yusyāriku", "meaning": "dan berpartisipasi", "grammarTag": "Mazid 1 Huruf", "root": "ش-ر-ك", "wazan": "فَاعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "حلقاتِ النقاشِ", "arabicFull": "حَلَقَاتِ النِّقَاشِ", "transliteration": "ḥalaqātin-niqāsyi", "meaning": "forum diskusi", "grammarTag": "Idhofah", "root": "ن-ق-ش", "wazan": "فِعَالٌ", "pos": "Mashdar" },
+                { "arabic": "ويُناقِشُ", "arabicFull": "وَيُنَاقِشُ", "transliteration": "wa yunāqisyu", "meaning": "dan mendiskusikan", "grammarTag": "Mazid 1 Huruf", "root": "ن-ق-ش", "wazan": "فَاعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "مشاريعَ البحثِ.", "arabicFull": "مَشَارِيعَ الْبَحْثِ.", "transliteration": "masyārī'al-baḥtsi", "meaning": "proyek-proyek riset", "grammarTag": "Maf'ul Bih", "root": "ش-ر-ع", "wazan": "مَفَاعِيلُ", "pos": "Jamak Taksir" }
+              ]
+            },
+            {
+              "id": "u30p3",
+              "speaker": "Brosur Fakultas · Syarat Lulus",
+              "fullArabic": "وَعِنْدَمَا يُكْمِلُ الطَّالِبُ السَّاعَاتِ الْمُعْتَمَدَةَ وَيُشْرِفُ الْأُسْتَاذُ عَلَى بَحْثِهِ، تَمْنَحُهُ الْجَامِعَةُ شَهَادَةَ التَّخَرُّجِ.",
+              "textPartial": "وعندما يُكمِلُ الطالبُ الساعاتِ المعتمدةَ ويُشرِفُ الأستاذُ على بحثِه، تمنحُه الجامعةُ شهادةَ التخرجِ.",
+              "textFull": "وَعِنْدَمَا يُكْمِلُ الطَّالِبُ السَّاعَاتِ الْمُعْتَمَدَةَ وَيُشْرِفُ الْأُسْتَاذُ عَلَى بَحْثِهِ، تَمْنَحُهُ الْجَامِعَةُ شَهَادَةَ التَّخَرُّجِ.",
+              "fullIndonesian": "Dan ketika mahasiswa menyelesaikan SKS yang ditetapkan serta dosen membimbing risetnya, universitas menganugerahkan ijazah kelulusan.",
+              "words": [
+                { "arabic": "يُكمِلُ", "arabicFull": "يُكْمِلُ", "transliteration": "yukmilu", "meaning": "menyelesaikan / menuntaskan", "grammarTag": "Mazid 1 Huruf", "root": "ك-م-ل", "wazan": "أَفْعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "الساعاتِ المعتمدةَ", "arabicFull": "السَّاعَاتِ الْمُعْتَمَدَةَ", "transliteration": "as-sā'ātil-mu'tamadata", "meaning": "satuan kredit semester (SKS)", "grammarTag": "Maf'ul Bih", "root": "ع-م-د", "wazan": "مُفْتَعَلَةٌ", "pos": "Isim Maf'ul Mazid" },
+                { "arabic": "ويُشرِفُ", "arabicFull": "وَيُشْرِفُ", "transliteration": "wa yusyrifu", "meaning": "dan membimbing / menyelia", "grammarTag": "Mazid 1 Huruf", "root": "ش-ر-ف", "wazan": "أَفْعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "تمنحُه", "arabicFull": "تَمْنَحُهُ", "transliteration": "tamnaḥuhu", "meaning": "menganugerahkannya", "grammarTag": "Mudhari' + Dhamir", "root": "م-ن-ح", "wazan": "فَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "شهادةَ التخرجِ.", "arabicFull": "شَهَادَةَ التَّخَرُّجِ.", "transliteration": "syahādatat-takharruji", "meaning": "ijazah kelulusan", "grammarTag": "Idhofah", "root": "خ-ر-ج", "wazan": "تَفَعُّلٌ", "pos": "Mashdar Mazid" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa syarat bagi mahasiswa untuk memperoleh ijazah kelulusan (شَهَادَةَ التَّخَرُّجِ) menurut brosur?",
+            "options": [
+              { "id": "a", "label": "Menyelesaikan SKS yang ditetapkan dan menuntaskan riset di bawah bimbingan dosen" },
+              { "id": "b", "label": "Menyewa asrama kampus selama satu bulan saja" },
+              { "id": "c", "label": "Mengikuti lomba lari di lapangan kota" },
+              { "id": "d", "label": "Mendaftarkan satu mata kuliah tanpa menghadiri diskusi" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "يُكْمِلُ السَّاعَاتِ الْمُعْتَمَدَةَ وَيُشْرِفُ الْأُسْتَاذُ عَلَى بَحْثِهِ (keduanya wazan أَفْعَلَ)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u30-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Jelaskan proses kuliahmu memakai أَكْمَلْتُ (أَفْعَلَ) dan نَظَّمْتُ (فَعَّلَ):",
+          "arabicPhrase": "أَكْمَلْتُ التَّسْجِيلَ فِي الْجَامِعَةِ وَنَظَّمْتُ جَدْوَلَ الْمُحَاضَرَاتِ",
+          "transliteration": "Akmaltut-tasjīla fil-jāmi'ati wa naẓẓamtu jadwalal-muḥāḍarāti",
+          "indonesianMeaning": "Saya telah menyelesaikan pendaftaran di universitas dan menyusun jadwal kuliah",
+          "acceptableNormalized": ["اكملت التسجيل في الجامعة", "ونظمت جدول المحاضرات", "اكملت التسجيل"],
+          "grammarNote": "Perjelas tasydid pada نَظَّمْتُ dan hamzah qatha' pada أَكْمَلْتُ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u30-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Jelaskan aktivitas diskusimu memakai wazan فَاعَلَ:",
+          "arabicPhrase": "أُشَارِكُ فِي النَّدْوَةِ الْعِلْمِيَّةِ وَأُنَاقِشُ الْأَبْحَاثَ مَعَ زُمَلَائِي",
+          "transliteration": "Usyāriku fin-nadwatil-'ilmiyyati wa unāqisyul-abḥātsa ma'a zumalā'ī",
+          "indonesianMeaning": "Saya berpartisipasi dalam seminar ilmiah dan mendiskusikan riset bersama rekan-rekanku",
+          "acceptableNormalized": ["اشارك في الندوة العلمية", "واناقش الابحاث", "اشارك في الندوة"],
+          "grammarNote": "أُشَارِكُ & أُنَاقِشُ berawalan dhammah أُـ (ciri khas Mudhari' Mazid 1 huruf)."
+        }
+      ]
+    },
+    {
+      "id": "u30-n7",
+      "unitId": "u30",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 30 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٠",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 30 tanpa hint. Skor ≥80% membuka Unit 31 (Media & Teknologi).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio percakapan kampus tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "أَعْلَنَتِ الْجَامِعَةُ مَوْعِدَ النَّدْوَةِ الَّتِي يُشْرِفُ عَلَيْهَا الْأُسْتَاذُ وَيُشَارِكُ فِيهَا الطُّلَّابُ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Universitas mengumumkan jadwal seminar yang dibimbing dosen dan diikuti para mahasiswa" },
+            { "id": "b", "label": "Mahasiswa membatalkan jadwal kuliah karena hujan deras" },
+            { "id": "c", "label": "Perpustakaan kota menutup ruang baca hingga akhir pekan" },
+            { "id": "d", "label": "Pembimbing akademik bepergian ke desa bersama keluarganya" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَعْلَنَ & يُشْرِفُ (أَفْعَلَ) + يُشَارِكُ (فَاعَلَ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u30-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Wazan Mazid 1 Huruf",
+          "prompt": "Pilih klasifikasi wazan Mazid 1 huruf yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أَكْمَلَ (أَفْعَلَ) · يُدَرِّسُ (فَعَّلَ) · يُنَاقِشُ (فَاعَلَ)" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَكْمَلَ (فَاعَلَ) · يُدَرِّسُ (أَفْعَلَ) · يُنَاقِشُ (فَعَّلَ)" },
+            { "id": "c", "label": "Opsi C", "arabic": "يَدْرُسُ (فَعَّلَ) · كَتَبَ (أَفْعَلَ)" },
+            { "id": "d", "label": "Opsi D", "arabic": "سَاعَدَ (أَفْعَلَ) · قَدَّمَ (فَاعَلَ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَكْمَلَ (أَفْعَلَ), دَرَّسَ–يُدَرِّسُ (فَعَّلَ), نَاقَشَ–يُنَاقِشُ (فَاعَلَ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u30-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Mazid 1 Huruf",
+          "prompt": "Dengarkan audio lalu ketik kalimat akademik berikut tanpa petunjuk (perhatikan hamzah أ pada أَكْمَلْتُ):",
+          "audioText": "أَكْمَلْتُ التَّسْجِيلَ فِي الْجَامِعَةِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "أَكْمَلْتُ التَّسْجِيلَ فِي الْجَامِعَةِ",
+          "acceptableAnswers": ["أكملت التسجيل في الجامعة", "أَكْمَلْتُ التَّسْجِيلَ فِي الْجَامِعَةِ"],
+          "grammarNote": "أَكْمَلْتُ (أَفْعَلَ wajib hamzah أ + ت maftuhah) + الْجَامِعَةِ (ة marbuthah)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u30-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat aktivitas perkuliahan berikut:",
+          "arabicPhrase": "يُدَرِّسُ الْأُسْتَاذُ اللُّغَةَ وَيُنَاقِشُ الطُّلَّابُ الْأَبْحَاثَ فِي النَّدْوَةِ",
+          "transliteration": "Yudarrisul-ustādzul-lughata wa yunāqisyuṭ-ṭullābul-abḥātsa fin-nadwati",
+          "indonesianMeaning": "Dosen mengajar bahasa dan para mahasiswa mendiskusikan riset di seminar",
+          "hideHints": true,
+          "acceptableNormalized": ["يدرس الاستاذ اللغة", "ويناقش الطلاب الابحاث", "يناقش الطلاب"],
+          "grammarNote": "Mumtaz! Unit 30 tuntas dan Unit 31 (Media & Teknologi) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

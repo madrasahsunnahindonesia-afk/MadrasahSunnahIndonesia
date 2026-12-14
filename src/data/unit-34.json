@@ -1,0 +1,695 @@
+{
+  "unitId": "u34",
+  "unitNumber": 34,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "سِيَرُ الْعُلَمَاءِ",
+  "indonesianTitle": "Biografi Ulama",
+  "guidebook": {
+    "unitId": "u34",
+    "arabicTitle": "سِيَرُ الْعُلَمَاءِ",
+    "indonesianTitle": "Panduan Unit 34 · Biografi Ulama (Level B1)",
+    "overview": "Unit 34 mengajak Anda meneladani perjalanan ilmu para Imam dan ulama klasik (seperti Imam Al-Bukhari dan Imam Asy-Syafi'i) sambil menguasai tiga Isim Musytaq paling produktif dalam teks biografi Arab: Isim Fa'il (pelaku), Isim Maf'ul (yang dikenai), dan Shifat Musyabbahah (karakter tetap yang melekat pada tokoh).",
+    "phrases": [
+      {
+        "arabic": "كَانَ الْإِمَامُ الْبُخَارِيُّ عَالِمًا مُجْتَهِدًا وَمُؤَلِّفًا مُخْلِصًا",
+        "transliteration": "Kānal-Imāmul-Bukhāriyyu 'āliman mujtahidan wa mu'allifan mukhliṣan",
+        "indonesian": "Imam Al-Bukhari adalah seorang ulama yang tekun dan penulis yang ikhlas",
+        "usage": "عَالِمٌ (Isim Fa'il tsulatsi فَاعِلٌ) · مُجْتَهِدٌ & مُؤَلِّفٌ & مُخْلِصٌ (Isim Fa'il mazid: awalan مُـ + kasrah sebelum akhir)"
+      },
+      {
+        "arabic": "كِتَابُهُ مَعْرُوفٌ فِي الْآفَاقِ وَمُعْتَمَدٌ عِنْدَ الْمُحَدِّثِينَ",
+        "transliteration": "Kitābuhu ma'rūfun fil-āfāqi wa mu'tamadun 'indal-muḥadditsīna",
+        "indonesian": "Kitabnya dikenal luas di seluruh penjuru dan menjadi rujukan utama para ahli hadits",
+        "usage": "مَعْرُوفٌ (Isim Maf'ul tsulatsi مَفْعُولٌ) · مُعْتَمَدٌ (Isim Maf'ul mazid: awalan مُـ + fathah sebelum akhir)"
+      },
+      {
+        "arabic": "اتَّصَفَ الشَّيْخُ بِأَنَّهُ كَرِيمُ الْخُلُقِ وَحَلِيمٌ وَحَكِيمٌ",
+        "transliteration": "Ittaṣafasy-syaikhu bi'annahu karīmul-khuluqi wa ḥalīmun wa ḥakīmun",
+        "indonesian": "Syaikh itu dikenal berakhlak mulia, penyantun, dan bijaksana",
+        "usage": "كَرِيمٌ، حَلِيمٌ، حَكِيمٌ = Shifat Musyabbahah (wazan فَعِيلٌ, sifat watak yang melekat)"
+      },
+      {
+        "arabic": "الْمُعَلِّمُ الْمُحْتَرَمُ مَحْبُوبٌ لَدَى طُلَّابِهِ",
+        "transliteration": "Al-mu'allimul-muḥtaramu maḥbūbun ladā ṭullābihi",
+        "indonesian": "Guru yang dihormati itu dicintai oleh para muridnya",
+        "usage": "الْمُعَلِّمُ (Isim Fa'il mazid, kasrah) vs الْمُحْتَرَمُ (Isim Maf'ul mazid, fathah) + مَحْبُوبٌ (Isim Maf'ul tsulatsi)"
+      },
+      {
+        "arabic": "رَحَلَ فِي طَلَبِ الْحَدِيثِ صَابِرًا وَبَقِيَ ذِكْرُهُ مَحْفُوظًا",
+        "transliteration": "Raḥala fī ṭalabil-ḥadītsi ṣābiran wa baqiya dzikruhu maḥfūẓan",
+        "indonesian": "Ia mengembara menuntut hadits dengan sabar dan namanya tetap terjaga",
+        "usage": "صَابِرٌ (Isim Fa'il) · مَحْفُوظٌ (Isim Maf'ul tsulatsi dari حَفِظَ)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Isim Fa'il, Isim Maf'ul (Tsulatsi & Mazid) & Shifat Musyabbahah",
+      "explanation": "Kunci emas membedakan turunan kata sifat Arab: (1) Dari Fi'il Tsulatsi (3 huruf): Isim Fa'il berpola فَاعِلٌ (عَالِمٌ، كَاتِبٌ، صَادِقٌ) dan Isim Maf'ul berpola مَفْعُولٌ (مَعْرُوفٌ، مَحْفُوظٌ، مَشْهُورٌ); (2) Dari Fi'il Mazid (4–6 huruf): ganti huruf mudhari' dengan مِيمٌ مَضْمُومَةٌ (مُـ) — jika huruf sebelum akhir KASRAH (مُعَلِّمٌ، مُجْتَهِدٌ، مُؤَلِّفٌ) = Isim Fa'il (pelaku), jika FATHAH (مُكَرَّمٌ، مُعْتَمَدٌ، مُحْتَرَمٌ) = Isim Maf'ul (yang dikenai); (3) Shifat Musyabbahah menggambarkan sifat karakter TETAP (كَرِيمٌ، حَلِيمٌ، حَكِيمٌ، شُجَاعٌ، حَسَنٌ).",
+      "colLeftHeader": "Isim Fa'il (Pelaku · فَاعِل / مُـ...ـِـ)",
+      "colRightHeader": "Isim Maf'ul (Objek · مَفْعُول / مُـ...ـَـ) & Shifat",
+      "rows": [
+        {
+          "label": "Tsulatsi (3 Huruf)",
+          "masculine": "عَالِمٌ · كَاتِبٌ · حَافِظٌ · صَادِقٌ",
+          "masculineMeaning": "berilmu · penulis · penghafal · jujur (فَاعِلٌ)",
+          "feminine": "مَعْرُوفٌ · مَكْتُوبٌ · مَحْفُوظٌ · مَشْهُورٌ",
+          "feminineMeaning": "dikenal · tertulis · terjaga · masyhur (مَفْعُولٌ)"
+        },
+        {
+          "label": "Mazid (Kasrah vs Fathah)",
+          "masculine": "مُعَلِّمٌ · مُؤَلِّفٌ · مُجْتَهِدٌ · مُخْلِصٌ",
+          "masculineMeaning": "pengajar · penyusun · tekun · ikhlas (Kasrah)",
+          "feminine": "مُكَرَّمٌ · مُؤَلَّفٌ · مُعْتَمَدٌ · مُحْتَرَمٌ",
+          "feminineMeaning": "dimuliakan · disusun · dijadikan rujukan · dihormati (Fathah)"
+        },
+        {
+          "label": "Shifat Musyabbahah",
+          "masculine": "كَرِيمٌ · حَلِيمٌ · حَكِيمٌ · عَظِيمٌ",
+          "masculineMeaning": "sifat watak tetap berpola فَعِيلٌ",
+          "feminine": "حَسَنٌ · شُجَاعٌ · فَصِيحٌ · طَيِّبٌ",
+          "feminineMeaning": "baik · berani · fasih · mulia (karakter melekat)"
+        },
+        {
+          "label": "Pasangan Cepat",
+          "masculine": "مُحْتَرِمٌ (yang menghormati)",
+          "masculineMeaning": "kasrah di ر → pelaku (Fa'il)",
+          "feminine": "مُحْتَرَمٌ (yang dihormati)",
+          "feminineMeaning": "fathah di ر → objek (Maf'ul)"
+        }
+      ],
+      "memoryTip": "Cukup lihat 1 harakat sebelum huruf terakhir pada kata berawalan مُـ: KASRAH (مُعَلِّمٌ، مُؤَلِّفٌ) = PELAKU (Isim Fa'il); FATHAH (مُعَلَّمٌ، مُكَرَّمٌ، مُعْتَمَدٌ) = YANG DIKENAI (Isim Maf'ul)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 34 (Ta'bir B1 · Profil Tokoh Ulama Teladan)",
+      "letters": ["عَالِمٌ", "مُجْتَهِدٌ", "مَعْرُوفٌ", "كَرِيمٌ"],
+      "joinExample": "كَانَ الْإِمَامُ عَالِمًا مُجْتَهِدًا، وَكِتَابُهُ مَعْرُوفٌ وَمُعْتَمَدٌ، وَكَانَ كَرِيمَ الْخُلُقِ.",
+      "note": "Tulis profil singkat tokoh ulama teladan dalam 4–5 kalimat memakai Isim Fa'il, Isim Maf'ul, dan Shifat Musyabbahah melalui TabirEditor."
+    },
+    "culturalNote": "Tradisi penulisan 'Siyar' (سِيَرُ الْأَعْلَامِ — biografi para tokoh) sangat kaya dalam khazanah Islam, seperti karya Imam Adz-Dzahabi 'Siyar A'lam an-Nubala'', yang menyoroti ketekunan ilmu dan adab ulama."
+  },
+  "nodes": [
+    {
+      "id": "u34-n1",
+      "unitId": "u34",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Biografi #1 · Teladan Imam Al-Bukhari",
+      "arabicTitle": "الِاسْتِمَاعُ: مِنْ سِيرَةِ الْإِمَامِ الْبُخَارِيِّ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak biografi singkat Imam Al-Bukhari yang memuat Isim Fa'il, Isim Maf'ul, & Shifat Musyabbahah + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u34-n1-s1",
+          "badge": "Adegan Biografi #1 · Istima' B1",
+          "title": "Keteladanan Imam Al-Bukhari dalam Ilmu & Adab",
+          "subtitle": "Perhatikan bentuk Isim Fa'il (عَالِمٌ، مُجْتَهِدٌ، مُؤَلِّفٌ), Isim Maf'ul (مَعْرُوفٌ، مُعْتَمَدٌ), dan Shifat Musyabbahah (كَرِيمٌ، حَلِيمٌ).",
+          "posterImage": "/images/unit34-ulama.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u34d1",
+              "speaker": "Pencerita Biografi (الرَّاوِي)",
+              "speakerRole": "male",
+              "arabic": "وُلِدَ الْإِمَامُ مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْبُخَارِيُّ فِي بُخَارَى، وَنَشَأَ يَتِيمًا مُحِبًّا لِلْعِلْمِ وَالْحَدِيثِ.",
+              "transliteration": "Wulidal-Imāmu Muḥammadubnu Ismā'īlal-Bukhāriyyu fī Bukhārā, wa nasya'a yatīman muḥibban lil-'ilmi wal-ḥadītsi.",
+              "indonesian": "Imam Muhammad bin Isma'il Al-Bukhari lahir di Bukhara, dan tumbuh sebagai anak yatim yang mencintai ilmu dan hadits.",
+              "durationSec": 6,
+              "highlightToken": "مُحِبًّا"
+            },
+            {
+              "id": "u34d2",
+              "speaker": "Pencerita Biografi (الرَّاوِي)",
+              "speakerRole": "male",
+              "arabic": "كَانَ رَحِمَهُ اللهُ عَالِمًا مُجْتَهِدًا وَحَافِظًا مُتْقِنًا، رَحَلَ إِلَى مَكَّةَ وَالْمَدِينَةِ وَبَغْدَادَ فِي طَلَبِ الْحَدِيثِ.",
+              "transliteration": "Kāna raḥimahullāhu 'āliman mujtahidan wa ḥāfiẓan mutqinan, raḥala ilā Makkata wal-Madīnati wa Baghdāda fī ṭalabil-ḥadītsi.",
+              "indonesian": "Beliau rahimahullah adalah seorang ulama yang tekun dan penghafal yang teliti; beliau mengembara ke Makkah, Madinah, dan Baghdad untuk menuntut hadits.",
+              "durationSec": 7,
+              "highlightToken": "مُجْتَهِدًا"
+            },
+            {
+              "id": "u34d3",
+              "speaker": "Pencerita Biografi (الرَّاوِي)",
+              "speakerRole": "male",
+              "arabic": "أَلَّفَ كِتَابَهُ الصَّحِيحَ فِي سِتَّ عَشْرَةَ سَنَةً، فَصَارَ كِتَابًا مَعْرُوفًا وَمُعْتَمَدًا فِي الْعَالَمِ الْإِسْلَامِيِّ.",
+              "transliteration": "Allafa kitābahus-ṣaḥīḥa fī sitta 'asyrata sanatan, faṣāra kitāban ma'rūfan wa mu'tamadan fil-'ālamil-islāmiyyi.",
+              "indonesian": "Beliau menyusun kitab Shahih-nya selama enam belas tahun, hingga menjadi kitab yang dikenal luas dan menjadi rujukan utama di dunia Islam.",
+              "durationSec": 7,
+              "highlightToken": "مُعْتَمَدًا"
+            },
+            {
+              "id": "u34d4",
+              "speaker": "Pencerita Biografi (الرَّاوِي)",
+              "speakerRole": "male",
+              "arabic": "وَكَانَ كَرِيمَ النَّفْسِ حَلِيمًا وَحَسَنَ الْخُلُقِ، فَأَحَبَّهُ النَّاسُ وَبَقِيَ ذِكْرُهُ مَحْفُوظًا عَبْرَ الْعُصُورِ.",
+              "transliteration": "Wa kāna karīman-nafsi ḥalīman wa ḥasanal-khuluqi, fa'aḥabbahun-nāsu wa baqiya dzikruhu maḥfūẓan 'abral-'uṣūri.",
+              "indonesian": "Beliau juga berjiwa dermawan, penyantun, dan berakhlak baik, sehingga dicintai manusia dan namanya tetap terjaga sepanjang zaman.",
+              "durationSec": 6,
+              "highlightToken": "كَرِيمَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Berapa lama Imam Al-Bukhari menyusun kitab Shahih-nya menurut audio biografi tadi?",
+          "arabicPrompt": "أَلَّفَ كِتَابَهُ الصَّحِيحَ فِي سِتَّ عَشْرَةَ سَنَةً، فَصَارَ كِتَابًا مَعْرُوفًا وَمُعْتَمَدًا",
+          "audioText": "أَلَّفَ كِتَابَهُ الصَّحِيحَ فِي سِتَّ عَشْرَةَ سَنَةً، فَصَارَ كِتَابًا مَعْرُوفًا وَمُعْتَمَدًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Enam belas tahun (سِتَّ عَشْرَةَ سَنَةً), hingga menjadi kitab yang dikenal & dijadikan rujukan" },
+            { "id": "b", "label": "Enam bulan saja di perpustakaan desa" },
+            { "id": "c", "label": "Dua tahun setelah pensiun dari universitas" },
+            { "id": "d", "label": "Sepuluh pekan saat musim hujan di Cordoba" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَعْرُوفٌ (Isim Maf'ul tsulatsi) & مُعْتَمَدٌ (Isim Maf'ul mazid dengan fathah di م)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Manakah kata dari audio biografi berikut yang termasuk Shifat Musyabbahah (karakter tetap)?",
+          "arabicPrompt": "وَكَانَ كَرِيمَ النَّفْسِ حَلِيمًا وَحَسَنَ الْخُلُقِ",
+          "audioText": "وَكَانَ كَرِيمَ النَّفْسِ حَلِيمًا وَحَسَنَ الْخُلُقِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "كَرِيمٌ، حَلِيمٌ، dan حَسَنٌ (sifat mulia, penyantun, dan baik yang melekat)" },
+            { "id": "b", "label": "أَلَّفَ dan رَحَلَ (keduanya Fi'il Madhi)" },
+            { "id": "c", "label": "مَكَّةَ dan بَغْدَادَ (nama kota)" },
+            { "id": "d", "label": "فِي dan إِلَى (huruf jarr)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Shifat Musyabbahah menggambarkan karakter tetap pada diri seseorang (كَرِيمٌ، حَلِيمٌ، حَكِيمٌ، حَسَنٌ).",
+          "weakWordRef": {
+            "id": "ww-u34-karim-halim",
+            "unitId": "u34",
+            "arabic": "كَرِيمٌ · حَلِيمٌ · حَكِيمٌ",
+            "transliteration": "karīmun · ḥalīmun · ḥakīmun",
+            "meaning": "dermawan/mulia · penyantun · bijaksana (Shifat Musyabbahah)",
+            "grammarNote": "Pola فَعِيلٌ adalah wazan paling sering bagi Shifat Musyabbahah.",
+            "distractorMeanings": [
+              "terbuka · tertutup · tertulis",
+              "lebih besar · lebih cepat · lebih dekat",
+              "olahraga · berita · pariwisata"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u34-n2",
+      "unitId": "u34",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Biografi & Susun Kalimat Musytaq",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالْمُشْتَقَّاتُ فِي السِّيَرِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata biografi ulama (مُؤَلِّف، مُعْتَمَد، مُكَرَّم، حَلِيم) lalu susun kalimat profil tokoh.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih arti yang paling tepat:",
+          "arabicPrompt": "الْإِمَامُ الشَّافِعِيُّ عَالِمٌ فَصِيحٌ وَمُؤَلِّفٌ مَشْهُورٌ",
+          "audioText": "الْإِمَامُ الشَّافِعِيُّ عَالِمٌ فَصِيحٌ وَمُؤَلِّفٌ مَشْهُورٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Imam Asy-Syafi'i adalah seorang ulama yang fasih dan penulis kitab yang terkenal" },
+            { "id": "b", "label": "Imam Asy-Syafi'i baru tiba di bandara setelah perjalanan wisata" },
+            { "id": "c", "label": "Para mahasiswa sedang menyusun jadwal pertandingan di stadion" },
+            { "id": "d", "label": "Perpustakaan universitas sedang merenovasi ruang baca utama" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "عَالِمٌ (Fa'il tsulatsi), فَصِيحٌ (Shifat Musyabbahah), مُؤَلِّفٌ (Fa'il mazid), مَشْهُورٌ (Maf'ul tsulatsi).",
+          "weakWordRef": {
+            "id": "ww-u34-muallif",
+            "unitId": "u34",
+            "arabic": "مُؤَلِّفٌ (فَاعِل) / مُعْتَمَدٌ (مَفْعُول)",
+            "transliteration": "mu'allifun / mu'tamadun",
+            "meaning": "penulis/penyusun kitab / yang dijadikan rujukan utama",
+            "grammarNote": "Kasrah sebelum akhir (مُؤَلِّفٌ) = pelaku; fathah sebelum akhir (مُعْتَمَدٌ) = yang dijadikan rujukan.",
+            "distractorMeanings": [
+              "pemandu wisata / situs sejarah",
+              "pelatih olahraga / skor pertandingan",
+              "jaringan internet / perangkat ponsel"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio lalu bedakan arti dua kata berawalan مُـ di dalamnya:",
+          "arabicPrompt": "الْمُعَلِّمُ الْمُخْلِصُ مُكَرَّمٌ وَمُحْتَرَمٌ عِنْدَ طُلَّابِهِ",
+          "audioText": "الْمُعَلِّمُ الْمُخْلِصُ مُكَرَّمٌ وَمُحْتَرَمٌ عِنْدَ طُلَّابِهِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Guru yang ikhlas (pelaku) itu dimuliakan dan dihormati (objek) di sisi murid-muridnya" },
+            { "id": "b", "label": "Murid yang terlambat itu sedang menulis laporan percobaan" },
+            { "id": "c", "label": "Buku yang dipinjam itu dikembalikan sebelum akhir pekan" },
+            { "id": "d", "label": "Ilmuwan yang tersenyum itu berangkat menuju observatorium" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُعَلِّمُ & الْمُخْلِصُ = Isim Fa'il (kasrah); مُكَرَّمٌ & مُحْتَرَمٌ = Isim Maf'ul (fathah)!",
+          "weakWordRef": {
+            "id": "ww-u34-mukarram",
+            "unitId": "u34",
+            "arabic": "مُخْلِصٌ / مُكَرَّمٌ وَمُحْتَرَمٌ",
+            "transliteration": "mukhliṣun / mukarramun wa muḥtaramun",
+            "meaning": "orang yang ikhlas / yang dimuliakan dan dihormati",
+            "grammarNote": "Lihat harakat sebelum akhir: لِ (مُخْلِصٌ = Fa'il) vs رَ (مُكَرَّمٌ، مُحْتَرَمٌ = Maf'ul).",
+            "distractorMeanings": [
+              "yang berlari / yang berenang",
+              "yang menyewa / yang membeli",
+              "yang mengembara / yang berkunjung"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u34-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Isim Fa'il & Maf'ul",
+          "prompt": "Susun kalimat biografi berikut:",
+          "sourceSentence": "Imam Al-Bukhari adalah ulama yang tekun dan kitabnya dikenal luas.",
+          "audioText": "كَانَ الْإِمَامُ الْبُخَارِيُّ عَالِمًا مُجْتَهِدًا وَكِتَابُهُ مَعْرُوفٌ",
+          "correctTokens": ["كَانَ", "الْإِمَامُ", "الْبُخَارِيُّ", "عَالِمًا", "مُجْتَهِدًا", "وَكِتَابُهُ", "مَعْرُوفٌ"],
+          "distractorTokens": ["مَعْرُوفًا", "عَالِمٌ"],
+          "grammarNote": "عَالِمًا مُجْتَهِدًا = Khabar كَانَ + Na'at (manshub); كِتَابُهُ مَعْرُوفٌ = Mubtada' + Khabar (marfu')."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u34-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Shifat Musyabbahah",
+          "prompt": "Susun kalimat karakter tokoh berikut:",
+          "sourceSentence": "Guru yang ikhlas itu berakhlak mulia dan dihormati di tengah masyarakat.",
+          "audioText": "الْمُعَلِّمُ الْمُخْلِصُ كَرِيمُ الْخُلُقِ وَمُحْتَرَمٌ فِي الْمُجْتَمَعِ",
+          "correctTokens": ["الْمُعَلِّمُ", "الْمُخْلِصُ", "كَرِيمُ", "الْخُلُقِ", "وَمُحْتَرَمٌ", "فِي", "الْمُجْتَمَعِ"],
+          "distractorTokens": ["الْمُخْلَصُ", "مُحْتَرِمٌ"],
+          "grammarNote": "الْمُخْلِصُ (kasrah = ikhlas/Fa'il) + كَرِيمُ الْخُلُقِ (Shifat Musyabbahah) + مُحْتَرَمٌ (fathah = dihormati/Maf'ul)."
+        }
+      ]
+    },
+    {
+      "id": "u34-n3",
+      "unitId": "u34",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Isim Fa'il, Maf'ul & Shifat Musyabbahah",
+      "arabicTitle": "الْقَوَاعِدُ: اسْمُ الْفَاعِلِ وَاسْمُ الْمَفْعُولِ وَالصِّفَةُ الْمُشَبَّهَةُ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Kuasai rumus pembentukan Isim Fa'il & Maf'ul (Tsulatsi vs Mazid) serta Shifat Musyabbahah dalam teks biografi.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u34-n3-s1",
+          "badge": "Kaidah Mikro #34 · Sharf B1",
+          "title": "Isim Fa'il, Isim Maf'ul & Shifat Musyabbahah",
+          "arabicTitle": "الْمُشْتَقَّاتُ الثَّلَاثَةُ: الْفَاعِلُ وَالْمَفْعُولُ وَالصِّفَةُ الْمُشَبَّهَةُ",
+          "posterImage": "/images/unit34-ulama.svg",
+          "videoLines": [
+            {
+              "id": "u34g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "مِنَ الْفِعْلِ الثُّلَاثِيِّ نَصُوغُ اسْمَ الْفَاعِلِ عَلَى وَزْنِ «فَاعِلٍ» (عَالِمٌ، كَاتِبٌ)، وَاسْمَ الْمَفْعُولِ عَلَى وَزْنِ «مَفْعُولٍ» (مَعْرُوفٌ، مَحْفُوظٌ).",
+              "transliteration": "Minal-fi'lits-tsulātsiyyi naṣūghusmal-fā'ili 'alā wazni 'fā'ilin' ('ālimun, kātibun), wasmal-maf'ūli 'alā wazni 'maf'ūlin' (ma'rūfun, maḥfūẓun).",
+              "indonesian": "Dari fi'il tsulatsi kita membentuk Isim Fa'il berwazan «فَاعِلٌ» (عَالِمٌ، كَاتِبٌ) dan Isim Maf'ul berwazan «مَفْعُولٌ» (مَعْرُوفٌ، مَحْفُوظٌ).",
+              "durationSec": 6
+            },
+            {
+              "id": "u34g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَمَّا مِنَ الْمَزِيدِ فَنَضَعُ «مُـ» فِي الْبِدَايَةِ: كَسْرُ مَا قَبْلَ الْآخِرِ لِلْفَاعِلِ (مُعَلِّمٌ، مُؤَلِّفٌ، مُجْتَهِدٌ)، وَفَتْحُهُ لِلْمَفْعُولِ (مُكَرَّمٌ، مُعْتَمَدٌ، مُحْتَرَمٌ).",
+              "transliteration": "Ammā minal-mazīdi fanaḍa'u 'mu-' fil-bidāyati: kasru mā qablal-ākhiri lil-fā'ili, wa fatḥuhu lil-maf'ūli.",
+              "indonesian": "Adapun dari fi'il mazid kita memasang «مُـ» di awal: kasrah sebelum huruf akhir untuk Fa'il (مُعَلِّمٌ، مُؤَلِّفٌ، مُجْتَهِدٌ), dan fathah untuk Maf'ul (مُكَرَّمٌ، مُعْتَمَدٌ، مُحْتَرَمٌ).",
+              "durationSec": 7
+            },
+            {
+              "id": "u34g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَالصِّفَةُ الْمُشَبَّهَةُ تَدُلُّ عَلَى صِفَةٍ ثَابِتَةٍ فِي الشَّخْصِ، مِثْلَ: كَرِيمٍ، حَلِيمٍ، حَكِيمٍ، شُجَاعٍ، حَسَنٍ، فَصِيحٍ.",
+              "transliteration": "Waṣ-ṣifatul-musyabbahatu tadullu 'alā ṣifatin tsābitatin fisy-syakhṣi, mitsla: karīmin, ḥalīmin, ḥakīmin, syujā'in, ḥasanin, faṣīḥin.",
+              "indonesian": "Sedangkan Shifat Musyabbahah menunjukkan sifat karakter yang menetap pada tokoh, seperti: كَرِيمٌ، حَلِيمٌ، حَكِيمٌ، شُجَاعٌ، حَسَنٌ، فَصِيحٌ.",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Peta Pembentukan Tiga Musytaq Kunci Teks Biografi",
+          "ruleSummary": "Tsulatsi memakai فَاعِلٌ vs مَفْعُولٌ; Mazid memakai مُـ + kasrah (Fa'il) vs مُـ + fathah (Maf'ul); sedangkan Shifat Musyabbahah (فَعِيلٌ / فَعَلٌ / فُعَالٌ) menggambarkan watak tetap yang melekat pada tokoh.",
+          "colLeftHeader": "Isim Fa'il (Pelaku)",
+          "colRightHeader": "Isim Maf'ul (Objek) & Shifat Tetap",
+          "comparisons": [
+            {
+              "label": "Tsulatsi عَرَفَ / حَفِظَ",
+              "masculine": "عَارِفٌ · حَافِظٌ",
+              "masculineMeaning": "orang yang mengenal · penghafal (فَاعِلٌ)",
+              "feminine": "مَعْرُوفٌ · مَحْفُوظٌ",
+              "feminineMeaning": "yang dikenal · yang terjaga (مَفْعُولٌ)"
+            },
+            {
+              "label": "Mazid عَلَّمَ / أَلَّفَ",
+              "masculine": "مُعَلِّمٌ · مُؤَلِّفٌ",
+              "masculineMeaning": "pengajar · penyusun kitab (مُـ + kasrah)",
+              "feminine": "مُعَلَّمٌ · مُؤَلَّفٌ",
+              "feminineMeaning": "yang diajarkan · karya yang disusun (مُـ + fathah)"
+            },
+            {
+              "label": "Mazid اِحْتَرَمَ / اِعْتَمَدَ",
+              "masculine": "مُحْتَرِمٌ · مُعْتَمِدٌ",
+              "masculineMeaning": "yang menghormati · yang bersandar (kasrah)",
+              "feminine": "مُحْتَرَمٌ · مُعْتَمَدٌ",
+              "feminineMeaning": "yang dihormati · yang dijadikan rujukan (fathah)"
+            },
+            {
+              "label": "Shifat Musyabbahah",
+              "masculine": "كَرِيمٌ · حَلِيمٌ · حَكِيمٌ",
+              "masculineMeaning": "dermawan · penyantun · bijaksana (فَعِيلٌ)",
+              "feminine": "شُجَاعٌ · حَسَنٌ · فَصِيحٌ",
+              "feminineMeaning": "berani · baik · fasih (watak tetap)"
+            }
+          ],
+          "keyTakeaway": "Trik baca teks B1 tanpa salah arti: bedakan مُـ + kasrah = PELAKU (مُؤَلِّفٌ = penulis) vs مُـ + fathah = OBJEK (مُؤَلَّفٌ = buku karangan)!"
+        }
+      ]
+    },
+    {
+      "id": "u34-n4",
+      "unitId": "u34",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Fa'il, Maf'ul & Shifat",
+      "arabicTitle": "تَدْرِيبَاتُ الْمُشْتَقَّاتِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Bedakan harakat Isim Fa'il vs Isim Maf'ul (tsulatsi & mazid) serta kenali Shifat Musyabbahah dalam kalimat biografi.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk Isim Maf'ul dari Fi'il Mazid «اِعْتَمَدَ» untuk melengkapi kalimat «هٰذَا الْكِتَابُ ___ عِنْدَ الْعُلَمَاءِ» (Kitab ini dijadikan rujukan):",
+          "arabicPrompt": "هٰذَا الْكِتَابُ ___ عِنْدَ الْعُلَمَاءِ",
+          "options": [
+            { "id": "a", "label": "Opsi A (Fathah sebelum akhir)", "arabic": "مُعْتَمَدٌ" },
+            { "id": "b", "label": "Opsi B (Kasrah sebelum akhir)", "arabic": "مُعْتَمِدٌ" },
+            { "id": "c", "label": "Opsi C (Tsulatsi)", "arabic": "عَامِدٌ" },
+            { "id": "d", "label": "Opsi D (Fi'il Amr)", "arabic": "اعْتَمِدْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Isim Maf'ul dari mazid memakai مُـ + FATHAH sebelum huruf terakhir → مُعْتَمَدٌ (yang dijadikan rujukan)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Manakah kata yang merupakan Isim Fa'il dari Fi'il Mazid «أَخْلَصَ» (orang yang ikhlas)?",
+          "options": [
+            { "id": "a", "label": "Opsi A (Kasrah di ل)", "arabic": "مُخْلِصٌ" },
+            { "id": "b", "label": "Opsi B (Fathah di ل)", "arabic": "مُخْلَصٌ" },
+            { "id": "c", "label": "Opsi C (Mashdar)", "arabic": "إِخْلَاصٌ" },
+            { "id": "d", "label": "Opsi D (Maf'ul tsulatsi)", "arabic": "مَخْلُوصٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَخْلَصَ → يُخْلِصُ → مُخْلِصٌ (Isim Fa'il mazid: kasrah sebelum huruf terakhir)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Manakah kelompok kata yang SELURUHNYA merupakan Shifat Musyabbahah (karakter tetap)?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "كَرِيمٌ · حَلِيمٌ · شُجَاعٌ · حَسَنٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَكْتُوبٌ · مَحْفُوظٌ · مَشْهُورٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "مُؤَلِّفٌ · مُعَلِّمٌ · مُجْتَهِدٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَلَّفَ · رَحَلَ · حَفِظَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَرِيمٌ، حَلِيمٌ، شُجَاعٌ، حَسَنٌ adalah Shifat Musyabbahah (sifat watak yang melekat)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u34-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat biografi yang memadukan Isim Fa'il, Isim Maf'ul, dan Shifat Musyabbahah:",
+          "sourceSentence": "Ulama yang jujur itu bijaksana dan ucapannya terjaga dalam buku-buku.",
+          "audioText": "الْعَالِمُ الصَّادِقُ حَكِيمٌ وَقَوْلُهُ مَحْفُوظٌ فِي الْكُتُبِ",
+          "correctTokens": ["الْعَالِمُ", "الصَّادِقُ", "حَكِيمٌ", "وَقَوْلُهُ", "مَحْفُوظٌ", "فِي", "الْكُتُبِ"],
+          "distractorTokens": ["حَافِظٌ", "مَحْفُوظًا"],
+          "grammarNote": "الْعَالِمُ الصَّادِقُ (Isim Fa'il) + حَكِيمٌ (Shifat Musyabbahah) + مَحْفُوظٌ (Isim Maf'ul tsulatsi)."
+        }
+      ]
+    },
+    {
+      "id": "u34-n5",
+      "unitId": "u34",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Profil Tokoh Teladan",
+      "arabicTitle": "الْكِتَابَةُ: سِيرَةٌ مُخْتَصَرَةٌ لِعَالِمٍ قُدْوَةٍ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis profil singkat tokoh ulama teladan dalam 4–5 kalimat memakai Isim Fa'il, Isim Maf'ul, & Shifat Musyabbahah.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u34-n5-s1",
+          "badge": "Kitabah B1 · Profil Tokoh Ulama (Unit 34)",
+          "level": "B1",
+          "prompt": "Tulislah profil singkat tokoh ulama teladan (4–5 kalimat) berbahasa Arab Fusha dengan memadukan Isim Fa'il (عَالِمٌ / مُجْتَهِدٌ / مُؤَلِّفٌ), Isim Maf'ul (مَعْرُوفٌ / مَحْفُوظٌ / مُعْتَمَدٌ), dan Shifat Musyabbahah (كَرِيمٌ / حَلِيمٌ / حَكِيمٌ / فَصِيحٌ)!",
+          "topicArabic": "شَخْصِيَّةُ عَالِمٍ قُدْوَةٍ أُحِبُّهُ",
+          "guidelines": [
+            "Tulis 4–5 kalimat utuh (minimal 20 kata Arab) tentang seorang ulama atau guru teladan.",
+            "Sertakan minimal 1 Isim Fa'il (tsulatsi/mazid), 1 Isim Maf'ul (tsulatsi/mazid), dan 1 Shifat Musyabbahah.",
+            "Klik «Koreksi Tulisan (AI)» dan pastikan seluruh checklist terpenuhi sebelum menekan PERIKSA."
+          ],
+          "minWords": 20,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "isim-fail",
+              "label": "Isim Fa'il (عَالِمٌ / مُجْتَهِدٌ / مُؤَلِّفٌ / مُعَلِّمٌ / مُخْلِصٌ / صَادِقٌ)",
+              "description": "Gunakan minimal 1 Isim Fa'il (pelaku) dari fi'il tsulatsi atau mazid",
+              "patterns": ["عالم", "عالما", "مجتهد", "مجتهدا", "مؤلف", "مؤلفا", "معلم", "مخلص", "صادق", "حافظ"]
+            },
+            {
+              "id": "isim-maful",
+              "label": "Isim Maf'ul (مَعْرُوفٌ / مَشْهُورٌ / مَحْفُوظٌ / مُعْتَمَدٌ / مُحْتَرَمٌ / مُكَرَّمٌ)",
+              "description": "Gunakan minimal 1 Isim Maf'ul (yang dikenal/terjaga/dihormati/rujukan)",
+              "patterns": ["معروف", "معروفا", "مشهور", "مشهورا", "محفوظ", "محفوظا", "معتمد", "معتمدا", "محترم", "مكرم", "محبوب"]
+            },
+            {
+              "id": "shifat-musyabbahah",
+              "label": "Shifat Musyabbahah (كَرِيمٌ / حَلِيمٌ / حَكِيمٌ / فَصِيحٌ / حَسَنٌ / شُجَاعٌ)",
+              "description": "Gunakan minimal 1 sifat karakter tetap yang melekat pada tokoh",
+              "patterns": ["كريم", "كريما", "حليم", "حليما", "حكيم", "حكيما", "فصيح", "حسن", "شجاع", "عظيم"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "كَانَ الْإِمَامُ الْبُخَارِيُّ عَالِمًا مُجْتَهِدًا وَمُؤَلِّفًا مُخْلِصًا", "meaning": "Imam Al-Bukhari ulama tekun & penulis ikhlas (Isim Fa'il)" },
+            { "arabic": "كِتَابُهُ مَعْرُوفٌ وَمُعْتَمَدٌ فِي جَمِيعِ أَنْحَاءِ الْعَالَمِ", "meaning": "kitabnya dikenal & jadi rujukan di seluruh dunia (Isim Maf'ul)" },
+            { "arabic": "اتَّصَفَ بِأَنَّهُ كَرِيمُ الْخُلُقِ وَحَلِيمٌ وَحَكِيمٌ", "meaning": "beliau berakhlak mulia, penyantun & bijaksana (Shifat Musyabbahah)" },
+            { "arabic": "وَبَقِيَ ذِكْرُهُ مَحْفُوظًا وَمُحْتَرَمًا بَيْنَ الْمُسْلِمِينَ", "meaning": "namanya tetap terjaga & dihormati di tengah kaum Muslimin" }
+          ],
+          "targetKeywords": ["عالم", "مجتهد", "معروف", "معتمد", "كريم", "حليم", "محفوظ", "الامام", "الحديث"],
+          "sampleReference": "كَانَ الْإِمَامُ الْبُخَارِيُّ عَالِمًا مُجْتَهِدًا وَمُؤَلِّفًا مُخْلِصًا فِي خِدْمَةِ السُّنَّةِ النَّبَوِيَّةِ. رَحَلَ إِلَى بِلَادٍ كَثِيرَةٍ لِجَمْعِ الْأَحَادِيثِ، فَأَلَّفَ كِتَابًا مَعْرُوفًا وَمُعْتَمَدًا عِنْدَ الْمُسْلِمِينَ. وَقَدْ كَانَ رَحِمَهُ اللهُ كَرِيمَ النَّفْسِ حَلِيمًا وَحَكِيمًا فِي التَّعَامُلِ مَعَ النَّاسِ. لِذٰلِكَ بَقِيَ ذِكْرُهُ مَحْفُوظًا وَمُحْتَرَمًا، وَأَتَمَنَّى أَنْ أَقْتَدِيَ بِهِ فِي طَلَبِ الْعِلْمِ.",
+          "grammarNote": "Mumtaz! Profil tokoh Anda memadukan Isim Fa'il, Isim Maf'ul, dan Shifat Musyabbahah secara fasih."
+        }
+      ]
+    },
+    {
+      "id": "u34-n6",
+      "unitId": "u34",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Biografi Ulama Klasik (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: شَذَرَاتٌ مِنْ سِيرَةِ الْإِمَامِ الشَّافِعِيِّ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca teks biografi Imam Asy-Syafi'i berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu presentasikan tokoh teladan.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u34-n6-s1",
+          "title": "Kilas Biografi Imam Asy-Syafi'i",
+          "arabicTitle": "شذراتٌ من سيرةِ الإمامِ الشافعيِّ رحمه اللهُ",
+          "posterImage": "/images/unit34-ulama.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan (bedakan Isim Fa'il & Maf'ul), atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Latih kepekaan membaca harakat قبل الآخر pada kata berawalan مـ (مُجْتَهِد، مُؤَلِّف، مُعْتَمَد، مُكَرَّم)!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u34p1",
+              "speaker": "Biografi Ulama · Paragraf 1",
+              "fullArabic": "وُلِدَ الْإِمَامُ الشَّافِعِيُّ فِي غَزَّةَ، وَحَفِظَ الْقُرْآنَ صَغِيرًا، وَكَانَ طَالِبًا مُجْتَهِدًا وَذَكِيًّا مُنْذُ طُفُولَتِهِ.",
+              "textPartial": "وُلدَ الإمامُ الشافعيُّ في غزةَ، وحفظَ القرآنَ صغيرًا، وكان طالبًا مجتهدًا وذكيًّا منذ طفولتِه.",
+              "textFull": "وُلِدَ الْإِمَامُ الشَّافِعِيُّ فِي غَزَّةَ، وَحَفِظَ الْقُرْآنَ صَغِيرًا، وَكَانَ طَالِبًا مُجْتَهِدًا وَذَكِيًّا مُنْذُ طُفُولَتِهِ.",
+              "fullIndonesian": "Imam Asy-Syafi'i lahir di Gaza, menghafal Al-Qur'an sejak kecil, dan merupakan penuntut ilmu yang tekun lagi cerdas sejak masa kanak-kanaknya.",
+              "words": [
+                { "arabic": "وُلدَ", "arabicFull": "وُلِدَ", "transliteration": "wulida", "meaning": "dilahirkan", "grammarTag": "Madhi Majhul", "root": "و-ل-د", "wazan": "فُعِلَ", "pos": "Fi'il Madhi Majhul" },
+                { "arabic": "طالبًا", "arabicFull": "طَالِبًا", "transliteration": "ṭāliban", "meaning": "penuntut ilmu / pelajar", "grammarTag": "Isim Fa'il Tsulatsi", "root": "ط-ل-ب", "wazan": "فَاعِلٌ", "pos": "Isim Fa'il" },
+                { "arabic": "مجتهدًا", "arabicFull": "مُجْتَهِدًا", "transliteration": "mujtahidan", "meaning": "yang tekun bersungguh-sungguh", "grammarTag": "Isim Fa'il Mazid", "root": "ج-ه-د", "wazan": "مُفْتَعِلٌ", "pos": "Isim Fa'il Mazid" },
+                { "arabic": "وذكيًّا", "arabicFull": "وَذَكِيًّا", "transliteration": "wa dzakiyyan", "meaning": "dan cerdas", "grammarTag": "Shifat Musyabbahah", "root": "ذ-ك-و", "wazan": "فَعِيلٌ", "pos": "Shifat Musyabbahah" }
+              ]
+            },
+            {
+              "id": "u34p2",
+              "speaker": "Biografi Ulama · Paragraf 2",
+              "fullArabic": "تَعَلَّمَ عَلَى يَدِ الْإِمَامِ مَالِكٍ فِي الْمَدِينَةِ، فَصَارَ عَالِمًا فَصِيحًا وَمُؤَلِّفًا مَشْهُورًا فِي الْفِقْهِ وَأُصُولِهِ.",
+              "textPartial": "تعلمَ على يدِ الإمامِ مالكٍ في المدينةِ، فصار عالمًا فصيحًا ومؤلفًا مشهورًا في الفقهِ وأصولِه.",
+              "textFull": "تَعَلَّمَ عَلَى يَدِ الْإِمَامِ مَالِكٍ فِي الْمَدِينَةِ، فَصَارَ عَالِمًا فَصِيحًا وَمُؤَلِّفًا مَشْهُورًا فِي الْفِقْهِ وَأُصُولِهِ.",
+              "fullIndonesian": "Beliau berguru langsung kepada Imam Malik di Madinah, hingga menjadi ulama yang fasih dan penulis masyhur dalam ilmu fikih dan ushul fikih.",
+              "words": [
+                { "arabic": "تعلمَ", "arabicFull": "تَعَلَّمَ", "transliteration": "ta'allama", "meaning": "belajar dengan tekun", "grammarTag": "Mazid 2 Huruf", "root": "ع-ل-م", "wazan": "تَفَعَّلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "عالمًا", "arabicFull": "عَالِمًا", "transliteration": "'āliman", "meaning": "ulama / orang berilmu", "grammarTag": "Isim Fa'il Tsulatsi", "root": "ع-ل-م", "wazan": "فَاعِلٌ", "pos": "Isim Fa'il" },
+                { "arabic": "فصيحًا", "arabicFull": "فَصِيحًا", "transliteration": "faṣīḥan", "meaning": "yang sangat fasih berbahasa", "grammarTag": "Shifat Musyabbahah", "root": "ف-ص-ح", "wazan": "فَعِيلٌ", "pos": "Shifat Musyabbahah" },
+                { "arabic": "ومؤلفًا", "arabicFull": "وَمُؤَلِّفًا", "transliteration": "wa mu'allifan", "meaning": "dan penulis/penyusun kitab", "grammarTag": "Isim Fa'il Mazid", "root": "أ-ل-ف", "wazan": "مُفَعِّلٌ", "pos": "Isim Fa'il Mazid" },
+                { "arabic": "مشهورًا", "arabicFull": "مَشْهُورًا", "transliteration": "masyhūran", "meaning": "yang sangat terkenal", "grammarTag": "Isim Maf'ul Tsulatsi", "root": "ش-ه-ر", "wazan": "مَفْعُولٌ", "pos": "Isim Maf'ul" }
+              ]
+            },
+            {
+              "id": "u34p3",
+              "speaker": "Biografi Ulama · Paragraf 3",
+              "fullArabic": "عُرِفَ بِأَنَّهُ كَرِيمٌ حَلِيمٌ وَمُحْتَرَمٌ بَيْنَ الْعُلَمَاءِ، وَظَلَّ كِتَابُهُ «الرِّسَالَةُ» مَرْجِعًا مُعْتَمَدًا حَتَّى الْيَوْمِ.",
+              "textPartial": "عُرفَ بأنه كريمٌ حليمٌ ومحترمٌ بين العلماءِ، وظلَّ كتابُه «الرسالةُ» مرجعًا معتمدًا حتى اليومِ.",
+              "textFull": "عُرِفَ بِأَنَّهُ كَرِيمٌ حَلِيمٌ وَمُحْتَرَمٌ بَيْنَ الْعُلَمَاءِ، وَظَلَّ كِتَابُهُ «الرِّسَالَةُ» مَرْجِعًا مُعْتَمَدًا حَتَّى الْيَوْمِ.",
+              "fullIndonesian": "Beliau dikenal sebagai sosok dermawan, penyantun, dan dihormati di kalangan ulama, serta kitabnya 'Ar-Risalah' tetap menjadi rujukan utama hingga hari ini.",
+              "words": [
+                { "arabic": "عُرفَ", "arabicFull": "عُرِفَ", "transliteration": "'urifa", "meaning": "dikenal", "grammarTag": "Madhi Majhul", "root": "ع-ر-ف", "wazan": "فُعِلَ", "pos": "Fi'il Madhi Majhul" },
+                { "arabic": "كريمٌ حليمٌ", "arabicFull": "كَرِيمٌ حَلِيمٌ", "transliteration": "karīmun ḥalīmun", "meaning": "dermawan lagi penyantun", "grammarTag": "Shifat Musyabbahah", "root": "ك-ر-م / ح-ل-م", "wazan": "فَعِيلٌ", "pos": "Shifat Musyabbahah" },
+                { "arabic": "ومحترمٌ", "arabicFull": "وَمُحْتَرَمٌ", "transliteration": "wa muḥtaramun", "meaning": "dan dihormati", "grammarTag": "Isim Maf'ul Mazid", "root": "ح-ر-م", "wazan": "مُفْتَعَلٌ", "pos": "Isim Maf'ul Mazid" },
+                { "arabic": "معتمدًا", "arabicFull": "مُعْتَمَدًا", "transliteration": "mu'tamadan", "meaning": "yang dijadikan rujukan utama", "grammarTag": "Isim Maf'ul Mazid", "root": "ع-م-د", "wazan": "مُفْتَعَلٌ", "pos": "Isim Maf'ul Mazid" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa nama kitab karya Imam Asy-Syafi'i yang masih menjadi rujukan utama (مَرْجِعًا مُعْتَمَدًا) menurut teks?",
+            "options": [
+              { "id": "a", "label": "Kitab «الرِّسَالَةُ» (Ar-Risalah) dalam ilmu fikih dan ushul fikih" },
+              { "id": "b", "label": "Kitab Al-Jabr tentang matematika dan astrolab" },
+              { "id": "c", "label": "Brosur jadwal perkuliahan Fakultas Bahasa" },
+              { "id": "d", "label": "Catatan perjalanan wisata menuju Cordoba" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "وَظَلَّ كِتَابُهُ «الرِّسَالَةُ» مَرْجِعًا مُعْتَمَدًا (Isim Maf'ul mazid berwazan مُفْتَعَلٌ)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u34-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Presentasikan tokoh ulama teladan memakai Isim Fa'il & Maf'ul:",
+          "arabicPhrase": "كَانَ الْإِمَامُ عَالِمًا مُجْتَهِدًا وَكِتَابُهُ مَعْرُوفٌ وَمُعْتَمَدٌ",
+          "transliteration": "Kānal-imāmu 'āliman mujtahidan wa kitābuhu ma'rūfun wa mu'tamadun",
+          "indonesianMeaning": "Imam itu adalah ulama yang tekun dan kitabnya dikenal luas serta menjadi rujukan utama",
+          "acceptableNormalized": ["كان الامام عالما مجتهدا", "وكتابه معروف ومعتمد", "عالما مجتهدا"],
+          "grammarNote": "عَالِمًا مُجْتَهِدًا (Isim Fa'il) + مَعْرُوفٌ وَمُعْتَمَدٌ (Isim Maf'ul)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u34-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Sebutkan teladan akhlak ulama memakai Shifat Musyabbahah:",
+          "arabicPhrase": "اِتَّصَفَ الْعَالِمُ بِأَنَّهُ كَرِيمُ الْخُلُقِ حَلِيمٌ وَحَكِيمٌ",
+          "transliteration": "Ittaṣafal-'ālimu bi'annahu karīmul-khuluqi ḥalīmun wa ḥakīmun",
+          "indonesianMeaning": "Ulama itu dikenal berakhlak mulia, penyantun, dan bijaksana",
+          "acceptableNormalized": ["اتصف العالم بانه كريم", "حليم وحكيم", "كريم الخلق"],
+          "grammarNote": "كَرِيمٌ، حَلِيمٌ، حَكِيمٌ (Shifat Musyabbahah berpola فَعِيلٌ)."
+        }
+      ]
+    },
+    {
+      "id": "u34-n7",
+      "unitId": "u34",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 34 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٤",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 34 tanpa hint. Skor ≥80% membuka Unit 35 (Manajemen Waktu).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio biografi ulama tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "كَانَ الشَّيْخُ مُعَلِّمًا مُخْلِصًا وَحَلِيمًا، فَصَارَ مُحْتَرَمًا وَمَحْبُوبًا لَدَى طُلَّابِهِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Syaikh itu adalah guru yang ikhlas dan penyantun, hingga menjadi dihormati dan dicintai para muridnya" },
+            { "id": "b", "label": "Para pelajar sedang mengembalikan buku sejarah ke perpustakaan kota" },
+            { "id": "c", "label": "Kompetisi lari tingkat sekolah dibuka pagi hari oleh kepala sekolah" },
+            { "id": "d", "label": "Berita teknologi baru saja disiarkan melalui podcast universitas" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُعَلِّمٌ/مُخْلِصٌ (Fa'il mazid), حَلِيمٌ (Shifat), مُحْتَرَمٌ (Maf'ul mazid), مَحْبُوبٌ (Maf'ul tsulatsi)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u34-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Analisis Musytaq",
+          "prompt": "Manakah analisis harakat dan jenis Musytaq yang 100% BENAR?",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "مُؤَلِّفٌ (Isim Fa'il mazid: penulis) · مُعْتَمَدٌ (Isim Maf'ul mazid: dijadikan rujukan) · حَكِيمٌ (Shifat Musyabbahah)" },
+            { "id": "b", "label": "مُؤَلِّفٌ (Isim Maf'ul) · مُعْتَمَدٌ (Isim Fa'il) · حَكِيمٌ (Fi'il Madhi)" },
+            { "id": "c", "label": "مَحْفُوظٌ (Isim Fa'il tsulatsi) · عَالِمٌ (Isim Maf'ul tsulatsi)" },
+            { "id": "d", "label": "مُكَرَّمٌ (Isim Fa'il mazid karena berharakat fathah sebelum akhir)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kasrah sebelum akhir (مُؤَلِّفٌ) = Fa'il; Fathah sebelum akhir (مُعْتَمَدٌ، مُكَرَّمٌ) = Maf'ul; حَكِيمٌ = Shifat Musyabbahah."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u34-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Biografi",
+          "prompt": "Dengarkan audio lalu ketik kalimat biografi ulama berikut tanpa petunjuk:",
+          "audioText": "الْعَالِمُ الْمُخْلِصُ مُحْتَرَمٌ وَمَعْرُوفٌ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "الْعَالِمُ الْمُخْلِصُ مُحْتَرَمٌ وَمَعْرُوفٌ",
+          "acceptableAnswers": ["العالم المخلص محترم ومعروف", "الْعَالِمُ الْمُخْلِصُ مُحْتَرَمٌ وَمَعْرُوفٌ"],
+          "grammarNote": "الْعَالِمُ الْمُخْلِصُ (Isim Fa'il) + مُحْتَرَمٌ وَمَعْرُوفٌ (Isim Maf'ul mazid & tsulatsi)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u34-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat keteladanan ulama berikut:",
+          "arabicPhrase": "أُحِبُّ قِرَاءَةَ سِيَرِ الْعُلَمَاءِ الْمُجْتَهِدِينَ وَالْحُكَمَاءِ",
+          "transliteration": "Uḥibbu qirā'ata siyaril-'ulamā'il-mujtahidīna wal-ḥukamā'i",
+          "indonesianMeaning": "Saya suka membaca biografi para ulama yang tekun dan para tokoh bijaksana",
+          "hideHints": true,
+          "acceptableNormalized": ["احب قراءة سير العلماء", "المجتهدين والحكماء", "سير العلماء"],
+          "grammarNote": "Mumtaz! Unit 34 tuntas dan Unit 35 (Manajemen Waktu) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

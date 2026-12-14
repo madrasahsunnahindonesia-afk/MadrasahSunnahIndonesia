@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="366" width="960" height="174" fill="#f1e8d6"/>
+  <line x1="0" y1="366" x2="960" y2="366" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Editorial studio desk -->
+  <rect x="136" y="346" width="688" height="24" rx="8" fill="#723813"/>
+  <!-- Clean laptop showing Arabic article layout -->
+  <rect x="278" y="138" width="320" height="198" rx="14" fill="#1b4332" stroke="#122e22" stroke-width="3.5"/>
+  <rect x="294" y="154" width="288" height="166" rx="8" fill="#fcfaf5"/>
+  <rect x="314" y="174" width="144" height="16" rx="4" fill="#1b4332"/>
+  <rect x="314" y="204" width="248" height="10" rx="4" fill="#d6ccb8"/>
+  <rect x="314" y="224" width="218" height="10" rx="4" fill="#d6ccb8"/>
+  <rect x="314" y="248" width="120" height="52" rx="8" fill="#eaf3ee" stroke="#1b4332" stroke-width="2"/>
+  <rect x="448" y="248" width="114" height="52" rx="8" fill="#f9efe6" stroke="#9a4e1c" stroke-width="2"/>
+  <path d="M244 346 L278 336 H598 L632 346 Z" fill="#d6ccb8" stroke="#9a4e1c" stroke-width="2"/>
+  <!-- Studio podcast microphone on right -->
+  <rect x="688" y="182" width="44" height="84" rx="22" fill="#9a4e1c" stroke="#723813" stroke-width="3"/>
+  <line x1="696" y1="206" x2="724" y2="206" stroke="#fcfaf5" stroke-width="2.5"/>
+  <line x1="696" y1="224" x2="724" y2="224" stroke="#fcfaf5" stroke-width="2.5"/>
+  <line x1="696" y1="242" x2="724" y2="242" stroke="#fcfaf5" stroke-width="2.5"/>
+  <path d="M674 236 C674 282 746 282 746 236" stroke="#1b4332" stroke-width="4" fill="none"/>
+  <line x1="710" y1="278" x2="710" y2="334" stroke="#1b4332" stroke-width="5"/>
+  <rect x="678" y="332" width="64" height="14" rx="5" fill="#1b4332"/>
+  <!-- Soundwave arcs -->
+  <path d="M768 194 C784 212 784 238 768 256" stroke="#9a4e1c" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M788 180 C812 208 812 242 788 270" stroke="#9a4e1c" stroke-width="2.5" stroke-linecap="round" opacity="0.55" fill="none"/>
+  <!-- Newspaper & coffee cup on left -->
+  <rect x="164" y="256" width="82" height="90" rx="8" fill="#ffffff" stroke="#1b4332" stroke-width="2.5"/>
+  <rect x="178" y="272" width="54" height="12" rx="3" fill="#9a4e1c"/>
+  <line x1="178" y1="298" x2="232" y2="298" stroke="#d6ccb8" stroke-width="3"/>
+  <line x1="178" y1="314" x2="224" y2="314" stroke="#d6ccb8" stroke-width="3"/>
+</svg>

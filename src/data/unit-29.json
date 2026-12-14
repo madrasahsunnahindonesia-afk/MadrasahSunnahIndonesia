@@ -1,0 +1,716 @@
+{
+  "unitId": "u29",
+  "unitNumber": 29,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "الْعِنَايَةُ بِالصِّحَّةِ وَالرِّيَاضَةِ",
+  "indonesianTitle": "Kesehatan & Olahraga",
+  "guidebook": {
+    "unitId": "u29",
+    "arabicTitle": "الْعِنَايَةُ بِالصِّحَّةِ وَالرِّيَاضَةِ",
+    "indonesianTitle": "Panduan Unit 29 · Kesehatan & Olahraga (Level B1)",
+    "overview": "Selamat datang di Section 3 (Level B1 · Narasi & Opini)! Unit pembuka ini membahas berita olahraga dan gaya hidup sehat melalui kaidah Fi'il Mabni lil-Majhul (kata kerja pasif Madhi & Mudhari') serta Na'ibul Fa'il (pengganti subjek berharakat dhammah).",
+    "phrases": [
+      {
+        "arabic": "أُعْلِنَتِ النَّتِيجَةُ فِي خِتَامِ الْمُسَابَقَةِ الرِّيَاضِيَّةِ",
+        "transliteration": "U'linatin-natījatu fī khitāmil-musābaqatir-riyāḍiyyati",
+        "indonesian": "Hasilnya diumumkan pada penutupan lomba olahraga",
+        "usage": "أُعْلِنَتْ = Madhi Majhul (dhammah awal, kasrah sebelum akhir) + النَّتِيجَةُ (Na'ibul Fa'il marfu')"
+      },
+      {
+        "arabic": "يُمَارَسُ التَّمْرِينُ الرِّيَاضِيُّ كُلَّ صَبَاحٍ لِتَقْوِيَةِ الْجِسْمِ",
+        "transliteration": "Yumārasut-tamrīnur-riyāḍiyyu kulla ṣabāḥin litaqwiyatil-jismi",
+        "indonesian": "Latihan olahraga dipraktikkan setiap pagi untuk menguatkan tubuh",
+        "usage": "يُمَارَسُ = Mudhari' Majhul (dhammah awal, FATHAH sebelum akhir) + التَّمْرِينُ (Na'ibul Fa'il)"
+      },
+      {
+        "arabic": "نُظِّمَتِ الْبُطُولَةُ الْمَدْرَسِيَّةُ فِي الْمَلْعَبِ الْكَبِيرِ",
+        "transliteration": "Nuẓẓimatil-buṭūlatul-madrasyyatu fil-mal'abil-kabīri",
+        "indonesian": "Kejuaraan sekolah diselenggarakan di lapangan besar",
+        "usage": "نَظَّمَ (menyelenggarakan) → نُظِّمَ / نُظِّمَتْ (diselenggarakan)"
+      },
+      {
+        "arabic": "يُنْصَحُ بِشُرْبِ الْمَاءِ النَّقِيِّ وَتَنَاوُلِ الْغِذَاءِ الْمُتَوَازِنِ",
+        "transliteration": "Yunṣaḥu bisyurbil-mā'in-naqiyyi wa tanāwulil-ghidzā'il-mutawāzini",
+        "indonesian": "Dianjurkan minum air murni dan mengonsumsi gizi seimbang",
+        "usage": "يُنْصَحُ = dianjurkan (Mudhari' Majhul dari نَصَحَ – يَنْصَحُ)"
+      },
+      {
+        "arabic": "الْعَقْلُ السَّلِيمُ فِي الْجِسْمِ السَّلِيمِ",
+        "transliteration": "Al-'aqlus-salīmu fil-jismis-salīmi",
+        "indonesian": "Akal yang sehat terdapat pada tubuh yang sehat",
+        "usage": "Ungkapan populer gaya hidup sehat dalam Bahasa Arab modern"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Mabni lil-Majhul (Pasif) & Na'ibul Fa'il",
+      "explanation": "Untuk mengubah kalimat aktif (مَبْنِيٌّ لِلْمَعْلُومِ) menjadi pasif (مَبْنِيٌّ لِلْمَجْهُولِ): (1) Hapus subjek pelaku (Fa'il); (2) Naikkan objek (Maf'ul Bih) menjadi Na'ibul Fa'il berharakat DHAMMAH (marfu'); (3) Ubah vokal kata kerja — Madhi: dhammah huruf awal + KASRAH sebelum akhir (كَتَبَ ← كُتِبَ، أَعْلَنَ ← أُعْلِنَ); Mudhari': dhammah huruf awal + FATHAH sebelum akhir (يَكْتُبُ ← يُكْتَبُ، يُمَارِسُ ← يُمَارَسُ).",
+      "colLeftHeader": "Kalimat Aktif (Ma'lum)",
+      "colRightHeader": "Kalimat Pasif (Majhul + Na'ibul Fa'il)",
+      "rows": [
+        {
+          "label": "Madhi Tsulatsi (فُعِلَ)",
+          "masculine": "فَتَحَ الْمُدِيرُ الْمَلْعَبَ",
+          "masculineMeaning": "Kepala sekolah membuka lapangan",
+          "feminine": "فُتِحَ الْمَلْعَبُ",
+          "feminineMeaning": "Lapangan dibuka (dhammah–kasrah + ـُ)"
+        },
+        {
+          "label": "Madhi Mazid (أُفْعِلَ / فُعِّلَ)",
+          "masculine": "أَعْلَنَ الْحَكَمُ النَّتِيجَةَ",
+          "masculineMeaning": "Wasit mengumumkan hasilnya",
+          "feminine": "أُعْلِنَتِ النَّتِيجَةُ",
+          "feminineMeaning": "Hasilnya diumumkan (pakai تْ karena النَّتِيجَةُ pr)"
+        },
+        {
+          "label": "Mudhari' Tsulatsi (يُفْعَلُ)",
+          "masculine": "يَشْرَبُ الرِّيَاضِيُّ الْمَاءَ",
+          "masculineMeaning": "Atlet meminum air",
+          "feminine": "يُشْرَبُ الْمَاءُ",
+          "feminineMeaning": "Air diminum (dhammah–FATHAH + ـُ)"
+        },
+        {
+          "label": "Mudhari' Mazid (يُفَاعَلُ)",
+          "masculine": "يُمَارِسُ الطُّلَّابُ التَّمْرِينَ",
+          "masculineMeaning": "Siswa mempraktikkan latihan",
+          "feminine": "يُمَارَسُ التَّمْرِينُ",
+          "feminineMeaning": "Latihan dipraktikkan (dhammah–FATHAH + ـُ)"
+        }
+      ],
+      "memoryTip": "Rumus 3 detik Majhul: «MADHI = U–I» (كُتِبَ، أُعْلِنَ، نُظِّمَ) · «MUDHARI' = U–A» (يُكْتَبُ، يُعْلَنُ، يُمَارَسُ) — dan objeknya langsung naik pangkat menjadi DHAMMAH (Na'ibul Fa'il)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 29 (Transformasi Aktif → Pasif B1)",
+      "letters": ["أُعْلِنَتْ", "نُظِّمَتْ", "يُمَارَسُ", "يُنْصَحُ"],
+      "joinExample": "أَعْلَنَ الْحَكَمُ النَّتِيجَةَ ← أُعْلِنَتِ النَّتِيجَةُ · يُمَارَسُ التَّمْرِينُ",
+      "note": "Ketik kalimat pasif (Majhul) hasil transformasi dari kalimat aktif sambil menjaga ejaan hamzah (أُعْلِنَتْ) dan ta' maftuhah vs marbuthah (نُظِّمَتِ النَّتِيجَةُ)."
+    },
+    "culturalNote": "Dalam pemberitaan media Arab modern (berita olahraga, kesehatan, dan jurnalistik), bentuk pasif Majhul (أُعْلِنَ، نُظِّمَ، يُنْصَحُ) sangat sering digunakan untuk menjaga gaya berita yang objektif dan ringkas."
+  },
+  "nodes": [
+    {
+      "id": "u29-n1",
+      "unitId": "u29",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Berita Olahraga & Pasif",
+      "arabicTitle": "الِاسْتِمَاعُ: نَشْرَةُ الرِّيَاضَةِ وَالصِّحَّةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak laporan berita olahraga sekolah yang memakai pola pasif Madhi & Mudhari' Majhul + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u29-n1-s1",
+          "badge": "Adegan Berita #1 · Istima' B1",
+          "title": "Laporan Kejuaraan Olahraga & Gaya Hidup Sehat",
+          "subtitle": "Perhatikan pola pasif Madhi (أُقِيمَتْ، نُظِّمَتْ، أُعْلِنَتْ) dan Mudhari' (يُمَارَسُ، يُنْصَحُ).",
+          "posterImage": "/images/unit29-riyadah.svg",
+          "durationLabel": "1:08",
+          "dialogLines": [
+            {
+              "id": "u29d1",
+              "speaker": "Penyiar (الْمُذِيعُ)",
+              "speakerRole": "male",
+              "arabic": "أَهْلًا بِكُمْ فِي النَّشْرَةِ الرِّيَاضِيَّةِ! نُظِّمَتْ صَبَاحَ الْيَوْمِ بُطُولَةُ الْجَرْيِ الْمَدْرَسِيَّةُ فِي الْمَلْعَبِ الْكَبِيرِ.",
+              "transliteration": "Ahlan bikum fin-nasyratir-riyāḍiyyati! Nuẓẓimat ṣabāḥal-yaumi buṭūlatul-jaryil-madrasiyyatu fil-mal'abil-kabīri.",
+              "indonesian": "Selamat datang di berita olahraga! Pagi ini telah diselenggarakan kejuaraan lari sekolah di lapangan besar.",
+              "durationSec": 6,
+              "highlightToken": "نُظِّمَتْ"
+            },
+            {
+              "id": "u29d2",
+              "speaker": "Penyiar (الْمُذِيعُ)",
+              "speakerRole": "male",
+              "arabic": "وَقَدْ أُعْلِنَتِ النَّتِيجَةُ قَبْلَ قَلِيلٍ، وَقُدِّمَتِ الْجَوَائِزُ لِلْفَائِزِينَ وَسَطَ تَصْفِيقِ الْحَاضِرِينَ.",
+              "transliteration": "Wa qad u'linatin-natījatu qabla qalīlin, wa quddimatil-jawā'izu lil-fā'izīna wasaṭa taṣfīqil-ḥāḍirīna.",
+              "indonesian": "Dan hasilnya telah diumumkan beberapa saat lalu, serta hadiah-hadiah diberikan kepada para pemenang di tengah tepuk tangan hadirin.",
+              "durationSec": 6,
+              "highlightToken": "أُعْلِنَتِ"
+            },
+            {
+              "id": "u29d3",
+              "speaker": "Dokter Tim (طَبِيبُ الْفَرِيقِ)",
+              "speakerRole": "female",
+              "arabic": "لِلْحِفَاظِ عَلَى اللِّيَاقَةِ، يُمَارَسُ التَّمْرِينُ الرِّيَاضِيُّ ثَلَاثِينَ دَقِيقَةً يَوْمِيًّا وَيُشْرَبُ الْمَاءُ بِانْتِظَامٍ.",
+              "transliteration": "Lil-ḥifāẓi 'alal-liyāqati, yumārasut-tamrīnur-riyāḍiyyu tsalātsīna daqīqatan yaumiyyan wa yusyrabul-mā'u bintiẓāmin.",
+              "indonesian": "Untuk menjaga kebugaran, latihan olahraga dipraktikkan 30 menit setiap hari dan air diminum secara teratur.",
+              "durationSec": 6,
+              "highlightToken": "يُمَارَسُ"
+            },
+            {
+              "id": "u29d4",
+              "speaker": "Dokter Tim (طَبِيبُ الْفَرِيقِ)",
+              "speakerRole": "female",
+              "arabic": "كَمَا يُنْصَحُ بِالنَّوْمِ الْمُبَكِّرِ وَتَجَنُّبِ الطَّعَامِ السَّرِيعِ كَيْ يَبْقَى الْجِسْمُ نَشِيطًا.",
+              "transliteration": "Kamā yunṣaḥu bin-naumil-mubakkiri wa tajannubiṭ-ṭa'āmis-sarī'i kai yabqal-jismu nasyīṭan.",
+              "indonesian": "Juga dianjurkan tidur lebih awal dan menghindari makanan cepat saji agar tubuh tetap bugar.",
+              "durationSec": 6,
+              "highlightToken": "يُنْصَحُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Kegiatan apa yang dilaporkan telah diselenggarakan (نُظِّمَتْ) pagi ini?",
+          "arabicPrompt": "نُظِّمَتْ بُطُولَةُ الْجَرْيِ الْمَدْرَسِيَّةُ",
+          "audioText": "نُظِّمَتْ صَبَاحَ الْيَوْمِ بُطُولَةُ الْجَرْيِ الْمَدْرَسِيَّةُ فِي الْمَلْعَبِ الْكَبِيرِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kejuaraan lari sekolah di lapangan besar" },
+            { "id": "b", "label": "Pameran buku sejarah di perpustakaan kota" },
+            { "id": "c", "label": "Rapat komite kebersihan di ruang kelas" },
+            { "id": "d", "label": "Festival kuliner tradisional di pasar desa" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نُظِّمَتْ (pasif Madhi U–I) + بُطُولَةُ (Na'ibul Fa'il marfu').",
+          "weakWordRef": {
+            "id": "ww-u29-nuzzimat",
+            "unitId": "u29",
+            "arabic": "نُظِّمَتِ الْبُطُولَةُ",
+            "transliteration": "nuẓẓimatil-buṭūlatu",
+            "meaning": "kejuaraan telah diselenggarakan",
+            "grammarNote": "Fi'il Madhi Majhul (U–I) + Na'ibul Fa'il marfu' (ـُ).",
+            "distractorMeanings": [
+              "kejuaraan dibatalkan",
+              "tiket telah terjual",
+              "buku sedang dipinjam"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Berapa lama latihan olahraga dipraktikkan setiap hari menurut saran dokter tim?",
+          "arabicPrompt": "يُمَارَسُ التَّمْرِينُ الرِّيَاضِيُّ ثَلَاثِينَ دَقِيقَةً يَوْمِيًّا",
+          "audioText": "يُمَارَسُ التَّمْرِينُ الرِّيَاضِيُّ ثَلَاثِينَ دَقِيقَةً يَوْمِيًّا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "30 menit setiap hari" },
+            { "id": "b", "label": "3 jam setiap malam" },
+            { "id": "c", "label": "10 menit sebulan sekali" },
+            { "id": "d", "label": "5 menit sebelum tidur" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يُمَارَسُ (pasif Mudhari' U–A) + التَّمْرِينُ (Na'ibul Fa'il marfu').",
+          "weakWordRef": {
+            "id": "ww-u29-yumarasu",
+            "unitId": "u29",
+            "arabic": "يُمَارَسُ التَّمْرِينُ",
+            "transliteration": "yumārasut-tamrīnu",
+            "meaning": "latihan olahraga dipraktikkan",
+            "grammarNote": "Mudhari' Majhul: dhammah huruf awal + fathah sebelum akhir (يُمَارَسُ).",
+            "distractorMeanings": [
+              "pelajaran sedang dihafal",
+              "pohon sedang ditanam",
+              "surat sedang dikirim"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u29-n2",
+      "unitId": "u29",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Kesehatan & Susun Pasif",
+      "arabicTitle": "الْمُفْرَدَاتُ وَجُمَلُ الْمَجْهُولِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata kebugaran & pemberitaan olahraga lalu susun kalimat pasif RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "قُدِّمَتِ الْجَوَائِزُ لِلْفَائِزِينَ فِي الْمُسَابَقَةِ",
+          "audioText": "قُدِّمَتِ الْجَوَائِزُ لِلْفَائِزِينَ فِي الْمُسَابَقَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Hadiah-hadiah diberikan kepada para pemenang dalam lomba" },
+            { "id": "b", "label": "Obat-obatan dijual di apotek rumah sakit" },
+            { "id": "c", "label": "Buku-buku diletakkan di rak kedua perpustakaan" },
+            { "id": "d", "label": "Pakaian baru dipakai pada pagi hari raya" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قُدِّمَتِ الْجَوَائِزُ = hadiah-hadiah diberikan (Madhi Majhul + Na'ibul Fa'il).",
+          "weakWordRef": {
+            "id": "ww-u29-ulint",
+            "unitId": "u29",
+            "arabic": "أُعْلِنَتِ النَّتِيجَةُ",
+            "transliteration": "u'linatin-natījatu",
+            "meaning": "hasil telah diumumkan",
+            "grammarNote": "أُعْلِنَتْ = Madhi Majhul dari أَعْلَنَ (wajib hamzah أُ + تْ).",
+            "distractorMeanings": [
+              "ujian telah ditunda",
+              "pertandingan belum dimulai",
+              "berita belum ditulis"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "اللِّيَاقَةُ الْبَدَنِيَّةُ وَالْغِذَاءُ الْمُتَوَازِنُ",
+          "audioText": "اللِّيَاقَةُ الْبَدَنِيَّةُ وَالْغِذَاءُ الْمُتَوَازِنُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kebugaran jasmani dan gizi yang seimbang" },
+            { "id": "b", "label": "Jadwal perkuliahan dan perpustakaan kampus" },
+            { "id": "c", "label": "Kebersihan lingkungan dan penanaman pohon" },
+            { "id": "d", "label": "Perjalanan kereta dan pemesanan tiket" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اللِّيَاقَةُ الْبَدَنِيَّةُ (kebugaran fisik) & الْغِذَاءُ الْمُتَوَازِنُ (gizi seimbang).",
+          "weakWordRef": {
+            "id": "ww-u29-liyaqah",
+            "unitId": "u29",
+            "arabic": "اللِّيَاقَةُ وَالْغِذَاءُ الْمُتَوَازِنُ",
+            "transliteration": "al-liyāqatu wal-ghidzā'ul-mutawāzinu",
+            "meaning": "kebugaran dan gizi seimbang",
+            "grammarNote": "Kosakata inti artikel kesehatan Level B1.",
+            "distractorMeanings": [
+              "kemenangan dan medali",
+              "kejujuran dan amanah",
+              "sejarah dan peradaban"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u29-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Pasif Madhi",
+          "prompt": "Susun kalimat pasif berikut:",
+          "sourceSentence": "Hasil lomba telah diumumkan di lapangan.",
+          "audioText": "أُعْلِنَتْ نَتِيجَةُ الْمُسَابَقَةِ فِي الْمَلْعَبِ",
+          "correctTokens": ["أُعْلِنَتْ", "نَتِيجَةُ", "الْمُسَابَقَةِ", "فِي", "الْمَلْعَبِ"],
+          "distractorTokens": ["أَعْلَنَ", "نَتِيجَةَ"],
+          "grammarNote": "أُعْلِنَتْ (Madhi Majhul) + نَتِيجَةُ (Na'ibul Fa'il marfu' dhammah)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u29-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Pasif Mudhari'",
+          "prompt": "Susun kalimat pasif Mudhari' berikut:",
+          "sourceSentence": "Dianjurkan minum air murni setiap pagi.",
+          "audioText": "يُنْصَحُ بِشُرْبِ الْمَاءِ النَّقِيِّ كُلَّ صَبَاحٍ",
+          "correctTokens": ["يُنْصَحُ", "بِشُرْبِ", "الْمَاءِ", "النَّقِيِّ", "كُلَّ", "صَبَاحٍ"],
+          "distractorTokens": ["يَنْصَحُ", "نُصِحَ"],
+          "grammarNote": "يُنْصَحُ (Mudhari' Majhul U–A = dianjurkan)."
+        }
+      ]
+    },
+    {
+      "id": "u29-n3",
+      "unitId": "u29",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Fi'il Mabni lil-Majhul",
+      "arabicTitle": "الْقَوَاعِدُ: الْفِعْلُ الْمَبْنِيُّ لِلْمَجْهُولِ وَنَائِبُ الْفَاعِلِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami cara membentuk pasif Madhi (U–I) & Mudhari' (U–A) serta menaikkan objek menjadi Na'ibul Fa'il.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u29-n3-s1",
+          "badge": "Kaidah Mikro #29 · Nahwu & Sharf B1",
+          "title": "Fi'il Mabni lil-Majhul & Na'ibul Fa'il",
+          "arabicTitle": "بِنَاءُ الْفِعْلِ لِلْمَجْهُولِ (فُعِلَ / يُفْعَلُ)",
+          "posterImage": "/images/unit29-riyadah.svg",
+          "videoLines": [
+            {
+              "id": "u29g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "فِي الْفِعْلِ الْمَاضِي الْمَجْهُولِ نَضُمُّ أَوَّلَهُ وَنَكْسِرُ مَا قَبْلَ آخِرِهِ: فَتَحَ ← فُتِحَ، أَعْلَنَ ← أُعْلِنَ، نَظَّمَ ← نُظِّمَ.",
+              "transliteration": "Fil-fi'lil-māḍil-majhūli naḍummu awwalahu wa naksiru mā qabla ākhirihi: fataḥa → futiḥa, a'lana → u'lina, naẓẓama → nuẓẓima.",
+              "indonesian": "Pada Fi'il Madhi Majhul, kita mendhammahkan huruf awal dan mengkasrahkan huruf sebelum akhir: فَتَحَ → فُتِحَ, أَعْلَنَ → أُعْلِنَ, نَظَّمَ → نُظِّمَ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u29g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَمَّا فِي الْمُضَارِعِ الْمَجْهُولِ فَنَضُمُّ أَوَّلَهُ وَنَفْتَحُ مَا قَبْلَ آخِرِهِ: يَشْرَبُ ← يُشْرَبُ، يُمَارِسُ ← يُمَارَسُ، يَنْصَحُ ← يُنْصَحُ.",
+              "transliteration": "Ammā fil-muḍāri'il-majhūli fanaḍummu awwalahu wa naftaḥu mā qabla ākhirihi: yasyrabu → yusyrabu, yumārisu → yumārasu, yanṣaḥu → yunṣaḥu.",
+              "indonesian": "Adapun pada Fi'il Mudhari' Majhul, kita mendhammahkan huruf awal dan memfathahkan huruf sebelum akhir: يَشْرَبُ → يُشْرَبُ, يُمَارِسُ → يُمَارَسُ, يَنْصَحُ → يُنْصَحُ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u29g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَيَحِلُّ الْمَفْعُولُ بِهِ مَحَلَّ الْفَاعِلِ فَيُصْبِحُ «نَائِبَ فَاعِلٍ» مَرْفُوعًا بِالضَّمَّةِ: أُعْلِنَتِ النَّتِيجَةُ!",
+              "transliteration": "Wa yaḥillul-maf'ūlu bihi maḥallal-fā'ili fayuṣbiḥu 'nā'iba fā'ilin' marfū'an biḍ-ḍammati: u'linatin-natījatu!",
+              "indonesian": "Dan objek (Maf'ul Bih) menggantikan posisi subjek sehingga menjadi «Na'ibul Fa'il» yang marfu' dengan dhammah: أُعْلِنَتِ النَّتِيجَةُ!",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Transformasi 3 Langkah: Aktif (Ma'lum) → Pasif (Majhul)",
+          "ruleSummary": "1) Buang pelaku (Fa'il); 2) Ubah objek menjadi Na'ibul Fa'il (dhammah); 3) Ubah vokal fi'il (Madhi: U–I · Mudhari': U–A) serta sesuaikan gender (تْ / تُـ) jika Na'ibul Fa'il mu'annats.",
+          "colLeftHeader": "Aktif (Ma'lum)",
+          "colRightHeader": "Pasif (Majhul + Na'ibul Fa'il)",
+          "comparisons": [
+            {
+              "label": "Madhi (U–I)",
+              "masculine": "نَظَّمَ النَّادِي الْمُسَابَقَةَ",
+              "masculineMeaning": "Klub menyelenggarakan lomba",
+              "feminine": "نُظِّمَتِ الْمُسَابَقَةُ",
+              "feminineMeaning": "Lomba diselenggarakan (Na'ibul Fa'il ـُ)"
+            },
+            {
+              "label": "Madhi (U–I)",
+              "masculine": "أَعْلَنَ الْمُدَرِّبُ النَّتِيجَةَ",
+              "masculineMeaning": "Pelatih mengumumkan hasilnya",
+              "feminine": "أُعْلِنَتِ النَّتِيجَةُ",
+              "feminineMeaning": "Hasilnya diumumkan (أُعْلِنَتْ + ـُ)"
+            },
+            {
+              "label": "Mudhari' (U–A)",
+              "masculine": "يُمَارِسُ النَّاسُ التَّمْرِينَ",
+              "masculineMeaning": "Orang-orang mempraktikkan latihan",
+              "feminine": "يُمَارَسُ التَّمْرِينُ",
+              "feminineMeaning": "Latihan dipraktikkan (U–A + ـُ)"
+            },
+            {
+              "label": "Mudhari' (U–A)",
+              "masculine": "يَفْحَصُ الطَّبِيبُ اللَّاعِبَ",
+              "masculineMeaning": "Dokter memeriksa pemain",
+              "feminine": "يُفْحَصُ اللَّاعِبُ",
+              "feminineMeaning": "Pemain diperiksa (U–A + ـُ)"
+            }
+          ],
+          "keyTakeaway": "Jangan lupa mengubah harakat objek dari FATHAH menjadi DHAMMAH! «أَعْلَنَ النَّتِيجَةَ» (aktif) → «أُعْلِنَتِ النَّتِيجَةُ» (pasif)."
+        }
+      ]
+    },
+    {
+      "id": "u29-n4",
+      "unitId": "u29",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Transformasi Pasif Majhul",
+      "arabicTitle": "تَدْرِيبَاتُ الْمَبْنِيِّ لِلْمَجْهُولِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Ubah kalimat aktif menjadi pasif Majhul dengan harakat fi'il & Na'ibul Fa'il yang presisi.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Ubah kalimat aktif «أَعْلَنَ الْحَكَمُ النَّتِيجَةَ» menjadi kalimat pasif (Majhul) yang tepat:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أُعْلِنَتِ النَّتِيجَةُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "أُعْلِنَ النَّتِيجَةَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أَعْلَنَتِ النَّتِيجَةُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "يُعْلِنُ النَّتِيجَةَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "النَّتِيجَةُ mu'annats marfu' (Na'ibul Fa'il) → fi'il pasifnya أُعْلِنَتْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Pilih bentuk Mudhari' Majhul yang tepat (pola U–A) untuk melengkapi kalimat berikut:",
+          "arabicPrompt": "___ التَّمْرِينُ الرِّيَاضِيُّ كُلَّ صَبَاحٍ فِي النَّادِي",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "يُمَارَسُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "يُمَارِسُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "مَارَسَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "يُمَارِسَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يُمَارِسُ (aktif) → يُمَارَسُ (pasif: fathah sebelum huruf terakhir)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Manakah kalimat dengan Na'ibul Fa'il dan harakat pasif yang 100% BENAR?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "يُفْحَصُ اللَّاعِبُونَ قَبْلَ الْمُبَارَاةِ وَتُقَدَّمُ لَهُمُ النَّصَائِحُ الطِّبِّيَّةُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "يُفْحَصُ اللَّاعِبِينَ قَبْلَ الْمُبَارَاةِ" },
+            { "id": "c", "label": "Opsi C", "arabic": "نَظَّمَ الْبُطُولَةُ فِي الْمَلْعَبِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "يَشْرَبُ الْمَاءُ بَعْدَ التَّمْرِينِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اللَّاعِبُونَ marfu' dengan wawu (Na'ibul Fa'il jamak mudzakkar) + تُقَدَّمُ النَّصَائِحُ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u29-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat Pasif",
+          "prompt": "Susun kalimat pasif berikut:",
+          "sourceSentence": "Hadiah-hadiah diberikan kepada para pemenang.",
+          "audioText": "قُدِّمَتِ الْجَوَائِزُ لِلْفَائِزِينَ",
+          "correctTokens": ["قُدِّمَتِ", "الْجَوَائِزُ", "لِلْفَائِزِينَ"],
+          "distractorTokens": ["قَدَّمَ", "الْجَوَائِزَ"],
+          "grammarNote": "الْجَوَائِزُ (jamak benda = mu'annats tunggal) → قُدِّمَتْ."
+        }
+      ]
+    },
+    {
+      "id": "u29-n5",
+      "unitId": "u29",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah B1 · Ubah Aktif → Pasif Majhul",
+      "arabicTitle": "الْكِتَابَةُ: التَّحْوِيلُ مِنَ الْمَعْلُومِ إِلَى الْمَجْهُولِ",
+      "maharahLabel": "Kitabah (Transformasi Pasif)",
+      "shortDescription": "Ubah 3 kalimat aktif menjadi pasif (Majhul + Na'ibul Fa'il) memakai Keyboard Arab dengan detektor ejaan ketat.",
+      "xpReward": 40,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u29-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah B1 · 1/3 (Madhi Aktif → Pasif)",
+          "prompt": "Ubah kalimat aktif «أَعْلَنَ الْحَكَمُ النَّتِيجَةَ» menjadi PASIF (buang pelaku, jadikan النَّتِيجَةُ Na'ibul Fa'il):",
+          "audioText": "أُعْلِنَتِ النَّتِيجَةُ",
+          "indonesianHint": "Hasil telah diumumkan (perhatikan hamzah أ pada أُعْلِنَتْ & ة pada النَّتِيجَةُ)",
+          "strictSpelling": true,
+          "expectedArabic": "أُعْلِنَتِ النَّتِيجَةُ",
+          "acceptableAnswers": ["أعلنت النتيجة", "أُعْلِنَتِ النَّتِيجَةُ"],
+          "grammarNote": "أُعْلِنَتْ memakai hamzah qatha' (أ) & ت maftuhah, sedangkan النَّتِيجَةُ memakai ة marbuthah."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u29-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Kitabah B1 · 2/3 (Mudhari' Aktif → Pasif)",
+          "prompt": "Ubah kalimat aktif «يُمَارِسُ الطَّالِبُ التَّمْرِينَ كُلَّ صَبَاحٍ» menjadi PASIF (buang pelaku):",
+          "audioText": "يُمَارَسُ التَّمْرِينُ كُلَّ صَبَاحٍ",
+          "indonesianHint": "Latihan dipraktikkan setiap pagi",
+          "strictSpelling": true,
+          "expectedArabic": "يُمَارَسُ التَّمْرِينُ كُلَّ صَبَاحٍ",
+          "acceptableAnswers": ["يمارس التمرين كل صباح", "يُمَارَسُ التَّمْرِينُ كُلَّ صَبَاحٍ"],
+          "grammarNote": "يُمَارَسُ (pasif Mudhari' U–A) + التَّمْرِينُ (Na'ibul Fa'il marfu')."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u29-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Kitabah B1 · 3/3 (Berita Olahraga Pasif)",
+          "prompt": "Ubah «نَظَّمَ الْمُدِيرُ الْمُسَابَقَةَ فِي الْمَلْعَبِ» menjadi PASIF:",
+          "audioText": "نُظِّمَتِ الْمُسَابَقَةُ فِي الْمَلْعَبِ",
+          "indonesianHint": "Lomba diselenggarakan di lapangan",
+          "strictSpelling": true,
+          "expectedArabic": "نُظِّمَتِ الْمُسَابَقَةُ فِي الْمَلْعَبِ",
+          "acceptableAnswers": ["نظمت المسابقة في الملعب", "نُظِّمَتِ الْمُسَابَقَةُ فِي الْمَلْعَبِ"],
+          "grammarNote": "نُظِّمَتْ (fi'il → ت maftuhah) + الْمُسَابَقَةُ (isim mu'annats → ة marbuthah)."
+        }
+      ]
+    },
+    {
+      "id": "u29-n6",
+      "unitId": "u29",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Artikel B1 (Harakat Parsial) & Kalam Berita",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: أُسْلُوبُ الْحَيَاةِ الصِّحِّيِّ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca artikel gaya hidup sehat berharakat parsial (dengan toggle Bantuan Harakat Penuh & popover Wazan) lalu laporkan kejadian secara pasif.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u29-n6-s1",
+          "title": "Gaya Hidup Sehat dan Kebugaran Pelajar",
+          "arabicTitle": "أسلوبُ الحياةِ الصحيِّ واللياقةُ البدنيةُ",
+          "posterImage": "/images/unit29-riyadah.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar (Jadzr) + Wazan, atau tekan «Bantuan Harakat Penuh» di kanan.",
+          "partialHarakatNote": "Mode Baca Level B1: Teks artikel ditampilkan dengan harakat parsial (penanda pasif & i'rab inti). Gunakan tombol «Bantuan Harakat Penuh» bila perlu memeriksa seluruh harakat.",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u29p1",
+              "speaker": "Artikel Kesehatan · Paragraf 1",
+              "fullArabic": "تُعَدُّ الرِّيَاضَةُ الْمُنْتَظِمَةُ أَسَاسًا لِلصِّحَّةِ الْجَيِّدَةِ؛ فَبِهَا يُقَوَّى الْقَلْبُ وَتُنَشَّطُ الدَّوْرَةُ الدَّمَوِيَّةُ.",
+              "textPartial": "تُعَدُّ الرياضةُ المنتظمةُ أساسًا للصحةِ الجيدةِ؛ فبها يُقوَّى القلبُ وتُنشَّطُ الدورةُ الدمويةُ.",
+              "textFull": "تُعَدُّ الرِّيَاضَةُ الْمُنْتَظِمَةُ أَسَاسًا لِلصِّحَّةِ الْجَيِّدَةِ؛ فَبِهَا يُقَوَّى الْقَلْبُ وَتُنَشَّطُ الدَّوْرَةُ الدَّمَوِيَّةُ.",
+              "fullIndonesian": "Olahraga teratur dianggap sebagai dasar kesehatan yang baik; dengannya jantung dikuatkan dan peredaran darah diaktifkan.",
+              "words": [
+                { "arabic": "تُعَدُّ", "arabicFull": "تُعَدُّ", "transliteration": "tu'addu", "meaning": "dianggap / terhitung", "grammarTag": "Mudhari' Majhul", "root": "ع-د-د", "wazan": "يُفْعَلُ", "pos": "Fi'il Mudhari' Majhul" },
+                { "arabic": "الرياضةُ", "arabicFull": "الرِّيَاضَةُ", "transliteration": "ar-riyāḍatu", "meaning": "olahraga", "grammarTag": "Na'ibul Fa'il", "root": "ر-و-ض", "wazan": "فِعَالَةٌ", "pos": "Isim / Mashdar" },
+                { "arabic": "المنتظمةُ", "arabicFull": "الْمُنْتَظِمَةُ", "transliteration": "al-muntaẓimatu", "meaning": "yang teratur", "grammarTag": "Na'at", "root": "ن-ظ-م", "wazan": "مُفْتَعِلَةٌ", "pos": "Isim Fa'il Mazid" },
+                { "arabic": "أساسًا", "arabicFull": "أَسَاسًا", "transliteration": "asāsan", "meaning": "dasar / fondasi", "grammarTag": "Maf'ul Bih Tsani", "root": "أ-س-س", "wazan": "فَعَالٌ", "pos": "Isim" },
+                { "arabic": "للصحةِ", "arabicFull": "لِلصِّحَّةِ", "transliteration": "liṣ-ṣiḥḥati", "meaning": "bagi kesehatan", "grammarTag": "Jarr-Majrur", "root": "ص-ح-ح", "wazan": "فِعْلَةٌ", "pos": "Mashdar" },
+                { "arabic": "الجيدةِ؛", "arabicFull": "الْجَيِّدَةِ؛", "transliteration": "al-jayyidati", "meaning": "yang baik", "grammarTag": "Na'at", "root": "ج-و-د", "wazan": "فَيْعِلَةٌ", "pos": "Sifat" },
+                { "arabic": "يُقوَّى", "arabicFull": "يُقَوَّى", "transliteration": "yuqawwā", "meaning": "dikuatkan", "grammarTag": "Mudhari' Majhul", "root": "ق-و-ي", "wazan": "يُفَعَّلُ", "pos": "Fi'il Mudhari' Majhul" },
+                { "arabic": "القلبُ", "arabicFull": "الْقَلْبُ", "transliteration": "al-qalbu", "meaning": "jantung", "grammarTag": "Na'ibul Fa'il", "root": "ق-ل-ب", "wazan": "فَعْلٌ", "pos": "Isim" },
+                { "arabic": "وتُنشَّطُ", "arabicFull": "وَتُنَشَّطُ", "transliteration": "wa tunasysyaṭu", "meaning": "dan diaktifkan", "grammarTag": "Mudhari' Majhul", "root": "ن-ش-ط", "wazan": "يُفَعَّلُ", "pos": "Fi'il Mudhari' Majhul" },
+                { "arabic": "الدورةُ الدمويةُ.", "arabicFull": "الدَّوْرَةُ الدَّمَوِيَّةُ.", "transliteration": "ad-dauratud-damawiyyatu", "meaning": "peredaran darah", "grammarTag": "Na'ibul Fa'il", "root": "د-و-ر", "wazan": "فَعْلَةٌ", "pos": "Isim + Na'at" }
+              ]
+            },
+            {
+              "id": "u29p2",
+              "speaker": "Artikel Kesehatan · Paragraf 2",
+              "fullArabic": "فِي الْمَدَارِسِ الْحَدِيثَةِ تُنَظَّمُ أَنْشِطَةٌ رِيَاضِيَّةٌ مُتَنَوِّعَةٌ، وَيُقَدَّمُ لِلطُّلَّابِ طَعَامٌ صِحِّيٌّ مُتَوَازِنٌ.",
+              "textPartial": "في المدارسِ الحديثةِ تُنظَّمُ أنشطةٌ رياضيةٌ متنوعةٌ، ويُقدَّمُ للطلابِ طعامٌ صحيٌّ متوازنٌ.",
+              "textFull": "فِي الْمَدَارِسِ الْحَدِيثَةِ تُنَظَّمُ أَنْشِطَةٌ رِيَاضِيَّةٌ مُتَنَوِّعَةٌ، وَيُقَدَّمُ لِلطُّلَّابِ طَعَامٌ صِحِّيٌّ مُتَوَازِنٌ.",
+              "fullIndonesian": "Di sekolah-sekolah modern diselenggarakan beragam aktivitas olahraga, dan disajikan makanan sehat seimbang bagi para siswa.",
+              "words": [
+                { "arabic": "في المدارسِ", "arabicFull": "فِي الْمَدَارِسِ", "transliteration": "fil-madārisi", "meaning": "di sekolah-sekolah", "grammarTag": "Jarr-Majrur", "root": "د-ر-س", "wazan": "مَفَاعِلُ", "pos": "Jamak Taksir" },
+                { "arabic": "الحديثةِ", "arabicFull": "الْحَدِيثَةِ", "transliteration": "al-ḥadītsati", "meaning": "yang modern", "grammarTag": "Na'at", "root": "ح-د-ث", "wazan": "فَعِيلَةٌ", "pos": "Sifat" },
+                { "arabic": "تُنظَّمُ", "arabicFull": "تُنَظَّمُ", "transliteration": "tunaẓẓamu", "meaning": "diselenggarakan", "grammarTag": "Mudhari' Majhul", "root": "ن-ظ-م", "wazan": "يُفَعَّلُ", "pos": "Fi'il Mudhari' Majhul" },
+                { "arabic": "أنشطةٌ", "arabicFull": "أَنْشِطَةٌ", "transliteration": "ansyiṭatun", "meaning": "aktivitas-aktivitas", "grammarTag": "Na'ibul Fa'il", "root": "ن-ش-ط", "wazan": "أَفْعِلَةٌ", "pos": "Jamak Taksir" },
+                { "arabic": "متنوعةٌ،", "arabicFull": "مُتَنَوِّعَةٌ،", "transliteration": "mutanawwi'atun", "meaning": "yang beragam", "grammarTag": "Na'at", "root": "ن-و-ع", "wazan": "مُتَفَعِّلَةٌ", "pos": "Isim Fa'il Mazid" },
+                { "arabic": "ويُقدَّمُ", "arabicFull": "وَيُقَدَّمُ", "transliteration": "wa yuqaddamu", "meaning": "dan disajikan", "grammarTag": "Mudhari' Majhul", "root": "ق-د-م", "wazan": "يُفَعَّلُ", "pos": "Fi'il Mudhari' Majhul" },
+                { "arabic": "للطلابِ", "arabicFull": "لِلطُّلَّابِ", "transliteration": "liṭ-ṭullābi", "meaning": "kepada para siswa", "grammarTag": "Jarr-Majrur", "root": "ط-ل-ب", "wazan": "فُعَّالٌ", "pos": "Jamak Taksir" },
+                { "arabic": "طعامٌ", "arabicFull": "طَعَامٌ", "transliteration": "ṭa'āmun", "meaning": "makanan", "grammarTag": "Na'ibul Fa'il", "root": "ط-ع-م", "wazan": "فَعَالٌ", "pos": "Isim" },
+                { "arabic": "متوازنٌ.", "arabicFull": "مُتَوَازِنٌ.", "transliteration": "mutawāzinun", "meaning": "yang seimbang", "grammarTag": "Na'at", "root": "و-ز-ن", "wazan": "مُتَفَاعِلٌ", "pos": "Isim Fa'il Mazid" }
+              ]
+            },
+            {
+              "id": "u29p3",
+              "speaker": "Artikel Kesehatan · Paragraf 3",
+              "fullArabic": "وَقَدْ أُثْبِتَ عِلْمِيًّا أَنَّ النَّوْمَ الْكَافِيَ يُجَدِّدُ الطَّاقَةَ وَيَحْمِي الْإِنْسَانَ مِنَ الْأَمْرَاضِ.",
+              "textPartial": "وقد أُثبِتَ علميًّا أن النومَ الكافيَ يُجدِّدُ الطاقةَ ويحمي الإنسانَ من الأمراضِ.",
+              "textFull": "وَقَدْ أُثْبِتَ عِلْمِيًّا أَنَّ النَّوْمَ الْكَافِيَ يُجَدِّدُ الطَّاقَةَ وَيَحْمِي الْإِنْسَانَ مِنَ الْأَمْرَاضِ.",
+              "fullIndonesian": "Dan telah dibuktikan secara ilmiah bahwa tidur yang cukup memperbarui energi dan melindungi manusia dari penyakit.",
+              "words": [
+                { "arabic": "أُثبِتَ", "arabicFull": "أُثْبِتَ", "transliteration": "utsbita", "meaning": "telah dibuktikan", "grammarTag": "Madhi Majhul", "root": "ث-ب-ت", "wazan": "أُفْعِلَ", "pos": "Fi'il Madhi Majhul" },
+                { "arabic": "علميًّا", "arabicFull": "عِلْمِيًّا", "transliteration": "'ilmiyyan", "meaning": "secara ilmiah", "grammarTag": "Manshub", "root": "ع-ل-م", "wazan": "فِعْلِيًّا", "pos": "Isim Nisbah" },
+                { "arabic": "النومَ الكافيَ", "arabicFull": "النَّوْمَ الْكَافِيَ", "transliteration": "an-naumal-kāfiya", "meaning": "tidur yang cukup", "grammarTag": "Isim Anna", "root": "ن-و-م", "wazan": "فَعْلٌ", "pos": "Mashdar + Na'at" },
+                { "arabic": "يُجدِّدُ", "arabicFull": "يُجَدِّدُ", "transliteration": "yujaddidu", "meaning": "memperbarui", "grammarTag": "Mudhari' Mazid", "root": "ج-د-د", "wazan": "يُفَعِّلُ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "الطاقةَ", "arabicFull": "الطَّاقَةَ", "transliteration": "aṭ-ṭāqata", "meaning": "energi / tenaga", "grammarTag": "Maf'ul Bih", "root": "ط-و-ق", "wazan": "فَعْلَةٌ", "pos": "Isim" },
+                { "arabic": "ويحمي", "arabicFull": "وَيَحْمِي", "transliteration": "wa yaḥmī", "meaning": "dan melindungi", "grammarTag": "Mudhari'", "root": "ح-م-ي", "wazan": "يَفْعِلُ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "من الأمراضِ.", "arabicFull": "مِنَ الْأَمْرَاضِ.", "transliteration": "minal-amrāḍi", "meaning": "dari penyakit-penyakit", "grammarTag": "Jarr-Majrur", "root": "م-ر-ض", "wazan": "أَفْعَالٌ", "pos": "Jamak Taksir" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang telah dibuktikan secara ilmiah (أُثْبِتَ عِلْمِيًّا) menurut paragraf terakhir?",
+            "options": [
+              { "id": "a", "label": "Tidur yang cukup memperbarui energi dan melindungi tubuh dari penyakit" },
+              { "id": "b", "label": "Berolahraga hanya bermanfaat pada musim dingin saja" },
+              { "id": "c", "label": "Makanan cepat saji lebih baik daripada gizi seimbang" },
+              { "id": "d", "label": "Sekolah modern tidak membutuhkan kegiatan olahraga" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "أُثْبِتَ عِلْمِيًّا (Madhi Majhul dari أَثْبَتَ) = telah dibuktikan secara ilmiah."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u29-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Laporkan berita kejuaraan olahraga memakai pola pasif Madhi:",
+          "arabicPhrase": "نُظِّمَتِ الْمُسَابَقَةُ فِي الْمَلْعَبِ، وَأُعْلِنَتِ النَّتِيجَةُ صَبَاحًا",
+          "transliteration": "Nuẓẓimatil-musābaqatu fil-mal'abi, wa u'linatin-natījatu ṣabāḥan",
+          "indonesianMeaning": "Lomba telah diselenggarakan di lapangan, dan hasilnya diumumkan pada pagi hari",
+          "acceptableNormalized": ["نظمت المسابقة في الملعب", "واعلنت النتيجة صباحا", "نظمت المسابقة"],
+          "grammarNote": "Perjelas bunyi dhammah awal pada نُظِّمَتْ (nuẓẓimat) dan أُعْلِنَتْ (u'linat)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u29-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Sampaikan anjuran kesehatan memakai pasif Mudhari':",
+          "arabicPhrase": "يُمَارَسُ التَّمْرِينُ كُلَّ يَوْمٍ وَيُنْصَحُ بِشُرْبِ الْمَاءِ النَّقِيِّ",
+          "transliteration": "Yumārasut-tamrīnu kulla yaumin wa yunṣaḥu bisyurbil-mā'in-naqiyyi",
+          "indonesianMeaning": "Latihan olahraga dipraktikkan setiap hari dan dianjurkan minum air murni",
+          "acceptableNormalized": ["يمارس التمرين كل يوم", "وينصح بشرب الماء النقي", "ينصح بشرب"],
+          "grammarNote": "Bunyi U–A pada يُمَارَسُ dan يُنْصَحُ langsung menandakan makna pasif bagi pendengar."
+        }
+      ]
+    },
+    {
+      "id": "u29-n7",
+      "unitId": "u29",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 29 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٢٩",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 29 tanpa hint. Skor ≥80% membuka Unit 30 (Pendidikan & Universitas).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan laporan berita olahraga tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "قُدِّمَتِ الْجَوَائِزُ لِلْفَائِزِينَ بَعْدَ أَنْ أُعْلِنَتِ النَّتِيجَةُ فِي الْمَلْعَبِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Hadiah-hadiah diberikan kepada para pemenang setelah hasil diumumkan di lapangan" },
+            { "id": "b", "label": "Pelatih menunda latihan pagi karena lapangan sedang diperbaiki" },
+            { "id": "c", "label": "Dokter melarang para pemain minum air dingin" },
+            { "id": "d", "label": "Para pelajar mendaftar di perpustakaan sebelum lomba dimulai" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قُدِّمَتِ الْجَوَائِزُ (diberikan) + أُعْلِنَتِ النَّتِيجَةُ (diumumkan)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u29-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Pasif Majhul & Na'ibul Fa'il",
+          "prompt": "Pilih kalimat dengan bentuk Fi'il Mabni lil-Majhul (Madhi U–I & Mudhari' U–A) yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "نُظِّمَتِ الْبُطُولَةُ بِنَجَاحٍ، وَيُمَارَسُ التَّمْرِينُ كُلَّ صَبَاحٍ" },
+            { "id": "b", "label": "Opsi B", "arabic": "نُظِّمَ الْبُطُولَةَ بِنَجَاحٍ، وَيُمَارِسُ التَّمْرِينَ كُلَّ صَبَاحٍ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أَعْلَنَتِ النَّتِيجَةُ، وَيَنْصَحُ بِشُرْبِ الْمَاءِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "فَتَحَ الْمَلْعَبُ وَقَدَّمَ الْجَوَائِزُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نُظِّمَتِ الْبُطُولَةُ (U–I + Na'ibul Fa'il ـُ) dan يُمَارَسُ التَّمْرِينُ (U–A + Na'ibul Fa'il ـُ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u29-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Transformasi Pasif",
+          "prompt": "Ubah kalimat aktif «أَعْلَنَ الْحَكَمُ النَّتِيجَةَ» menjadi kalimat PASIF tanpa petunjuk:",
+          "audioText": "أُعْلِنَتِ النَّتِيجَةُ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "أُعْلِنَتِ النَّتِيجَةُ",
+          "acceptableAnswers": ["أعلنت النتيجة", "أُعْلِنَتِ النَّتِيجَةُ"],
+          "grammarNote": "أُعْلِنَتِ النَّتِيجَةُ — Hamzah أ pada أُعْلِنَتْ + Na'ibul Fa'il النَّتِيجَةُ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u29-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan ungkapan kesehatan dan anjuran pasif berikut:",
+          "arabicPhrase": "الْعَقْلُ السَّلِيمُ فِي الْجِسْمِ السَّلِيمِ، وَيُنْصَحُ بِالرِّيَاضَةِ الْمُنْتَظِمَةِ",
+          "transliteration": "Al-'aqlus-salīmu fil-jismis-salīmi, wa yunṣaḥu bir-riyāḍatil-muntaẓimati",
+          "indonesianMeaning": "Akal sehat dalam tubuh sehat, dan dianjurkan berolahraga secara teratur",
+          "hideHints": true,
+          "acceptableNormalized": ["العقل السليم في الجسم السليم", "وينصح بالرياضة المنتظمة", "ينصح بالرياضة"],
+          "grammarNote": "Mumtaz! Unit 29 tuntas dan Unit 30 (Pendidikan & Universitas) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

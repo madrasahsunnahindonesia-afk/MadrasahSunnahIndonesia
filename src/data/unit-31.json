@@ -1,0 +1,713 @@
+{
+  "unitId": "u31",
+  "unitNumber": 31,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "الْإِعْلَامُ وَالتِّقْنِيَّةُ",
+  "indonesianTitle": "Media & Teknologi",
+  "guidebook": {
+    "unitId": "u31",
+    "arabicTitle": "الْإِعْلَامُ وَالتِّقْنِيَّةُ",
+    "indonesianTitle": "Panduan Unit 31 · Media & Teknologi (Level B1)",
+    "overview": "Unit 31 membawa Anda ke ranah podcast teknologi, berita digital, dan etika gawai melalui 5 wazan Fi'il Tsulatsi Mazid 2–3 huruf: اِنْفَعَلَ (refleksif/ter-), اِفْتَعَلَ (upaya/terjadi: اِنْتَشَرَ، اِخْتَرَعَ), تَفَعَّلَ (bertahap: تَطَوَّرَ، تَعَلَّمَ), تَفَاعَلَ (saling: تَوَاصَلَ، تَبَادَلَ), dan اِسْتَفْعَلَ (meminta/memanfaatkan: اِسْتَخْدَمَ، اِسْتَفَادَ).",
+    "phrases": [
+      {
+        "arabic": "انْتَشَرَتِ التِّقْنِيَّةُ الرَّقْمِيَّةُ وَتَطَوَّرَتْ وَسَائِلُ الْإِعْلَامِ",
+        "transliteration": "Intasyaratit-tiqniyyatur-raqmiyyatu wa taṭawwarat wasā'ilul-i'lāmi",
+        "indonesian": "Teknologi digital telah tersebar luas dan media massa telah berkembang",
+        "usage": "اِنْتَشَرَ (wazan اِفْتَعَلَ · Washal ا) + تَطَوَّرَ (wazan تَفَعَّلَ = berkembang bertahap)"
+      },
+      {
+        "arabic": "يَسْتَخْدِمُ الطُّلَّابُ التَّطْبِيقَاتِ التَّعْلِيمِيَّةَ وَيَسْتَفِيدُونَ مِنْهَا",
+        "transliteration": "Yastakhdimuṭ-ṭullābut-taṭbīqātit-ta'līmiyyata wa yastafīdūna minhā",
+        "indonesian": "Para pelajar menggunakan aplikasi edukasi dan mengambil manfaat darinya",
+        "usage": "اِسْتَخْدَمَ – يَسْتَخْدِمُ & اِسْتَفَادَ – يَسْتَفِيدُ (wazan اِسْتَفْعَلَ = menggunakan / mengambil manfaat)"
+      },
+      {
+        "arabic": "يَتَوَاصَلُ النَّاسُ عَبْرَ الشَّبَكَةِ وَيَتَبَادَلُونَ الْأَخْبَارَ بِسُرْعَةٍ",
+        "transliteration": "Yatawāṣalun-nāsu 'abrasy-syabakati wa yatabādalūnal-akhbāra bisur'atin",
+        "indonesian": "Orang-orang saling berkomunikasi melalui jaringan internet dan bertukar berita dengan cepat",
+        "usage": "تَوَاصَلَ & تَبَادَلَ (wazan تَفَاعَلَ = saling berkomunikasi / saling bertukar)"
+      },
+      {
+        "arabic": "انْفَتَحَ الْعَالَمُ عَلَى الْمَعْرِفَةِ بِفَضْلِ الْمَكْتَبَاتِ الرَّقْمِيَّةِ",
+        "transliteration": "Infataḥal-'ālamu 'alal-ma'rifati bifaḍlil-maktabātir-raqmiyyati",
+        "indonesian": "Dunia terbuka lebar terhadap pengetahuan berkat perpustakaan digital",
+        "usage": "اِنْفَتَحَ (wazan اِنْفَعَلَ dari ف-ت-ح = terbuka dengan sendirinya / muthawa'ah)"
+      },
+      {
+        "arabic": "يَجِبُ التَّثَبُّتُ مِنَ الْأَخْبَارِ قَبْلَ نَشْرِهَا فِي وَسَائِلِ التَّوَاصُلِ",
+        "transliteration": "Yajibut-tatsabbutu minal-akhbāri qabla nasyrihā fī wasā'ilit-tawāṣuli",
+        "indonesian": "Wajib memverifikasi kebenaran berita sebelum menyebarkannya di media sosial",
+        "usage": "التَّثَبُّتُ (Mashdar تَفَعُّلٌ) = verifikasi/tabayyun"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Mazid 2–3 Huruf (اِنْفَعَلَ · اِفْتَعَلَ · تَفَعَّلَ · تَفَاعَلَ · اِسْتَفْعَلَ)",
+      "explanation": "Lima wazan ini merupakan tulang punggung bahasa berita, teknologi, dan opini Arab modern! Perhatikan 2 ciri penting: (1) Wazan yang diawali alif (اِنْفَعَلَ، اِفْتَعَلَ، اِسْتَفْعَلَ) SELALU memakai Hamzah Washal (ا polos tanpa tanda ء — jangan menulis إِسْتَخْدَمَ!); (2) Awalan Mudhari' seluruh Mazid 2–3 huruf berharakat FATHAH «يَـ» (يَنْتَشِرُ، يَتَطَوَّرُ، يَسْتَخْدِمُ), bukan dhammah.",
+      "colLeftHeader": "Wazan & Nuansa Makna",
+      "colRightHeader": "Contoh Media & Teknologi + Mudhari'",
+      "rows": [
+        {
+          "label": "اِنْفَعَلَ (Muthawa'ah / Ter-)",
+          "masculine": "فَتَحَ ← اِنْفَتَحَ · كَسَرَ ← اِنْكَسَرَ",
+          "masculineMeaning": "terbuka · pecah (Washal ا)",
+          "feminine": "يَنْفَتِحُ الْعَالَمُ عَلَى الْعِلْمِ",
+          "feminineMeaning": "Dunia terbuka terhadap ilmu"
+        },
+        {
+          "label": "اِفْتَعَلَ (Upaya / Tersebar)",
+          "masculine": "نَشَرَ ← اِنْتَشَرَ · خَرَعَ ← اِخْتَرَعَ",
+          "masculineMeaning": "tersebar · menciptakan (Washal ا)",
+          "feminine": "يَخْتَرِعُ الْمُهَنْدِسُ بَرْنَامَجًا",
+          "feminineMeaning": "Insinyur menciptakan program"
+        },
+        {
+          "label": "تَفَعَّلَ (Bertahap / Refleksif)",
+          "masculine": "طَوَّرَ ← تَطَوَّرَ · عَلَّمَ ← تَعَلَّمَ",
+          "masculineMeaning": "berkembang · belajar",
+          "feminine": "تَتَطَوَّرُ التِّقْنِيَّةُ سَرِيعًا",
+          "feminineMeaning": "Teknologi berkembang cepat"
+        },
+        {
+          "label": "تَفَاعَلَ & اِسْتَفْعَلَ (Saling / Pakai)",
+          "masculine": "تَوَاصَلَ – يَتَوَاصَلُ (saling hubung)",
+          "masculineMeaning": "تَفَاعَلَ: interaksi banyak pihak",
+          "feminine": "اِسْتَخْدَمَ – يَسْتَخْدِمُ (memakai)",
+          "feminineMeaning": "اِسْتَفْعَلَ: meminta/memanfaatkan (Washal ا)"
+        }
+      ],
+      "memoryTip": "Ingat aturan Hamzah Washal B1: Semua fi'il 5 huruf (اِنْفَعَلَ، اِفْتَعَلَ) & 6 huruf (اِسْتَفْعَلَ) ditulis dengan alif POLOS (انْتَشَرَ، اخْتَرَعَ، اسْتَخْدَمَ، اسْتَفَادَ) tanpa tanda hamzah!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 31 (Ta'bir B1 · Ringkasan Berita Teknologi)",
+      "letters": ["انْتَشَرَ", "تَطَوَّرَ", "تَوَاصَلَ", "اسْتَخْدَمَ"],
+      "joinExample": "تَطَوَّرَتِ التِّقْنِيَّةُ وَانْتَشَرَتِ التَّطْبِيقَاتُ. نَسْتَخْدِمُهَا لِنَتَعَلَّمَ وَنَتَوَاصَلَ بِوَعْيٍ.",
+      "note": "Ringkas berita teknologi & etika gawai dalam 4 kalimat memakai wazan Mazid 2–3 huruf via TabirEditor dengan checklist otomatis."
+    },
+    "culturalNote": "Istilah-istilah teknologi modern dalam Bahasa Arab Fusha dibangun secara kreatif dari wazan klasik: تَطْبِيقٌ (aplikasi · تَفْعِيل), اِتِّصَالَاتٌ (telekomunikasi · اِفْتِعَال), dan مِحْوَرٌ رَقْمِيٌّ (platform digital)."
+  },
+  "nodes": [
+    {
+      "id": "u31-n1",
+      "unitId": "u31",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Podcast #1 · Teknologi & Media Modern",
+      "arabicTitle": "الِاسْتِمَاعُ: بُودْكَاسْت التِّقْنِيَّةِ وَالْإِعْلَامِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak rekaman podcast teknologi & etika gawai yang kaya Fi'il Mazid 2–3 huruf + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u31-n1-s1",
+          "badge": "Adegan Podcast #1 · Istima' B1",
+          "title": "Podcast Teknologi Pendidikan & Etika Media",
+          "subtitle": "Perhatikan wazan تَطَوَّرَتْ، انْتَشَرَتْ، يَتَوَاصَلُ، يَسْتَخْدِمُ، dan يَسْتَفِيدُ.",
+          "posterImage": "/images/unit31-tiqniyah.svg",
+          "durationLabel": "1:08",
+          "dialogLines": [
+            {
+              "id": "u31d1",
+              "speaker": "Host Podcast (الْمُقَدِّمُ)",
+              "speakerRole": "male",
+              "arabic": "مَرْحَبًا بِكُمْ فِي حَلْقَةٍ جَدِيدَةٍ! لَقَدْ تَطَوَّرَتِ التِّقْنِيَّةُ وَانْتَشَرَتِ الْهَوَاتِفُ الذَّكِيَّةُ فِي كُلِّ بَيْتٍ.",
+              "transliteration": "Marḥaban bikum fī ḥalqatin jadīdatin! Laqad taṭawwaratit-tiqniyyatu wantasyaratil-hawātifudz-dzakiyyatu fī kulli baitin.",
+              "indonesian": "Selamat datang di episode baru! Sungguh teknologi telah berkembang dan ponsel pintar tersebar di setiap rumah.",
+              "durationSec": 6,
+              "highlightToken": "تَطَوَّرَتِ"
+            },
+            {
+              "id": "u31d2",
+              "speaker": "Narasumber (الضَّيْفَةُ)",
+              "speakerRole": "female",
+              "arabic": "صَحِيحٌ، فَالْيَوْمَ نَتَوَاصَلُ عَبْرَ الْإِنْتَرْنِت وَنَسْتَخْدِمُ التَّطْبِيقَاتِ الرَّقْمِيَّةَ لِتَعَلُّمِ اللُّغَاتِ وَالْعُلُومِ.",
+              "transliteration": "Ṣaḥīḥun, fal-yauma natawāṣalu 'abral-intarnit wa nastakhdimut-taṭbīqātir-raqmiyyata lita'allumil-lughāti wal-'ulūmi.",
+              "indonesian": "Benar, hari ini kita saling berkomunikasi lewat internet dan menggunakan aplikasi digital untuk belajar bahasa dan ilmu.",
+              "durationSec": 6,
+              "highlightToken": "نَسْتَخْدِمُ"
+            },
+            {
+              "id": "u31d3",
+              "speaker": "Host Podcast (الْمُقَدِّمُ)",
+              "speakerRole": "male",
+              "arabic": "وَلٰكِنْ مَا أَكْبَرُ تَحَدٍّ يُوَاجِهُ الشَّبَابَ مَعَ وَسَائِلِ التَّوَاصُلِ الِاجْتِمَاعِيِّ؟",
+              "transliteration": "Wa lākin mā akbaru taḥaddin yuwājihusy-syabāba ma'a wasā'ilit-tawāṣulil-ijtimā'iyyi?",
+              "indonesian": "Tetapi apa tantangan terbesar yang dihadapi kaum muda bersama media sosial?",
+              "durationSec": 5,
+              "highlightToken": "تَحَدٍّ"
+            },
+            {
+              "id": "u31d4",
+              "speaker": "Narasumber (الضَّيْفَةُ)",
+              "speakerRole": "female",
+              "arabic": "تَضْيِيعُ الْوَقْتِ وَالْأَخْبَارُ الْكَاذِبَةُ! لِذٰلِكَ يَجِبُ أَنْ نَتَثَبَّتَ قَبْلَ النَّشْرِ وَنَسْتَفِيدَ مِنَ التِّقْنِيَّةِ بِاعْتِدَالٍ.",
+              "transliteration": "Taḍyī'ul-waqti wal-akhbārul-kādzibatu! Lidzālika yajibu an natatsabbata qablan-nasyri wa nastafīda minat-tiqniyyati bi'tidālin.",
+              "indonesian": "Membuang waktu dan berita palsu! Karena itu kita wajib memverifikasi sebelum menyebarkan dan memanfaatkan teknologi secara seimbang.",
+              "durationSec": 6,
+              "highlightToken": "نَسْتَفِيدَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa dua tantangan terbesar media sosial yang disebut narasumber podcast?",
+          "arabicPrompt": "تَضْيِيعُ الْوَقْتِ وَالْأَخْبَارُ الْكَاذِبَةُ",
+          "audioText": "أَكْبَرُ تَحَدٍّ هُوَ تَضْيِيعُ الْوَقْتِ وَالْأَخْبَارُ الْكَاذِبَةُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Membuang waktu dan penyebaran berita palsu (hoaks)" },
+            { "id": "b", "label": "Mahalnya harga buku cetak di toko kampus" },
+            { "id": "c", "label": "Kurangnya lapangan olahraga di desa" },
+            { "id": "d", "label": "Terlambatnya jadwal kereta malam" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْأَخْبَارُ الْكَاذِبَةُ = berita palsu/hoaks; التَّثَبُّتُ = verifikasi (wazan تَفَعُّل).",
+          "weakWordRef": {
+            "id": "ww-u31-istakhdama",
+            "unitId": "u31",
+            "arabic": "اسْتَخْدَمَ – يَسْتَخْدِمُ",
+            "transliteration": "istakhdama – yastakhdimu",
+            "meaning": "menggunakan / memakai (اِسْتَفْعَلَ)",
+            "grammarNote": "Wazan اِسْتَفْعَلَ memakai Hamzah Washal (ا polos tanpa tanda ء).",
+            "distractorMeanings": [
+              "terbuka dengan sendirinya",
+              "mengumumkan hasil lomba",
+              "mengajar di universitas"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa solusi yang disarankan narasumber terkait penggunaan teknologi?",
+          "arabicPrompt": "أَنْ نَتَثَبَّتَ قَبْلَ النَّشْرِ وَنَسْتَفِيدَ مِنَ التِّقْنِيَّةِ بِاعْتِدَالٍ",
+          "audioText": "يَجِبُ أَنْ نَتَثَبَّتَ قَبْلَ النَّشْرِ وَنَسْتَفِيدَ مِنَ التِّقْنِيَّةِ بِاعْتِدَالٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Memverifikasi berita sebelum dibagikan dan memanfaatkan teknologi secara seimbang" },
+            { "id": "b", "label": "Meninggalkan seluruh perangkat belajar digital selamanya" },
+            { "id": "c", "label": "Membagikan setiap berita secepat mungkin tanpa dibaca" },
+            { "id": "d", "label": "Menggunakan gawai sepanjang malam tanpa istirahat" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَتَثَبَّتَ (تَفَعَّلَ) dan نَسْتَفِيدَ (اِسْتَفْعَلَ) manshub setelah أَنْ.",
+          "weakWordRef": {
+            "id": "ww-u31-tawasala",
+            "unitId": "u31",
+            "arabic": "تَوَاصَلَ – يَتَوَاصَلُ",
+            "transliteration": "tawāṣala – yatawāṣalu",
+            "meaning": "saling berkomunikasi (تَفَاعَلَ)",
+            "grammarNote": "Wazan تَفَاعَلَ menandakan hubungan dua arah; mashdar-nya التَّوَاصُلُ.",
+            "distractorMeanings": [
+              "memecahkan gelas",
+              "menanam pepohonan",
+              "mengumpulkan sampah"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u31-n2",
+      "unitId": "u31",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Digital & Susun Mazid 2–3 Huruf",
+      "arabicTitle": "الْمُفْرَدَاتُ الرَّقْمِيَّةُ وَالْمَزِيدُ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata media digital & susun kalimat berwazan اِنْفَعَلَ، اِفْتَعَلَ، تَفَعَّلَ، تَفَاعَلَ، اِسْتَفْعَلَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "اخْتَرَعَ الْعُلَمَاءُ أَجْهِزَةً ذَكِيَّةً تُسَهِّلُ الْعَمَلَ",
+          "audioText": "اخْتَرَعَ الْعُلَمَاءُ أَجْهِزَةً ذَكِيَّةً تُسَهِّلُ الْعَمَلَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Para ilmuwan menciptakan perangkat pintar yang memudahkan pekerjaan" },
+            { "id": "b", "label": "Para pedagang menjual buah-buahan segar di pasar pagi" },
+            { "id": "c", "label": "Para atlet berlari mengelilingi stadion sekolah" },
+            { "id": "d", "label": "Para tamu menikmati kopi Arab dan kurma" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اخْتَرَعَ (wazan اِفْتَعَلَ = menciptakan/menemukan inovasi; Hamzah Washal ا).",
+          "weakWordRef": {
+            "id": "ww-u31-ikhtaraa",
+            "unitId": "u31",
+            "arabic": "اخْتَرَعَ – يَخْتَرِعُ",
+            "transliteration": "ikhtara'a – yakhtari'u",
+            "meaning": "menciptakan / menemukan (اِفْتَعَلَ)",
+            "grammarNote": "Wazan اِفْتَعَلَ (5 huruf) memakai Hamzah Washal ا polos.",
+            "distractorMeanings": [
+              "menghapus data",
+              "menyewa rumah",
+              "membayar tagihan"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan kalimat berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "انْفَتَحَتْ أَبْوَابُ الْمَعْرِفَةِ أَمَامَ الْبَاحِثِينَ",
+          "audioText": "انْفَتَحَتْ أَبْوَابُ الْمَعْرِفَةِ أَمَامَ الْبَاحِثِينَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pintu-pintu pengetahuan terbuka lebar di hadapan para peneliti" },
+            { "id": "b", "label": "Pintu perpustakaan ditutup lebih awal hari Jumat" },
+            { "id": "c", "label": "Para mahasiswa mendaftar lima mata kuliah baru" },
+            { "id": "d", "label": "Berita olahraga diumumkan di radio nasional" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "انْفَتَحَ (wazan اِنْفَعَلَ = terbuka dengan sendirinya; muthawa'ah dari فَتَحَ).",
+          "weakWordRef": {
+            "id": "ww-u31-infataha",
+            "unitId": "u31",
+            "arabic": "انْفَتَحَ / انْتَشَرَ",
+            "transliteration": "infataḥa / intasyara",
+            "meaning": "terbuka (اِنْفَعَلَ) / tersebar luas (اِفْتَعَلَ)",
+            "grammarNote": "Bedakan: اِنْفَتَحَ (akar ف-ت-ح → اِنْفَعَلَ) vs اِنْتَشَرَ (akar ن-ش-ر → اِفْتَعَلَ!).",
+            "distractorMeanings": [
+              "mengajar / mengumumkan",
+              "mencari / meminjam",
+              "menulis / membaca"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u31-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · اِسْتَفْعَلَ",
+          "prompt": "Susun kalimat berikut memakai wazan اِسْتَفْعَلَ:",
+          "sourceSentence": "Para pelajar menggunakan teknologi untuk belajar bahasa.",
+          "audioText": "يَسْتَخْدِمُ الطُّلَّابُ التِّقْنِيَّةَ لِتَعَلُّمِ اللُّغَاتِ",
+          "correctTokens": ["يَسْتَخْدِمُ", "الطُّلَّابُ", "التِّقْنِيَّةَ", "لِتَعَلُّمِ", "اللُّغَاتِ"],
+          "distractorTokens": ["يَخْدِمُ", "اسْتَخْدَمُوا"],
+          "grammarNote": "يَسْتَخْدِمُ (اِسْتَفْعَلَ) + تَعَلُّمِ (Mashdar تَفَعُّلٌ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u31-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · تَفَاعَلَ",
+          "prompt": "Susun kalimat berikut memakai wazan تَفَاعَلَ:",
+          "sourceSentence": "Orang-orang saling bertukar berita melalui media sosial.",
+          "audioText": "يَتَبَادَلُ النَّاسُ الْأَخْبَارَ عَبْرَ وَسَائِلِ التَّوَاصُلِ",
+          "correctTokens": ["يَتَبَادَلُ", "النَّاسُ", "الْأَخْبَارَ", "عَبْرَ", "وَسَائِلِ", "التَّوَاصُلِ"],
+          "distractorTokens": ["بَادَلَ", "الْأَخْبَارُ"],
+          "grammarNote": "يَتَبَادَلُ (تَفَاعَلَ = saling bertukar) + التَّوَاصُلُ (Mashdar تَفَاعُلٌ)."
+        }
+      ]
+    },
+    {
+      "id": "u31-n3",
+      "unitId": "u31",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Fi'il Mazid 2–3 Huruf",
+      "arabicTitle": "الْقَوَاعِدُ: الْمَزِيدُ بِحَرْفَيْنِ وَثَلَاثَةِ أَحْرُفٍ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Bedah 5 wazan besar Mazid 2–3 huruf (اِنْفَعَلَ، اِفْتَعَلَ، تَفَعَّلَ، تَفَاعَلَ، اِسْتَفْعَلَ) & ciri Hamzah Washal.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u31-n3-s1",
+          "badge": "Kaidah Mikro #31 · Sharf B1",
+          "title": "5 Wazan Mazid 2–3 Huruf (اِنْفَعَلَ · اِفْتَعَلَ · تَفَعَّلَ · تَفَاعَلَ · اِسْتَفْعَلَ)",
+          "arabicTitle": "الْمَزِيدُ بِحَرْفَيْنِ وَبِثَلَاثَةِ أَحْرُفٍ",
+          "posterImage": "/images/unit31-tiqniyah.svg",
+          "videoLines": [
+            {
+              "id": "u31g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "لِلْمَزِيدِ بِحَرْفَيْنِ أَرْبَعَةُ أَوْزَانٍ شَائِعَةٍ: اِنْفَعَلَ (انْفَتَحَ)، وَاِفْتَعَلَ (انْتَشَرَ، اخْتَرَعَ)، وَتَفَعَّلَ (تَطَوَّرَ، تَعَلَّمَ)، وَتَفَاعَلَ (تَوَاصَلَ، تَبَادَلَ).",
+              "transliteration": "Lil-mazīdi biḥarfaini arba'atu auzānin syā'i'atin: infa'ala, ifta'ala, tafa''ala, tafā'ala.",
+              "indonesian": "Untuk Mazid 2 huruf ada 4 wazan populer: اِنْفَعَلَ (انْفَتَحَ), اِفْتَعَلَ (انْتَشَرَ، اخْتَرَعَ), تَفَعَّلَ (تَطَوَّرَ، تَعَلَّمَ), dan تَفَاعَلَ (تَوَاصَلَ، تَبَادَلَ).",
+              "durationSec": 7
+            },
+            {
+              "id": "u31g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَأَشْهَرُ أَوْزَانِ الْمَزِيدِ بِثَلَاثَةِ أَحْرُفٍ هُوَ «اِسْتَفْعَلَ» وَيُفِيدُ الطَّلَبَ أَوِ الِانْتِفَاعَ: اسْتَخْدَمَ، اسْتَفَادَ، اسْتَغْفَرَ، اسْتَخْرَجَ.",
+              "transliteration": "Wa asyharu auzānil-mazīdi bitsalātsati aḥrufin huwa 'istaf'ala' wa yufīduṭ-ṭalaba auil-intifā'a: istakhdama, istafāda.",
+              "indonesian": "Dan wazan paling masyhur dari Mazid 3 huruf adalah «اِسْتَفْعَلَ» yang bermakna meminta atau memanfaatkan: اسْتَخْدَمَ, اسْتَفَادَ, اسْتَغْفَرَ, اسْتَخْرَجَ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u31g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "مُلَاحَظَةٌ إِمْلَائِيَّةٌ: هَمْزَةُ «انْفَعَلَ، افْتَعَلَ، اسْتَفْعَلَ» دَائِمًا هَمْزَةُ وَصْلٍ (ا) بِلَا هَمْزَةٍ!",
+              "transliteration": "Mulāḥaẓatun imlā'iyyatun: hamzatu 'infa'ala, ifta'ala, istaf'ala' dā'iman hamzatu waṣlin bilā hamzatin!",
+              "indonesian": "Catatan imla' penting: Hamzah pada «انْفَعَلَ، افْتَعَلَ، اسْتَفْعَلَ» SELALU Hamzah Washal (ا polos tanpa tanda ء)!",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Peta 5 Wazan Mazid 2–3 Huruf dalam Media & Teknologi",
+          "ruleSummary": "Kenali awalan «اِنْـ», «اِفْتَـ», «تَفَعَّـ», «تَفَاعَـ», dan «اِسْتَـ» untuk membongkar makna ribuan kata baru di berita Arab modern.",
+          "colLeftHeader": "Wazan & Tambahan",
+          "colRightHeader": "Makna & Contoh",
+          "comparisons": [
+            {
+              "label": "اِنْفَعَلَ (+ انْ)",
+              "masculine": "انْفَتَحَ – يَنْفَتِحُ",
+              "masculineMeaning": "terbuka (muthawa'ah · Washal ا)",
+              "feminine": "انْقَطَعَ الِاتِّصَالُ",
+              "feminineMeaning": "koneksi terputus"
+            },
+            {
+              "label": "اِفْتَعَلَ (+ ا + ت)",
+              "masculine": "انْتَشَرَ · اخْتَرَعَ · اجْتَمَعَ",
+              "masculineMeaning": "tersebar · mencipta · berkumpul",
+              "feminine": "يَخْتَرِعُ · يَنْتَشِرُ (Washal ا)",
+              "feminineMeaning": "hati-hati: ن pada انْتَشَرَ huruf asli (ن-ش-ر)!"
+            },
+            {
+              "label": "تَفَعَّلَ / تَفَاعَلَ",
+              "masculine": "تَطَوَّرَ · تَعَلَّمَ · تَثَبَّتَ",
+              "masculineMeaning": "تَفَعَّلَ: bertahap / upaya diri",
+              "feminine": "تَوَاصَلَ · تَبَادَلَ · تَعَاوَنَ",
+              "feminineMeaning": "تَفَاعَلَ: saling antar banyak pihak"
+            },
+            {
+              "label": "اِسْتَفْعَلَ (+ است)",
+              "masculine": "اسْتَخْدَمَ – يَسْتَخْدِمُ",
+              "masculineMeaning": "menggunakan (Washal ا)",
+              "feminine": "اسْتَفَادَ – يَسْتَفِيدُ",
+              "feminineMeaning": "mengambil manfaat"
+            }
+          ],
+          "keyTakeaway": "Trik jitu membedakan اِنْفَعَلَ vs اِفْتَعَلَ pada «انْتَشَرَ»: akarnya adalah ن-ش-ر (ن huruf asli, ت tambahan) → maka انْتَشَرَ berwazan اِفْتَعَلَ, bukan اِنْفَعَلَ!"
+        }
+      ]
+    },
+    {
+      "id": "u31-n4",
+      "unitId": "u31",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Identifikasi Wazan Mazid 2–3 Huruf",
+      "arabicTitle": "تَدْرِيبَاتُ أَوْزَانِ الْمَزِيدِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Uji ketajaman mengidentifikasi wazan اِنْفَعَلَ، اِفْتَعَلَ، تَفَعَّلَ، تَفَاعَلَ، dan اِسْتَفْعَلَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Apakah wazan dari kata «اسْتَخْدَمَ» (menggunakan) dan bagaimana penulisan hamzahnya?",
+          "options": [
+            { "id": "a", "label": "Wazan اِسْتَفْعَلَ (Mazid 3 huruf · Hamzah Washal ا polos tanpa ء)" },
+            { "id": "b", "label": "Wazan أَفْعَلَ (wajib menulis إِسْتَخْدَمَ dengan hamzah bawah)" },
+            { "id": "c", "label": "Wazan تَفَاعَلَ (Mazid 2 huruf)" },
+            { "id": "d", "label": "Wazan فَعَّلَ (Mazid 1 huruf)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اِسْتَفْعَلَ (6 huruf: ا-س-ت + خ-د-م) selalu memakai Hamzah Washal ا polos!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Hati-hati! Karena akarnya adalah ن-ش-ر (menyebarkan), apakah wazan yang tepat untuk «انْتَشَرَ»?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "اِفْتَعَلَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "اِنْفَعَلَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "اِسْتَفْعَلَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "تَفَاعَلَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ن adalah fa' fi'il (huruf asli 1) dan ت adalah huruf tambahan → انْتَشَرَ = اِفْتَعَلَ!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Pilih pasangan kata & wazan yang 100% tepat:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "انْفَتَحَ (اِنْفَعَلَ) · تَطَوَّرَ (تَفَعَّلَ) · تَوَاصَلَ (تَفَاعَلَ)" },
+            { "id": "b", "label": "Opsi B", "arabic": "انْفَتَحَ (تَفَعَّلَ) · تَطَوَّرَ (اِنْفَعَلَ) · تَوَاصَلَ (اِفْتَعَلَ)" },
+            { "id": "c", "label": "Opsi C", "arabic": "اخْتَرَعَ (اِسْتَفْعَلَ) · اسْتَفَادَ (اِفْتَعَلَ)" },
+            { "id": "d", "label": "Opsi D", "arabic": "تَعَلَّمَ (فَاعَلَ) · تَبَادَلَ (فَعَّلَ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "انْفَتَحَ (اِنْفَعَلَ), تَطَوَّرَ (تَفَعَّلَ), تَوَاصَلَ (تَفَاعَلَ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u31-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat etika media berikut:",
+          "sourceSentence": "Kita wajib memverifikasi berita sebelum menyebarkannya.",
+          "audioText": "يَجِبُ أَنْ نَتَثَبَّتَ مِنَ الْأَخْبَارِ قَبْلَ نَشْرِهَا",
+          "correctTokens": ["يَجِبُ", "أَنْ", "نَتَثَبَّتَ", "مِنَ", "الْأَخْبَارِ", "قَبْلَ", "نَشْرِهَا"],
+          "distractorTokens": ["نَتَثَبَّتُ", "انْتَشَرَ"],
+          "grammarNote": "نَتَثَبَّتَ (تَفَعَّلَ manshub fathah setelah أَنْ)."
+        }
+      ]
+    },
+    {
+      "id": "u31-n5",
+      "unitId": "u31",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Ringkasan Berita Teknologi",
+      "arabicTitle": "الْكِتَابَةُ: تَلْخِيصُ خَبَرٍ تِقْنِيٍّ (٤ جُمَلٍ)",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Ringkas berita teknologi & etika gawai dalam 4 kalimat memakai wazan Mazid 2–3 huruf terkoreksi AI.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u31-n5-s1",
+          "badge": "Kitabah B1 · Paragraf Mini Teknologi (Unit 31)",
+          "level": "B1",
+          "prompt": "Tulislah ringkasan berita & opini tentang teknologi digital dalam 4 kalimat Bahasa Arab Fusha dengan menerapkan wazan Mazid 2–3 huruf (اِفْتَعَلَ / تَفَعَّلَ / تَفَاعَلَ / اِسْتَفْعَلَ)!",
+          "topicArabic": "فَوَائِدُ التِّقْنِيَّةِ وَآدَابُ اسْتِخْدَامِهَا",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (≥18 kata Arab).",
+            "Gunakan minimal 3 pola Mazid 2–3 huruf sesuai checklist di bawah.",
+            "Pastikan Hamzah Washal pada انْتَشَرَ / اسْتَخْدَمَ ditulis polos tanpa tanda ء."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "mazid-iftala",
+              "label": "Wazan اِفْتَعَلَ / اِنْفَعَلَ (انْتَشَرَ / اخْتَرَعَ / انْفَتَحَ)",
+              "description": "Gunakan minimal 1 kata kerja pola اِفْتَعَلَ atau اِنْفَعَلَ",
+              "patterns": ["انتشر", "ينتشر", "اخترع", "يخترع", "انفتح", "ينفتح", "اجتمع"]
+            },
+            {
+              "id": "mazid-tafaala",
+              "label": "Wazan تَفَعَّلَ / تَفَاعَلَ (تَطَوَّرَ / تَوَاصَلَ / تَبَادَلَ / تَثَبَّتَ)",
+              "description": "Gunakan minimal 1 kata kerja pola تَفَعَّلَ atau تَفَاعَلَ",
+              "patterns": ["تطور", "تتطور", "تواصل", "نتواصل", "يتواصل", "تبادل", "يتبادل", "تثبت", "نتثبت", "تعلم"]
+            },
+            {
+              "id": "mazid-istafala",
+              "label": "Wazan اِسْتَفْعَلَ (اسْتَخْدَمَ / اسْتَفَادَ)",
+              "description": "Gunakan minimal 1 kata kerja pola اِسْتَفْعَلَ",
+              "patterns": ["استخدم", "نستخدم", "يستخدم", "استفاد", "نستفيد", "يستفيد"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "تَطَوَّرَتِ التِّقْنِيَّةُ وَانْتَشَرَتِ التَّطْبِيقَاتُ", "meaning": "teknologi berkembang & aplikasi tersebar" },
+            { "arabic": "نَتَوَاصَلُ عَبْرَ الشَّبَكَةِ وَنَتَبَادَلُ الْمَعْلُومَاتِ", "meaning": "kita berkomunikasi & bertukar info" },
+            { "arabic": "نَسْتَخْدِمُ الْأَجْهِزَةَ لِنَسْتَفِيدَ فِي التَّعَلُّمِ", "meaning": "kita memakai gawai agar bermanfaat belajar" },
+            { "arabic": "يَجِبُ أَنْ نَتَثَبَّتَ مِنَ الْأَخْبَارِ قَبْلَ نَشْرِهَا", "meaning": "wajib verifikasi berita sebelum sebar" }
+          ],
+          "targetKeywords": ["التقنية", "انتشرت", "تطورت", "نتواصل", "نستخدم", "الاخبار"],
+          "sampleReference": "لَقَدْ تَطَوَّرَتِ التِّقْنِيَّةُ الْحَدِيثَةُ وَانْتَشَرَتِ التَّطْبِيقَاتُ الرَّقْمِيَّةُ فِي كُلِّ مَكَانٍ. بَفَضْلِهَا نَتَوَاصَلُ مَعَ الْعَالَمِ وَنَتَبَادَلُ الْمَعْلُومَاتِ بِسُرْعَةٍ كَبِيرَةٍ. نَحْنُ نَسْتَخْدِمُ الْمِنَصَّاتِ التَّعْلِيمِيَّةَ كَيْ نَسْتَفِيدَ فِي تَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ. وَلٰكِنْ يَجِبُ أَنْ نَتَثَبَّتَ مِنَ الْأَخْبَارِ قَبْلَ نَشْرِهَا وَأَنْ نُحَافِظَ عَلَى أَوْقَاتِنَا.",
+          "grammarNote": "Mumtaz! Ringkasan teknologi Anda menerapkan wazan اِفْتَعَلَ، تَفَعَّلَ، تَفَاعَلَ، dan اِسْتَفْعَلَ dengan sangat rapi."
+        }
+      ]
+    },
+    {
+      "id": "u31-n6",
+      "unitId": "u31",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Artikel Media Modern (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: الْإِعْلَامُ الرَّقْمِيُّ الْمُعَاصِرُ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca artikel media modern berharakat parsial (toggle Harakat Penuh + popover Akar & Wazan) lalu sampaikan opini tentang gawai.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u31-n6-s1",
+          "title": "Media Digital Modern: Manfaat dan Etika",
+          "arabicTitle": "الإعلامُ الرقميُّ بينَ الفائدةِ والمسؤوليةِ",
+          "posterImage": "/images/unit31-tiqniyah.svg",
+          "contextNote": "Klik kata untuk membedah Jadzr & Wazan Mazid (اِسْتَفْعَلَ، اِفْتَعَلَ، تَفَاعَلَ), atau klik «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Artikel ini berharakat parsial. Klik kata kerja Mazid untuk melihat Wazan + Akar 3 Hurufnya, atau aktifkan «Bantuan Harakat Penuh».",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u31p1",
+              "speaker": "Artikel Media · Paragraf 1",
+              "fullArabic": "تَطَوَّرَ الْإِعْلَامُ الرَّقْمِيُّ تَطَوُّرًا سَرِيعًا، وَانْفَتَحَتْ أَمَامَ الطُّلَّابِ مَصَادِرُ عِلْمِيَّةٌ وَاسِعَةٌ.",
+              "textPartial": "تطورَ الإعلامُ الرقميُّ تطورًا سريعًا، وانفتحتْ أمامَ الطلابِ مصادرُ علميةٌ واسعةٌ.",
+              "textFull": "تَطَوَّرَ الْإِعْلَامُ الرَّقْمِيُّ تَطَوُّرًا سَرِيعًا، وَانْفَتَحَتْ أَمَامَ الطُّلَّابِ مَصَادِرُ عِلْمِيَّةٌ وَاسِعَةٌ.",
+              "fullIndonesian": "Media digital berkembang dengan pesat, dan di hadapan para pelajar terbuka luas berbagai sumber ilmiah.",
+              "words": [
+                { "arabic": "تطورَ", "arabicFull": "تَطَوَّرَ", "transliteration": "taṭawwara", "meaning": "telah berkembang", "grammarTag": "Mazid 2 Huruf", "root": "ط-و-ر", "wazan": "تَفَعَّلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "الإعلامُ الرقميُّ", "arabicFull": "الْإِعْلَامُ الرَّقْمِيُّ", "transliteration": "al-i'lāmur-raqmiyyu", "meaning": "media digital", "grammarTag": "Fa'il + Na'at", "root": "ع-ل-م", "wazan": "إِفْعَالٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "تطورًا سريعًا،", "arabicFull": "تَطَوُّرًا سَرِيعًا،", "transliteration": "taṭawwuran sarī'an", "meaning": "perkembangan pesat", "grammarTag": "Maf'ul Muthlaq", "root": "ط-و-ر", "wazan": "تَفَعُّلٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "وانفتحتْ", "arabicFull": "وَانْفَتَحَتْ", "transliteration": "wanfataḥat", "meaning": "dan terbuka lebar", "grammarTag": "Mazid 2 Huruf", "root": "ف-ت-ح", "wazan": "اِنْفَعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "مصادرُ", "arabicFull": "مَصَادِرُ", "transliteration": "maṣādiru", "meaning": "sumber-sumber", "grammarTag": "Fa'il", "root": "ص-د-ر", "wazan": "مَفَاعِلُ", "pos": "Jamak Taksir" },
+                { "arabic": "علميةٌ واسعةٌ.", "arabicFull": "عِلْمِيَّةٌ وَاسِعَةٌ.", "transliteration": "'ilmiyyatun wāsi'atun", "meaning": "ilmiah yang luas", "grammarTag": "Na'at", "root": "ع-ل-م", "wazan": "فَاعِلَةٌ", "pos": "Na'at" }
+              ]
+            },
+            {
+              "id": "u31p2",
+              "speaker": "Artikel Media · Paragraf 2",
+              "fullArabic": "إِذَا اسْتَخْدَمَ الْإِنْسَانُ الْهَاتِفَ بِوَعْيٍ اسْتَفَادَ مِنْهُ فِي التَّعَلُّمِ وَتَبَادَلَ الْخِبْرَاتِ مَعَ الْآخَرِينَ.",
+              "textPartial": "إذا استخدمَ الإنسانُ الهاتفَ بوعيٍ استفادَ منهُ في التعلمِ وتبادلَ الخبراتِ مع الآخرينَ.",
+              "textFull": "إِذَا اسْتَخْدَمَ الْإِنْسَانُ الْهَاتِفَ بِوَعْيٍ اسْتَفَادَ مِنْهُ فِي التَّعَلُّمِ وَتَبَادَلَ الْخِبْرَاتِ مَعَ الْآخَرِينَ.",
+              "fullIndonesian": "Apabila seseorang menggunakan ponsel dengan kesadaran, ia mengambil manfaat darinya untuk belajar dan saling bertukar pengalaman dengan orang lain.",
+              "words": [
+                { "arabic": "استخدمَ", "arabicFull": "اسْتَخْدَمَ", "transliteration": "istakhdama", "meaning": "menggunakan", "grammarTag": "Mazid 3 Huruf", "root": "خ-د-م", "wazan": "اِسْتَفْعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "الهاتفَ", "arabicFull": "الْهَاتِفَ", "transliteration": "al-hātifa", "meaning": "ponsel / telepon", "grammarTag": "Maf'ul Bih", "root": "ه-ت-ف", "wazan": "فَاعِلٌ", "pos": "Isim Fa'il" },
+                { "arabic": "بوعيٍ", "arabicFull": "بِوَعْيٍ", "transliteration": "biwa'yin", "meaning": "dengan kesadaran", "grammarTag": "Jarr-Majrur", "root": "و-ع-ي", "wazan": "فَعْلٌ", "pos": "Mashdar" },
+                { "arabic": "استفادَ", "arabicFull": "اسْتَفَادَ", "transliteration": "istafāda", "meaning": "mengambil manfaat", "grammarTag": "Mazid 3 Huruf", "root": "ف-ي-د", "wazan": "اِسْتَفْعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "التعلمِ", "arabicFull": "التَّعَلُّمِ", "transliteration": "at-ta'allumi", "meaning": "pembelajaran", "grammarTag": "Majrur", "root": "ع-ل-م", "wazan": "تَفَعُّلٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "وتبادلَ", "arabicFull": "وَتَبَادَلَ", "transliteration": "wa tabādala", "meaning": "dan saling bertukar", "grammarTag": "Mazid 2 Huruf", "root": "ب-د-ل", "wazan": "تَفَاعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "الخبراتِ", "arabicFull": "الْخِبْرَاتِ", "transliteration": "al-khibrāti", "meaning": "pengalaman-pengalaman", "grammarTag": "Maf'ul Bih", "root": "خ-ب-ر", "wazan": "فِعْلَاتٌ", "pos": "Jamak Mu'annats" }
+              ]
+            },
+            {
+              "id": "u31p3",
+              "speaker": "Artikel Media · Paragraf 3",
+              "fullArabic": "أَمَّا الْإِفْرَاطُ فَيُضِيعُ الْأَوْقَاتَ؛ لِذٰلِكَ نَحْتَاجُ إِلَى التَّوَازُنِ وَالتَّثَبُّتِ عِنْدَ قِرَاءَةِ كُلِّ خَبَرٍ.",
+              "textPartial": "أما الإفراطُ فيضيعُ الأوقاتَ؛ لذلك نحتاجُ إلى التوازنِ والتثبتِ عند قراءةِ كل خبرٍ.",
+              "textFull": "أَمَّا الْإِفْرَاطُ فَيُضِيعُ الْأَوْقَاتَ؛ لِذٰلِكَ نَحْتَاجُ إِلَى التَّوَازُنِ وَالتَّثَبُّتِ عِنْدَ قِرَاءَةِ كُلِّ خَبَرٍ.",
+              "fullIndonesian": "Adapun berlebihan akan menyia-nyiakan waktu; oleh karena itu kita membutuhkan keseimbangan dan verifikasi saat membaca setiap berita.",
+              "words": [
+                { "arabic": "الإفراطُ", "arabicFull": "الْإِفْرَاطُ", "transliteration": "al-ifrāṭu", "meaning": "sikap berlebihan", "grammarTag": "Mubtada'", "root": "ف-ر-ط", "wazan": "إِفْعَالٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "فيضيعُ", "arabicFull": "فَيُضِيعُ", "transliteration": "fayuḍī'u", "meaning": "maka menyia-nyiakan", "grammarTag": "Mudhari' Mazid", "root": "ض-ي-ع", "wazan": "أَفْعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "نحتاجُ", "arabicFull": "نَحْتَاجُ", "transliteration": "naḥtāju", "meaning": "kita membutuhkan", "grammarTag": "Mazid 2 Huruf", "root": "ح-و-ج", "wazan": "اِفْتَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "التوازنِ", "arabicFull": "التَّوَازُنِ", "transliteration": "at-tawāzuni", "meaning": "keseimbangan", "grammarTag": "Majrur", "root": "و-ز-ن", "wazan": "تَفَاعُلٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "والتثبتِ", "arabicFull": "وَالتَّثَبُّتِ", "transliteration": "wat-tatsabbuti", "meaning": "dan verifikasi", "grammarTag": "Athaf", "root": "ث-ب-ت", "wazan": "تَفَعُّلٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "كل خبرٍ.", "arabicFull": "كُلِّ خَبَرٍ.", "transliteration": "kulli khabarin", "meaning": "setiap berita", "grammarTag": "Idhofah", "root": "خ-ب-ر", "wazan": "فَعَلٌ", "pos": "Isim" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang kita butuhkan agar terhindar dari dampak negatif gawai menurut artikel?",
+            "options": [
+              { "id": "a", "label": "Keseimbangan (التَّوَازُنُ) dan verifikasi setiap berita (التَّثَبُّتُ)" },
+              { "id": "b", "label": "Menghapus seluruh perpustakaan digital" },
+              { "id": "c", "label": "Menonton media sosial tanpa batas waktu" },
+              { "id": "d", "label": "Tidak pernah bertukar pengalaman dengan siapa pun" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "نَحْتَاجُ إِلَى التَّوَازُنِ (تَفَاعُلٌ) وَالتَّثَبُّتِ (تَفَعُّلٌ)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u31-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Sampaikan opinimu tentang manfaat gawai memakai wazan اِسْتَفْعَلَ:",
+          "arabicPhrase": "أَسْتَخْدِمُ التَّطْبِيقَاتِ الرَّقْمِيَّةَ كَيْ أَسْتَفِيدَ فِي تَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ",
+          "transliteration": "Astakhdimut-taṭbīqātir-raqmiyyata kai astafīda fī ta'allumil-lughatil-'arabiyyati",
+          "indonesianMeaning": "Saya menggunakan aplikasi digital agar saya memperoleh manfaat dalam belajar Bahasa Arab",
+          "acceptableNormalized": ["استخدم التطبيقات الرقمية", "كي استفيد في تعلم", "استخدم التطبيقات"],
+          "grammarNote": "أَسْتَخْدِمُ & أَسْتَفِيدَ keduanya Mudhari' dari wazan اِسْتَفْعَلَ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u31-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Sampaikan opini peringatan terhadap berita palsu:",
+          "arabicPhrase": "يَجِبُ أَنْ نَتَثَبَّتَ مِنَ الْأَخْبَارِ وَلَا نُضِيعَ الْوَقْتَ بِالْإِفْرَاطِ",
+          "transliteration": "Yajibu an natatsabbata minal-akhbāri wa lā nuḍī'al-waqta bil-ifrāṭi",
+          "indonesianMeaning": "Kita wajib memverifikasi berita dan tidak menyia-nyiakan waktu dengan berlebihan",
+          "acceptableNormalized": ["يجب ان نتثبت من الاخبار", "ولا نضيع الوقت", "نتثبت من الاخبار"],
+          "grammarNote": "Opini B1 yang lugas memadukan تَفَعَّلَ (نَتَثَبَّتَ) dan أَفْعَلَ (نُضِيعَ)."
+        }
+      ]
+    },
+    {
+      "id": "u31-n7",
+      "unitId": "u31",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 31 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣١",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 31 tanpa hint. Skor ≥80% membuka Unit 32 (Wisata & Situs Sejarah).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio berita teknologi tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "تَطَوَّرَتِ التِّقْنِيَّةُ فَانْفَتَحَتْ أَبْوَابُ الْمَعْرِفَةِ وَاسْتَفَادَ مِنْهَا الطُّلَّابُ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Teknologi berkembang sehingga pintu-pintu pengetahuan terbuka dan para pelajar mengambil manfaat darinya" },
+            { "id": "b", "label": "Media cetak menghentikan seluruh penerbitan buku sejarah" },
+            { "id": "c", "label": "Jaringan internet terputus di seluruh kampus pagi ini" },
+            { "id": "d", "label": "Para mahasiswa menyewa ruangan baru di dekat stasiun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَطَوَّرَ (تَفَعَّلَ), انْفَتَحَ (اِنْفَعَلَ), اسْتَفَادَ (اِسْتَفْعَلَ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u31-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Wazan Mazid 2–3 Huruf",
+          "prompt": "Pilih identifikasi wazan dan ejaan Hamzah Washal yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "انْتَشَرَ (اِفْتَعَلَ) · تَوَاصَلَ (تَفَاعَلَ) · اسْتَخْدَمَ (اِسْتَفْعَلَ)" },
+            { "id": "b", "label": "Opsi B", "arabic": "إِنْتَشَرَ (اِنْفَعَلَ) · تَوَاصَلَ (فَاعَلَ) · إِسْتَخْدَمَ (أَفْعَلَ)" },
+            { "id": "c", "label": "Opsi C", "arabic": "تَطَوَّرَ (تَفَاعَلَ) · اخْتَرَعَ (اِنْفَعَلَ)" },
+            { "id": "d", "label": "Opsi D", "arabic": "انْفَتَحَ (اِسْتَفْعَلَ) · اسْتَفَادَ (تَفَعَّلَ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "انْتَشَرَ (اِفْتَعَلَ · Washal ا), تَوَاصَلَ (تَفَاعَلَ), اسْتَخْدَمَ (اِسْتَفْعَلَ · Washal ا)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u31-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Hamzah Washal Mazid",
+          "prompt": "Dengarkan audio lalu ketik kalimat berikut tanpa petunjuk (perhatikan Washal polos pada اسْتَخْدَمَ!):",
+          "audioText": "اسْتَخْدَمَ الطَّالِبُ التَّطْبِيقَ الرَّقْمِيَّ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "اسْتَخْدَمَ الطَّالِبُ التَّطْبِيقَ الرَّقْمِيَّ",
+          "acceptableAnswers": ["استخدم الطالب التطبيق الرقمي", "اسْتَخْدَمَ الطَّالِبُ التَّطْبِيقَ الرَّقْمِيَّ"],
+          "grammarNote": "اسْتَخْدَمَ (اِسْتَفْعَلَ) ditulis dengan Hamzah Washal ا polos tanpa tanda ء."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u31-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat opini teknologi yang seimbang berikut:",
+          "arabicPhrase": "نَسْتَفِيدُ مِنَ التِّقْنِيَّةِ بِاعْتِدَالٍ وَنَتَوَاصَلُ بِأَدَبٍ وَاحْتِرَامٍ",
+          "transliteration": "Nastafīdu minat-tiqniyyati bi'tidālin wa natawāṣalu bi'adabin waḥtirāmin",
+          "indonesianMeaning": "Kita memanfaatkan teknologi secara seimbang dan berkomunikasi dengan adab serta rasa hormat",
+          "hideHints": true,
+          "acceptableNormalized": ["نستفيد من التقنية باعتدال", "ونتواصل بادب واحترام", "نستفيد من التقنية"],
+          "grammarNote": "Mumtaz! Unit 31 tuntas dan Unit 32 (Wisata & Situs Sejarah) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

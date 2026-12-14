@@ -23,6 +23,7 @@ import {
 import { SECTIONS, TOTAL_CURRICULUM_STATS } from "@/data/sections";
 import { SECTION_1_UNITS } from "@/data/section1-units";
 import { SECTION_2_UNITS } from "@/data/section2-units";
+import { SECTION_3_UNITS } from "@/data/section3-units";
 import { getCheckpointContent, getUnitContent } from "@/data/registry";
 import { useProgress } from "@/context/ProgressContext";
 import {
@@ -93,6 +94,7 @@ export function WindingPath() {
   const sectionUnits = useMemo(() => {
     if (activeSection.id === 1) return SECTION_1_UNITS;
     if (activeSection.id === 2) return SECTION_2_UNITS;
+    if (activeSection.id === 3) return SECTION_3_UNITS;
     return [];
   }, [activeSection.id]);
 
@@ -138,6 +140,7 @@ export function WindingPath() {
   const checkpoint2Exam = getCheckpointContent("cp02");
   const checkpoint3Exam = getCheckpointContent("cp03");
   const checkpoint4Exam = getCheckpointContent("cp04");
+  const checkpoint5Exam = getCheckpointContent("cp05");
 
   const cp1Unlocked = isCheckpointUnlocked("cp01");
   const cp1Completed = isCheckpointCompleted("cp01");
@@ -154,6 +157,10 @@ export function WindingPath() {
   const cp4Unlocked = isCheckpointUnlocked("cp04");
   const cp4Completed = isCheckpointCompleted("cp04");
   const hasCp4Badge = hasBadge("dasar-a2");
+
+  const cp5Unlocked = isCheckpointUnlocked("cp05");
+  const cp5Completed = isCheckpointCompleted("cp05");
+  const hasCp5Badge = hasBadge("menengah-b1-paruh-1");
 
   const isUnitExpanded = (unitId: string) => {
     if (unitId in manualExpanded) return manualExpanded[unitId];
@@ -190,7 +197,7 @@ export function WindingPath() {
           const isCurrent = sec.id === activeSection.id;
           const secUnlocked = isSectionUnlocked(sec.id);
           const isPreview = sec.status === "preview";
-          const isB1Ready = sec.id === 3 && isPreview && secUnlocked;
+          const isB2Ready = sec.id === 4 && isPreview && secUnlocked;
           return (
             <button
               key={sec.id}
@@ -216,7 +223,7 @@ export function WindingPath() {
                 {sec.code}
               </span>
               <span>{sec.shortLabel.replace(`${sec.code} `, "")}</span>
-              {!isPreview && sec.id === 2 && (
+              {!isPreview && (sec.id === 2 || sec.id === 3) && (
                 <span
                   className={`text-[10px] px-1.5 py-0.5 rounded font-bold inline-flex items-center gap-1 ${
                     secUnlocked
@@ -229,13 +236,17 @@ export function WindingPath() {
                   }`}
                 >
                   {!secUnlocked && <Lock className="w-2.5 h-2.5" />}
-                  {secUnlocked ? "Aktif · 14 Unit" : "Terkunci"}
+                  {secUnlocked
+                    ? sec.id === 2
+                      ? "Aktif · 14 Unit"
+                      : "Aktif · U29–35"
+                    : "Terkunci"}
                 </span>
               )}
               {isPreview && (
                 <span
                   className={`text-[10px] px-1.5 py-0.5 rounded font-bold inline-flex items-center gap-1 ${
-                    isB1Ready
+                    isB2Ready
                       ? isCurrent
                         ? "bg-[#fcfaf5] text-[#1b4332]"
                         : "bg-[#eaf3ee] text-[#1b4332] border border-[#a8c9b8]"
@@ -244,8 +255,8 @@ export function WindingPath() {
                         : "bg-[#f6f1e6] text-[#5c6660]"
                   }`}
                 >
-                  {isB1Ready && <Unlock className="w-2.5 h-2.5" />}
-                  {isB1Ready ? "Terbuka · Siap Dimulai" : "Pratinjau"}
+                  {isB2Ready && <Unlock className="w-2.5 h-2.5" />}
+                  {isB2Ready ? "Terbuka · Siap Dimulai" : "Pratinjau"}
                 </span>
               )}
             </button>
@@ -253,12 +264,12 @@ export function WindingPath() {
         })}
       </div>
 
-      {/* SECTION 3–4 PREVIEW ROADMAP */}
+      {/* SECTION 4 PREVIEW ROADMAP (Level B2 · Teks Gundul) */}
       {activeSection.status === "preview" ? (
         <div className="space-y-6 animate-editorial-enter">
-          {activeSection.id === 3 && currentSectionUnlocked && (
+          {activeSection.id === 4 && currentSectionUnlocked && (
             <div
-              id="section-3-unlocked-banner"
+              id="section-4-unlocked-banner"
               className="p-4 sm:p-5 rounded-2xl bg-[#eaf3ee] border-[1.5px] border-[#1b4332] flex flex-wrap items-center justify-between gap-3"
             >
               <div className="flex items-start gap-3">
@@ -267,17 +278,17 @@ export function WindingPath() {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-[#122e22]">
-                    Section 3 (Level B1 · Narasi) — Terbuka · Siap Dimulai!
+                    Section 4 (Level B2 · Kemahiran &amp; Teks Gundul) — Terbuka!
                   </p>
                   <p className="text-xs text-[#1b4332] mt-0.5 leading-relaxed">
-                    Selamat atas kelulusan Checkpoint 4 (Lencana Dasar A2)!
-                    Pratinjau silabus Level B1 kini berstatus terbuka dan siap
-                    dimulai pada pembaruan kurikulum berikutnya.
+                    Selamat atas kelulusan Checkpoint 6 (Lencana Menengah B1)!
+                    Pratinjau silabus Level B2 kini siap dimulai pada pembaruan
+                    kurikulum berikutnya.
                   </p>
                 </div>
               </div>
               <span className="px-3 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold">
-                Lulus Dasar A2 ✓
+                Lulus Menengah B1 ✓
               </span>
             </div>
           )}
@@ -287,14 +298,14 @@ export function WindingPath() {
               <div>
                 <div
                   className={`inline-flex items-center gap-2 px-3 py-1 rounded-full border text-xs font-bold ${
-                    activeSection.id === 3 && currentSectionUnlocked
+                    activeSection.id === 4 && currentSectionUnlocked
                       ? "bg-[#eaf3ee] border-[#1b4332] text-[#1b4332]"
                       : "bg-[#f9efe6] border-[#dfbfa6] text-[#9a4e1c]"
                   }`}
                 >
                   <span>
-                    {activeSection.id === 3 && currentSectionUnlocked
-                      ? "Terbuka · Siap Dimulai · Level B1"
+                    {activeSection.id === 4 && currentSectionUnlocked
+                      ? "Terbuka · Siap Dimulai · Level B2"
                       : `Pratinjau Kurikulum · Level ${activeSection.code}`}
                   </span>
                 </div>
@@ -337,13 +348,13 @@ export function WindingPath() {
                 </p>
                 <p
                   className={`text-sm font-bold mt-1 ${
-                    activeSection.id === 3 && currentSectionUnlocked
+                    activeSection.id === 4 && currentSectionUnlocked
                       ? "text-[#1b4332]"
                       : "text-[#9a4e1c]"
                   }`}
                 >
-                  {activeSection.id === 3 && currentSectionUnlocked
-                    ? "Tuntas · Lulus Checkpoint 4 (Dasar A2 ✓)"
+                  {activeSection.id === 4 && currentSectionUnlocked
+                    ? "Tuntas · Lulus Checkpoint 6 (Menengah B1 ✓)"
                     : `Tuntaskan Checkpoint Section ${activeSection.id - 1} (≥80%)`}
                 </p>
               </div>
@@ -384,10 +395,10 @@ export function WindingPath() {
             <div className="mt-6 pt-5 border-t border-[#e6dfd0] flex flex-wrap items-center justify-between gap-3">
               <button
                 type="button"
-                onClick={() => setActiveSectionId(2)}
+                onClick={() => setActiveSectionId(3)}
                 className="btn-primary px-5 py-2.5 text-sm"
               >
-                Buka Section 2 (A2 Harian)
+                Buka Section 3 (B1 Narasi)
               </button>
               <Link
                 href="/huruf"
@@ -400,7 +411,7 @@ export function WindingPath() {
           </div>
         </div>
       ) : (
-        /* ACTIVE WINDING PATH: SECTION 1 (A1: Units 1–14) & SECTION 2 (A2: Units 15–21 + Preview 22–28) */
+        /* ACTIVE WINDING PATH: SECTION 1 (A1: U1–14), SECTION 2 (A2: U15–28), & SECTION 3 (B1: U29–35 + Preview U36–42) */
         <div className="grid xl:grid-cols-[1fr_310px] gap-8 items-start min-w-0">
           {/* Main Winding Path Column */}
           <div className="space-y-6 min-w-0 w-full">
@@ -410,12 +421,16 @@ export function WindingPath() {
                 <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
                   {activeSection.id === 1
                     ? `Section 1 dari ${TOTAL_CURRICULUM_STATS.sections} · 14 Unit Aktif Penuh (98 Node) + 2 Checkpoint`
-                    : `Section 2 dari ${TOTAL_CURRICULUM_STATS.sections} · 14 Unit Aktif Penuh (98 Node) + 2 Checkpoint (CP3 & CP4)`}
+                    : activeSection.id === 2
+                      ? `Section 2 dari ${TOTAL_CURRICULUM_STATS.sections} · 14 Unit Aktif Penuh (98 Node) + 2 Checkpoint (CP3 & CP4)`
+                      : `Section 3 dari ${TOTAL_CURRICULUM_STATS.sections} · Unit 29–35 Aktif Penuh (49 Node) + Checkpoint 5 · Pratinjau U36–42`}
                 </p>
                 <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
                   {activeSection.id === 1
                     ? "Jalur Fondasi A1 Lengkap"
-                    : "Jalur Harian A2 Lengkap (Unit 15–28)"}
+                    : activeSection.id === 2
+                      ? "Jalur Harian A2 Lengkap (Unit 15–28)"
+                      : "Jalur Narasi & Opini B1 (Unit 29–42)"}
                 </h1>
               </div>
               <p
@@ -487,6 +502,72 @@ export function WindingPath() {
                     : progress.adminPreviewMode
                       ? "Mode Admin Aktif"
                       : "Lulus Fondasi A1 ✓"}
+                </span>
+              </div>
+            )}
+
+            {/* Section 3 (Level B1) Lock / Unlock Status Banner */}
+            {activeSection.id === 3 && !currentSectionUnlocked && (
+              <div
+                id="section-3-locked-banner"
+                className="editorial-card p-5 bg-[#f9efe6] border-[#9a4e1c] flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+              >
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] flex items-center justify-center shrink-0 mt-0.5">
+                    <Lock className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <p className="text-sm font-bold text-[#1f2421]">
+                      Section 3 (Level B1 · Narasi &amp; Opini) Terkunci — Mastery Unlock
+                    </p>
+                    <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
+                      Lulus <strong>Checkpoint 4</strong> (≥80%) di akhir
+                      Section 2 untuk membuka Unit 29–35 secara otomatis, atau
+                      aktifkan <strong>Mode Pratinjau Admin</strong> untuk
+                      pengujian langsung. Anda tetap bisa membaca seluruh
+                      Guidebook Unit 29–35 sekarang.
+                    </p>
+                  </div>
+                </div>
+                <div className="flex flex-wrap items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => setActiveSectionId(2)}
+                    className="btn-secondary px-3.5 py-2 text-xs"
+                  >
+                    Ke Section 2
+                  </button>
+                  <button
+                    id="section-3-enable-admin-btn"
+                    type="button"
+                    onClick={toggleAdminPreview}
+                    className="btn-terracotta px-3.5 py-2 text-xs"
+                  >
+                    Aktifkan Mode Admin
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {activeSection.id === 3 && currentSectionUnlocked && (
+              <div
+                id="section-3-unlocked-badge"
+                className="p-4 rounded-2xl bg-[#eaf3ee] border-[1.5px] border-[#1b4332] flex flex-wrap items-center justify-between gap-3"
+              >
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-[#122e22]">
+                  <Unlock className="w-4 h-4 text-[#1b4332] shrink-0" />
+                  <span>
+                    Section 3 (Level B1 · Unit 29–35 Aktif) — Toggle Harakat
+                    Parsial ↔ Penuh · Popover Akar &amp; Wazan · Ta&apos;bir B1
+                    Checklist!
+                  </span>
+                </div>
+                <span className="px-2.5 py-0.5 rounded-full bg-[#1b4332] text-[#fcfaf5] text-[10px] font-bold">
+                  {hasCp5Badge
+                    ? "Lulus B1 Paruh 1 ✓"
+                    : progress.adminPreviewMode
+                      ? "Mode Admin Aktif"
+                      : "Lulus Dasar A2 ✓"}
                 </span>
               </div>
             )}
@@ -915,7 +996,11 @@ export function WindingPath() {
                                                 ? "Lulus Checkpoint 2"
                                                 : syllabus.unitNumber === 22
                                                   ? "Lulus Checkpoint 3"
-                                                  : `Tuntaskan Unit ${syllabus.unitNumber - 1}`
+                                                  : syllabus.unitNumber === 29
+                                                    ? "Lulus Checkpoint 4"
+                                                    : syllabus.unitNumber === 36
+                                                      ? "Lulus Checkpoint 5"
+                                                      : `Tuntaskan Unit ${syllabus.unitNumber - 1}`
                                             : `Selesaikan Node ${node.nodeNumber - 1}`}
                                         </span>
                                       )}
@@ -1105,7 +1190,7 @@ export function WindingPath() {
 
                             <div className="mt-3 pt-2.5 border-t border-[#e6dfd0] flex items-center justify-between text-xs">
                               <span className="text-[#5c6660]">
-                                7 Node · Pratinjau Paruh 2 A2
+                                7 Node · Pratinjau Paruh 2 {unit.level}
                               </span>
                               <span className="font-semibold text-[#1b4332] inline-flex items-center gap-1">
                                 <span>Lihat Silabus</span>
@@ -1161,7 +1246,9 @@ export function WindingPath() {
               <p className="text-xs font-bold uppercase tracking-wider text-[#5c6660]">
                 {activeSection.id === 1
                   ? "Progres Section 1 (Level A1)"
-                  : "Progres Section 2 (Level A2)"}
+                  : activeSection.id === 2
+                    ? "Progres Section 2 (Level A2)"
+                    : "Progres Section 3 (Level B1)"}
               </p>
               <h2 className="text-base font-bold text-[#1f2421] mt-1">
                 Unit {currentActiveUnitSyllabus.unitNumber} ·{" "}
@@ -1198,7 +1285,7 @@ export function WindingPath() {
                 )}
             </div>
 
-            {/* Checkpoint Quick Card (adapts to Section 1 vs Section 2) */}
+            {/* Checkpoint Quick Card (adapts to Section 1, Section 2, vs Section 3) */}
             {activeSection.id === 1 ? (
               <div className="editorial-card p-5 space-y-3.5">
                 <div className="flex items-center justify-between">
@@ -1276,7 +1363,7 @@ export function WindingPath() {
                   )}
                 </div>
               </div>
-            ) : (
+            ) : activeSection.id === 2 ? (
               <div className="editorial-card p-5 space-y-3.5">
                 <div className="flex items-center justify-between">
                   <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
@@ -1354,6 +1441,64 @@ export function WindingPath() {
                   )}
                 </div>
               </div>
+            ) : (
+              <div className="editorial-card p-5 space-y-3.5">
+                <div className="flex items-center justify-between">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
+                    Ujian Checkpoint B1
+                  </p>
+                  <Award className="w-4 h-4 text-[#9a4e1c]" />
+                </div>
+
+                <div className="p-3 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8] space-y-2">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-[#1f2421]">
+                      CP 5 · Unit 29–35
+                    </span>
+                    <span
+                      className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                        hasCp5Badge
+                          ? "bg-[#eaf3ee] text-[#1b4332]"
+                          : cp5Unlocked
+                            ? "bg-[#f9efe6] text-[#9a4e1c]"
+                            : "bg-[#f6f1e6] text-[#5c6660]"
+                      }`}
+                    >
+                      {hasCp5Badge
+                        ? "Menengah B1 P1 ✓"
+                        : cp5Unlocked
+                          ? "Terbuka"
+                          : "Terkunci"}
+                    </span>
+                  </div>
+                  {cp5Unlocked && checkpoint5Exam && (
+                    <button
+                      id="rail-start-checkpoint-5-btn"
+                      type="button"
+                      onClick={() => setActiveCheckpointExam(checkpoint5Exam)}
+                      className="w-full btn-terracotta py-1.5 text-xs"
+                    >
+                      {cp5Completed
+                        ? "Ulangi Checkpoint 5"
+                        : "Mulai Checkpoint 5"}
+                    </button>
+                  )}
+                </div>
+
+                <div className="p-3 rounded-xl bg-[#f6f1e6]/70 border border-dashed border-[#d6ccb8] space-y-1">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-[#5c6660]">
+                      CP 6 · Kelulusan B1
+                    </span>
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#ffffff] text-[#5c6660] border border-[#d6ccb8]">
+                      Pratinjau
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-[#5c6660]">
+                    Aktif bersama Unit 36–42 pada Tahap 7.
+                  </p>
+                </div>
+              </div>
             )}
 
             {/* Weak Words Muraja'ah Card */}
@@ -1370,8 +1515,8 @@ export function WindingPath() {
                   : "Daftar Kata Lemah Bersih"}
               </p>
               <p className="text-xs text-[#5c6660] mt-1 leading-relaxed">
-                Saring per Section 1 (A1) / Section 2 (A2) &amp; cari kosakata
-                Arab/Indonesia Unit 1–28.
+                Saring per Section 1 (A1), Section 2 (A2), atau Section 3 (B1)
+                &amp; cari kosakata Arab/Indonesia Unit 1–35.
               </p>
               <Link
                 href="/murajaah"
@@ -1412,8 +1557,8 @@ export function WindingPath() {
                 </button>
               </div>
               <p className="text-[11px] text-[#5c6660] mt-1.5 leading-relaxed">
-                Buka seluruh Section 1 &amp; Section 2 (Unit 1–28 · 196 Node)
-                serta Checkpoint 1–4 untuk pengujian langsung.
+                Buka seluruh Section 1–3 (Unit 1–35 · 245 Node) serta Checkpoint
+                1–5 untuk pengujian langsung.
               </p>
             </div>
           </aside>

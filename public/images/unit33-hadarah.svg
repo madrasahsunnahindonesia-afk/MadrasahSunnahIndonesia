@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="366" width="960" height="174" fill="#efe6d3"/>
+  <line x1="0" y1="366" x2="960" y2="366" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Observatory & House of Wisdom dome -->
+  <path d="M312 366 V218 C312 118 648 118 648 218 V366 Z" fill="#f6f1e6" stroke="#1b4332" stroke-width="4"/>
+  <path d="M366 366 V236 C366 168 594 168 594 236 V366 Z" fill="#fcfaf5" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Classical brass Astrolabe centerpiece -->
+  <circle cx="480" cy="242" r="76" fill="#f9efe6" stroke="#9a4e1c" stroke-width="4"/>
+  <circle cx="480" cy="242" r="56" fill="none" stroke="#1b4332" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="480" cy="242" r="24" fill="none" stroke="#9a4e1c" stroke-width="2"/>
+  <line x1="414" y1="286" x2="546" y2="198" stroke="#1b4332" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="480" cy="242" r="8" fill="#9a4e1c"/>
+  <circle cx="480" cy="152" r="14" fill="none" stroke="#9a4e1c" stroke-width="3.5"/>
+  <!-- Celestial stars -->
+  <circle cx="196" cy="120" r="6" fill="#9a4e1c"/>
+  <circle cx="242" cy="176" r="4" fill="#1b4332"/>
+  <circle cx="764" cy="126" r="6" fill="#9a4e1c"/>
+  <circle cx="712" cy="182" r="4" fill="#1b4332"/>
+  <!-- Open medical & astronomical manuscripts on wooden stand -->
+  <rect x="138" y="344" width="176" height="22" rx="5" fill="#1b4332"/>
+  <rect x="150" y="320" width="152" height="24" rx="5" fill="#9a4e1c"/>
+  <rect x="646" y="344" width="176" height="22" rx="5" fill="#1b4332"/>
+  <rect x="658" y="320" width="152" height="24" rx="5" fill="#c78a47"/>
+  <!-- Geometric 8-point tile mosaic floor band -->
+  <rect x="220" y="422" width="520" height="68" rx="10" fill="#ffffff" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M270 456 L292 436 L314 456 L292 476 Z M380 456 L402 436 L424 456 L402 476 Z M480 456 L502 436 L524 456 L502 476 Z M580 456 L602 436 L624 456 L602 476 Z M668 456 L690 436 L712 456 L690 476 Z" fill="#eaf3ee" stroke="#1b4332" stroke-width="1.5"/>
+</svg>

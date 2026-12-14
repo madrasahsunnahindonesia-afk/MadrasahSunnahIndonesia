@@ -1,0 +1,705 @@
+{
+  "unitId": "u33",
+  "unitNumber": 33,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "الْحَضَارَةُ الْإِسْلَامِيَّةُ",
+  "indonesianTitle": "Peradaban Islam",
+  "guidebook": {
+    "unitId": "u33",
+    "arabicTitle": "الْحَضَارَةُ الْإِسْلَامِيَّةُ",
+    "indonesianTitle": "Panduan Unit 33 · Peradaban Islam (Level B1)",
+    "overview": "Unit 33 mengisahkan masa keemasan ilmuwan Muslim (kedokteran, astronomi, matematika, perpustakaan) sambil membedah perbedaan tajam antara dua manshubat nakirah penting: Al-Hal (menjelaskan KEADAAN pelaku/objek saat aksi terjadi — menjawab 'كَيْفَ؟ / Bagaimana?') dan At-Tamyiz (menghilangkan kesamaran ukuran, bilangan, atau perbandingan — menjawab 'مِنْ أَيِّ جِهَةٍ؟ / Dalam hal apa?').",
+    "phrases": [
+      {
+        "arabic": "دَخَلَ الْعَالِمُ الْمَخْبَرَ مُبْتَسِمًا وَعَمِلَ مُجْتَهِدًا",
+        "transliteration": "Dakhalal-'ālimul-makhbara mubtasiman wa 'amila mujtahidan",
+        "indonesian": "Ilmuwan itu memasuki laboratorium dalam keadaan tersenyum dan bekerja dengan tekun",
+        "usage": "مُبْتَسِمًا & مُجْتَهِدًا = Al-Hal (nakirah manshub, menjawab 'bagaimana keadaannya?')"
+      },
+      {
+        "arabic": "كَانَتْ بَغْدَادُ أَكْثَرَ الْمُدُنِ عِلْمًا وَأَوْسَعَهَا مَكْتَبَاتٍ",
+        "transliteration": "Kānat Baghdādu aktsaral-muduni 'ilman wa ausa'ahā maktabātin",
+        "indonesian": "Baghdad adalah kota paling banyak ilmunya dan paling luas perpustakaannya",
+        "usage": "عِلْمًا = At-Tamyiz (nakirah manshub setelah Isim Tafdhil أَكْثَرَ, menjelaskan 'dalam hal apa lebih banyak?')"
+      },
+      {
+        "arabic": "ازْدَادَتِ الْحَضَارَةُ الْإِسْلَامِيَّةُ ازْدِهَارًا وَنُورًا",
+        "transliteration": "Izdādatil-ḥaḍāratul-islāmiyyatuz-dihāran wa nūran",
+        "indonesian": "Peradaban Islam semakin bertambah kemajuannya dan cahayanya",
+        "usage": "ازْدِهَارًا = At-Tamyiz setelah kata kerja ازْدَادَ (semakin bertambah ... apanya?)"
+      },
+      {
+        "arabic": "أَقْبَلَ الطُّلَّابُ عَلَى بَيْتِ الْحِكْمَةِ مُتَحَمِّسِينَ",
+        "transliteration": "Aqbalat-ṭullābu 'alā Baitil-Ḥikmati mutaḥammisīna",
+        "indonesian": "Para pelajar datang menuju Baitul Hikmah dalam keadaan bersemangat",
+        "usage": "مُتَحَمِّسِينَ = Al-Hal jamak mudzakkar manshub dengan ي (ـِينَ)"
+      },
+      {
+        "arabic": "أَسْهَمَ الْعُلَمَاءُ الْمُسْلِمُونَ فِي الطِّبِّ وَالْفَلَكِ وَالْجَبْرِ",
+        "transliteration": "Ashamal-'ulamā'ul-muslimūna fiṭ-ṭibbi wal-falaki wal-jabri",
+        "indonesian": "Para ilmuwan Muslim berkontribusi dalam kedokteran, astronomi, dan aljabar",
+        "usage": "أَسْهَمَ فِي (berkontribusi dalam), الطِّبُّ (kedokteran), الْفَلَكُ (astronomi), الْجَبْرُ (aljabar)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Perbedaan Al-Hal vs At-Tamyiz",
+      "explanation": "Keduanya berbentuk Isim Nakirah MANSHUB (tanwin ـًا atau ـِينَ), tetapi sangat mudah dibedakan: (1) Al-Hal umumnya berupa kata sifat/pelaku (مُبْتَسِمًا، مُجْتَهِدًا، سَعِيدًا، مُتَحَمِّسِينَ) yang menjelaskan KONDISI pelaku (Ma'rifah) dan menjawab pertanyaan «كَيْفَ؟ (Bagaimana keadaannya?)»; (2) At-Tamyiz umumnya berupa kata benda/mashdar (عِلْمًا، أَدَبًا، ازْدِهَارًا، كِتَابًا) yang muncul setelah Isim Tafdhil (أَكْثَرُ عِلْمًا), fi'il seperti ازْدَادَ/امْتَلَأَ, atau angka 11–99 untuk menjawab «apanya?».",
+      "colLeftHeader": "Al-Hal (Keadaan · Menjawab كَيْفَ؟)",
+      "colRightHeader": "At-Tamyiz (Penjelas Spesifik · Apanya?)",
+      "rows": [
+        {
+          "label": "Jenis Kata",
+          "masculine": "Musytaq / Sifat (pelaku)",
+          "masculineMeaning": "مُبْتَسِمًا · مُجْتَهِدًا · نَشِيطًا",
+          "feminine": "Jamid / Mashdar (bidang/benda)",
+          "feminineMeaning": "عِلْمًا · أَدَبًا · ازْدِهَارًا · خُلُقًا"
+        },
+        {
+          "label": "Contoh 1",
+          "masculine": "عَمِلَ الْعَالِمُ مُجْتَهِدًا",
+          "masculineMeaning": "Bagaimana ia bekerja? Dengan tekun (Hal)",
+          "feminine": "الْعَالِمُ أَكْثَرُ النَّاسِ عِلْمًا",
+          "feminineMeaning": "Lebih banyak apanya? Ilmunya (Tamyiz)"
+        },
+        {
+          "label": "Contoh 2",
+          "masculine": "أَقْبَلَ الطُّلَّابُ مُتَحَمِّسِينَ",
+          "masculineMeaning": "Hal jamak ikut subjek (ـِينَ manshub)",
+          "feminine": "ازْدَادَتِ الْمَدِينَةُ ازْدِهَارًا",
+          "feminineMeaning": "Bertambah apanya? Kemajuannya (Tamyiz)"
+        },
+        {
+          "label": "Contoh 3",
+          "masculine": "رَجَعَ الْبَاحِثُ سَعِيدًا",
+          "masculineMeaning": "Pulang dalam keadaan bahagia (Hal)",
+          "feminine": "امْتَلَأَتِ الْمَكْتَبَةُ كُتُبًا",
+          "feminineMeaning": "Penuh dengan apa? Buku-buku (Tamyiz)"
+        }
+      ],
+      "memoryTip": "Uji cepat Hal vs Tamyiz: Bisa didahului «dalam keadaan ...» → AL-HAL (مُبْتَسِمًا، مُتَحَمِّسِينَ). Muncul setelah أَكْثَرُ / أَعْظَمُ / ازْدَادَ / امْتَلَأَ untuk memperjelas bidangnya → AT-TAMYIZ (عِلْمًا، ازْدِهَارًا)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 33 (Ta'bir B1 · Kejayaan Peradaban Islam)",
+      "letters": ["مُجْتَهِدًا", "مُتَحَمِّسِينَ", "عِلْمًا", "ازْدِهَارًا"],
+      "joinExample": "أَقْبَلَ الْعُلَمَاءُ عَلَى الْبَحْثِ مُجْتَهِدِينَ، فَازْدَادَتِ الْحَضَارَةُ عِلْمًا وَازْدِهَارًا.",
+      "note": "Tulis paragraf mini 4 kalimat tentang sejarah peradaban Islam dengan menerapkan Al-Hal dan At-Tamyiz melalui TabirEditor."
+    },
+    "culturalNote": "Nama-nama ilmuwan Muslim seperti Al-Khawarizmi (bapak Aljabar · الْجَبْر), Ibnu Sina (kedokteran · الطِّبّ), dan Ibnu Al-Haitsam (optik · الْبَصَرِيَّات) dikenang sebagai pelopor metode ilmiah eksperimental dunia."
+  },
+  "nodes": [
+    {
+      "id": "u33-n1",
+      "unitId": "u33",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Kisah #1 · Kejayaan Ilmuwan Muslim",
+      "arabicTitle": "الِاسْتِمَاعُ: إِسْهَامَاتُ عُلَمَاءِ الْحَضَارَةِ الْإِسْلَامِيَّةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak kisah audio kejayaan ilmuwan Muslim di Baitul Hikmah yang kaya Al-Hal & At-Tamyiz + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u33-n1-s1",
+          "badge": "Adegan Sejarah #1 · Istima' B1",
+          "title": "Kejayaan Ilmuwan Muslim di Pusat Peradaban",
+          "subtitle": "Perhatikan Al-Hal (مُتَحَمِّسِينَ، مُجْتَهِدًا) dan At-Tamyiz (عِلْمًا، ازْدِهَارًا، شُهْرَةً).",
+          "posterImage": "/images/unit33-hadarah.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u33d1",
+              "speaker": "Narator Sejarah (الْمُؤَرِّخُ)",
+              "speakerRole": "male",
+              "arabic": "فِي الْعَصْرِ الذَّهَبِيِّ لِلْحَضَارَةِ الْإِسْلَامِيَّةِ، أَقْبَلَ الْعُلَمَاءُ وَالطُّلَّابُ عَلَى بَيْتِ الْحِكْمَةِ مُتَحَمِّسِينَ.",
+              "transliteration": "Fil-'aṣridz-dzahabiyyi lil-ḥaḍāratil-islāmiyyati, aqbalal-'ulamā'u waṭ-ṭullābu 'alā Baitil-Ḥikmati mutaḥammisīna.",
+              "indonesian": "Pada masa keemasan peradaban Islam, para ilmuwan dan pelajar mendatangi Baitul Hikmah dalam keadaan penuh semangat.",
+              "durationSec": 6,
+              "highlightToken": "مُتَحَمِّسِينَ"
+            },
+            {
+              "id": "u33d2",
+              "speaker": "Narator Sejarah (الْمُؤَرِّخُ)",
+              "speakerRole": "male",
+              "arabic": "عَمِلَ الْخَوَارِزْمِيُّ وَابْنُ الْهَيْثَمِ فِي الرِّيَاضِيَّاتِ وَالْبَصَرِيَّاتِ مُجْتَهِدِينَ، فَأَثْرَيَا الْعِلْمَ الْإِنْسَانِيَّ.",
+              "transliteration": "'Amilal-Khawārizmiyyu wabnul-Haitsami fir-riyāḍiyyāti wal-baṣariyyāti mujtahidaini, fa'atsrayal-'ilmal-insāniyya.",
+              "indonesian": "Al-Khawarizmi dan Ibnu Al-Haitsam bekerja dalam matematika dan optik dengan tekun, lalu memperkaya ilmu umat manusia.",
+              "durationSec": 6,
+              "highlightToken": "مُجْتَهِدِينَ"
+            },
+            {
+              "id": "u33d3",
+              "speaker": "Narator Sejarah (الْمُؤَرِّخُ)",
+              "speakerRole": "male",
+              "arabic": "وَازْدَادَتْ مَدِينَةُ بَغْدَادَ وَقُرْطُبَةَ ازْدِهَارًا وَشُهْرَةً، حَتَّى صَارَتَا أَكْثَرَ مُدُنِ الْعَالَمِ عِلْمًا وَتَقَدُّمًا.",
+              "transliteration": "Wazdādat madīnatu Baghdāda wa Qurṭubatazdihāran wa syuhratan, ḥattā ṣāratā aktsara mudunil-'ālami 'ilman wa taqadduman.",
+              "indonesian": "Kota Baghdad dan Cordoba pun semakin bertambah kemajuan dan kemasyhurannya hingga menjadi kota paling berilmu dan maju di dunia.",
+              "durationSec": 7,
+              "highlightToken": "عِلْمًا"
+            },
+            {
+              "id": "u33d4",
+              "speaker": "Narator Sejarah (الْمُؤَرِّخُ)",
+              "speakerRole": "male",
+              "arabic": "امْتَلَأَتِ الْمَكْتَبَاتُ مَخْطُوطَاتٍ نَادِرَةً، وَعَاشَ النَّاسُ فِي ظِلِّ الْعِلْمِ وَالتَّسَامُحِ سُعَدَاءَ.",
+              "transliteration": "Imtala'atil-maktabātu makhṭūṭātin nādiratan, wa 'āsyan-nāsu fī ẓillil-'ilmi wat-tasāmuḥi su'adā'a.",
+              "indonesian": "Perpustakaan-perpustakaan penuh dengan manuskrip langka, dan masyarakat hidup dalam naungan ilmu serta toleransi dengan bahagia.",
+              "durationSec": 6,
+              "highlightToken": "مَخْطُوطَاتٍ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Dalam keadaan bagaimana para ilmuwan dan pelajar mendatangi Baitul Hikmah?",
+          "arabicPrompt": "أَقْبَلَ الْعُلَمَاءُ وَالطُّلَّابُ عَلَى بَيْتِ الْحِكْمَةِ مُتَحَمِّسِينَ",
+          "audioText": "أَقْبَلَ الْعُلَمَاءُ وَالطُّلَّابُ عَلَى بَيْتِ الْحِكْمَةِ مُتَحَمِّسِينَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Dalam keadaan penuh semangat (مُتَحَمِّسِينَ · Al-Hal)" },
+            { "id": "b", "label": "Dalam keadaan tergesa-gesa meninggalkan kota" },
+            { "id": "c", "label": "Dalam keadaan lelah setelah pertandingan" },
+            { "id": "d", "label": "Dalam keadaan ragu untuk meminjam buku" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُتَحَمِّسِينَ = Al-Hal jamak mudzakkar manshub (tanda nashabnya ي).",
+          "weakWordRef": {
+            "id": "ww-u33-mutahammisin",
+            "unitId": "u33",
+            "arabic": "مُتَحَمِّسِينَ / مُجْتَهِدًا",
+            "transliteration": "mutaḥammisīna / mujtahidan",
+            "meaning": "dengan penuh semangat / dengan tekun (Al-Hal)",
+            "grammarNote": "Al-Hal menjelaskan keadaan pelaku (menjawab كَيْفَ؟) dan selalu manshub.",
+            "distractorMeanings": [
+              "di atas meja / di dalam kelas",
+              "lebih besar / lebih indah",
+              "karena ingin / demi ilmu"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Kata «عِلْمًا» pada «أَكْثَرَ مُدُنِ الْعَالَمِ عِلْمًا» berfungsi sebagai apa?",
+          "arabicPrompt": "صَارَتَا أَكْثَرَ مُدُنِ الْعَالَمِ عِلْمًا وَتَقَدُّمًا",
+          "audioText": "صَارَتَا أَكْثَرَ مُدُنِ الْعَالَمِ عِلْمًا وَتَقَدُّمًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "At-Tamyiz (memperjelas keunggulan: paling banyak dalam hal ilmu)" },
+            { "id": "b", "label": "Al-Maf'ul al-Muthlaq" },
+            { "id": "c", "label": "Fi'il Mabni lil-Majhul" },
+            { "id": "d", "label": "Huruf Jazm" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Isim nakirah manshub setelah Isim Tafdhil (أَكْثَرَ ... عِلْمًا) adalah At-Tamyiz!",
+          "weakWordRef": {
+            "id": "ww-u33-hadarah",
+            "unitId": "u33",
+            "arabic": "الْحَضَارَةُ وَالِازْدِهَارُ",
+            "transliteration": "al-ḥaḍāratu wal-izdihāru",
+            "meaning": "peradaban dan kemajuan/kejayaan",
+            "grammarNote": "ازْدِهَارٌ = mashdar dari اِزْدَهَرَ (berkembang pesat/gemilang).",
+            "distractorMeanings": [
+              "olahraga dan kebugaran",
+              "tiket dan transportasi",
+              "kebersihan dan taman"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u33-n2",
+      "unitId": "u33",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Peradaban & Susun Hal/Tamyiz",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالْحَالُ وَالتَّمْيِيزُ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata sains klasik (الْفَلَك، الْجَبْر، مَخْطُوطَات) lalu susun kalimat bermuatan Al-Hal & At-Tamyiz.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "أَسْهَمَ ابْنُ سِينَا فِي الطِّبِّ وَالْخَوَارِزْمِيُّ فِي الْجَبْرِ",
+          "audioText": "أَسْهَمَ ابْنُ سِينَا فِي الطِّبِّ وَالْخَوَارِزْمِيُّ فِي الْجَبْرِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ibnu Sina berkontribusi dalam kedokteran dan Al-Khawarizmi dalam aljabar" },
+            { "id": "b", "label": "Para mahasiswa berdiskusi tentang jadwal kuliah semester depan" },
+            { "id": "c", "label": "Pemandu wisata menjelaskan arsitektur jembatan kota" },
+            { "id": "d", "label": "Para siswa mempraktikkan olahraga lari di lapangan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَسْهَمَ فِي (wazan أَفْعَلَ = berkontribusi dalam); الطِّبُّ (kedokteran); الْجَبْرُ (aljabar).",
+          "weakWordRef": {
+            "id": "ww-u33-ashama",
+            "unitId": "u33",
+            "arabic": "أَسْهَمَ فِي الطِّبِّ وَالْفَلَكِ",
+            "transliteration": "ashama fiṭ-ṭibbi wal-falaki",
+            "meaning": "berkontribusi dalam kedokteran dan astronomi",
+            "grammarNote": "أَسْهَمَ (wazan أَفْعَلَ wajib hamzah أ).",
+            "distractorMeanings": [
+              "terlambat dari ujian",
+              "menyewa rumah dua kamar",
+              "menanam pohon di kebun"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih artinya:",
+          "arabicPrompt": "ازْدَادَ الْعَالِمُ تَوَاضُعًا كُلَّمَا ازْدَادَ عِلْمًا",
+          "audioText": "ازْدَادَ الْعَالِمُ تَوَاضُعًا كُلَّمَا ازْدَادَ عِلْمًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Orang berilmu semakin bertambah kerendahan hatinya setiap kali bertambah ilmunya" },
+            { "id": "b", "label": "Kota semakin ramai kendaraan pada hari raya" },
+            { "id": "c", "label": "Mahasiswa semakin cepat berlari setelah berlatih" },
+            { "id": "d", "label": "Museum semakin luas setelah dibuka ruang baru" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَوَاضُعًا dan عِلْمًا keduanya At-Tamyiz manshub setelah ازْدَادَ!",
+          "weakWordRef": {
+            "id": "ww-u33-izdada",
+            "unitId": "u33",
+            "arabic": "ازْدَادَ عِلْمًا وَتَوَاضُعًا",
+            "transliteration": "izdāda 'ilman wa tawāḍu'an",
+            "meaning": "semakin bertambah ilmu dan kerendahan hatinya",
+            "grammarNote": "Kata nakirah manshub setelah ازْدَادَ selalu berstatus At-Tamyiz.",
+            "distractorMeanings": [
+              "pulang dalam keadaan gembira",
+              "berkunjung demi sejarah",
+              "diumumkan di lapangan"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u33-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Al-Hal",
+          "prompt": "Susun kalimat berikut dengan Al-Hal:",
+          "sourceSentence": "Ilmuwan itu memasuki laboratorium dalam keadaan tersenyum.",
+          "audioText": "دَخَلَ الْعَالِمُ الْمَخْبَرَ مُبْتَسِمًا",
+          "correctTokens": ["دَخَلَ", "الْعَالِمُ", "الْمَخْبَرَ", "مُبْتَسِمًا"],
+          "distractorTokens": ["مُبْتَسِمٌ", "الْمُبْتَسِمُ"],
+          "grammarNote": "Al-Hal (مُبْتَسِمًا) selalu NAKIRAH dan MANSHUB, sedangkan pemiliknya (الْعَالِمُ) Ma'rifah."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u33-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · At-Tamyiz",
+          "prompt": "Susun kalimat berikut dengan At-Tamyiz:",
+          "sourceSentence": "Peradaban Islam semakin bertambah kemajuan dan cahayanya.",
+          "audioText": "ازْدَادَتِ الْحَضَارَةُ الْإِسْلَامِيَّةُ ازْدِهَارًا وَنُورًا",
+          "correctTokens": ["ازْدَادَتِ", "الْحَضَارَةُ", "الْإِسْلَامِيَّةُ", "ازْدِهَارًا", "وَنُورًا"],
+          "distractorTokens": ["ازْدِهَارٌ", "مُزْدَهِرٌ"],
+          "grammarNote": "ازْدِهَارًا = At-Tamyiz manshub menjelaskan bertambahnya dalam hal apa."
+        }
+      ]
+    },
+    {
+      "id": "u33-n3",
+      "unitId": "u33",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Al-Hal vs At-Tamyiz",
+      "arabicTitle": "الْقَوَاعِدُ: الْحَالُ وَالتَّمْيِيزُ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami fungsi, ciri bentuk kata, dan tanda nashab Al-Hal vs At-Tamyiz agar tak pernah tertukar.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u33-n3-s1",
+          "badge": "Kaidah Mikro #33 · Nahwu B1",
+          "title": "Al-Hal (Keadaan) & At-Tamyiz (Penjelas Spesifik)",
+          "arabicTitle": "الْفَرْقُ بَيْنَ الْحَالِ وَالتَّمْيِيزِ",
+          "posterImage": "/images/unit33-hadarah.svg",
+          "videoLines": [
+            {
+              "id": "u33g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الْحَالُ اسْمٌ نَكِرَةٌ مَنْصُوبٌ يُبَيِّنُ هَيْئَةَ صَاحِبِهِ وَقْتَ الْفِعْلِ وَيُجِيبُ عَنْ «كَيْفَ؟»: عَمِلَ الْعَالِمُ مُجْتَهِدًا.",
+              "transliteration": "Al-ḥālu ismun nakiratun manṣūbun yubayyinu hai'ata ṣāḥibihi waqtal-fi'li wa yujību 'an 'kaifa?'.",
+              "indonesian": "Al-Hal adalah isim nakirah manshub yang menjelaskan kondisi pemiliknya saat aksi terjadi dan menjawab 'Bagaimana?': عَمِلَ الْعَالِمُ مُجْتَهِدًا.",
+              "durationSec": 6
+            },
+            {
+              "id": "u33g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَمَّا التَّمْيِيزُ فَاسْمٌ نَكِرَةٌ مَنْصُوبٌ يُزِيلُ الْإِبْهَامَ عَمَّا قَبْلَهُ (مِثْلَ أَكْثَرَ، ازْدَادَ، امْتَلَأَ): بَغْدَادُ أَكْثَرُ الْمُدُنِ عِلْمًا.",
+              "transliteration": "Ammat-tamyīzu fa'ismun nakiratun manṣūbun yuzīlul-ibhāma 'ammā qablahu: Baghdādu aktsarul-muduni 'ilman.",
+              "indonesian": "Adapun At-Tamyiz adalah isim nakirah manshub yang menghilangkan kesamaran kata sebelumnya (seperti أَكْثَرَ، ازْدَادَ، امْتَلَأَ): بَغْدَادُ أَكْثَرُ الْمُدُنِ عِلْمًا.",
+              "durationSec": 6
+            },
+            {
+              "id": "u33g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "تَذَكَّرْ: الْحَالُ يَتْبَعُ صَاحِبَهُ فِي الْعَدَدِ وَالنَّوْعِ (مُجْتَهِدًا / مُجْتَهِدَةً / مُجْتَهِدِينَ)، أَمَّا التَّمْيِيزُ فَيُحَدِّدُ نَوْعَ الشَّيْءِ (عِلْمًا / تَوَاضُعًا).",
+              "transliteration": "Tadzakkar: al-ḥālu yatba'u ṣāḥibahu fil-'adadi wan-nau'i, ammat-tamyīzu fayuḥaddidu nau'asy-syai'i.",
+              "indonesian": "Ingat: Al-Hal mengikuti jumlah & gender pemiliknya (مُجْتَهِدًا / مُجْتَهِدَةً / مُجْتَهِدِينَ), sedangkan At-Tamyiz menentukan aspek/bidangnya (عِلْمًا / تَوَاضُعًا).",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Membedakan Al-Hal vs At-Tamyiz Secara Akurat",
+          "ruleSummary": "Keduanya nakirah manshub, tetapi Al-Hal menyifati KEADAAN pelaku (mengikuti jumlah/gender), sementara At-Tamyiz memperjelas ASPEK ukuran, bilangan, perbandingan (أَفْعَلُ), atau fi'il seperti ازْدَادَ/امْتَلَأَ.",
+          "colLeftHeader": "Al-Hal (Menjawab «كَيْفَ؟»)",
+          "colRightHeader": "At-Tamyiz (Menjelas «Apanya?»)",
+          "comparisons": [
+            {
+              "label": "Tunggal Lk / Pr",
+              "masculine": "دَخَلَ الْعَالِمُ مُبْتَسِمًا · دَخَلَتْ مُبْتَسِمَةً",
+              "masculineMeaning": "mengikuti gender pemilik Hal",
+              "feminine": "هُوَ أَكْثَرُ عِلْمًا · هِيَ أَكْثَرُ عِلْمًا",
+              "feminineMeaning": "عِلْمًا tetap sama sebagai bidang"
+            },
+            {
+              "label": "Jamak Mudzakkar",
+              "masculine": "أَقْبَلَ الطُّلَّابُ مُتَحَمِّسِينَ",
+              "masculineMeaning": "Hal jamak manshub dengan ي (ـِينَ)",
+              "feminine": "ازْدَادَ الطُّلَّابُ حَمَاسًا وَعِلْمًا",
+              "feminineMeaning": "حَمَاسًا = Tamyiz manshub"
+            },
+            {
+              "label": "Setelah امْتَلَأَ",
+              "masculine": "بَقِيَتِ الْمَكْتَبَةُ مَفْتُوحَةً",
+              "masculineMeaning": "مَفْتُوحَةً = keadaan (Hal)",
+              "feminine": "امْتَلَأَتِ الْمَكْتَبَةُ كُتُبًا",
+              "feminineMeaning": "كُتُبًا = penuh oleh apa? (Tamyiz)"
+            },
+            {
+              "label": "Gabungan B1",
+              "masculine": "بَحَثَ الْعُلَمَاءُ صَابِرِينَ",
+              "masculineMeaning": "dengan sabar (Al-Hal)",
+              "feminine": "... فَازْدَادَتِ الْأُمَّةُ تَقَدُّمًا",
+              "feminineMeaning": "bertambah maju (At-Tamyiz)"
+            }
+          ],
+          "keyTakeaway": "Tanda mudah: Al-Hal menjawab «dalam keadaan bagaimana?» (مُجْتَهِدًا، مُتَحَمِّسِينَ); At-Tamyiz menjawab «dalam hal apa?» setelah أَكْثَرَ / ازْدَادَ / امْتَلَأَ (عِلْمًا، تَقَدُّمًا)!"
+        }
+      ]
+    },
+    {
+      "id": "u33-n4",
+      "unitId": "u33",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Al-Hal & At-Tamyiz",
+      "arabicTitle": "تَدْرِيبَاتُ الْحَالِ وَالتَّمْيِيزِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Terapkan tanda nashab Al-Hal (ـًا / ـِينَ) dan At-Tamyiz dalam kalimat sejarah peradaban.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk Al-Hal jamak mudzakkar yang tepat untuk melengkapi kalimat berikut:",
+          "arabicPrompt": "أَقْبَلَ الْبَاحِثُونَ عَلَى دِرَاسَةِ الْفَلَكِ ___",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مُتَحَمِّسِينَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "مُتَحَمِّسُونَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الْمُتَحَمِّسِينَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مُتَحَمِّسًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Al-Hal harus nakirah, manshub (ـِينَ), dan sesuai jamak الْبَاحِثُونَ → مُتَحَمِّسِينَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Pilih bentuk At-Tamyiz yang tepat setelah ازْدَادَتْ:",
+          "arabicPrompt": "بِفَضْلِ الْعُلَمَاءِ ازْدَادَتِ الْحَضَارَةُ ___",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "ازْدِهَارًا" },
+            { "id": "b", "label": "Opsi B", "arabic": "ازْدِهَارٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الِازْدِهَارِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مُزْدَهِرُونَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ازْدِهَارًا (nakirah manshub) adalah At-Tamyiz setelah ازْدَادَتْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Dalam kalimat «عَادَ الطَّالِبُ مِنَ الْمَكْتَبَةِ سَعِيدًا، فَقَدِ ازْدَادَ عِلْمًا», manakah analisis yang tepat?",
+          "options": [
+            { "id": "a", "label": "«سَعِيدًا» = Al-Hal (keadaan saat pulang); «عِلْمًا» = At-Tamyiz (bertambah ilmunya)" },
+            { "id": "b", "label": "«سَعِيدًا» = At-Tamyiz; «عِلْمًا» = Al-Hal" },
+            { "id": "c", "label": "Keduanya adalah Al-Maf'ul al-Muthlaq" },
+            { "id": "d", "label": "Keduanya adalah Na'ibul Fa'il" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَعِيدًا menjawab 'bagaimana ia pulang?' (Hal); عِلْمًا menjawab 'bertambah apanya?' (Tamyiz)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u33-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat perbandingan dengan At-Tamyiz berikut:",
+          "sourceSentence": "Baghdad adalah kota paling banyak ilmunya di zamannya.",
+          "audioText": "كَانَتْ بَغْدَادُ أَكْثَرَ الْمُدُنِ عِلْمًا فِي عَصْرِهَا",
+          "correctTokens": ["كَانَتْ", "بَغْدَادُ", "أَكْثَرَ", "الْمُدُنِ", "عِلْمًا", "فِي", "عَصْرِهَا"],
+          "distractorTokens": ["عِلْمٌ", "عَالِمًا"],
+          "grammarNote": "أَكْثَرَ الْمُدُنِ عِلْمًا (Tamyiz manshub setelah Isim Tafdhil)."
+        }
+      ]
+    },
+    {
+      "id": "u33-n5",
+      "unitId": "u33",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Paragraf Peradaban Islam",
+      "arabicTitle": "الْكِتَابَةُ: فَقْرَةٌ عَنِ الْحَضَارَةِ الْإِسْلَامِيَّةِ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis paragraf 4 kalimat sejarah peradaban Islam memakai Al-Hal dan At-Tamyiz dengan checklist kaidah.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u33-n5-s1",
+          "badge": "Kitabah B1 · Paragraf Mini Peradaban (Unit 33)",
+          "level": "B1",
+          "prompt": "Tulislah paragraf mini 4 kalimat tentang kejayaan ilmuwan dan peradaban Islam dengan menerapkan Al-Hal (مُجْتَهِدًا / مُتَحَمِّسِينَ / سَعِيدًا) dan At-Tamyiz (عِلْمًا / ازْدِهَارًا / تَقَدُّمًا)!",
+          "topicArabic": "ازْدِهَارُ الْعِلْمِ فِي الْحَضَارَةِ الْإِسْلَامِيَّةِ",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (≥18 kata Arab).",
+            "Gunakan minimal 1 Al-Hal (penjelas keadaan pelaku) dan 1 At-Tamyiz (setelah أَكْثَرَ / ازْدَادَ / امْتَلَأَ).",
+            "Sebutkan minimal 1 bidang ilmu atau institusi (الطِّبُّ، الْفَلَكُ، الْجَبْرُ، بَيْتُ الْحِكْمَةِ)."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "al-hal",
+              "label": "Al-Hal (مُجْتَهِدًا / مُجْتَهِدِينَ / مُتَحَمِّسِينَ / مُبْتَسِمًا / صَابِرِينَ)",
+              "description": "Gunakan minimal 1 isim nakirah manshub penjelas keadaan pelaku",
+              "patterns": ["مجتهدا", "مجتهدين", "متحمسين", "مبتسما", "سعيدا", "صابرين", "نشطا"]
+            },
+            {
+              "id": "at-tamyiz",
+              "label": "At-Tamyiz (عِلْمًا / ازْدِهَارًا / تَقَدُّمًا / تَوَاضُعًا / كُتُبًا)",
+              "description": "Gunakan minimal 1 Tamyiz setelah أَكْثَرَ / ازْدَادَ / امْتَلَأَ",
+              "patterns": ["علما", "ازدهارا", "تقدما", "تواضعا", "كتبا", "نورا", "شهرة"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "أَقْبَلَ الْعُلَمَاءُ عَلَى الْبَحْثِ مُتَحَمِّسِينَ", "meaning": "para ilmuwan mendatangi riset bersemangat (Hal)" },
+            { "arabic": "عَمِلَ الْبَاحِثُونَ فِي بَيْتِ الْحِكْمَةِ مُجْتَهِدِينَ", "meaning": "para peneliti bekerja tekun (Hal)" },
+            { "arabic": "ازْدَادَتِ الْحَضَارَةُ الْإِسْلَامِيَّةُ ازْدِهَارًا وَعِلْمًا", "meaning": "peradaban makin bertambah maju & ilmu (Tamyiz)" },
+            { "arabic": "كَانَتْ بَغْدَادُ أَكْثَرَ الْمُدُنِ عِلْمًا وَتَقَدُّمًا", "meaning": "Baghdad kota paling berilmu & maju (Tamyiz)" }
+          ],
+          "targetKeywords": ["الحضارة", "العلماء", "علما", "ازدهارا", "مجتهدين", "متحمسين"],
+          "sampleReference": "أَسْهَمَ الْعُلَمَاءُ الْمُسْلِمُونَ فِي الطِّبِّ وَالْفَلَكِ وَالْجَبْرِ إِسْهَامًا عَظِيمًا. أَقْبَلَ الطُّلَّابُ عَلَى بَيْتِ الْحِكْمَةِ مُتَحَمِّسِينَ، وَعَمِلَ الْبَاحِثُونَ فِي الْمَخَابِرِ مُجْتَهِدِينَ. بِفَضْلِ جُهُودِهِمُ ازْدَادَتِ الْحَضَارَةُ الْإِسْلَامِيَّةُ ازْدِهَارًا وَتَقَدُّمًا. وَصَارَتْ بَغْدَادُ وَقُرْطُبَةُ أَكْثَرَ مُدُنِ الْعَالَمِ عِلْمًا وَمَكْتَبَاتٍ.",
+          "grammarNote": "Mumtaz! Paragraf peradaban Islam Anda membedakan Al-Hal dan At-Tamyiz dengan presisi tinggi."
+        }
+      ]
+    },
+    {
+      "id": "u33-n6",
+      "unitId": "u33",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Bacaan Peradaban (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: بَيْتُ الْحِكْمَةِ وَمَرَاصِدُ الْفَلَكِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca teks sejarah peradaban Islam berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu deskripsikan keadaan pelaku memakai Al-Hal.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u33-n6-s1",
+          "title": "Baitul Hikmah dan Observatorium Astronomi",
+          "arabicTitle": "بيتُ الحكمةِ ومراصدُ الفلكِ في الحضارةِ الإسلاميةِ",
+          "posterImage": "/images/unit33-hadarah.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Perhatikan kata-kata Al-Hal (صابرينَ، حريصينَ) dan At-Tamyiz (اتساعًا، إشراقًا) pada teks berharakat parsial ini!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u33p1",
+              "speaker": "Sejarah Peradaban · Paragraf 1",
+              "fullArabic": "بُنِيَ بَيْتُ الْحِكْمَةِ فِي بَغْدَادَ فَامْتَلَأَ كُتُبًا وَمَخْطُوطَاتٍ مِنْ مُخْتَلِفِ اللُّغَاتِ وَالْعُلُومِ.",
+              "textPartial": "بُنيَ بيتُ الحكمةِ في بغدادَ فامتلأَ كتبًا ومخطوطاتٍ من مختلفِ اللغاتِ والعلومِ.",
+              "textFull": "بُنِيَ بَيْتُ الْحِكْمَةِ فِي بَغْدَادَ فَامْتَلَأَ كُتُبًا وَمَخْطُوطَاتٍ مِنْ مُخْتَلِفِ اللُّغَاتِ وَالْعُلُومِ.",
+              "fullIndonesian": "Baitul Hikmah dibangun di Baghdad lalu dipenuhi buku-buku dan manuskrip dari berbagai bahasa dan cabang ilmu.",
+              "words": [
+                { "arabic": "بُنيَ", "arabicFull": "بُنِيَ", "transliteration": "buniya", "meaning": "telah dibangun", "grammarTag": "Madhi Majhul", "root": "ب-ن-ي", "wazan": "فُعِلَ", "pos": "Fi'il Madhi Majhul" },
+                { "arabic": "بيتُ الحكمةِ", "arabicFull": "بَيْتُ الْحِكْمَةِ", "transliteration": "Baitu al-Ḥikmati", "meaning": "Baitul Hikmah", "grammarTag": "Na'ibul Fa'il", "root": "ح-ك-م", "wazan": "فِعْلَةٌ", "pos": "Idhofah" },
+                { "arabic": "فامتلأَ", "arabicFull": "فَامْتَلَأَ", "transliteration": "famtala'a", "meaning": "maka penuhlah ia", "grammarTag": "Mazid 2 Huruf", "root": "م-ل-أ", "wazan": "اِفْتَعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "كتبًا", "arabicFull": "كُتُبًا", "transliteration": "kutuban", "meaning": "dengan buku-buku", "grammarTag": "At-Tamyiz", "root": "ك-ت-ب", "wazan": "فُعُلٌ", "pos": "Jamak Taksir (Tamyiz)" },
+                { "arabic": "ومخطوطاتٍ", "arabicFull": "وَمَخْطُوطَاتٍ", "transliteration": "wa makhṭūṭātin", "meaning": "dan manuskrip-manuskrip", "grammarTag": "Athaf", "root": "خ-ط-ط", "wazan": "مَفْعُولَاتٌ", "pos": "Isim Maf'ul Jamak" }
+              ]
+            },
+            {
+              "id": "u33p2",
+              "speaker": "Sejarah Peradaban · Paragraf 2",
+              "fullArabic": "وَفِي الْمَرَاصِدِ الْفَلَكِيَّةِ عَمِلَ الْعُلَمَاءُ صَابِرِينَ وَحَرِيصِينَ عَلَى التَّجْرِبَةِ الدَّقِيقَةِ وَاسْتِخْدَامِ الْأَسْطُرْلَابِ.",
+              "textPartial": "وفي المراصدِ الفلكيةِ عملَ العلماءُ صابرينَ وحريصينَ على التجربةِ الدقيقةِ واستخدامِ الأسطرلابِ.",
+              "textFull": "وَفِي الْمَرَاصِدِ الْفَلَكِيَّةِ عَمِلَ الْعُلَمَاءُ صَابِرِينَ وَحَرِيصِينَ عَلَى التَّجْرِبَةِ الدَّقِيقَةِ وَاسْتِخْدَامِ الْأَسْطُرْلَابِ.",
+              "fullIndonesian": "Dan di observatorium astronomi para ilmuwan bekerja dalam keadaan sabar dan tekun menjaga eksperimen akurat serta penggunaan astrolab.",
+              "words": [
+                { "arabic": "المراصدِ الفلكيةِ", "arabicFull": "الْمَرَاصِدِ الْفَلَكِيَّةِ", "transliteration": "al-marāṣidil-falakiyyati", "meaning": "observatorium astronomi", "grammarTag": "Jarr-Majrur", "root": "ر-ص-د", "wazan": "مَفَاعِلُ", "pos": "Isim Makan Jamak" },
+                { "arabic": "عملَ", "arabicFull": "عَمِلَ", "transliteration": "'amila", "meaning": "bekerja", "grammarTag": "Madhi", "root": "ع-م-ل", "wazan": "فَعِلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "صابرينَ", "arabicFull": "صَابِرِينَ", "transliteration": "ṣābirīna", "meaning": "dalam keadaan sabar", "grammarTag": "Al-Hal Jamak", "root": "ص-ب-ر", "wazan": "فَاعِلِينَ", "pos": "Isim Fa'il (Al-Hal)" },
+                { "arabic": "وحريصينَ", "arabicFull": "وَحَرِيصِينَ", "transliteration": "wa ḥarīṣīna", "meaning": "dan bersungguh-sungguh", "grammarTag": "Athaf Hal", "root": "ح-ر-ص", "wazan": "فَعِيلِينَ", "pos": "Shifat Musyabbahah" },
+                { "arabic": "التجربةِ الدقيقةِ", "arabicFull": "التَّجْرِبَةِ الدَّقِيقَةِ", "transliteration": "at-tajribatid-daqīqati", "meaning": "eksperimen yang akurat", "grammarTag": "Majrur + Na'at", "root": "ج-ر-ب", "wazan": "تَفْعِلَةٌ", "pos": "Mashdar" },
+                { "arabic": "الأسطرلابِ.", "arabicFull": "الْأَسْطُرْلَابِ.", "transliteration": "al-asṭurlābi", "meaning": "astrolab (alat ukur bintang)", "grammarTag": "Mudhaf Ilaih", "root": "معرب", "wazan": "اسم آلة", "pos": "Isim Alat" }
+              ]
+            },
+            {
+              "id": "u33p3",
+              "speaker": "Sejarah Peradaban · Paragraf 3",
+              "fullArabic": "وَبِذٰلِكَ ازْدَادَتِ الْمَعْرِفَةُ الْبَشَرِيَّةُ اتِّسَاعًا، وَتَرَكَتِ الْحَضَارَةُ الْإِسْلَامِيَّةُ أَثَرًا خَالِدًا فِي الْعَالَمِ.",
+              "textPartial": "وبذلك ازدادتِ المعرفةُ البشريةُ اتساعًا، وتركتِ الحضارةُ الإسلاميةُ أثرًا خالدًا في العالمِ.",
+              "textFull": "وَبِذٰلِكَ ازْدَادَتِ الْمَعْرِفَةُ الْبَشَرِيَّةُ اتِّسَاعًا، وَتَرَكَتِ الْحَضَارَةُ الْإِسْلَامِيَّةُ أَثَرًا خَالِدًا فِي الْعَالَمِ.",
+              "fullIndonesian": "Dengan demikian pengetahuan manusia semakin bertambah luas, dan peradaban Islam meninggalkan jejak abadi di dunia.",
+              "words": [
+                { "arabic": "ازدادتِ", "arabicFull": "ازْدَادَتِ", "transliteration": "izdādati", "meaning": "semakin bertambah", "grammarTag": "Mazid 2 Huruf", "root": "ز-ي-د", "wazan": "اِفْتَعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "المعرفةُ البشريةُ", "arabicFull": "الْمَعْرِفَةُ الْبَشَرِيَّةُ", "transliteration": "al-ma'rifatul-basyariyyatu", "meaning": "pengetahuan manusia", "grammarTag": "Fa'il + Na'at", "root": "ع-ر-ف", "wazan": "مَفْعِلَةٌ", "pos": "Isim" },
+                { "arabic": "اتساعًا،", "arabicFull": "اتِّسَاعًا،", "transliteration": "ittisā'an", "meaning": "keluasannya", "grammarTag": "At-Tamyiz", "root": "و-س-ع", "wazan": "اِفْتِعَالٌ", "pos": "Mashdar (Tamyiz)" },
+                { "arabic": "أثرًا خالدًا", "arabicFull": "أَثَرًا خَالِدًا", "transliteration": "atsaran khālidan", "meaning": "jejak yang abadi", "grammarTag": "Maf'ul Bih + Na'at", "root": "أ-ث-ر", "wazan": "فَعَلٌ", "pos": "Isim" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang diterapkan para ilmuwan di observatorium astronomi menurut paragraf kedua?",
+            "options": [
+              { "id": "a", "label": "Eksperimen yang akurat (التَّجْرِبَةُ الدَّقِيقَةُ) dan penggunaan astrolab dengan penuh kesabaran" },
+              { "id": "b", "label": "Menutup seluruh manuskrip agar tidak dibaca pelajar" },
+              { "id": "c", "label": "Berpindah meninggalkan Baghdad sebelum Baitul Hikmah berdiri" },
+              { "id": "d", "label": "Menyelenggarakan pertandingan olahraga di pelataran" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "عَمِلَ الْعُلَمَاءُ صَابِرِينَ (Al-Hal) عَلَى التَّجْرِبَةِ الدَّقِيقَةِ وَاسْتِخْدَامِ الْأَسْطُرْلَابِ."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u33-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Deskripsikan keadaan para ilmuwan saat meneliti memakai Al-Hal:",
+          "arabicPhrase": "أَقْبَلَ الْعُلَمَاءُ عَلَى الْبَحْثِ مُتَحَمِّسِينَ وَعَمِلُوا صَابِرِينَ",
+          "transliteration": "Aqbalal-'ulamā'u 'alal-baḥtsi mutaḥammisīna wa 'amilū ṣābirīna",
+          "indonesianMeaning": "Para ilmuwan mendatangi penelitian dengan penuh semangat dan bekerja dengan sabar",
+          "acceptableNormalized": ["اقبل العلماء على البحث متحمسين", "وعملوا صابرين", "متحمسين"],
+          "grammarNote": "مُتَحَمِّسِينَ & صَابِرِينَ keduanya Al-Hal jamak manshub (ـِينَ)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u33-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ucapkan kalimat hikmah ilmu memakai At-Tamyiz:",
+          "arabicPhrase": "ازْدَادَ الْعَالِمُ تَوَاضُعًا كُلَّمَا ازْدَادَ عِلْمًا",
+          "transliteration": "Izdādal-'ālimu tawāḍu'an kullamaz-dāda 'ilman",
+          "indonesianMeaning": "Orang berilmu semakin bertambah kerendahan hatinya setiap kali bertambah ilmunya",
+          "acceptableNormalized": ["ازداد العالم تواضعا", "كلما ازداد علما", "ازداد علما"],
+          "grammarNote": "تَوَاضُعًا dan عِلْمًا adalah pasangan At-Tamyiz yang sangat indah."
+        }
+      ]
+    },
+    {
+      "id": "u33-n7",
+      "unitId": "u33",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 33 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٣",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 33 tanpa hint. Skor ≥80% membuka Unit 34 (Biografi Ulama).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio sejarah peradaban tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "امْتَلَأَ بَيْتُ الْحِكْمَةِ كُتُبًا، وَدَخَلَ الطُّلَّابُ قَاعَةَ الْقِرَاءَةِ مُتَحَمِّسِينَ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Baitul Hikmah penuh dengan buku-buku, dan para pelajar memasuki ruang baca dengan bersemangat" },
+            { "id": "b", "label": "Observatorium ditutup karena cuaca mendung sepanjang pekan" },
+            { "id": "c", "label": "Para pedagang menjual buku di pelataran masjid desa" },
+            { "id": "d", "label": "Mahasiswa mendaftar empat mata kuliah kedokteran baru" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كُتُبًا (At-Tamyiz setelah امْتَلَأَ) dan مُتَحَمِّسِينَ (Al-Hal jamak manshub)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u33-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Al-Hal vs At-Tamyiz",
+          "prompt": "Pilih kalimat dengan i'rab Al-Hal dan At-Tamyiz yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "عَمِلَ الْعُلَمَاءُ صَابِرِينَ فَازْدَادَتِ الْحَضَارَةُ ازْدِهَارًا وَعِلْمًا" },
+            { "id": "b", "label": "Opsi B", "arabic": "عَمِلَ الْعُلَمَاءُ صَابِرُونَ فَازْدَادَتِ الْحَضَارَةُ ازْدِهَارٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "دَخَلَ الْعَالِمُ الْمَخْبَرَ الْمُبْتَسِمُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "بَغْدَادُ أَكْثَرُ الْمُدُنِ عِلْمٌ وَمَكْتَبَاتٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صَابِرِينَ (Al-Hal jamak manshub ـِينَ) + ازْدِهَارًا وَعِلْمًا (At-Tamyiz manshub)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u33-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Al-Hal",
+          "prompt": "Dengarkan audio lalu ketik kalimat bermuatan Al-Hal berikut tanpa petunjuk:",
+          "audioText": "دَخَلَ الْعَالِمُ الْمَخْبَرَ مُبْتَسِمًا",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "دَخَلَ الْعَالِمُ الْمَخْبَرَ مُبْتَسِمًا",
+          "acceptableAnswers": ["دخل العالم المخبر مبتسما", "دَخَلَ الْعَالِمُ الْمَخْبَرَ مُبْتَسِمًا"],
+          "grammarNote": "مُبْتَسِمًا = Al-Hal nakirah manshub (akhiran alif tanwin fathah)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u33-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat peradaban Islam dengan At-Tamyiz berikut:",
+          "arabicPhrase": "كَانَتْ بَغْدَادُ أَكْثَرَ مُدُنِ الْعَالَمِ عِلْمًا وَازْدِهَارًا",
+          "transliteration": "Kānat Baghdādu aktsara mudunil-'ālami 'ilman wazd-ihāran",
+          "indonesianMeaning": "Baghdad adalah kota paling banyak ilmunya dan kemajuannya di dunia",
+          "hideHints": true,
+          "acceptableNormalized": ["كانت بغداد اكثر مدن العالم", "علما وازدهارا", "اكثر مدن العالم"],
+          "grammarNote": "Mumtaz! Unit 33 tuntas dan Unit 34 (Biografi Ulama) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

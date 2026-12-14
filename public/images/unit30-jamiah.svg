@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect y="376" width="960" height="164" fill="#efe6d3"/>
+  <line x1="0" y1="376" x2="960" y2="376" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Classical Islamic University facade -->
+  <rect x="148" y="186" width="664" height="190" rx="10" fill="#f6f1e6" stroke="#1b4332" stroke-width="3.5"/>
+  <path d="M352 186 C352 94 608 94 608 186 Z" fill="#1b4332"/>
+  <circle cx="480" cy="86" r="10" fill="#9a4e1c"/>
+  <!-- Five grand campus colonnade arches -->
+  <path d="M188 376 V258 C188 228 242 228 242 258 V376 Z" fill="#fcfaf5" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M276 376 V258 C276 228 330 228 330 258 V376 Z" fill="#fcfaf5" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M430 376 V236 C430 198 530 198 530 236 V376 Z" fill="#eaf3ee" stroke="#1b4332" stroke-width="3"/>
+  <path d="M630 376 V258 C630 228 684 228 684 258 V376 Z" fill="#fcfaf5" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M718 376 V258 C718 228 772 228 772 258 V376 Z" fill="#fcfaf5" stroke="#9a4e1c" stroke-width="2.5"/>
+  <!-- Graduation cap & diploma scroll foreground -->
+  <path d="M388 430 L480 396 L572 430 L480 464 Z" fill="#1b4332" stroke="#122e22" stroke-width="3"/>
+  <rect x="434" y="446" width="92" height="32" rx="6" fill="#122e22"/>
+  <line x1="556" y1="434" x2="556" y2="482" stroke="#9a4e1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="556" cy="486" r="7" fill="#9a4e1c"/>
+  <!-- Rolled university diploma -->
+  <rect x="614" y="424" width="128" height="30" rx="14" fill="#ffffff" stroke="#9a4e1c" stroke-width="2.5"/>
+  <rect x="670" y="424" width="16" height="30" fill="#9a4e1c"/>
+  <!-- Courtyard cypress trees -->
+  <ellipse cx="92" cy="300" rx="26" ry="68" fill="#1b4332"/>
+  <ellipse cx="868" cy="300" rx="26" ry="68" fill="#1b4332"/>
+</svg>

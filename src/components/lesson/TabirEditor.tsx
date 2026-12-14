@@ -9,10 +9,18 @@ import {
   Eye,
   Keyboard,
   Lightbulb,
+  ListChecks,
 } from "lucide-react";
-import { CefrLevel } from "@/types/curriculum";
+import { CefrLevel, TabirGrammarRuleCheck } from "@/types/curriculum";
 import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
-import { playArabicAudio, playTapSound } from "@/lib/audio";
+import { normalizeArabic, playArabicAudio, playTapSound } from "@/lib/audio";
+
+interface TabirChecklistEvalItem {
+  id: string;
+  label: string;
+  met: boolean;
+  matchedToken?: string;
+}
 
 interface CheckTabirResult {
   provider: "gemini-api" | "local-fallback";
@@ -21,6 +29,7 @@ interface CheckTabirResult {
   wordCount: number;
   sentenceCount: number;
   matchedKeywords: string[];
+  checklistResults?: TabirChecklistEvalItem[];
   imla: string;
   nahwuSharf: string;
   fushaSuggestion: string;
@@ -38,6 +47,7 @@ interface TabirEditorProps {
     meaning: string;
   }>;
   targetKeywords?: string[];
+  grammarChecklist?: TabirGrammarRuleCheck[];
   sampleReference?: string;
   level?: CefrLevel;
   audioMuted?: boolean;
@@ -68,6 +78,7 @@ export function TabirEditor({
   minSentences = 3,
   promptHints,
   targetKeywords,
+  grammarChecklist,
   sampleReference,
   level = "A1",
   audioMuted = false,
@@ -80,17 +91,34 @@ export function TabirEditor({
   const [showSample, setShowSample] = useState(false);
   const [showKeyboard, setShowKeyboard] = useState(false);
 
-  const { wordCount, sentenceCount } = useMemo(() => {
+  const { wordCount, sentenceCount, liveChecklist } = useMemo(() => {
     const trimmed = text.trim();
-    if (!trimmed) return { wordCount: 0, sentenceCount: 0 };
+    const norm = trimmed ? normalizeArabic(trimmed) : "";
     const arabicWords = trimmed
-      .split(/\s+/)
-      .filter((w) => /[\u0600-\u06FF]/.test(w));
+      ? trimmed.split(/\s+/).filter((w) => /[\u0600-\u06FF]/.test(w))
+      : [];
+
+    const live = grammarChecklist?.map((rule) => {
+      const matched = norm
+        ? rule.patterns.find((p) => {
+            const np = normalizeArabic(p);
+            return np.length > 0 && norm.includes(np);
+          })
+        : undefined;
+      return {
+        id: rule.id,
+        label: rule.label,
+        description: rule.description,
+        met: Boolean(matched),
+      };
+    });
+
     return {
       wordCount: arabicWords.length,
-      sentenceCount: countSentencesClient(trimmed),
+      sentenceCount: trimmed ? countSentencesClient(trimmed) : 0,
+      liveChecklist: live,
     };
-  }, [text]);
+  }, [text, grammarChecklist]);
 
   const handleTextChange = (next: string) => {
     setText(next);
@@ -107,7 +135,9 @@ export function TabirEditor({
       const trimmed = prev.trim();
       if (!trimmed) return arabicPhrase;
       const needsSeparator = !/[.؟!\n،\s]$/.test(prev);
-      return needsSeparator ? `${prev} ${arabicPhrase}` : `${prev}${arabicPhrase}`;
+      return needsSeparator
+        ? `${prev} ${arabicPhrase}`
+        : `${prev}${arabicPhrase}`;
     });
   };
 
@@ -123,6 +153,7 @@ export function TabirEditor({
           prompt,
           topicArabic,
           targetKeywords,
+          grammarChecklist,
           minWords,
           minSentences,
           level,
@@ -137,7 +168,9 @@ export function TabirEditor({
         onReviewed?.(typed.score, typed.passed);
       }
     } catch {
-      setError("Koneksi ke API koreksi (/api/check-tabir) gagal. Silakan coba lagi.");
+      setError(
+        "Koneksi ke API koreksi (/api/check-tabir) gagal. Silakan coba lagi."
+      );
     } finally {
       setLoading(false);
     }
@@ -174,6 +207,52 @@ export function TabirEditor({
           ))}
         </ul>
 
+        {/* Live Unit Grammar Pattern Checklist (B1–B2 Mini Paragraph Targets) */}
+        {liveChecklist && liveChecklist.length > 0 && (
+          <div
+            id="tabir-grammar-checklist"
+            className="p-3.5 rounded-xl bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] space-y-2"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#1b4332]">
+                <ListChecks className="w-3.5 h-3.5" />
+                <span>Checklist Pola Kaidah Target ({level})</span>
+              </span>
+              <span className="text-[11px] font-bold text-[#9a4e1c] tabular-nums">
+                {liveChecklist.filter((c) => c.met).length}/
+                {liveChecklist.length} terpenuhi
+              </span>
+            </div>
+            <div className="grid sm:grid-cols-2 gap-2">
+              {liveChecklist.map((item) => (
+                <div
+                  key={item.id}
+                  data-met={item.met ? "true" : "false"}
+                  className={`px-3 py-2 rounded-lg border text-xs flex items-start gap-2 transition-colors ${
+                    item.met
+                      ? "bg-[#eaf3ee] border-[#1b4332] text-[#122e22]"
+                      : "bg-[#ffffff] border-[#e6dfd0] text-[#5c6660]"
+                  }`}
+                >
+                  <CheckCircle2
+                    className={`w-4 h-4 shrink-0 mt-0.5 ${
+                      item.met ? "text-[#1b4332]" : "text-[#bfb299]"
+                    }`}
+                  />
+                  <div className="min-w-0">
+                    <p className="font-bold leading-snug">{item.label}</p>
+                    {item.description && (
+                      <p className="text-[11px] opacity-85 mt-0.5">
+                        {item.description}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* Optional Clickable Prompt Hints */}
         {promptHints && promptHints.length > 0 && (
           <div className="p-3.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] space-y-2">
@@ -209,10 +288,14 @@ export function TabirEditor({
           <textarea
             id="tabir-paragraph-editor"
             dir="rtl"
-            rows={5}
+            rows={minSentences >= 4 ? 6 : 5}
             value={text}
             onChange={(e) => handleTextChange(e.target.value)}
-            placeholder="اُكْتُبْ ثَلَاثَ جُمَلٍ قَصِيرَةٍ بِاللُّغَةِ الْعَرَبِيَّةِ الْفُصْحَى هُنَا..."
+            placeholder={
+              minSentences >= 4
+                ? "اُكْتُبْ فَقْرَةً قَصِيرَةً (٤–٥ جُمَلٍ) بِاللُّغَةِ الْعَرَبِيَّةِ الْفُصْحَى هُنَا..."
+                : "اُكْتُبْ ثَلَاثَ جُمَلٍ قَصِيرَةٍ بِاللُّغَةِ الْعَرَبِيَّةِ الْفُصْحَى هُنَا..."
+            }
             className="w-full font-arabic text-xl sm:text-2xl text-[#1f2421] bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] focus:border-[#1b4332] focus:outline-none rounded-xl p-4 text-right leading-[2.2]"
           />
 
@@ -371,6 +454,23 @@ export function TabirEditor({
               </span>
             </div>
           </div>
+
+          {result.checklistResults && result.checklistResults.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              {result.checklistResults.map((c) => (
+                <span
+                  key={c.id}
+                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold border ${
+                    c.met
+                      ? "bg-[#ffffff] border-[#1b4332] text-[#1b4332]"
+                      : "bg-[#ffffff] border-[#dfbfa6] text-[#9a4e1c]"
+                  }`}
+                >
+                  {c.met ? "✓" : "○"} {c.label}
+                </span>
+              ))}
+            </div>
+          )}
 
           <div className="grid sm:grid-cols-3 gap-2.5">
             <div className="p-3.5 rounded-xl bg-[#ffffff] border border-[#d6ccb8]">

@@ -25,6 +25,7 @@ import {
 } from "@/types/curriculum";
 import { SECTION_1_UNITS } from "@/data/section1-units";
 import { SECTION_2_UNITS } from "@/data/section2-units";
+import { SECTION_3_UNITS } from "@/data/section3-units";
 import { useProgress } from "@/context/ProgressContext";
 import {
   playArabicAudio,
@@ -46,7 +47,11 @@ import { TabirEditor } from "@/components/lesson/TabirEditor";
 import { InteractiveStoryView } from "@/components/lesson/InteractiveStoryView";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
 
-const ALL_CURRICULUM_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS];
+const ALL_CURRICULUM_UNITS = [
+  ...SECTION_1_UNITS,
+  ...SECTION_2_UNITS,
+  ...SECTION_3_UNITS,
+];
 
 function getSpellingErrorLabel(
   category?: ArabicSpellingErrorCategory
@@ -390,14 +395,17 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
 
   // Next unit metadata when passing Unit Test:
   // Unit 1..6 -> Unit 2..7; Unit 7 -> CP1; Unit 8..13 -> Unit 9..14; Unit 14 -> CP2;
-  // Unit 15..20 -> Unit 16..21; Unit 21 -> CP3; Unit 22..27 -> Unit 23..28; Unit 28 -> CP4.
+  // Unit 15..20 -> Unit 16..21; Unit 21 -> CP3; Unit 22..27 -> Unit 23..28; Unit 28 -> CP4;
+  // Unit 29..34 -> Unit 30..35; Unit 35 -> CP5 (which unlocks Unit 36).
   const isCheckpointGateUnit =
     unit.unitNumber === 7 ||
     unit.unitNumber === 14 ||
     unit.unitNumber === 21 ||
-    unit.unitNumber === 28;
+    unit.unitNumber === 28 ||
+    unit.unitNumber === 35 ||
+    unit.unitNumber === 42;
   const nextUnitMeta =
-    unit.unitNumber >= 1 && unit.unitNumber <= 27 && !isCheckpointGateUnit
+    unit.unitNumber >= 1 && unit.unitNumber <= 34 && !isCheckpointGateUnit
       ? ALL_CURRICULUM_UNITS.find((u) => u.unitNumber === unit.unitNumber + 1) ??
         null
       : null;
@@ -508,6 +516,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     const unlocksCheckpoint2 = isUnitTest && unit.unitNumber === 14;
     const unlocksCheckpoint3 = isUnitTest && unit.unitNumber === 21;
     const unlocksCheckpoint4 = isUnitTest && unit.unitNumber === 28;
+    const unlocksCheckpoint5 = isUnitTest && unit.unitNumber === 35;
 
     return (
       <div className="min-h-screen bg-[#fcfaf5] flex items-center justify-center p-5">
@@ -648,6 +657,23 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 <p className="text-sm font-bold mt-0.5">
                   Checkpoint 4 (Ujian Kenaikan ke Section 3 Level B1 · 12 Soal +
                   Ta&apos;bir) kini terbuka di Peta Jalur Belajar!
+                </p>
+              </div>
+            </div>
+          )}
+
+          {testPassed && unlocksCheckpoint5 && (
+            <div className="p-4 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] text-left flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#723813] flex items-center justify-center shrink-0">
+                <Flag className="w-5 h-5 text-[#fcfaf5]" />
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-[#f9efe6]">
+                  Paruh Pertama Section 3 (B1) Tuntas!
+                </p>
+                <p className="text-sm font-bold mt-0.5">
+                  Checkpoint 5 (Ujian Paruh Section 3 · 10 Soal + Paragraf Mini)
+                  kini terbuka di Peta Jalur Belajar!
                 </p>
               </div>
             </div>
@@ -1165,6 +1191,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 minSentences={currentStep.minSentences}
                 promptHints={currentStep.promptHints}
                 targetKeywords={currentStep.targetKeywords}
+                grammarChecklist={currentStep.grammarChecklist}
                 sampleReference={currentStep.sampleReference}
                 audioMuted={progress.audioMuted}
                 onReviewed={(_score, passed) => setTabirReady(passed)}
@@ -1178,6 +1205,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 audioMuted={progress.audioMuted}
                 selectedOptionId={selectedOptionId}
                 checkedState={feedback.status}
+                isExamMode={node.type === "spiral_unit_test"}
                 onSelectOption={(id) => {
                   playTapSound(progress.audioMuted);
                   setSelectedOptionId(id);

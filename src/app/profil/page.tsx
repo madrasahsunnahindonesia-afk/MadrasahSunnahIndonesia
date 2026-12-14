@@ -27,12 +27,18 @@ import { useProgress } from "@/context/ProgressContext";
 import { TOTAL_CURRICULUM_STATS } from "@/data/sections";
 import { SECTION_1_UNITS } from "@/data/section1-units";
 import { SECTION_2_UNITS } from "@/data/section2-units";
+import { SECTION_3_UNITS } from "@/data/section3-units";
 
-type ProfileSectionScope = "all" | 1 | 2;
+type ProfileSectionScope = "all" | 1 | 2 | 3;
 
 const ACTIVE_SECTION_1_UNITS = SECTION_1_UNITS.filter((u) => u.hasFullContent);
 const ACTIVE_SECTION_2_UNITS = SECTION_2_UNITS.filter((u) => u.hasFullContent);
-const ALL_ACTIVE_UNITS = [...ACTIVE_SECTION_1_UNITS, ...ACTIVE_SECTION_2_UNITS];
+const ACTIVE_SECTION_3_UNITS = SECTION_3_UNITS.filter((u) => u.hasFullContent);
+const ALL_ACTIVE_UNITS = [
+  ...ACTIVE_SECTION_1_UNITS,
+  ...ACTIVE_SECTION_2_UNITS,
+  ...ACTIVE_SECTION_3_UNITS,
+];
 
 export default function ProfilPage() {
   const {
@@ -59,12 +65,13 @@ export default function ProfilPage() {
   const scopedUnits = useMemo(() => {
     if (sectionScope === 1) return ACTIVE_SECTION_1_UNITS;
     if (sectionScope === 2) return ACTIVE_SECTION_2_UNITS;
+    if (sectionScope === 3) return ACTIVE_SECTION_3_UNITS;
     return ALL_ACTIVE_UNITS;
   }, [sectionScope]);
 
   const totalScopedNodes = scopedUnits.length * 7;
 
-  // Separate Section 1 (A1: X/14) & Section 2 (A2: Y/14) progress bars
+  // Separate Section 1 (A1: X/14), Section 2 (A2: Y/14), & Section 3 (B1: Z/14) progress bars
   const section1Stats = useMemo(() => {
     const unitsDone = ACTIVE_SECTION_1_UNITS.filter((u) =>
       isUnitCompleted(u.id)
@@ -98,6 +105,27 @@ export default function ProfilPage() {
       nodesDone,
       totalNodes,
       pct: Math.round((nodesDone / Math.max(1, totalNodes)) * 100),
+    };
+  }, [getCompletedNodeCount, isUnitCompleted]);
+
+  const section3Stats = useMemo(() => {
+    const unitsDone = ACTIVE_SECTION_3_UNITS.filter((u) =>
+      isUnitCompleted(u.id)
+    ).length;
+    const nodesDone = ACTIVE_SECTION_3_UNITS.reduce(
+      (sum, u) => sum + getCompletedNodeCount(u.id),
+      0
+    );
+    const activeNodes = ACTIVE_SECTION_3_UNITS.length * 7;
+    const fullSectionNodes = SECTION_3_UNITS.length * 7;
+    return {
+      unitsDone,
+      totalUnits: SECTION_3_UNITS.length,
+      activeUnits: ACTIVE_SECTION_3_UNITS.length,
+      nodesDone,
+      activeNodes,
+      totalNodes: fullSectionNodes,
+      pct: Math.round((nodesDone / Math.max(1, fullSectionNodes)) * 100),
     };
   }, [getCompletedNodeCount, isUnitCompleted]);
 
@@ -204,10 +232,12 @@ export default function ProfilPage() {
 
   const scopeTitle =
     sectionScope === "all"
-      ? "Semua Section Aktif (A1 + A2 · Unit 1–28)"
+      ? "Semua Section Aktif (A1–B1 · Unit 1–35)"
       : sectionScope === 1
         ? "Section 1 · Level A1 (Unit 1–14)"
-        : "Section 2 · Level A2 Lengkap (Unit 15–28)";
+        : sectionScope === 2
+          ? "Section 2 · Level A2 Lengkap (Unit 15–28)"
+          : "Section 3 · Level B1 Paruh 1 (Unit 29–35)";
 
   const cp1Badge = progress.earnedBadges.find(
     (b) => b.id === "fondasi-paruh-1"
@@ -217,6 +247,9 @@ export default function ProfilPage() {
     (b) => b.id === "dasar-a2-paruh-1"
   );
   const cp4Badge = progress.earnedBadges.find((b) => b.id === "dasar-a2");
+  const cp5Badge = progress.earnedBadges.find(
+    (b) => b.id === "menengah-b1-paruh-1"
+  );
   const section2Unlocked = isSectionUnlocked(2);
   const section3Unlocked = isSectionUnlocked(3);
 
@@ -226,7 +259,7 @@ export default function ProfilPage() {
         {
           app: "lisan-arab-mandiri",
           exportedAt: new Date().toISOString(),
-          version: 5,
+          version: 6,
           progress,
         },
         null,
@@ -317,9 +350,10 @@ export default function ProfilPage() {
         {/* Multi-Section Scope Selector */}
         <div className="no-print flex flex-wrap items-center gap-2">
           {[
-            { id: "all" as const, label: "Semua (A1 + A2 · 28 Unit)" },
+            { id: "all" as const, label: "Semua (A1–B1 · 35 Unit)" },
             { id: 1 as const, label: "Section 1 · A1 (Unit 1–14)" },
             { id: 2 as const, label: "Section 2 · A2 (Unit 15–28)" },
+            { id: 3 as const, label: "Section 3 · B1 (Unit 29–35)" },
           ].map((tab) => {
             const active = sectionScope === tab.id;
             return (
@@ -388,7 +422,7 @@ export default function ProfilPage() {
           </div>
         </div>
 
-        {/* Separate Section 1 (A1: X/14) & Section 2 (A2: Y/14) Progress Bars */}
+        {/* Separate Section 1 (A1: X/14), Section 2 (A2: Y/14), & Section 3 (B1: Z/14) Progress Bars */}
         <section
           id="section-breakdown-bars"
           className="print-certificate-sheet editorial-card p-5 sm:p-6 space-y-5 bg-[#ffffff]"
@@ -396,12 +430,17 @@ export default function ProfilPage() {
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-                Ringkasan Kemajuan Per Section (A1 &amp; A2)
+                Ringkasan Kemajuan Per Section (A1, A2 &amp; B1)
               </p>
               <h2 className="text-lg sm:text-xl font-bold text-[#1f2421] mt-0.5">
-                {section1Stats.unitsDone + section2Stats.unitsDone} / 28 Unit
-                Tuntas · {section1Stats.nodesDone + section2Stats.nodesDone} /
-                196 Node
+                {section1Stats.unitsDone +
+                  section2Stats.unitsDone +
+                  section3Stats.unitsDone}{" "}
+                / 35 Unit Aktif Tuntas ·{" "}
+                {section1Stats.nodesDone +
+                  section2Stats.nodesDone +
+                  section3Stats.nodesDone}{" "}
+                / 245 Node
               </h2>
             </div>
             <div className="flex flex-wrap items-center gap-2">
@@ -417,13 +456,13 @@ export default function ProfilPage() {
                   className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold"
                 >
                   <Award className="w-3.5 h-3.5" />
-                  Section 3 (B1) Siap Dimulai
+                  Section 3 (B1) Aktif
                 </span>
               )}
             </div>
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid sm:grid-cols-3 gap-4">
             {/* Section 1 (A1) Bar */}
             <div
               id="progress-bar-section-1"
@@ -432,14 +471,14 @@ export default function ProfilPage() {
               <div className="flex items-center justify-between gap-2">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-wider text-[#1b4332]">
-                    Section 1 · Level A1 (Fondasi)
+                    Section 1 · A1 (Fondasi)
                   </span>
                   <p className="text-sm font-bold text-[#1f2421] mt-0.5 tabular-nums">
                     {section1Stats.unitsDone} / {section1Stats.totalUnits} Unit
                     · {section1Stats.nodesDone}/{section1Stats.totalNodes} Node
                   </p>
                 </div>
-                <span className="px-2.5 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
+                <span className="px-2 py-0.5 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
                   {section1Stats.pct}%
                 </span>
               </div>
@@ -462,14 +501,14 @@ export default function ProfilPage() {
               <div className="flex items-center justify-between gap-2">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-wider text-[#9a4e1c]">
-                    Section 2 · Level A2 (Harian)
+                    Section 2 · A2 (Harian)
                   </span>
                   <p className="text-sm font-bold text-[#1f2421] mt-0.5 tabular-nums">
                     {section2Stats.unitsDone} / {section2Stats.totalUnits} Unit
                     · {section2Stats.nodesDone}/{section2Stats.totalNodes} Node
                   </p>
                 </div>
-                <span className="px-2.5 py-1 rounded-full bg-[#9a4e1c] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
+                <span className="px-2 py-0.5 rounded-full bg-[#9a4e1c] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
                   {section2Stats.pct}%
                 </span>
               </div>
@@ -483,14 +522,45 @@ export default function ProfilPage() {
                 Unit 15–28 · {cp4Badge ? "Lulus Dasar A2 ✓" : "Target: Checkpoint 4"}
               </p>
             </div>
+
+            {/* Section 3 (B1) Bar */}
+            <div
+              id="progress-bar-section-3"
+              className="p-4 rounded-2xl bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] space-y-2.5"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#1b4332]">
+                    Section 3 · B1 (Narasi)
+                  </span>
+                  <p className="text-sm font-bold text-[#1f2421] mt-0.5 tabular-nums">
+                    {section3Stats.unitsDone} / {section3Stats.totalUnits} Unit
+                    · {section3Stats.nodesDone}/{section3Stats.activeNodes} Node
+                  </p>
+                </div>
+                <span className="px-2 py-0.5 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
+                  {section3Stats.pct}%
+                </span>
+              </div>
+              <div className="h-3 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
+                <div
+                  className="h-full bg-[#1b4332] rounded-full transition-all duration-300"
+                  style={{ width: `${Math.max(2, section3Stats.pct)}%` }}
+                />
+              </div>
+              <p className="text-[11px] text-[#5c6660]">
+                Unit 29–35 Aktif ·{" "}
+                {cp5Badge ? "Lulus B1 Paruh 1 ✓" : "Target: Checkpoint 5"}
+              </p>
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5c6660] pt-1 border-t border-[#e6dfd0]">
             <span>
               Total kurikulum penuh: {TOTAL_CURRICULUM_STATS.totalUnits} Unit (4
-              Section A1–B2) · Aktif sekarang: 28 Unit (196 Node)
+              Section A1–B2) · Aktif sekarang: 35 Unit (245 Node)
             </span>
-            {(cp2Badge || cp4Badge) && (
+            {(cp2Badge || cp4Badge || cp5Badge) && (
               <button
                 type="button"
                 onClick={() => window.print()}
@@ -580,14 +650,14 @@ export default function ProfilPage() {
           </div>
         </section>
 
-        {/* Lencana Pencapaian Checkpoint (CP1, CP2, CP3 & CP4 Aktif Penuh) */}
+        {/* Lencana Pencapaian Checkpoint (CP1–CP5 Aktif Penuh + CP6 Pratinjau) */}
         <section className="editorial-card p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-bold text-[#1f2421]">
-              Lencana Pencapaian Checkpoint (A1 &amp; A2)
+              Lencana Pencapaian Checkpoint (A1, A2 &amp; B1)
             </h2>
             <span className="text-xs font-bold text-[#9a4e1c]">
-              {progress.earnedBadges.length} / 4 Aktif Diraih
+              {progress.earnedBadges.length} / 5 Aktif Diraih
             </span>
           </div>
           <div className="grid sm:grid-cols-2 gap-3">
@@ -745,8 +815,72 @@ export default function ProfilPage() {
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5">
                   {cp4Badge
-                    ? `Lulus Checkpoint 4 (${cp4Badge.scorePercent}%) · Section 3 (B1) Siap Dimulai!`
+                    ? `Lulus Checkpoint 4 (${cp4Badge.scorePercent}%) · Section 3 (B1) Terbuka!`
                     : "Lulus Checkpoint 4 (≥80%) setelah Unit 28"}
+                </p>
+              </div>
+            </div>
+
+            {/* CP5 Active Badge */}
+            <div
+              id="badge-card-cp5"
+              className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
+                hasBadge("menengah-b1-paruh-1")
+                  ? "bg-[#f9efe6] border-[#9a4e1c]"
+                  : "bg-[#fcfaf5] border-[#d6ccb8]"
+              }`}
+            >
+              <div
+                className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${
+                  hasBadge("menengah-b1-paruh-1")
+                    ? "bg-[#9a4e1c] text-[#fcfaf5]"
+                    : "bg-[#f6f1e6] text-[#7c857f]"
+                }`}
+              >
+                {hasBadge("menengah-b1-paruh-1") ? (
+                  <Award className="w-6 h-6" />
+                ) : (
+                  <Lock className="w-5 h-5" />
+                )}
+              </div>
+              <div className="min-w-0">
+                <p className="text-sm font-bold text-[#1f2421]">
+                  Menengah B1 Paruh 1 (CP 5)
+                </p>
+                <p
+                  className="font-arabic-compact text-sm font-bold text-[#9a4e1c]"
+                  dir="rtl"
+                >
+                  أَسَاسُ الْمُسْتَوَى الثَّالِثِ (B1)
+                </p>
+                <p className="text-xs text-[#5c6660] mt-0.5">
+                  {cp5Badge
+                    ? `Lulus Checkpoint 5 (${cp5Badge.scorePercent}%) · Unit 36 Terbuka!`
+                    : "Lulus Checkpoint 5 (≥80%) setelah Unit 35"}
+                </p>
+              </div>
+            </div>
+
+            {/* CP6 Preview */}
+            <div
+              id="badge-card-cp6"
+              className="p-4 rounded-2xl border-[1.5px] border-dashed border-[#d6ccb8] bg-[#f6f1e6]/60 flex items-center gap-3.5"
+            >
+              <div className="w-12 h-12 rounded-xl bg-[#ffffff] border border-[#d6ccb8] text-[#7c857f] flex items-center justify-center shrink-0">
+                <Lock className="w-5 h-5" />
+              </div>
+              <div className="min-w-0">
+                <p className="text-sm font-bold text-[#5c6660]">
+                  Menengah B1 (CP 6 · Tahap 7)
+                </p>
+                <p
+                  className="font-arabic-compact text-sm font-bold text-[#5c6660]"
+                  dir="rtl"
+                >
+                  إِتْقَانُ الْمُسْتَوَى الثَّالِثِ (B1)
+                </p>
+                <p className="text-xs text-[#5c6660] mt-0.5">
+                  Tersedia setelah Unit 36–42 hadir pada Tahap 7
                 </p>
               </div>
             </div>
@@ -813,9 +947,8 @@ export default function ProfilPage() {
                   Mode Pratinjau Admin
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Membuka seluruh Section 1 &amp; Section 2 (Unit 1–28 · 196
-                  Node), Checkpoint 1–4, serta nyawa tak terbatas untuk
-                  pengujian langsung.
+                  Membuka seluruh Section 1–3 (Unit 1–35 · 245 Node), Checkpoint
+                  1–5, serta nyawa tak terbatas untuk pengujian langsung.
                 </p>
               </div>
             </div>
@@ -850,9 +983,9 @@ export default function ProfilPage() {
                   Backup &amp; Pulihkan Progres (JSON)
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Unduh seluruh XP, streak, 196 Node A1–A2, lencana, dan Weak
-                  Words ke file JSON (tetap kompatibel dengan backup tahap
-                  sebelumnya).
+                  Unduh seluruh XP, streak, 245 Node A1–B1, lencana, dan Weak
+                  Words ke file JSON (tetap 100% kompatibel dengan backup
+                  Section 1–2 sebelumnya).
                 </p>
               </div>
             </div>

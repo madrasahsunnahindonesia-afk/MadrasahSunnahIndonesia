@@ -1,0 +1,706 @@
+{
+  "unitId": "u32",
+  "unitNumber": 32,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "السِّيَاحَةُ وَالْمَعَالِمُ",
+  "indonesianTitle": "Wisata & Situs Sejarah",
+  "guidebook": {
+    "unitId": "u32",
+    "arabicTitle": "السِّيَاحَةُ وَالْمَعَالِمُ",
+    "indonesianTitle": "Panduan Unit 32 · Wisata & Situs Sejarah (Level B1)",
+    "overview": "Unit 32 mengajak Anda berkeliling situs bersejarah Islam bersama pemandu wisata sambil menguasai dua manshubat penting Level B1: Al-Maf'ul al-Muthlaq (mashdar dari akar fi'il yang sama untuk menegaskan atau menjelaskan cara aksi) dan Al-Maf'ul li-Ajlih (mashdar hati berfathah yang menjawab pertanyaan 'mengapa?').",
+    "phrases": [
+      {
+        "arabic": "زَارَ السُّيَّاحُ الْمَعَالِمَ التَّارِيخِيَّةَ زِيَارَةً مُمْتِعَةً",
+        "transliteration": "Zāras-suyyāḥul-ma'ālimat-tārīkhiyyata ziyāratan mumti'atan",
+        "indonesian": "Para wisatawan mengunjungi situs-situs bersejarah dengan kunjungan yang menyenangkan",
+        "usage": "زَارَ ... زِيَارَةً مُمْتِعَةً = Al-Maf'ul al-Muthlaq (mashdar dari fi'il زَارَ untuk menjelaskan sifat kunjungan)"
+      },
+      {
+        "arabic": "سَافَرْتُ إِلَى قُرْطُبَةَ رَغْبَةً فِي التَّعَرُّفِ عَلَى آثَارِهَا",
+        "transliteration": "Sāfartu ilā Qurṭubata raghbatan fit-ta'arrufi 'alā ātsārihā",
+        "indonesian": "Saya bepergian ke Cordoba karena keinginan untuk mengenal peninggalannya",
+        "usage": "رَغْبَةً = Al-Maf'ul li-Ajlih (manshub fathah, menjawab 'mengapa bepergian?')"
+      },
+      {
+        "arabic": "فَرِحَ الزَّائِرُونَ بِجَمَالِ الْعِمَارَةِ فَرَحًا شَدِيدًا",
+        "transliteration": "Fariḥaz-zā'irūna bijamālil-'imārati faraḥan syadīdan",
+        "indonesian": "Para pengunjung bergembira melihat keindahan arsitektur dengan kegembiraan yang sangat besar",
+        "usage": "فَرِحَ ... فَرَحًا شَدِيدًا = Al-Maf'ul al-Muthlaq (penjelas intensitas kegembiraan)"
+      },
+      {
+        "arabic": "وَقَفَ السَّائِحُ تَأَمُّلًا فِي دِقَّةِ الزَّخَارِفِ الْإِسْلَامِيَّةِ",
+        "transliteration": "Waqafas-sā'iḥu ta'ammulan fī diqqatiz-zakhārifil-islāmiyyati",
+        "indonesian": "Wisatawan itu berhenti untuk merenungi ketelitian ornamen Islam",
+        "usage": "تَأَمُّلًا / طَلَبًا / حُبًّا = Al-Maf'ul li-Ajlih (alasan batin/tujuan)"
+      },
+      {
+        "arabic": "يُحَافِظُ الْجَمِيعُ عَلَى الْآثَارِ احْتِرَامًا لِلتَّارِيخِ",
+        "transliteration": "Yuḥāfiẓul-jamī'u 'alal-ātsāriḥ-tirāman lit-tārīkhi",
+        "indonesian": "Semua orang menjaga situs peninggalan sebagai bentuk penghormatan terhadap sejarah",
+        "usage": "احْتِرَامًا = Al-Maf'ul li-Ajlih (karena menghormati)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Al-Maf'ul al-Muthlaq & Al-Maf'ul li-Ajlih",
+      "explanation": "Keduanya berupa Mashdar MANSHUB (fathah/tanwin ـًا), namun fungsinya berbeda jelas: (1) Al-Maf'ul al-Muthlaq berasal dari AKAR KATA YANG SAMA dengan fi'il-nya untuk menegaskan atau menyifati cara aksi (فَرِحَ فَرَحًا شَدِيدًا, سَارَ سَيْرًا طَوِيلًا, زَارَ زِيَارَةً مُمْتِعَةً); (2) Al-Maf'ul li-Ajlih berasal dari mashdar perasaan/tujuan batin (رَغْبَةً، حُبًّا، طَلَبًا، احْتِرَامًا، تَقْدِيرًا) yang menjawab pertanyaan 'لِمَاذَا؟ (Mengapa?)'",
+      "colLeftHeader": "Al-Maf'ul al-Muthlaq (Akar Sama)",
+      "colRightHeader": "Al-Maf'ul li-Ajlih (Jawaban 'Mengapa?')",
+      "rows": [
+        {
+          "label": "Penegas / Alasan",
+          "masculine": "فَرِحْتُ فَرَحًا شَدِيدًا",
+          "masculineMeaning": "فَرِحَ ← فَرَحًا (akar ف-ر-ح)",
+          "feminine": "سَافَرْتُ رَغْبَةً فِي الْعِلْمِ",
+          "feminineMeaning": "Mengapa? رَغْبَةً (karena ingin)"
+        },
+        {
+          "label": "Sifat Aksi / Tujuan",
+          "masculine": "زُرْتُ الْمَعَالِمَ زِيَارَةً مُمْتِعَةً",
+          "masculineMeaning": "زَارَ ← زِيَارَةً (akar ز-و-ر)",
+          "feminine": "زُرْتُ الْمَسْجِدَ حُبًّا فِي التَّارِيخِ",
+          "feminineMeaning": "Mengapa? حُبًّا (karena cinta)"
+        },
+        {
+          "label": "Berjalan / Menghormati",
+          "masculine": "سَارَ السُّيَّاحُ سَيْرًا طَوِيلًا",
+          "masculineMeaning": "سَارَ ← سَيْرًا (akar س-ي-ر)",
+          "feminine": "نَحْفَظُ الْآثَارَ احْتِرَامًا لِلْمَاضِي",
+          "feminineMeaning": "Mengapa? احْتِرَامًا (karena hormat)"
+        },
+        {
+          "label": "Uji Cepat 2 Detik",
+          "masculine": "Akar sama dengan Fi'il?",
+          "masculineMeaning": "Ya → Maf'ul Muthlaq!",
+          "feminine": "Menjawab «لِمَاذَا» (karena...)?",
+          "feminineMeaning": "Ya → Maf'ul li-Ajlih!"
+        }
+      ],
+      "memoryTip": "Hafalkan 5 kunci Maf'ul li-Ajlih siap pakai untuk karangan B1: «رَغْبَةً فِي» (karena ingin), «طَلَبًا لِـ» (demi mencari), «حُبًّا فِي» (karena cinta), «احْتِرَامًا لِـ» (demi menghormati), dan «تَعَظِيمًا / تَقْدِيرًا لِـ» (sebagai apresiasi)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 32 (Ta'bir B1 · Pengalaman Wisata Sejarah)",
+      "letters": ["زِيَارَةً", "فَرَحًا", "رَغْبَةً", "طَلَبًا"],
+      "joinExample": "زُرْتُ الْمَعَالِمَ زِيَارَةً رَائِعَةً طَلَبًا لِلْمَعْرِفَةِ وَرَغْبَةً فِي تَأَمُّلِ التَّارِيخِ.",
+      "note": "Tulis paragraf mini 4 kalimat pengalaman wisata situs sejarah memakai minimal 1 Maf'ul Muthlaq dan 1 Maf'ul li-Ajlih via TabirEditor."
+    },
+    "culturalNote": "Kota-kota bersejarah Islam seperti Cordoba (قُرْطُبَة), Granada (غَرْنَاطَة / قَصْرُ الْحَمْرَاء), Kairo, dan Qairawan menjadi tujuan wisata edukasi arsitektur dan sejarah dunia."
+  },
+  "nodes": [
+    {
+      "id": "u32-n1",
+      "unitId": "u32",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Pemandu Wisata Sejarah",
+      "arabicTitle": "الِاسْتِمَاعُ: مَعَ الْمُرْشِدِ السِّيَاحِيِّ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak penjelasan pemandu wisata di situs sejarah Islam memakai Maf'ul Muthlaq & Maf'ul li-Ajlih + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u32-n1-s1",
+          "badge": "Adegan Wisata #1 · Istima' B1",
+          "title": "Tur Edukasi Situs Bersejarah Bersama Pemandu",
+          "subtitle": "Perhatikan Maf'ul Muthlaq (زِيَارَةً، تَأَمُّلًا/فَرَحًا) dan Maf'ul li-Ajlih (رَغْبَةً، احْتِرَامًا، طَلَبًا).",
+          "posterImage": "/images/unit32-siyah.svg",
+          "durationLabel": "1:08",
+          "dialogLines": [
+            {
+              "id": "u32d1",
+              "speaker": "Pemandu Wisata (الْمُرْشِدُ السِّيَاحِيُّ)",
+              "speakerRole": "male",
+              "arabic": "أَهْلًا بِكُمْ فِي مَدِينَةِ قُرْطُبَةَ! يَأْتِي السُّيَّاحُ إِلَى هُنَا رَغْبَةً فِي مُشَاهَدَةِ الْعِمَارَةِ الْإِسْلَامِيَّةِ الْعَرِيقَةِ.",
+              "transliteration": "Ahlan bikum fī madīnati Qurṭubata! Ya'tis-suyyāḥu ilā hunā raghbatan fī musyāhadatil-'imāratil-islāmiyyatil-'arīqati.",
+              "indonesian": "Selamat datang di kota Cordoba! Para wisatawan datang ke sini karena keinginan menyaksikan arsitektur Islam klasik.",
+              "durationSec": 6,
+              "highlightToken": "رَغْبَةً"
+            },
+            {
+              "id": "u32d2",
+              "speaker": "Wisatawan (السَّائِحَةُ)",
+              "speakerRole": "female",
+              "arabic": "حَقًّا! لَقَدْ أُعْجِبْتُ بِالْأَقْوَاسِ وَالزَّخَارِفِ إِعْجَابًا كَبِيرًا، وَسَافَرْتُ طَلَبًا لِلْمَعْرِفَةِ التَّارِيخِيَّةِ.",
+              "transliteration": "Ḥaqqan! Laqad u'jibtu bil-aqwāsi waz-zakhārifi i'jāban kabīran, wa sāfartu ṭalaban lil-ma'rifatit-tārīkhiyyati.",
+              "indonesian": "Sungguh! Saya sangat kagum dengan lengkungan dan ornamennya, dan saya bepergian demi mencari pengetahuan sejarah.",
+              "durationSec": 6,
+              "highlightToken": "إِعْجَابًا"
+            },
+            {
+              "id": "u32d3",
+              "speaker": "Pemandu Wisata (الْمُرْشِدُ السِّيَاحِيُّ)",
+              "speakerRole": "male",
+              "arabic": "سَنَسِيرُ الْآنَ فِي السَّاحَةِ سَيْرًا هَادِئًا لِنَزُورَ الْمَسْجِدَ الْجَامِعَ وَالْمَتْحَفَ الْقَدِيمَ.",
+              "transliteration": "Sanasīrul-āna fis-sāḥati sairan hādi'an linazūral-masjidal-jāmi'a wal-matḥafal-qadīma.",
+              "indonesian": "Kita akan berjalan sekarang di pelataran dengan langkah tenang untuk mengunjungi masjid jami' dan museum tua.",
+              "durationSec": 6,
+              "highlightToken": "سَيْرًا هَادِئًا"
+            },
+            {
+              "id": "u32d4",
+              "speaker": "Wisatawan (السَّائِحَةُ)",
+              "speakerRole": "female",
+              "arabic": "وَيَجِبُ أَنْ نُحَافِظَ عَلَى هٰذِهِ الْمَعَالِمِ احْتِرَامًا لِلتُّرَاثِ الْإِنْسَانِيِّ الْعَظِيمِ.",
+              "transliteration": "Wa yajibu an nuḥāfiẓa 'alā hādzihil-ma'ālimiḥ-tirāman lit-turātsil-insāniyyil-'aẓīmi.",
+              "indonesian": "Dan kita wajib menjaga situs-situs ini sebagai bentuk penghormatan terhadap warisan kemanusiaan yang agung.",
+              "durationSec": 6,
+              "highlightToken": "احْتِرَامًا"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Mengapa para wisatawan datang ke kota Cordoba menurut pemandu wisata?",
+          "arabicPrompt": "يَأْتِي السُّيَّاحُ إِلَى هُنَا رَغْبَةً فِي مُشَاهَدَةِ الْعِمَارَةِ الْإِسْلَامِيَّةِ",
+          "audioText": "يَأْتِي السُّيَّاحُ إِلَى هُنَا رَغْبَةً فِي مُشَاهَدَةِ الْعِمَارَةِ الْإِسْلَامِيَّةِ الْعَرِيقَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Karena keinginan menyaksikan arsitektur Islam klasik (رَغْبَةً)" },
+            { "id": "b", "label": "Untuk mendaftar mata kuliah olahraga di stadion" },
+            { "id": "c", "label": "Untuk membeli perangkat teknologi terbaru" },
+            { "id": "d", "label": "Untuk mengikuti perlombaan lari tahunan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "رَغْبَةً (manshub tanwin fathah) adalah Maf'ul li-Ajlih yang menjelaskan alasan kunjungan.",
+          "weakWordRef": {
+            "id": "ww-u32-raghbatan",
+            "unitId": "u32",
+            "arabic": "رَغْبَةً فِي / طَلَبًا لِـ",
+            "transliteration": "raghbatan fī / ṭalaban li-",
+            "meaning": "karena ingin / demi mencari (Maf'ul li-Ajlih)",
+            "grammarNote": "Mashdar manshub yang menjawab pertanyaan 'mengapa?' (لِمَاذَا).",
+            "distractorMeanings": [
+              "dengan cepat / dengan tenang",
+              "di depan / di belakang",
+              "kemarin / besok"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Frasa «سَنَسِيرُ فِي السَّاحَةِ سَيْرًا هَادِئًا» mengandung pola kaidah apakah?",
+          "arabicPrompt": "سَنَسِيرُ فِي السَّاحَةِ سَيْرًا هَادِئًا",
+          "audioText": "سَنَسِيرُ الْآنَ فِي السَّاحَةِ سَيْرًا هَادِئًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Al-Maf'ul al-Muthlaq (سَيْرًا dari akar yang sama dengan نَسِيرُ)" },
+            { "id": "b", "label": "Na'ibul Fa'il (subjek kalimat pasif)" },
+            { "id": "c", "label": "Isim Maushul (kata sambung 'yang')" },
+            { "id": "d", "label": "Fi'il Mudhari' Majzum (larangan)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَسِيرُ → سَيْرًا هَادِئًا (akar sama س-ي-ر) menjelaskan cara berjalan = Maf'ul Muthlaq.",
+          "weakWordRef": {
+            "id": "ww-u32-maalim",
+            "unitId": "u32",
+            "arabic": "الْمَعَالِمُ التَّارِيخِيَّةُ وَالْعِمَارَةُ",
+            "transliteration": "al-ma'ālimut-tārīkhiyyatu wal-'imāratu",
+            "meaning": "situs bersejarah dan arsitektur",
+            "grammarNote": "الْمَعَالِمُ = Jamak Taksir dari مَعْلَمٌ (situs/ikon terkenal).",
+            "distractorMeanings": [
+              "aplikasi dan jaringan internet",
+              "latihan dan kebugaran",
+              "jadwal dan fakultas"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u32-n2",
+      "unitId": "u32",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Wisata & Susun Manshubat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالْمَفْعُولُ الْمُطْلَقُ وَلِأَجْلِهِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata situs sejarah & arsitektur lalu susun kalimat bermuatan Maf'ul Muthlaq & li-Ajlih.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "تَأَمَّلَ السَّائِحُ قَصْرَ الْحَمْرَاءِ تَأَمُّلًا عَمِيقًا",
+          "audioText": "تَأَمَّلَ السَّائِحُ قَصْرَ الْحَمْرَاءِ تَأَمُّلًا عَمِيقًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Wisatawan merenungi Istana Al-Hamra dengan perenungan yang mendalam" },
+            { "id": "b", "label": "Mahasiswa mendaftarkan nama di gedung perpustakaan" },
+            { "id": "c", "label": "Pemandu menutup pintu museum sebelum siang hari" },
+            { "id": "d", "label": "Para tamu membeli suvenir di bandara internasional" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَأَمَّلَ ... تَأَمُّلًا عَمِيقًا = Maf'ul Muthlaq (mashdar wazan تَفَعُّلٌ).",
+          "weakWordRef": {
+            "id": "ww-u32-ihtiraman",
+            "unitId": "u32",
+            "arabic": "احْتِرَامًا لِلتُّرَاثِ",
+            "transliteration": "iḥtirāman lit-turātsi",
+            "meaning": "sebagai penghormatan terhadap warisan sejarah",
+            "grammarNote": "احْتِرَامًا = Maf'ul li-Ajlih; التُّرَاثُ = warisan peradaban/budaya.",
+            "distractorMeanings": [
+              "sebagai hadiah perlombaan",
+              "di atas rak kedua",
+              "sebelum berangkat kerja"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan kalimat berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "زُرْنَا الْمَتْحَفَ الْإِسْلَامِيَّ حُبًّا فِي التَّارِيخِ",
+          "audioText": "زُرْنَا الْمَتْحَفَ الْإِسْلَامِيَّ حُبًّا فِي التَّارِيخِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kami mengunjungi museum Islam karena kecintaan pada sejarah" },
+            { "id": "b", "label": "Kami membersihkan halaman sekolah bersama para guru" },
+            { "id": "c", "label": "Kami berolahraga pagi di taman kota" },
+            { "id": "d", "label": "Kami mendengarkan podcast teknologi di ruang tamu" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "حُبًّا (Maf'ul li-Ajlih) menjelaskan alasan mengapa kami mengunjungi museum.",
+          "weakWordRef": {
+            "id": "ww-u32-mathaf",
+            "unitId": "u32",
+            "arabic": "الْمَتْحَفُ وَالْآثَارُ",
+            "transliteration": "al-matḥafu wal-ātsāru",
+            "meaning": "museum dan peninggalan sejarah",
+            "grammarNote": "الْآثَارُ memakai alif madd (آ).",
+            "distractorMeanings": [
+              "rumah sakit dan klinik",
+              "kampus dan fakultas",
+              "stadion dan piala"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u32-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Maf'ul Muthlaq",
+          "prompt": "Susun kalimat berikut dengan Al-Maf'ul al-Muthlaq:",
+          "sourceSentence": "Para pengunjung bergembira dengan kegembiraan yang sangat besar.",
+          "audioText": "فَرِحَ الزَّائِرُونَ فَرَحًا شَدِيدًا",
+          "correctTokens": ["فَرِحَ", "الزَّائِرُونَ", "فَرَحًا", "شَدِيدًا"],
+          "distractorTokens": ["فَرَحٌ", "فَرْحَانُ"],
+          "grammarNote": "فَرِحَ → فَرَحًا شَدِيدًا (Maf'ul Muthlaq + sifat manshub)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u32-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Maf'ul li-Ajlih",
+          "prompt": "Susun kalimat alasan kunjungan dengan Al-Maf'ul li-Ajlih:",
+          "sourceSentence": "Saya bepergian ke Cordoba demi mencari pengetahuan.",
+          "audioText": "سَافَرْتُ إِلَى قُرْطُبَةَ طَلَبًا لِلْمَعْرِفَةِ",
+          "correctTokens": ["سَافَرْتُ", "إِلَى", "قُرْطُبَةَ", "طَلَبًا", "لِلْمَعْرِفَةِ"],
+          "distractorTokens": ["طَالِبٌ", "طَلَبٌ"],
+          "grammarNote": "طَلَبًا (manshub tanwin fathah) menjawab 'mengapa bepergian?' = Maf'ul li-Ajlih."
+        }
+      ]
+    },
+    {
+      "id": "u32-n3",
+      "unitId": "u32",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Maf'ul Muthlaq & li-Ajlih",
+      "arabicTitle": "الْقَوَاعِدُ: الْمَفْعُولُ الْمُطْلَقُ وَالْمَفْعُولُ لِأَجْلِهِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Bedah cara membedakan dan memadukan Maf'ul Muthlaq (penegas/cara) dan Maf'ul li-Ajlih (alasan) dalam narasi.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u32-n3-s1",
+          "badge": "Kaidah Mikro #32 · Nahwu B1",
+          "title": "Al-Maf'ul al-Muthlaq & Al-Maf'ul li-Ajlih",
+          "arabicTitle": "الْفَرْقُ بَيْنَ الْمَفْعُولِ الْمُطْلَقِ وَالْمَفْعُولِ لِأَجْلِهِ",
+          "posterImage": "/images/unit32-siyah.svg",
+          "videoLines": [
+            {
+              "id": "u32g1",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "الْمَفْعُولُ الْمُطْلَقُ مَصْدَرٌ مَنْصُوبٌ مِنْ لَفْظِ الْفِعْلِ نَفْسِهِ لِتَأْكِيدِهِ أَوْ بَيَانِ نَوْعِهِ: زُرْتُ الْمَعَالِمَ زِيَارَةً رَائِعَةً.",
+              "transliteration": "Al-maf'ūlul-muṭlaqu maṣdarun manṣūbun min lafẓil-fi'li nafsihi lita'kīdihi au bayāni nau'ihi.",
+              "indonesian": "Al-Maf'ul al-Muthlaq adalah mashdar manshub dari lafaz/akar fi'il itu sendiri untuk menegaskan atau menjelaskan jenisnya: زُرْتُ الْمَعَالِمَ زِيَارَةً رَائِعَةً.",
+              "durationSec": 6
+            },
+            {
+              "id": "u32g2",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "أَمَّا الْمَفْعُولُ لِأَجْلِهِ فَمَصْدَرٌ قَلْبِيٌّ مَنْصُوبٌ يُبَيِّنُ سَبَبَ الْفِعْلِ وَيُجِيبُ عَنْ «لِمَاذَا؟»: سَافَرْتُ رَغْبَةً فِي التَّعَلُّمِ.",
+              "transliteration": "Ammal-maf'ūlu li'ajlihi famaṣdarun qalbiyyun manṣūbun yubayyinu sababal-fi'li wa yujību 'an 'limādzā?'.",
+              "indonesian": "Adapun Al-Maf'ul li-Ajlih adalah mashdar hati yang manshub untuk menjelaskan alasan aksi dan menjawab 'mengapa?': سَافَرْتُ رَغْبَةً فِي التَّعَلُّمِ.",
+              "durationSec": 6
+            },
+            {
+              "id": "u32g3",
+              "speaker": "Ustadzah (الْأُسْتَاذَةُ)",
+              "speakerRole": "female",
+              "arabic": "يُمْكِنُنَا جَمْعُهُمَا فِي جُمْلَةٍ بَلِيغَةٍ وَاحِدَةٍ: زُرْتُ قُرْطُبَةَ زِيَارَةً مُمْتِعَةً حُبًّا فِي التَّارِيخِ!",
+              "transliteration": "Yumkinunā jam'uhumā fī jumlatin balīghatin wāḥidatin: zurtu Qurṭubata ziyāratan mumti'atan ḥubban fit-tārīkhi!",
+              "indonesian": "Kita bisa memadukan keduanya dalam satu kalimat fasih: Saya mengunjungi Cordoba dengan kunjungan menyenangkan karena kecintaan pada sejarah!",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Memadukan Maf'ul Muthlaq & Maf'ul li-Ajlih dalam Narasi B1",
+          "ruleSummary": "Keduanya selalu Manshub (ـًا): Maf'ul Muthlaq mengulang akar kata kerjanya, sedangkan Maf'ul li-Ajlih menghadirkan mashdar motivasi/tujuan (رَغْبَةً، حُبًّا، طَلَبًا، احْتِرَامًا).",
+          "colLeftHeader": "Maf'ul Muthlaq (Akar Sama)",
+          "colRightHeader": "Maf'ul li-Ajlih (Motivasi/Alasan)",
+          "comparisons": [
+            {
+              "label": "Fungsi Utama",
+              "masculine": "Penegas / penjelas cara & jumlah",
+              "masculineMeaning": "سَارَ سَيْرًا · زَارَ زِيَارَتَيْنِ",
+              "feminine": "Menjawab «لِمَاذَا؟» (mengapa?)",
+              "feminineMeaning": "طَلَبًا لِلْعِلْمِ · رَغْبَةً فِي..."
+            },
+            {
+              "label": "Contoh 1",
+              "masculine": "فَرِحَ السَّائِحُ فَرَحًا شَدِيدًا",
+              "masculineMeaning": "فَرِحَ → فَرَحًا (akar ف-ر-ح)",
+              "feminine": "حَفِظْنَا الْآثَارَ احْتِرَامًا لِلتُّرَاثِ",
+              "feminineMeaning": "احْتِرَامًا = demi menghormati"
+            },
+            {
+              "label": "Contoh 2",
+              "masculine": "تَأَمَّلَ الْقَصْرَ تَأَمُّلًا عَمِيقًا",
+              "masculineMeaning": "تَأَمَّلَ → تَأَمُّلًا (akar أ-م-ل)",
+              "feminine": "قَرَأْتُ عَنِ الْمَدِينَةِ شَوْقًا إِلَيْهَا",
+              "feminineMeaning": "شَوْقًا = karena kerinduan"
+            },
+            {
+              "label": "Gabungan Fasih",
+              "masculine": "أُعْجِبْتُ بِالْمَسْجِدِ إِعْجَابًا كَبِيرًا",
+              "masculineMeaning": "Maf'ul Muthlaq",
+              "feminine": "... تَقْدِيرًا لِجَمَالِ عِمَارَتِهِ",
+              "feminineMeaning": "Maf'ul li-Ajlih"
+            }
+          ],
+          "keyTakeaway": "Tanya 2 hal saat melihat mashdar berakhiran ـًا: Akarnya sama dengan fi'il? → Maf'ul Muthlaq. Menjawab 'mengapa'? → Maf'ul li-Ajlih!"
+        }
+      ]
+    },
+    {
+      "id": "u32-n4",
+      "unitId": "u32",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Maf'ul Muthlaq vs li-Ajlih",
+      "arabicTitle": "تَدْرِيبَاتُ الْمَفْعُولِ الْمُطْلَقِ وَلِأَجْلِهِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Latih ketepatan memilih & membedakan Maf'ul Muthlaq dan Maf'ul li-Ajlih dalam konteks wisata.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Lengkapi kalimat berikut dengan Al-Maf'ul al-Muthlaq yang tepat:",
+          "arabicPrompt": "سَارَ الزَّائِرُونَ فِي الْمَدِينَةِ الْقَدِيمَةِ ___ طَوِيلًا",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "سَيْرًا" },
+            { "id": "b", "label": "Opsi B", "arabic": "رَغْبَةً" },
+            { "id": "c", "label": "Opsi C", "arabic": "سَيْرٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "سَائِرًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَارَ → سَيْرًا (mashdar manshub dari akar yang sama س-ي-ر)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Dalam kalimat «سَافَرَ الْبَاحِثُ إِلَى الْقَاهِرَةِ طَلَبًا لِلْعِلْمِ», apakah kedudukan kata «طَلَبًا»?",
+          "options": [
+            { "id": "a", "label": "Al-Maf'ul li-Ajlih (menjelaskan alasan/tujuan mengapa ia bepergian)" },
+            { "id": "b", "label": "Al-Maf'ul al-Muthlaq (mengulang akar kata سَافَرَ)" },
+            { "id": "c", "label": "Na'ibul Fa'il (pengganti subjek)" },
+            { "id": "d", "label": "Mubtada' (pokok kalimat)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "طَلَبًا menjawab 'mengapa ia bepergian?' dan bukan akar dari سَافَرَ → Maf'ul li-Ajlih."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Manakah kalimat yang memadukan Maf'ul Muthlaq DAN Maf'ul li-Ajlih dengan i'rab 100% tepat?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "زُرْنَا الْمَتْحَفَ زِيَارَةً مُفِيدَةً رَغْبَةً فِي مَعْرِفَةِ التَّارِيخِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "زُرْنَا الْمَتْحَفَ زِيَارَةٌ مُفِيدَةٌ رَغْبَةٌ فِي التَّارِيخِ" },
+            { "id": "c", "label": "Opsi C", "arabic": "فَرِحَ السَّائِحُ فَرَحٌ شَدِيدٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "نَحْفَظُ الْآثَارَ احْتِرَامُ لِلتُّرَاثِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "زِيَارَةً (Maf'ul Muthlaq manshub) + رَغْبَةً (Maf'ul li-Ajlih manshub)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u32-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat berikut dengan Maf'ul li-Ajlih:",
+          "sourceSentence": "Kami menjaga situs bersejarah sebagai penghormatan terhadap warisan budaya.",
+          "audioText": "نُحَافِظُ عَلَى الْمَعَالِمِ احْتِرَامًا لِلتُّرَاثِ",
+          "correctTokens": ["نُحَافِظُ", "عَلَى", "الْمَعَالِمِ", "احْتِرَامًا", "لِلتُّرَاثِ"],
+          "distractorTokens": ["احْتِرَامٌ", "مُحْتَرِمٌ"],
+          "grammarNote": "احْتِرَامًا (Maf'ul li-Ajlih manshub · Hamzah Washal ا)."
+        }
+      ]
+    },
+    {
+      "id": "u32-n5",
+      "unitId": "u32",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Catatan Wisata Sejarah",
+      "arabicTitle": "الْكِتَابَةُ: تَعْبِيرٌ عَنْ رِحْلَةٍ سِيَاحِيَّةٍ تَارِيخِيَّةٍ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis 4 kalimat pengalaman wisata situs sejarah memakai Maf'ul Muthlaq & Maf'ul li-Ajlih dengan checklist kaidah.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u32-n5-s1",
+          "badge": "Kitabah B1 · Paragraf Mini Wisata (Unit 32)",
+          "level": "B1",
+          "prompt": "Tulislah paragraf mini 4 kalimat tentang pengalaman mengunjungi kota atau situs bersejarah Islam dengan memadukan Al-Maf'ul al-Muthlaq (زِيَارَةً / فَرَحًا / سَيْرًا / تَأَمُّلًا) dan Al-Maf'ul li-Ajlih (رَغْبَةً / طَلَبًا / حُبًّا / احْتِرَامًا)!",
+          "topicArabic": "رِحْلَتِي إِلَى الْمَعَالِمِ التَّارِيخِيَّةِ",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (≥18 kata Arab).",
+            "Sertakan minimal 1 Al-Maf'ul al-Muthlaq dan 1 Al-Maf'ul li-Ajlih sesuai checklist.",
+            "Deskripsikan tempat yang dikunjungi, alasan berkunjung, dan kesan akhir Anda."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "maful-muthlaq",
+              "label": "Al-Maf'ul al-Muthlaq (زِيَارَةً / فَرَحًا / سَيْرًا / إِعْجَابًا / تَأَمُّلًا)",
+              "description": "Gunakan mashdar manshub dari akar yang sama dengan fi'il",
+              "patterns": ["زيارة", "فرحا", "سيرا", "اعجابا", "تاملا"]
+            },
+            {
+              "id": "maful-liajlih",
+              "label": "Al-Maf'ul li-Ajlih (رَغْبَةً / طَلَبًا / حُبًّا / احْتِرَامًا)",
+              "description": "Jelaskan alasan/tujuan kunjungan dengan mashdar manshub",
+              "patterns": ["رغبة", "طلبا", "حبا", "احتراما", "تقديرا", "شوقا"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "سَافَرْتُ إِلَى الْمَدِينَةِ الْقَدِيمَةِ رَغْبَةً فِي الْمَعْرِفَةِ", "meaning": "saya bepergian karena ingin pengetahuan" },
+            { "arabic": "زُرْتُ الْمَسْجِدَ وَالْمَتْحَفَ زِيَارَةً مُمْتِعَةً", "meaning": "saya mengunjungi masjid & museum (Muthlaq)" },
+            { "arabic": "فَرِحْتُ بِجَمَالِ الْعِمَارَةِ فَرَحًا شَدِيدًا", "meaning": "saya sangat gembira melihat arsitektur" },
+            { "arabic": "نُحَافِظُ عَلَى الْآثَارِ احْتِرَامًا لِلتَّارِيخِ", "meaning": "kita menjaga peninggalan demi menghormati sejarah" }
+          ],
+          "targetKeywords": ["زيارة", "رغبة", "المعالم", "المتحف", "احتراما", "فرحا"],
+          "sampleReference": "فِي الْعُطْلَةِ الْمَاضِيَةِ سَافَرْتُ إِلَى قُرْطُبَةَ رَغْبَةً فِي مُشَاهَدَةِ الْمَعَالِمِ التَّارِيخِيَّةِ. زُرْتُ الْمَسْجِدَ الْجَامِعَ وَالْمَتْحَفَ زِيَارَةً مُمْتِعَةً مَعَ أُسْرَتِي. سِرْنَا فِي السَّاحَةِ سَيْرًا هَادِئًا، وَفَرِحْتُ بِدِقَّةِ الْعِمَارَةِ وَالزَّخَارِفِ فَرَحًا شَدِيدًا. وَفِي الْخِتَامِ أَدْرَكْتُ أَنَّنَا نُحَافِظُ عَلَى هٰذِهِ الْآثَارِ احْتِرَامًا لِلتُّرَاثِ الْإِسْلَامِيِّ.",
+          "grammarNote": "Mumtaz! Catatan wisata Anda berhasil memadukan Maf'ul Muthlaq dan Maf'ul li-Ajlih secara fasih."
+        }
+      ]
+    },
+    {
+      "id": "u32-n6",
+      "unitId": "u32",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Deskripsi Kota Sejarah (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: جَوْلَةٌ فِي قُرْطُبَةَ وَالْحَمْرَاءِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca deskripsi kota bersejarah Islam berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu jelaskan alasan kunjungan memakai Maf'ul li-Ajlih.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u32-n6-s1",
+          "title": "Menyusuri Keindahan Arsitektur Cordoba & Al-Hamra",
+          "arabicTitle": "جولةٌ في معالمِ قرطبةَ وقصرِ الحمراءِ",
+          "posterImage": "/images/unit32-siyah.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Deskripsi wisata ini berharakat parsial. Perhatikan akhiran tanwin fathah (ـًا) penanda Maf'ul Muthlaq & Maf'ul li-Ajlih!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u32p1",
+              "speaker": "Deskripsi Situs · Paragraf 1",
+              "fullArabic": "يَقْصِدُ السُّيَّاحُ مَدِينَةَ قُرْطُبَةَ كُلَّ عَامٍ شَوْقًا إِلَى تَارِيخِهَا وَرَغْبَةً فِي تَأَمُّلِ مَعَالِمِهَا الْعَرِيقَةِ.",
+              "textPartial": "يقصدُ السياحُ مدينةَ قرطبةَ كل عامٍ شوقًا إلى تاريخِها ورغبةً في تأملِ معالمِها العريقةِ.",
+              "textFull": "يَقْصِدُ السُّيَّاحُ مَدِينَةَ قُرْطُبَةَ كُلَّ عَامٍ شَوْقًا إِلَى تَارِيخِهَا وَرَغْبَةً فِي تَأَمُّلِ مَعَالِمِهَا الْعَرِيقَةِ.",
+              "fullIndonesian": "Para wisatawan menuju kota Cordoba setiap tahun karena rindu akan sejarahnya dan ingin merenungi situs-situs klasiknya.",
+              "words": [
+                { "arabic": "يقصدُ", "arabicFull": "يَقْصِدُ", "transliteration": "yaqṣidu", "meaning": "menuju / mengunjungi", "grammarTag": "Fi'il Mudhari'", "root": "ق-ص-د", "wazan": "فَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "السياحُ", "arabicFull": "السُّيَّاحُ", "transliteration": "as-suyyāḥu", "meaning": "para wisatawan", "grammarTag": "Fa'il", "root": "س-ي-ح", "wazan": "فُعَّالٌ", "pos": "Jamak Taksir" },
+                { "arabic": "شوقًا", "arabicFull": "شَوْقًا", "transliteration": "syauqan", "meaning": "karena kerinduan", "grammarTag": "Maf'ul li-Ajlih", "root": "ش-و-ق", "wazan": "فَعْلٌ", "pos": "Mashdar (Maf'ul li-Ajlih)" },
+                { "arabic": "ورغبةً", "arabicFull": "وَرَغْبَةً", "transliteration": "wa raghbatan", "meaning": "dan karena keinginan", "grammarTag": "Maf'ul li-Ajlih", "root": "ر-غ-ب", "wazan": "فَعْلَةٌ", "pos": "Mashdar (Maf'ul li-Ajlih)" },
+                { "arabic": "تأملِ", "arabicFull": "تَأَمُّلِ", "transliteration": "ta'ammuli", "meaning": "merenungi", "grammarTag": "Majrur", "root": "أ-م-ل", "wazan": "تَفَعُّلٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "معالمِها العريقةِ.", "arabicFull": "مَعَالِمِهَا الْعَرِيقَةِ.", "transliteration": "ma'ālimihal-'arīqati", "meaning": "situs-situs klasiknya", "grammarTag": "Mudhaf Ilaih", "root": "ع-ل-م", "wazan": "مَفَاعِلُ", "pos": "Jamak Taksir" }
+              ]
+            },
+            {
+              "id": "u32p2",
+              "speaker": "Deskripsi Situs · Paragraf 2",
+              "fullArabic": "تَمَيَّزَتِ الْعِمَارَةُ الْأَنْدَلُسِيَّةُ تَمَيُّزًا فَرِيدًا بِأَقْوَاسِهَا الْمُلَوَّنَةِ وَنَوَافِيرِ الْمِيَاهِ فِي السَّاحَاتِ.",
+              "textPartial": "تميزتِ العمارةُ الأندلسيةُ تميزًا فريدًا بأقواسِها الملونةِ ونوافيرِ المياهِ في الساحاتِ.",
+              "textFull": "تَمَيَّزَتِ الْعِمَارَةُ الْأَنْدَلُسِيَّةُ تَمَيُّزًا فَرِيدًا بِأَقْوَاسِهَا الْمُلَوَّنَةِ وَنَوَافِيرِ الْمِيَاهِ فِي السَّاحَاتِ.",
+              "fullIndonesian": "Arsitektur Andalusia menonjol dengan keistimewaan unik melalui lengkungan berwarnanya dan air mancur di pelatarannya.",
+              "words": [
+                { "arabic": "تميزتِ", "arabicFull": "تَمَيَّزَتِ", "transliteration": "tamayyazati", "meaning": "menonjol / istimewa", "grammarTag": "Mazid 2 Huruf", "root": "م-ي-ز", "wazan": "تَفَعَّلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "العمارةُ الأندلسيةُ", "arabicFull": "الْعِمَارَةُ الْأَنْدَلُسِيَّةُ", "transliteration": "al-'imāratul-andalusiyyatu", "meaning": "arsitektur Andalusia", "grammarTag": "Fa'il + Na'at", "root": "ع-م-ر", "wazan": "فِعَالَةٌ", "pos": "Isim" },
+                { "arabic": "تميزًا", "arabicFull": "تَمَيُّزًا", "transliteration": "tamayyuzan", "meaning": "dengan keistimewaan", "grammarTag": "Maf'ul Muthlaq", "root": "م-ي-ز", "wazan": "تَفَعُّلٌ", "pos": "Mashdar (Maf'ul Muthlaq)" },
+                { "arabic": "فريدًا", "arabicFull": "فَرِيدًا", "transliteration": "farīdan", "meaning": "yang unik", "grammarTag": "Na'at Manshub", "root": "ف-ر-د", "wazan": "فَعِيلٌ", "pos": "Shifat Musyabbahah" },
+                { "arabic": "بأقواسِها", "arabicFull": "بِأَقْوَاسِهَا", "transliteration": "bi'aqwāsihā", "meaning": "dengan lengkungannya", "grammarTag": "Jarr-Majrur", "root": "ق-و-س", "wazan": "أَفْعَالٌ", "pos": "Jamak Taksir" },
+                { "arabic": "ونوافيرِ المياهِ.", "arabicFull": "وَنَوَافِيرِ الْمِيَاهِ.", "transliteration": "wa nawāfīril-miyāhi", "meaning": "dan air mancur", "grammarTag": "Idhofah", "root": "ن-ف-ر", "wazan": "فَوَاعِيلُ", "pos": "Jamak Taksir" }
+              ]
+            },
+            {
+              "id": "u32p3",
+              "speaker": "Deskripsi Situs · Paragraf 3",
+              "fullArabic": "وَيَلْتَقِطُ الزَّائِرُونَ الصُّوَرَ وَيُدَوِّنُونَ الْمُلَاحَظَاتِ حِفْظًا لِلذِّكْرَيَاتِ وَتَقْدِيرًا لِهٰذَا الْإِبْدَاعِ.",
+              "textPartial": "ويلتقطُ الزائرونَ الصورَ ويدوّنونَ الملاحظاتِ حفظًا للذكرياتِ وتقديرًا لهذا الإبداعِ.",
+              "textFull": "وَيَلْتَقِطُ الزَّائِرُونَ الصُّوَرَ وَيُدَوِّنُونَ الْمُلَاحَظَاتِ حِفْظًا لِلذِّكْرَيَاتِ وَتَقْدِيرًا لِهٰذَا الْإِبْدَاعِ.",
+              "fullIndonesian": "Para pengunjung mengambil foto dan mencatat pengamatan demi menyimpan kenangan serta sebagai apresiasi atas kreativitas ini.",
+              "words": [
+                { "arabic": "يلتقطُ", "arabicFull": "يَلْتَقِطُ", "transliteration": "yaltaqiṭu", "meaning": "mengambil (foto)", "grammarTag": "Mazid 2 Huruf", "root": "ل-ق-ط", "wazan": "اِفْتَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "ويدوّنونَ", "arabicFull": "وَيُدَوِّنُونَ", "transliteration": "wa yudawwinūna", "meaning": "dan mereka mencatat", "grammarTag": "Mazid 1 Huruf", "root": "د-و-ن", "wazan": "فَعَّلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "حفظًا", "arabicFull": "حِفْظًا", "transliteration": "ḥifẓan", "meaning": "demi menyimpan/menjaga", "grammarTag": "Maf'ul li-Ajlih", "root": "ح-ف-ظ", "wazan": "فَعْلٌ", "pos": "Mashdar (Maf'ul li-Ajlih)" },
+                { "arabic": "وتقديرًا", "arabicFull": "وَتَقْدِيرًا", "transliteration": "wa taqdīran", "meaning": "dan sebagai apresiasi", "grammarTag": "Maf'ul li-Ajlih", "root": "ق-د-ر", "wazan": "تَفْعِيلٌ", "pos": "Mashdar Mazid" },
+                { "arabic": "الإبداعِ.", "arabicFull": "الْإِبْدَاعِ.", "transliteration": "al-ibdā'i", "meaning": "kreativitas / karya agung", "grammarTag": "Badal", "root": "ب-د-ع", "wazan": "إِفْعَالٌ", "pos": "Mashdar Mazid" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa dua ciri khas arsitektur Andalusia yang disebutkan dalam paragraf kedua?",
+            "options": [
+              { "id": "a", "label": "Lengkungan berwarna (أَقْوَاسٌ مُلَوَّنَةٌ) dan air mancur di pelataran (نَوَافِيرُ الْمِيَاهِ)" },
+              { "id": "b", "label": "Menara kaca modern dan jalur kereta cepat" },
+              { "id": "c", "label": "Lapangan lari sekolah dan ruang kelas digital" },
+              { "id": "d", "label": "Ladang gandum luas dan pasar tradisional" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "تَمَيَّزَتْ تَمَيُّزًا فَرِيدًا بِأَقْوَاسِهَا الْمُلَوَّنَةِ وَنَوَافِيرِ الْمِيَاهِ."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u32-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Jelaskan alasan kunjungan wisatamu memakai Maf'ul li-Ajlih (رَغْبَةً / طَلَبًا):",
+          "arabicPhrase": "أَزُورُ الْمَعَالِمَ التَّارِيخِيَّةَ رَغْبَةً فِي الْمَعْرِفَةِ وَتَقْدِيرًا لِلتُّرَاثِ",
+          "transliteration": "Azūrul-ma'ālimat-tārīkhiyyata raghbatan fil-ma'rifati wa taqdīran lit-turātsi",
+          "indonesianMeaning": "Saya mengunjungi situs-situs bersejarah karena keinginan akan pengetahuan dan apresiasi terhadap warisan",
+          "acceptableNormalized": ["ازور المعالم التاريخية", "رغبة في المعرفة", "وتقديرا للتراث", "رغبة في"],
+          "grammarNote": "رَغْبَةً dan تَقْدِيرًا diucapkan tegas dengan tanwin fathah (-tan / -ran)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u32-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ungkapkan kekaguman wisata memakai Maf'ul Muthlaq:",
+          "arabicPhrase": "فَرِحْتُ بِجَمَالِ الْعِمَارَةِ الْإِسْلَامِيَّةِ فَرَحًا شَدِيدًا",
+          "transliteration": "Fariḥtu bijamālil-'imāratil-islāmiyyati faraḥan syadīdan",
+          "indonesianMeaning": "Saya sangat bergembira melihat keindahan arsitektur Islam",
+          "acceptableNormalized": ["فرحت بجمال العمارة", "فرحا شديدا", "بجمال العمارة"],
+          "grammarNote": "فَرِحْتُ ... فَرَحًا شَدِيدًا adalah gaya penekanan paling alami dalam Fusha."
+        }
+      ]
+    },
+    {
+      "id": "u32-n7",
+      "unitId": "u32",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 32 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٢",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 32 tanpa hint. Skor ≥80% membuka Unit 33 (Peradaban Islam).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio pemandu wisata tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "يَزُورُ السُّيَّاحُ قُرْطُبَةَ زِيَارَةً مُمْتِعَةً طَلَبًا لِلْمَعْرِفَةِ وَاحْتِرَامًا لِلتَّارِيخِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Para wisatawan mengunjungi Cordoba dengan kunjungan menyenangkan demi mencari ilmu dan menghormati sejarah" },
+            { "id": "b", "label": "Para mahasiswa menunda perjalanan wisata karena hujan" },
+            { "id": "c", "label": "Museum Islam ditutup selama dua pekan untuk renovasi" },
+            { "id": "d", "label": "Pemandu wisata membagikan jadwal lomba lari di lapangan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "زِيَارَةً (Maf'ul Muthlaq) + طَلَبًا & احْتِرَامًا (Maf'ul li-Ajlih)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u32-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Maf'ul Muthlaq & li-Ajlih",
+          "prompt": "Pilih analisis kalimat yang 100% BENAR untuk «سَارَ الزَّائِرُ سَيْرًا طَوِيلًا رَغْبَةً فِي التَّأَمُّلِ»:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "«سَيْرًا» adalah Maf'ul Muthlaq, dan «رَغْبَةً» adalah Maf'ul li-Ajlih (keduanya manshub)" },
+            { "id": "b", "label": "«سَيْرًا» adalah Maf'ul li-Ajlih, dan «رَغْبَةً» adalah Na'ibul Fa'il" },
+            { "id": "c", "label": "Keduanya adalah Mubtada' dan Khabar" },
+            { "id": "d", "label": "«سَيْرًا» adalah Isim Fa'il dan «رَغْبَةً» adalah Fi'il Madhi" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَارَ → سَيْرًا (akar sama = Maf'ul Muthlaq); رَغْبَةً (menjawab mengapa = Maf'ul li-Ajlih)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u32-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Maf'ul li-Ajlih",
+          "prompt": "Dengarkan audio lalu ketik kalimat berikut tanpa petunjuk (perhatikan Washal polos pada احْتِرَامًا):",
+          "audioText": "نُحَافِظُ عَلَى الْآثَارِ احْتِرَامًا لِلتَّارِيخِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "نُحَافِظُ عَلَى الْآثَارِ احْتِرَامًا لِلتَّارِيخِ",
+          "acceptableAnswers": ["نحافظ على الآثار احتراما للتاريخ", "نُحَافِظُ عَلَى الْآثَارِ احْتِرَامًا لِلتَّارِيخِ"],
+          "grammarNote": "الْآثَارِ memakai alif madd (آ) dan احْتِرَامًا memakai Hamzah Washal (ا)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u32-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat pengalaman wisata sejarah berikut:",
+          "arabicPhrase": "زُرْتُ الْمَتْحَفَ زِيَارَةً مُفِيدَةً حُبًّا فِي التَّارِيخِ",
+          "transliteration": "Zurtul-matḥafa ziyāratan mufīdatan ḥubban fit-tārīkhi",
+          "indonesianMeaning": "Saya mengunjungi museum dengan kunjungan yang bermanfaat karena cinta pada sejarah",
+          "hideHints": true,
+          "acceptableNormalized": ["زرت المتحف زيارة مفيدة", "حبا في التاريخ", "زيارة مفيدة"],
+          "grammarNote": "Mumtaz! Unit 32 tuntas dan Unit 33 (Peradaban Islam) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

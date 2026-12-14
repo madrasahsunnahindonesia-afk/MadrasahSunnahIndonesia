@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ilustrasi Editorial Biografi Ulama - Ruang Baca Kitab Klasik">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <!-- Warm architectural background arch -->
+  <rect x="44" y="36" width="872" height="468" rx="20" fill="#f6f1e6" stroke="#d6ccb8" stroke-width="2"/>
+  <path d="M270 504 V210 Q270 110 480 86 Q690 110 690 210 V504 Z" fill="#efe6d3" stroke="#d6ccb8" stroke-width="2"/>
+  <path d="M300 504 V220 Q300 138 480 116 Q660 138 660 220 V504 Z" fill="#fcfaf5" stroke="#d6ccb8" stroke-width="1.5"/>
+
+  <!-- Bookshelves left & right -->
+  <g stroke="#d6ccb8" stroke-width="1.5">
+    <rect x="86" y="130" width="150" height="240" rx="8" fill="#efe6d3"/>
+    <line x1="86" y1="210" x2="236" y2="210" stroke="#9a4e1c" stroke-width="3"/>
+    <line x1="86" y1="290" x2="236" y2="290" stroke="#9a4e1c" stroke-width="3"/>
+    <!-- Left shelf books -->
+    <rect x="100" y="150" width="22" height="58" rx="2" fill="#1b4332"/>
+    <rect x="126" y="158" width="18" height="50" rx="2" fill="#9a4e1c"/>
+    <rect x="148" y="146" width="24" height="62" rx="2" fill="#2d6a4f"/>
+    <rect x="176" y="154" width="20" height="54" rx="2" fill="#b06b3b"/>
+    <rect x="200" y="152" width="22" height="56" rx="2" fill="#1b4332"/>
+
+    <rect x="102" y="232" width="20" height="56" rx="2" fill="#9a4e1c"/>
+    <rect x="126" y="226" width="24" height="62" rx="2" fill="#1b4332"/>
+    <rect x="154" y="236" width="18" height="52" rx="2" fill="#c79b5b"/>
+    <rect x="176" y="228" width="24" height="60" rx="2" fill="#2d6a4f"/>
+    <rect x="204" y="234" width="18" height="54" rx="2" fill="#9a4e1c"/>
+
+    <rect x="724" y="130" width="150" height="240" rx="8" fill="#efe6d3"/>
+    <line x1="724" y1="210" x2="874" y2="210" stroke="#9a4e1c" stroke-width="3"/>
+    <line x1="724" y1="290" x2="874" y2="290" stroke="#9a4e1c" stroke-width="3"/>
+    <!-- Right shelf books -->
+    <rect x="738" y="148" width="24" height="60" rx="2" fill="#1b4332"/>
+    <rect x="766" y="156" width="18" height="52" rx="2" fill="#c79b5b"/>
+    <rect x="788" y="150" width="22" height="58" rx="2" fill="#9a4e1c"/>
+    <rect x="814" y="146" width="22" height="62" rx="2" fill="#2d6a4f"/>
+    <rect x="840" y="156" width="20" height="52" rx="2" fill="#1b4332"/>
+
+    <rect x="740" y="228" width="22" height="60" rx="2" fill="#2d6a4f"/>
+    <rect x="766" y="234" width="24" height="54" rx="2" fill="#9a4e1c"/>
+    <rect x="794" y="226" width="20" height="62" rx="2" fill="#1b4332"/>
+    <rect x="818" y="236" width="22" height="52" rx="2" fill="#b06b3b"/>
+  </g>
+
+  <!-- Hanging brass lantern -->
+  <line x1="480" y1="86" x2="480" y2="150" stroke="#9a4e1c" stroke-width="3"/>
+  <path d="M460 156 L480 140 L500 156 Z" fill="#9a4e1c"/>
+  <rect x="462" y="156" width="36" height="46" rx="4" fill="#f6e7c1" stroke="#9a4e1c" stroke-width="2.5"/>
+  <line x1="480" y1="156" x2="480" y2="202" stroke="#9a4e1c" stroke-width="1.5"/>
+  <path d="M462 202 L480 218 L498 202 Z" fill="#9a4e1c"/>
+  <circle cx="480" cy="179" r="7" fill="#d98a2b"/>
+
+  <!-- Scholar wooden desk -->
+  <rect x="190" y="380" width="580" height="24" rx="6" fill="#9a4e1c" stroke="#6f3611" stroke-width="2"/>
+  <rect x="230" y="404" width="32" height="100" fill="#7c3e16"/>
+  <rect x="698" y="404" width="32" height="100" fill="#7c3e16"/>
+  <rect x="262" y="404" width="436" height="26" fill="#efe6d3" stroke="#d6ccb8" stroke-width="1.5"/>
+
+  <!-- Open classical manuscript (Rihal & Book) -->
+  <path d="M360 380 L410 340 L550 340 L600 380 Z" fill="#7c3e16"/>
+  <path d="M342 356 Q410 330 480 356 L480 282 Q410 258 342 282 Z" fill="#ffffff" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M618 356 Q550 330 480 356 L480 282 Q550 258 618 282 Z" fill="#fcfaf5" stroke="#1b4332" stroke-width="2.5"/>
+  <!-- Manuscript calligraphy lines -->
+  <g stroke="#5c6660" stroke-width="2.2" stroke-linecap="round">
+    <line x1="364" y1="296" x2="458" y2="296"/>
+    <line x1="364" y1="310" x2="452" y2="310"/>
+    <line x1="364" y1="324" x2="446" y2="324"/>
+    <line x1="364" y1="338" x2="430" y2="338"/>
+    <line x1="502" y1="296" x2="596" y2="296"/>
+    <line x1="508" y1="310" x2="596" y2="310"/>
+    <line x1="514" y1="324" x2="596" y2="324"/>
+    <line x1="528" y1="338" x2="596" y2="338"/>
+  </g>
+  <!-- Red rubric accents -->
+  <line x1="418" y1="286" x2="458" y2="286" stroke="#9a4e1c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="502" y1="286" x2="546" y2="286" stroke="#9a4e1c" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Stacked leather volumes on left of desk -->
+  <rect x="220" y="352" width="102" height="28" rx="4" fill="#1b4332" stroke="#122e22" stroke-width="1.5"/>
+  <line x1="234" y1="366" x2="308" y2="366" stroke="#e2c799" stroke-width="2"/>
+  <rect x="230" y="328" width="90" height="24" rx="4" fill="#9a4e1c" stroke="#6f3611" stroke-width="1.5"/>
+  <line x1="244" y1="340" x2="306" y2="340" stroke="#f6e7c1" stroke-width="2"/>
+
+  <!-- Inkpot & reed pen (Qalam) on right of desk -->
+  <rect x="652" y="346" width="38" height="34" rx="6" fill="#1b4332" stroke="#122e22" stroke-width="2"/>
+  <rect x="660" y="336" width="22" height="10" rx="3" fill="#9a4e1c"/>
+  <path d="M674 342 L718 264 L726 268 L680 344 Z" fill="#c79b5b" stroke="#6f3611" stroke-width="1.5"/>
+  <path d="M718 264 Q738 250 742 232 Q724 240 714 258 Z" fill="#efe6d3" stroke="#9a4e1c" stroke-width="1.5"/>
+
+  <!-- Editorial top banner pill -->
+  <rect x="336" y="48" width="288" height="34" rx="17" fill="#1b4332"/>
+  <text x="480" y="70" text-anchor="middle" fill="#fcfaf5" font-family="serif" font-size="16" font-weight="600">سِيَرُ الْعُلَمَاءِ · مَجْلِسُ الْعِلْمِ</text>
+</svg>

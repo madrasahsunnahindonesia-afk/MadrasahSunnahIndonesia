@@ -1,0 +1,698 @@
+{
+  "unitId": "u35",
+  "unitNumber": 35,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "الْوَقْتُ وَتَنْظِيمُهُ",
+  "indonesianTitle": "Manajemen Waktu",
+  "guidebook": {
+    "unitId": "u35",
+    "arabicTitle": "الْوَقْتُ وَتَنْظِيمُهُ",
+    "indonesianTitle": "Panduan Unit 35 · Manajemen Waktu (Level B1)",
+    "overview": "Unit 35 menutup Paruh Pertama Section 3 (Level B1) dengan tema manajemen waktu dan produktivitas pelajar, sambil membedah tiga pilar pertama At-Tawabi' (kata pengikut i'rab): Na'at Kalimat (jumlah setelah isim nakirah), Huruf 'Athaf bernuansa urutan & koreksi (وَ، فَـ، ثُمَّ، بَلْ، لٰكِنْ), serta Taukid Ma'nawi (نَفْسُهُ، عَيْنُهُ، كُلُّهُمْ، جَمِيعُهُمْ) untuk menegaskan gagasan secara kuat dan elegan.",
+    "phrases": [
+      {
+        "arabic": "حَضَرَ الْمُدِيرُ نَفْسُهُ وَشَجَّعَ الطُّلَّابَ كُلَّهُمْ عَلَى تَنْظِيمِ الْوَقْتِ",
+        "transliteration": "Ḥaḍaral-mudīru nafsuhu wa syajja'aṭ-ṭullāba kullahum 'alā tanẓīmil-waqti",
+        "indonesian": "Kepala sekolah sendiri yang hadir dan menyemangati seluruh siswa untuk mengatur waktu",
+        "usage": "نَفْسُهُ (Taukid marfu' ikut الْمُدِيرُ) · كُلَّهُمْ (Taukid manshub ikut الطُّلَّابَ)"
+      },
+      {
+        "arabic": "أَضَعُ خُطَّةً أُسْبُوعِيَّةً فَـأَبْدَأُ بِالْأَهَمِّ ثُمَّ أُرَاجِعُ دُرُوسِي",
+        "transliteration": "Aḍa'u khuṭṭatan usbū'iyyatan fa'abda'u bil-ahammi tsumma urāji'u durūsī",
+        "indonesian": "Saya menyusun rencana mingguan lalu langsung mulai dari yang terpenting, kemudian mengulang pelajaran",
+        "usage": "فَـ (urutan cepat/langsung) vs ثُمَّ (urutan dengan jeda waktu)"
+      },
+      {
+        "arabic": "أُعْجِبْتُ بِطَالِبٍ يُنَظِّمُ وَقْتَهُ بَيْنَ الْعِبَادَةِ وَالدِّرَاسَةِ",
+        "transliteration": "U'jibtu biṭālibin yunaẓẓimu waqtahu bainal-'ibādati wad-dirāsati",
+        "indonesian": "Saya kagum kepada seorang pelajar yang mengatur waktunya antara ibadah dan belajar",
+        "usage": "يُنَظِّمُ وَقْتَهُ = Na'at Kalimat (Jumlah Fi'liyyah setelah isim NAKIRAH طَالِبٍ!)"
+      },
+      {
+        "arabic": "لَا تُؤَجِّلْ عَمَلَ الْيَوْمِ إِلَى الْغَدِ، بَلْ أَنْجِزْهُ الْآنَ",
+        "transliteration": "Lā tu'ajjil 'amalal-yaumi ilal-ghadi, bal anjizhul-āna",
+        "indonesian": "Jangan tunda pekerjaan hari ini hingga esok, melainkan selesaikanlah sekarang",
+        "usage": "بَلْ = huruf 'athaf untuk meralat/menegaskan pilihan yang lebih tepat ('melainkan/bahkan')"
+      },
+      {
+        "arabic": "الْوَقْتُ كُلُّهُ نِعْمَةٌ عَظِيمَةٌ يَجِبُ اسْتِثْمَارُهَا",
+        "transliteration": "Al-waqtu kulluhu ni'matun 'aẓīmatun yajibus-titsmāruhā",
+        "indonesian": "Seluruh waktu adalah nikmat agung yang wajib dimanfaatkan secara produktif",
+        "usage": "كُلُّهُ = Taukid Ma'nawi (wajib bersambung dhamir هُ yang kembali ke الْوَقْتُ)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Tawabi' 1 — Na'at Kalimat, 'Athaf & Taukid Ma'nawi",
+      "explanation": "Tawabi' adalah kata yang i'rab-nya (marfu'/manshub/majrur) MENGIKUTI kata sebelumnya (al-Matbu'). Di Unit 35 kita menguasai 3 jenis pertamanya: (1) Na'at Kalimat: kaidah emas «الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ» — setiap kalimat yang datang setelah isim NAKIRAH menjadi Na'at (طَالِبٌ يُنَظِّمُ وَقْتَهُ = pelajar YANG mengatur waktunya); (2) Huruf 'Athaf: وَ (gabungan), فَـ (berurutan langsung), ثُمَّ (berurutan berjeda), بَلْ (ralat/penegasan 'melainkan'); (3) Taukid Ma'nawi: نَفْسُهُ/عَيْنُهُ (dirinya sendiri) dan كُلُّهُمْ/جَمِيعُهُمْ/كُلُّهُ (seluruhnya) — WAJIB ditempeli dhamir yang cocok dengan kata yang ditegaskan!",
+      "colLeftHeader": "Na'at Kalimat & 'Athaf",
+      "colRightHeader": "Taukid Ma'nawi (نَفْسُ / كُلُّ / جَمِيعُ + Dhamir)",
+      "rows": [
+        {
+          "label": "Na'at Kalimat",
+          "masculine": "رَأَيْتُ طَالِبًا يَقْرَأُ كِتَابًا",
+          "masculineMeaning": "طَالِبًا nakirah → يَقْرَأُ = Na'at kalimat",
+          "feminine": "قَرَأْتُ الْكِتَابَ كُلَّهُ",
+          "feminineMeaning": "الْكِتَابَ manshub → كُلَّهُ manshub (Taukid)"
+        },
+        {
+          "label": "'Athaf فَـ vs ثُمَّ",
+          "masculine": "صَلَّيْتُ الْفَجْرَ فَـقَرَأْتُ الْقُرْآنَ",
+          "masculineMeaning": "فَـ = langsung tanpa jeda lama",
+          "feminine": "ذَاكَرْتُ الصَّبَاحَ ثُمَّ ذَهَبْتُ لِلْمَدْرَسَةِ",
+          "feminineMeaning": "ثُمَّ = ada jeda waktu di antaranya"
+        },
+        {
+          "label": "'Athaf بَلْ (Ralat)",
+          "masculine": "لَا أُضَيِّعُ وَقْتِي، بَلْ أَسْتَثْمِرُهُ",
+          "masculineMeaning": "melainkan saya memanfaatkannya",
+          "feminine": "نَجَحَ الطُّلَّابُ جَمِيعُهُمْ",
+          "feminineMeaning": "الطُّلَّابُ marfu' → جَمِيعُهُمْ marfu' (Taukid)"
+        },
+        {
+          "label": "Taukid نَفْسُهُ (I'rab)",
+          "masculine": "جَاءَ الْمُدِيرُ نَفْسُهُ (Marfu' ـُ)",
+          "masculineMeaning": "Kepala sekolah sendiri hadir",
+          "feminine": "سَلَّمْتُ عَلَى الْمُدِيرِ نَفْسِهِ (Majrur ـِ)",
+          "feminineMeaning": "Ikut majrur karena عَلَى الْمُدِيرِ"
+        }
+      ],
+      "memoryTip": "Ingat 2 kunci cepat: (1) Setelah NAKIRAH, kalimat = NA'AT (طَالِبٌ يُنَظِّمُ وَقْتَهُ); (2) Taukid Ma'nawi (نَفْسُ، عَيْنُ، كُلُّ، جَمِيعُ) WAJIB ada dhamir sambung + harakatnya menyalin kata sebelumnya (الطُّلَّابُ كُلُّهُمْ · الطُّلَّابَ كُلَّهُمْ · بِالطُّلَّابِ كُلِّهِمْ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 35 (Ta'bir B1 · Tips Produktivitas & Manajemen Waktu)",
+      "letters": ["نَفْسُهُ", "كُلُّهُمْ", "ثُمَّ", "بَلْ"],
+      "joinExample": "يُنَظِّمُ الطُّلَّابُ كُلُّهُمْ أَوْقَاتَهُمْ، فَيَبْدَؤُونَ بِالْأَهَمِّ ثُمَّ يُرَاجِعُونَ الدُّرُوسَ.",
+      "note": "Tulis 4 kalimat tips manajemen waktu untuk pelajar dengan menerapkan 'Athaf (فَـ / ثُمَّ / بَلْ) dan Taukid (نَفْسُهُ / كُلُّهُمْ / كُلُّهُ / جَمِيعُهُمْ) via TabirEditor."
+    },
+    "culturalNote": "Dalam tradisi Islam, keberkahan waktu sangat ditekankan pada waktu pagi (بُورِكَ لِأُمَّتِي فِي بُكُورِهَا) dan pepatah Arab masyhur menyatakan: «الْوَقْتُ كَالسَّيْفِ إِنْ لَمْ تَقْطَعْهُ قَطَعَكَ» (Waktu ibarat pedang; jika engkau tidak memanfaatkannya, ia akan memotongmu)."
+  },
+  "nodes": [
+    {
+      "id": "u35-n1",
+      "unitId": "u35",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Diskusi #1 · Strategi Mengatur Waktu Belajar",
+      "arabicTitle": "الِاسْتِمَاعُ: كَيْفَ نُنَظِّمُ أَوْقَاتَنَا؟",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak diskusi pelajar mengenai strategi produktivitas, jadwal mingguan, 'Athaf & Taukid + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u35-n1-s1",
+          "badge": "Adegan Diskusi #1 · Istima' B1",
+          "title": "Strategi Manajemen Waktu bagi Pelajar",
+          "subtitle": "Perhatikan Na'at kalimat (خُطَّةً تُسَاعِدُكَ), huruf 'Athaf (فَـ، ثُمَّ، بَلْ), dan Taukid (نَفْسُهُ، كُلَّهُ، جَمِيعُهُمْ).",
+          "posterImage": "/images/unit35-waqt.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u35d1",
+              "speaker": "Hamzah (حَمْزَةُ)",
+              "speakerRole": "male",
+              "arabic": "أَشْعُرُ أَنَّ الْيَوْمَ يَمُرُّ سَرِيعًا، كَيْفَ تَسْتَطِيعُ إِنْجَازَ وَاجِبَاتِكَ كُلِّهَا فِي وَقْتِهَا يَا سَالِمُ؟",
+              "transliteration": "Asy'uru annal-yauma yamurru sarī'an, kaifa tastaṭī'u injāza wājibātika kullihā fī waqtihā yā Sālimu?",
+              "indonesian": "Saya merasa hari berlalu begitu cepat; bagaimana engkau bisa menuntaskan seluruh tugasmu tepat waktu, wahai Salim?",
+              "durationSec": 6,
+              "highlightToken": "كُلِّهَا"
+            },
+            {
+              "id": "u35d2",
+              "speaker": "Salim (سَالِمٌ)",
+              "speakerRole": "male",
+              "arabic": "أَضَعُ خُطَّةً وَاضِحَةً تُحَدِّدُ أَوْلَوِيَّاتِي؛ أَصَلِّي الْفَجْرَ فَأَحْفَظُ دَرْسًا قَصِيرًا ثُمَّ أَتَنَاوَلُ الْفُطُورَ.",
+              "transliteration": "Aḍa'u khuṭṭatan wāḍiḥatan tuḥaddidu aulawiyyātī; uṣallil-fajra fa'aḥfaẓu darsan qaṣīran tsumma atanāwalul-fuṭūra.",
+              "indonesian": "Saya membuat rencana jelas yang menentukan prioritasku; saya shalat Subuh lalu langsung menghafal satu pelajaran singkat, kemudian sarapan.",
+              "durationSec": 7,
+              "highlightToken": "ثُمَّ"
+            },
+            {
+              "id": "u35d3",
+              "speaker": "Hamzah (حَمْزَةُ)",
+              "speakerRole": "male",
+              "arabic": "وَهَلْ تَسْتَخْدِمُ الْهَاتِفَ أَثْنَاءَ الْمُذَاكَرَةِ؟",
+              "transliteration": "Wa hal tastakhdimul-hātifa atsnā'al-mudzākarati?",
+              "indonesian": "Dan apakah engkau menggunakan ponsel saat belajar?",
+              "durationSec": 4,
+              "highlightToken": "الْمُذَاكَرَةِ"
+            },
+            {
+              "id": "u35d4",
+              "speaker": "Salim (سَالِمٌ)",
+              "speakerRole": "male",
+              "arabic": "لَا أُضَيِّعُ وَقْتِي فِي الْهَاتِفِ، بَلْ أُغْلِقُ الْإِشْعَارَاتِ، وَقَدْ أَكَّدَ الْمُدِيرُ نَفْسُهُ أَنَّ النَّاجِحِينَ جَمِيعَهُمْ يَحْتَرِمُونَ الْوَقْتَ.",
+              "transliteration": "Lā uḍayyi'u waqtī fil-hātifi, bal ughliqul-isy'ārāti, wa qad akkadal-mudīru nafsuhu annan-nājiḥīna jamī'ahum yaḥtarimūnal-waqta.",
+              "indonesian": "Saya tidak menyia-nyiakan waktu di ponsel, melainkan mematikan notifikasi; kepala sekolah sendiri menegaskan bahwa semua orang sukses menghargai waktu.",
+              "durationSec": 7,
+              "highlightToken": "نَفْسُهُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa yang dilakukan Salim saat belajar agar tidak terganggu ponsel menurut dialog?",
+          "arabicPrompt": "لَا أُضَيِّعُ وَقْتِي فِي الْهَاتِفِ، بَلْ أُغْلِقُ الْإِشْعَارَاتِ",
+          "audioText": "لَا أُضَيِّعُ وَقْتِي فِي الْهَاتِفِ، بَلْ أُغْلِقُ الْإِشْعَارَاتِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ia tidak menyia-nyiakan waktu di ponsel, melainkan mematikan notifikasi (بَلْ أُغْلِقُ الْإِشْعَارَاتِ)" },
+            { "id": "b", "label": "Ia menonton berita olahraga sambil menghafal" },
+            { "id": "c", "label": "Ia menunda seluruh tugasnya hingga tengah malam" },
+            { "id": "d", "label": "Ia meminjam ponsel milik temannya selama ujian" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بَلْ adalah huruf 'athaf penegas/ralat ('melainkan') setelah kalimat negatif لَا أُضَيِّعُ.",
+          "weakWordRef": {
+            "id": "ww-u35-aulawiyyat",
+            "unitId": "u35",
+            "arabic": "الْأَوْلَوِيَّاتُ وَالْإِنْجَازُ",
+            "transliteration": "al-aulawiyyātu wal-injāzu",
+            "meaning": "prioritas-prioritas dan pencapaian/penyelesaian",
+            "grammarNote": "تَحْدِيدُ الْأَوْلَوِيَّاتِ = menentukan skala prioritas; إِنْجَازُ الْوَاجِبَاتِ = menuntaskan tugas.",
+            "distractorMeanings": [
+              "situs sejarah dan museum",
+              "manuskrip dan astronomi",
+              "pertandingan dan stadion"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa fungsi kata «نَفْسُهُ» dan «جَمِيعَهُمْ» dalam kalimat «أَكَّدَ الْمُدِيرُ نَفْسُهُ أَنَّ النَّاجِحِينَ جَمِيعَهُمْ يَحْتَرِمُونَ الْوَقْتَ»?",
+          "arabicPrompt": "أَكَّدَ الْمُدِيرُ نَفْسُهُ أَنَّ النَّاجِحِينَ جَمِيعَهُمْ يَحْتَرِمُونَ الْوَقْتَ",
+          "audioText": "أَكَّدَ الْمُدِيرُ نَفْسُهُ أَنَّ النَّاجِحِينَ جَمِيعَهُمْ يَحْتَرِمُونَ الْوَقْتَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Taukid Ma'nawi (penegas: 'kepala sekolah sendiri' & 'orang-orang sukses seluruhnya')" },
+            { "id": "b", "label": "Al-Maf'ul li-Ajlih (penjelas alasan)" },
+            { "id": "c", "label": "Fi'il Mabni lil-Majhul" },
+            { "id": "d", "label": "Isim Maushul" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَفْسُهُ (marfu' ikut الْمُدِيرُ) dan جَمِيعَهُمْ (manshub ikut isim أَنَّ النَّاجِحِينَ) adalah Taukid Ma'nawi!"
+        }
+      ]
+    },
+    {
+      "id": "u35-n2",
+      "unitId": "u35",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Produktivitas & Susun Tawabi'",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالتَّوَابِعُ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata manajemen waktu (أَوْلَوِيَّات، تَأْجِيل، إِنْجَاز، اسْتِثْمَار) lalu susun kalimat 'Athaf & Taukid.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio nasihat manajemen waktu berikut lalu pilih artinya:",
+          "arabicPrompt": "لَا تُؤَجِّلْ عَمَلَ الْيَوْمِ إِلَى الْغَدِ، بَلْ أَنْجِزْهُ بِهِمَّةٍ",
+          "audioText": "لَا تُؤَجِّلْ عَمَلَ الْيَوْمِ إِلَى الْغَدِ، بَلْ أَنْجِزْهُ بِهِمَّةٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jangan tunda pekerjaan hari ini hingga esok, melainkan selesaikanlah dengan semangat" },
+            { "id": "b", "label": "Jangan lupa membawa kamera dan paspor saat mengunjungi benteng lama" },
+            { "id": "c", "label": "Jangan berbicara keras saat berada di ruang baca perpustakaan" },
+            { "id": "d", "label": "Jangan membeli makanan sebelum memeriksa harganya di pasar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَأْجِيلٌ / تُؤَجِّلْ (menunda · wazan فَعَّلَ); أَنْجَزَ / أَنْجِزْ (menuntaskan · wazan أَفْعَلَ); بَلْ ('athaf ralat).",
+          "weakWordRef": {
+            "id": "ww-u35-tajil",
+            "unitId": "u35",
+            "arabic": "التَّأْجِيلُ / لَا تُؤَجِّلْ",
+            "transliteration": "at-ta'jīlu / lā tu'ajjil",
+            "meaning": "penundaan / jangan menunda-nunda",
+            "grammarNote": "أَجَّلَ – يُؤَجِّلُ – تَأْجِيلًا (wazan فَعَّلَ = menunda).",
+            "distractorMeanings": [
+              "pengumuman / jangan umumkan",
+              "pendaftaran / jangan daftar",
+              "penerjemahan / jangan terjemahkan"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih terjemahan yang tepat:",
+          "arabicPrompt": "يُنَظِّمُ الطُّلَّابُ كُلُّهُمْ أَوْقَاتَهُمْ ثُمَّ يُرَاجِعُونَ الدُّرُوسَ",
+          "audioText": "يُنَظِّمُ الطُّلَّابُ كُلُّهُمْ أَوْقَاتَهُمْ ثُمَّ يُرَاجِعُونَ الدُّرُوسَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Para siswa seluruhnya mengatur waktu mereka, kemudian mengulang pelajaran" },
+            { "id": "b", "label": "Sebagian siswa terlambat mengikuti pertandingan di lapangan" },
+            { "id": "c", "label": "Para ilmuwan menyusun manuskrip sejarah di Baghdad" },
+            { "id": "d", "label": "Para turis membeli tiket sebelum masuk ke museum" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كُلُّهُمْ = Taukid Ma'nawi marfu' (mengikuti الطُّلَّابُ); ثُمَّ = 'athaf urutan berjeda.",
+          "weakWordRef": {
+            "id": "ww-u35-taukid",
+            "unitId": "u35",
+            "arabic": "نَفْسُهُ / كُلُّهُمْ / جَمِيعُهُمْ",
+            "transliteration": "nafsuhu / kulluhum / jamī'uhum",
+            "meaning": "dirinya sendiri / seluruhnya (Taukid Ma'nawi)",
+            "grammarNote": "Taukid Ma'nawi wajib bersambung dhamir & menyalin harakat i'rab kata yang ditegaskan.",
+            "distractorMeanings": [
+              "selama / sebelum / sesudah",
+              "karena / demi / agar",
+              "di atas / di bawah / di depan"
+            ]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u35-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Taukid Ma'nawi",
+          "prompt": "Susun kalimat penegasan dengan Taukid berikut:",
+          "sourceSentence": "Kepala sekolah sendiri hadir lalu menasihati seluruh siswa.",
+          "audioText": "حَضَرَ الْمُدِيرُ نَفْسُهُ فَنَصَحَ الطُّلَّابَ كُلَّهُمْ",
+          "correctTokens": ["حَضَرَ", "الْمُدِيرُ", "نَفْسُهُ", "فَنَصَحَ", "الطُّلَّابَ", "كُلَّهُمْ"],
+          "distractorTokens": ["نَفْسَهُ", "كُلُّهُمْ"],
+          "grammarNote": "الْمُدِيرُ نَفْسُهُ (sama-sama marfu' ـُ) · الطُّلَّابَ كُلَّهُمْ (sama-sama manshub ـَ)!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u35-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Na'at Kalimat",
+          "prompt": "Susun kalimat dengan Na'at Jumlah (setelah isim nakirah) berikut:",
+          "sourceSentence": "Saya kagum kepada seorang pelajar yang mengatur waktunya setiap hari.",
+          "audioText": "أُعْجِبْتُ بِطَالِبٍ يُنَظِّمُ وَقْتَهُ كُلَّ يَوْمٍ",
+          "correctTokens": ["أُعْجِبْتُ", "بِطَالِبٍ", "يُنَظِّمُ", "وَقْتَهُ", "كُلَّ", "يَوْمٍ"],
+          "distractorTokens": ["بِالطَّالِبِ", "مُنَظِّمًا"],
+          "grammarNote": "بِطَالِبٍ (isim nakirah) + يُنَظِّمُ وَقْتَهُ (Na'at kalimat yang menyifati طَالِبٍ)."
+        }
+      ]
+    },
+    {
+      "id": "u35-n3",
+      "unitId": "u35",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Tawabi' 1 (Na'at Kalimat, 'Athaf, Taukid)",
+      "arabicTitle": "الْقَوَاعِدُ: النَّعْتُ الْجُمْلَةُ وَالْعَطْفُ وَالتَّوْكِيدُ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami kaidah jumlah setelah nakirah, makna halus huruf 'Athaf (فَـ/ثُمَّ/بَلْ), dan kesesuaian i'rab Taukid.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u35-n3-s1",
+          "badge": "Kaidah Mikro #35 · Nahwu B1",
+          "title": "Tawabi' 1: Na'at Kalimat, 'Athaf & Taukid",
+          "arabicTitle": "التَّوَابِعُ (١): النَّعْتُ الْجُمْلَةُ وَالْعَطْفُ وَالتَّوْكِيدُ الْمَعْنَوِيُّ",
+          "posterImage": "/images/unit35-waqt.svg",
+          "videoLines": [
+            {
+              "id": "u35g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الْقَاعِدَةُ الذَّهَبِيَّةُ: «الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ». مِثَالٌ: هٰذَا طَالِبٌ يُنَظِّمُ وَقْتَهُ (جُمْلَةُ يُنَظِّمُ نَعْتٌ لِـ طَالِبٌ).",
+              "transliteration": "Al-qā'idatudz-dzahabiyyatu: 'Al-jumalu ba'dan-nakirāti ṣifātun'. Hādzā ṭālibun yunaẓẓimu waqtahu.",
+              "indonesian": "Kaidah emas Nahwu: 'Kalimat setelah isim nakirah berfungsi sebagai sifat/na'at'. Contoh: هٰذَا طَالِبٌ يُنَظِّمُ وَقْتَهُ (pelajar YANG mengatur waktunya).",
+              "durationSec": 6
+            },
+            {
+              "id": "u35g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَمِنْ حُرُوفِ الْعَطْفِ: «الْوَاوُ» لِلْجَمْعِ، «الْفَاءُ» لِلتَّرْتِيبِ السَّرِيعِ، «ثُمَّ» لِلتَّرْتِيبِ مَعَ التَّرَاخِي، وَ«بَلْ» لِلْإِضْرَابِ وَالتَّأْكِيدِ.",
+              "transliteration": "Wa min ḥurūfil-'aṭfi: al-wāwu lil-jam'i, al-fā'u lit-tartībis-sarī'i, tsumma lit-tartībi ma'at-tarākhī, wa bal lil-iḍrābi wat-ta'kīdi.",
+              "indonesian": "Di antara huruf 'athaf: وَ untuk menggabungkan, فَـ untuk urutan cepat langsung, ثُمَّ untuk urutan dengan jeda, dan بَلْ untuk ralat/penegasan ('melainkan').",
+              "durationSec": 7
+            },
+            {
+              "id": "u35g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَمَّا التَّوْكِيدُ الْمَعْنَوِيُّ فَيَكُونُ بِـ «نَفْسُ، عَيْنُ، كُلُّ، جَمِيعُ» مُتَّصِلَةً بِضَمِيرٍ، وَيَتْبَعُ مَا قَبْلَهُ فِي الْإِعْرَابِ: نَجَحَ الطُّلَّابُ كُلُّهُمْ.",
+              "transliteration": "Ammat-taukīdul-ma'nawiyyu fayakūnu bi 'nafsu, 'ainu, kullu, jamī'u' muttaṣilatan biḍamīrin, wa yatba'u mā qablahu fil-i'rābi.",
+              "indonesian": "Adapun Taukid Ma'nawi menggunakan «نَفْسُ، عَيْنُ، كُلُّ، جَمِيعُ» yang bersambung dhamir, dan menyalin harakat i'rab kata sebelumnya: نَجَحَ الطُّلَّابُ كُلُّهُمْ.",
+              "durationSec": 7
+            }
+          ],
+          "ruleTitle": "Tiga Pilar Pertama Tawabi' dalam Penulisan B1",
+          "ruleSummary": "Gunakan Na'at Kalimat setelah isim nakirah tanpa perlu الَّذِي, pilih huruf 'Athaf sesuai tempo (فَـ cepat vs ثُمَّ berjeda vs بَلْ ralat), dan samakan i'rab Taukid (ـُ / ـَ / ـِ) dengan kata yang ditegaskan.",
+          "colLeftHeader": "Pola & Nuansa Makna",
+          "colRightHeader": "Contoh Kalimat Produktif",
+          "comparisons": [
+            {
+              "label": "Na'at Kalimat",
+              "masculine": "Isim Nakirah + Jumlah (tanpa الَّذِي)",
+              "masculineMeaning": "طَالِبٌ يُنَظِّمُ / خُطَّةٌ تُسَاعِدُ",
+              "feminine": "وَضَعْتُ خُطَّةً تُسَاعِدُنِي فِي الدِّرَاسَةِ",
+              "feminineMeaning": "rencana YANG membantuku dalam belajar"
+            },
+            {
+              "label": "'Athaf فَـ vs ثُمَّ",
+              "masculine": "فَـ (langsung) · ثُمَّ (ada jeda)",
+              "masculineMeaning": "tepat melukiskan alur jadwal harian",
+              "feminine": "أَصَلِّي فَأَقْرَأُ الْقُرْآنَ ثُمَّ أَذْهَبُ لِلْعَمَلِ",
+              "feminineMeaning": "shalat lalu langsung tilawah, kemudian kerja"
+            },
+            {
+              "label": "'Athaf بَلْ",
+              "masculine": "Meralat/menguatkan ide ('melainkan')",
+              "masculineMeaning": "sering didahului kalimat nafi لَا",
+              "feminine": "لَا نُؤَجِّلُ الْوَاجِبَ، بَلْ نُنْجِزُهُ مُبَكِّرًا",
+              "feminineMeaning": "tidak menunda tugas, melainkan menuntaskannya dini"
+            },
+            {
+              "label": "Taukid (Marfu'/Manshub/Majrur)",
+              "masculine": "نَفْسُهُ · كُلُّهُمْ · جَمِيعُهُمْ",
+              "masculineMeaning": "harakat menyalin kata sebelumnya",
+              "feminine": "حَضَرَ الْمُدِيرُ نَفْسُهُ · شَكَرْتُ الطُّلَّابَ كُلَّهُمْ",
+              "feminineMeaning": "marfu' (ـُ) & manshub (ـَ) ikut matbu'"
+            }
+          ],
+          "keyTakeaway": "Cek Taukid Ma'nawi dalam 2 detik: (1) Ada dhamir sambung (هُ / هَا / هُمْ)? (2) Harakat akhirnya sama dengan kata sebelumnya? Jika YA, kalimat Anda 100% akurat!"
+        }
+      ]
+    },
+    {
+      "id": "u35-n4",
+      "unitId": "u35",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Na'at Kalimat, 'Athaf & Taukid",
+      "arabicTitle": "تَدْرِيبَاتُ التَّوَابِعِ (١)",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Pilih harakat Taukid yang serasi, bedakan فَـ / ثُمَّ / بَلْ, dan kenali Na'at kalimat setelah isim nakirah.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4",
+          "prompt": "Pilih bentuk Taukid Ma'nawi yang berharakat i'rab TEPAT mengikuti «الطُّلَّابَ» (manshub):",
+          "arabicPrompt": "شَجَّعَ الْمُعَلِّمُ الطُّلَّابَ ___ عَلَى تَنْظِيمِ أَوْقَاتِهِمْ",
+          "options": [
+            { "id": "a", "label": "Opsi A (Manshub fathah)", "arabic": "كُلَّهُمْ" },
+            { "id": "b", "label": "Opsi B (Marfu' dhammah)", "arabic": "كُلُّهُمْ" },
+            { "id": "c", "label": "Opsi C (Majrur kasrah)", "arabic": "كُلِّهِمْ" },
+            { "id": "d", "label": "Opsi D (Tanpa dhamir)", "arabic": "كُلًّا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الطُّلَّابَ adalah Maf'ul Bih (manshub), sehingga Taukid-nya wajib manshub + dhamir → كُلَّهُمْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4",
+          "prompt": "Pilih huruf 'Athaf yang paling tepat untuk meralat pernyataan negatif berikut ('melainkan'):",
+          "arabicPrompt": "لَا نُضَيِّعُ وَقْتَ الْفَرَاغِ، ___ نَسْتَثْمِرُهُ فِي الْقِرَاءَةِ النَّافِعَةِ",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "بَلْ" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَوْ" },
+            { "id": "c", "label": "Opsi C", "arabic": "مِنْ" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَمْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بَلْ digunakan setelah kalimat negatif untuk meralat dan menegaskan tindakan yang benar ('melainkan')."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4",
+          "prompt": "Manakah kalimat yang mengandung Na'at Kalimat (jumlah setelah isim NAKIRAH)?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "هٰذَا طَالِبٌ يُنَظِّمُ وَقْتَهُ بِدِقَّةٍ" },
+            { "id": "b", "label": "Opsi B", "arabic": "جَاءَ الطَّالِبُ مُبْتَسِمًا" },
+            { "id": "c", "label": "Opsi C", "arabic": "الطُّلَّابُ كُلُّهُمْ مُجْتَهِدُونَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "الْوَقْتُ أَثْمَنُ مِنَ الذَّهَبِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "طَالِبٌ adalah isim nakirah, sehingga jumlah «يُنَظِّمُ وَقْتَهُ» setelahnya berstatus Na'at Kalimat!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u35-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat jadwal harian dengan huruf 'Athaf فَـ dan ثُمَّ:",
+          "sourceSentence": "Saya bangun pagi lalu langsung shalat Subuh, kemudian membaca Al-Qur'an.",
+          "audioText": "أَسْتَيْقِظُ مُبَكِّرًا فَأُصَلِّي الْفَجْرَ ثُمَّ أَقْرَأُ الْقُرْآنَ",
+          "correctTokens": ["أَسْتَيْقِظُ", "مُبَكِّرًا", "فَأُصَلِّي", "الْفَجْرَ", "ثُمَّ", "أَقْرَأُ", "الْقُرْآنَ"],
+          "distractorTokens": ["بَلْ", "أَوْ"],
+          "grammarNote": "فَأُصَلِّي (langsung setelah bangun) → ثُمَّ أَقْرَأُ (kegiatan berikutnya)."
+        }
+      ]
+    },
+    {
+      "id": "u35-n5",
+      "unitId": "u35",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Tips Manajemen Waktu",
+      "arabicTitle": "الْكِتَابَةُ: نَصَائِحُ لِتَنْظِيمِ الْوَقْتِ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis 4 kalimat tips manajemen waktu untuk pelajar memakai 'Athaf (فَـ/ثُمَّ/بَلْ) dan Taukid (نَفْسُهُ/كُلُّهُمْ/كُلُّهُ).",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u35-n5-s1",
+          "badge": "Kitabah B1 · Tips Atur Waktu (Unit 35)",
+          "level": "B1",
+          "prompt": "Tulislah paragraf mini 4 kalimat berisi tips praktis mengatur waktu belajar bagi pelajar dengan menerapkan huruf 'Athaf (ثُمَّ / بَلْ / فَـ) dan Taukid Ma'nawi (نَفْسُهُ / كُلُّهُمْ / كُلُّهُ / جَمِيعُهُمْ)!",
+          "topicArabic": "كَيْفَ نَسْتَثْمِرُ أَوْقَاتَنَا بِنَجَاحٍ؟",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (≥18 kata Arab) berisi tips praktis mengatur waktu.",
+            "Gunakan minimal 1 Taukid Ma'nawi (نَفْسُهُ / كُلُّهُمْ / كُلَّهُمْ / كُلُّهُ / جَمِيعُهُمْ) dan 1 huruf 'Athaf urutan/ralat (ثُمَّ atau بَلْ).",
+            "Sertakan kosakata kunci manajemen waktu (الْوَقْتُ، خُطَّةٌ، الْأَوْلَوِيَّاتُ، التَّأْجِيلُ، إِنْجَازٌ)."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "taukid-manawi",
+              "label": "Taukid Ma'nawi (نَفْسُهُ / كُلُّهُمْ / كُلَّهُمْ / كُلُّهُ / كُلِّهَا / جَمِيعُهُمْ)",
+              "description": "Gunakan minimal 1 kata Taukid Ma'nawi yang bersambung dhamir",
+              "patterns": ["نفسه", "نفسها", "عينه", "كلهم", "كله", "كلها", "جميعهم", "جميعها"]
+            },
+            {
+              "id": "athaf-urutan",
+              "label": "Huruf 'Athaf Urutan/Ralat (ثُمَّ atau بَلْ)",
+              "description": "Gunakan ثُمَّ (urutan berjeda) atau بَلْ (melainkan/ralat) dalam kalimat Anda",
+              "patterns": ["ثم", "بل"]
+            },
+            {
+              "id": "vocab-waktu",
+              "label": "Kosakata Manajemen Waktu (الْوَقْتُ / خُطَّةٌ / الْأَوْلَوِيَّاتُ / التَّأْجِيلُ)",
+              "description": "Sertakan tema jadwal, prioritas, atau menghindari penundaan",
+              "patterns": ["الوقت", "اوقاتهم", "خطة", "الاولويات", "تؤجل", "التاجيل", "ينظم", "تنظيم"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "الْوَقْتُ كُلُّهُ نِعْمَةٌ عَظِيمَةٌ يَجِبُ تَنْظِيمُهَا", "meaning": "seluruh waktu adalah nikmat agung yang wajib diatur (Taukid)" },
+            { "arabic": "أَضَعُ خُطَّةً تُحَدِّدُ أَوْلَوِيَّاتِي ثُمَّ أَبْدَأُ بِالْأَهَمِّ", "meaning": "saya buat rencana yang menentukan prioritas lalu mulai dari terpenting" },
+            { "arabic": "لَا أُؤَجِّلُ وَاجِبَاتِي، بَلْ أُنْجِزُهَا مُبَكِّرًا", "meaning": "saya tidak menunda tugas, melainkan menuntaskannya dini (بَلْ)" },
+            { "arabic": "النَّاجِحُونَ جَمِيعُهُمْ يَحْتَرِمُونَ أَوْقَاتَهُمْ", "meaning": "semua orang sukses menghargai waktu mereka (Taukid)" }
+          ],
+          "targetKeywords": ["الوقت", "كله", "كلهم", "جميعهم", "نفسه", "ثم", "بل", "خطة", "تنظيم"],
+          "sampleReference": "الْوَقْتُ كُلُّهُ نِعْمَةٌ عَظِيمَةٌ يَجِبُ عَلَى الطُّلَّابِ جَمِيعِهِمُ اسْتِثْمَارُهَا. أَضَعُ كُلَّ أُسْبُوعٍ خُطَّةً وَاضِحَةً تُحَدِّدُ أَوْلَوِيَّاتِي الدِّرَاسِيَّةَ. أَبْدَأُ بِالْمَهَامِّ الْأَهَمِّ فِي الصَّبَاحِ ثُمَّ أُرَاجِعُ الدُّرُوسَ فِي الْمَسَاءِ. وَلَا أُؤَجِّلُ عَمَلَ الْيَوْمِ إِلَى الْغَدِ، بَلْ أُنْجِزُ وَاجِبَاتِي كُلَّهَا بِانْتِظَامٍ وَهِمَّةٍ.",
+          "grammarNote": "Mumtaz! Paragraf tips manajemen waktu Anda memanfaatkan Na'at kalimat, 'Athaf, dan Taukid secara sangat rapi."
+        }
+      ]
+    },
+    {
+      "id": "u35-n6",
+      "unitId": "u35",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Artikel Produktivitas (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: سِرُّ الْإِنْجَازِ وَبَرَكَةِ الْبُكُورِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca artikel produktivitas pelajar berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu latih penegasan ide memakai Taukid.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u35-n6-s1",
+          "title": "Rahasia Produktivitas dan Keberkahan Waktu Pagi",
+          "arabicTitle": "سرُّ الإنجازِ وبركةُ البكورِ لدى الطلابِ",
+          "posterImage": "/images/unit35-waqt.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Temukan Na'at kalimat (خطةً تساعدُه), 'Athaf (فَـ / ثم / بل), dan Taukid (جميعُهم / كلَّه) dalam teks!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u35p1",
+              "speaker": "Artikel Produktivitas · Paragraf 1",
+              "fullArabic": "يَتَّفِقُ النَّاجِحُونَ جَمِيعُهُمْ عَلَى أَنَّ تَنْظِيمَ الْوَقْتِ هُوَ أَسَاسُ التَّفَوُّقِ فِي الدِّرَاسَةِ وَالْحَيَاةِ.",
+              "textPartial": "يتفقُ الناجحون جميعُهم على أن تنظيمَ الوقتِ هو أساسُ التفوقِ في الدراسةِ والحياةِ.",
+              "textFull": "يَتَّفِقُ النَّاجِحُونَ جَمِيعُهُمْ عَلَى أَنَّ تَنْظِيمَ الْوَقْتِ هُوَ أَسَاسُ التَّفَوُّقِ فِي الدِّرَاسَةِ وَالْحَيَاةِ.",
+              "fullIndonesian": "Semua orang yang berhasil sepakat bahwa manajemen waktu adalah pondasi keunggulan dalam belajar dan kehidupan.",
+              "words": [
+                { "arabic": "يتفقُ", "arabicFull": "يَتَّفِقُ", "transliteration": "yattafiqu", "meaning": "bersepakat", "grammarTag": "Mazid 2 Huruf", "root": "و-ف-ق", "wazan": "اِفْتَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "الناجحون", "arabicFull": "النَّاجِحُونَ", "transliteration": "an-nājiḥūna", "meaning": "orang-orang yang berhasil", "grammarTag": "Isim Fa'il Jamak", "root": "ن-ج-ح", "wazan": "فَاعِلُونَ", "pos": "Isim Fa'il" },
+                { "arabic": "جميعُهم", "arabicFull": "جَمِيعُهُمْ", "transliteration": "jamī'uhum", "meaning": "seluruhnya (penegasan)", "grammarTag": "Taukid Ma'nawi", "root": "ج-م-ع", "wazan": "فَعِيلٌ + هُمْ", "pos": "Taukid Marfu'" },
+                { "arabic": "تنظيمَ", "arabicFull": "تَنْظِيمَ", "transliteration": "tanẓīma", "meaning": "pengaturan / manajemen", "grammarTag": "Mashdar Mazid", "root": "ن-ظ-م", "wazan": "تَفْعِيلٌ", "pos": "Mashdar" },
+                { "arabic": "التفوقِ", "arabicFull": "التَّفَوُّقِ", "transliteration": "at-tafawwuqi", "meaning": "keunggulan / prestasi", "grammarTag": "Mashdar Mazid", "root": "ف-و-ق", "wazan": "تَفَعُّلٌ", "pos": "Mashdar" }
+              ]
+            },
+            {
+              "id": "u35p2",
+              "speaker": "Artikel Produktivitas · Paragraf 2",
+              "fullArabic": "فَالطَّالِبُ الذَّكِيُّ يَضَعُ خُطَّةً تُسَاعِدُهُ عَلَى تَرْتِيبِ أَوْلَوِيَّاتِهِ؛ فَيَبْدَأُ بِالْحِفْظِ صَبَاحًا ثُمَّ يَحُلُّ التَّدْرِيبَاتِ.",
+              "textPartial": "فالطالبُ الذكيُّ يضعُ خطةً تساعدُه على ترتيبِ أولوياتِه؛ فيبدأُ بالحفظِ صباحًا ثم يحلُّ التدريباتِ.",
+              "textFull": "فَالطَّالِبُ الذَّكِيُّ يَضَعُ خُطَّةً تُسَاعِدُهُ عَلَى تَرْتِيبِ أَوْلَوِيَّاتِهِ؛ فَيَبْدَأُ بِالْحِفْظِ صَبَاحًا ثُمَّ يَحُلُّ التَّدْرِيبَاتِ.",
+              "fullIndonesian": "Pelajar yang cerdas menyusun rencana yang membantunya menata prioritasnya; ia langsung mulai menghafal di pagi hari kemudian mengerjakan latihan.",
+              "words": [
+                { "arabic": "خطةً", "arabicFull": "خُطَّةً", "transliteration": "khuṭṭatan", "meaning": "sebuah rencana", "grammarTag": "Nakirah (Man'ut)", "root": "خ-ط-ط", "wazan": "فُعْلَةٌ", "pos": "Isim Nakirah" },
+                { "arabic": "تساعدُه", "arabicFull": "تُسَاعِدُهُ", "transliteration": "tusā'iduhu", "meaning": "yang membantunya", "grammarTag": "Na'at Kalimat", "root": "س-ع-د", "wazan": "فَاعَلَ", "pos": "Fi'il Mudhari' (Na'at)" },
+                { "arabic": "ترتيبِ", "arabicFull": "تَرْتِيبِ", "transliteration": "tartībi", "meaning": "penataan / urutan", "grammarTag": "Mashdar Mazid", "root": "ر-ت-ب", "wazan": "تَفْعِيلٌ", "pos": "Mashdar" },
+                { "arabic": "فيبدأُ", "arabicFull": "فَيَبْدَأُ", "transliteration": "fayabda'u", "meaning": "lalu langsung memulai", "grammarTag": "'Athaf Cepat (فَـ)", "root": "ب-د-أ", "wazan": "فَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "ثم يحلُّ", "arabicFull": "ثُمَّ يَحُلُّ", "transliteration": "tsumma yaḥullu", "meaning": "kemudian menyelesaikan", "grammarTag": "'Athaf Berjeda", "root": "ح-ل-ل", "wazan": "فَعَلَ", "pos": "Huruf 'Athaf + Fi'il" }
+              ]
+            },
+            {
+              "id": "u35p3",
+              "speaker": "Artikel Produktivitas · Paragraf 3",
+              "fullArabic": "وَهُوَ لَا يُضَيِّعُ يَوْمَهُ كُلَّهُ فِي التَّأْجِيلِ، بَلْ يَسْتَثْمِرُ بَرَكَةَ الْبُكُورِ لِتَحْقِيقِ أَهْدَافِهِ.",
+              "textPartial": "وهو لا يضيعُ يومَه كلَّه في التأجيلِ، بل يستثمرُ بركةَ البكورِ لتحقيقِ أهدافِه.",
+              "textFull": "وَهُوَ لَا يُضَيِّعُ يَوْمَهُ كُلَّهُ فِي التَّأْجِيلِ، بَلْ يَسْتَثْمِرُ بَرَكَةَ الْبُكُورِ لِتَحْقِيقِ أَهْدَافِهِ.",
+              "fullIndonesian": "Ia tidak menyia-nyiakan seluruh harinya dalam penundaan, melainkan memanfaatkan keberkahan waktu pagi demi mencapai target-targetnya.",
+              "words": [
+                { "arabic": "يضيعُ", "arabicFull": "يُضَيِّعُ", "transliteration": "yuḍayyi'u", "meaning": "menyia-nyiakan", "grammarTag": "Mazid 1 Huruf", "root": "ض-ي-ع", "wazan": "فَعَّلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "كلَّه", "arabicFull": "كُلَّهُ", "transliteration": "kullahu", "meaning": "seluruhnya (hari itu)", "grammarTag": "Taukid Manshub", "root": "ك-ل-ل", "wazan": "فُعْلٌ + هُ", "pos": "Taukid Manshub" },
+                { "arabic": "التأجيلِ،", "arabicFull": "التَّأْجِيلِ،", "transliteration": "at-ta'jīli", "meaning": "penundaan", "grammarTag": "Mashdar Mazid", "root": "أ-ج-ل", "wazan": "تَفْعِيلٌ", "pos": "Mashdar" },
+                { "arabic": "بل يستثمرُ", "arabicFull": "بَلْ يَسْتَثْمِرُ", "transliteration": "bal yastatsmiru", "meaning": "melainkan memanfaatkan", "grammarTag": "'Athaf Ralat + Mazid", "root": "ث-م-ر", "wazan": "اِسْتَفْعَلَ", "pos": "'Athaf + Fi'il" },
+                { "arabic": "البكورِ", "arabicFull": "الْبُكُورِ", "transliteration": "al-bukūri", "meaning": "waktu pagi dini", "grammarTag": "Mudhaf Ilaih", "root": "ب-ك-ر", "wazan": "فُعُولٌ", "pos": "Isim" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Mengapa klausa «تُسَاعِدُهُ» dalam «يَضَعُ خُطَّةً تُسَاعِدُهُ» disebut Na'at Kalimat?",
+            "options": [
+              { "id": "a", "label": "Karena datang langsung setelah isim NAKIRAH (خُطَّةً) untuk menyifati rencana tersebut" },
+              { "id": "b", "label": "Karena didahului oleh huruf nafi لَا" },
+              { "id": "c", "label": "Karena berfungsi sebagai Na'ibul Fa'il" },
+              { "id": "d", "label": "Karena berada setelah huruf jarr عَلَى" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "Kaidah emas: الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ (خُطَّةً nakirah → تُسَاعِدُهُ adalah Na'at kalimat)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u35-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Sampaikan penegasan ide produktivitas memakai Taukid Ma'nawi:",
+          "arabicPhrase": "يَتَّفِقُ النَّاجِحُونَ جَمِيعُهُمْ عَلَى أَنَّ الْوَقْتَ كُلَّهُ نِعْمَةٌ عَظِيمَةٌ",
+          "transliteration": "Yattafiqun-nājiḥūna jamī'uhum 'alā annal-waqta kullahu ni'matun 'aẓīmatun",
+          "indonesianMeaning": "Orang-orang sukses seluruhnya sepakat bahwa seluruh waktu adalah nikmat yang agung",
+          "acceptableNormalized": ["يتفق الناجحون جميعهم", "ان الوقت كله نعمة", "جميعهم"],
+          "grammarNote": "جَمِيعُهُمْ (marfu' ikut النَّاجِحُونَ) dan كُلَّهُ (manshub ikut isim أَنَّ الْوَقْتَ)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u35-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Tegaskan komitmen anti-menunda memakai بَلْ:",
+          "arabicPhrase": "لَا نُؤَجِّلُ عَمَلَ الْيَوْمِ إِلَى الْغَدِ، بَلْ نُنْجِزُهُ الْآنَ",
+          "transliteration": "Lā nu'ajjilu 'amalal-yaumi ilal-ghadi, bal nunjizuhul-āna",
+          "indonesianMeaning": "Kami tidak menunda pekerjaan hari ini hingga esok, melainkan menuntaskannya sekarang",
+          "acceptableNormalized": ["لا نؤجل عمل اليوم", "بل ننجزه الان", "لا نؤجل"],
+          "grammarNote": "لَا نُؤَجِّلُ ... بَلْ نُنْجِزُهُ — gaya bahasa Fusha yang tegas dan komunikatif."
+        }
+      ]
+    },
+    {
+      "id": "u35-n7",
+      "unitId": "u35",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 35 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٥",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 35 tanpa hint. Skor ≥80% membuka Checkpoint 5 (Ujian Paruh Section 3 · Level B1)!",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio strategi belajar berikut tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "حَضَرَ الْمُدِيرُ نَفْسُهُ وَقَالَ: لَا تُؤَجِّلُوا وَاجِبَاتِكُمْ، بَلِ ابْدَؤُوا بِالْأَهَمِّ ثُمَّ رَاجِعُوا دُرُوسَكُمْ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Kepala sekolah sendiri hadir dan berkata: Jangan tunda tugas kalian, melainkan mulailah dari yang terpenting kemudian ulangi pelajaran kalian" },
+            { "id": "b", "label": "Kepala perpustakaan mengumumkan bahwa ruang baca ditutup selama musim dingin" },
+            { "id": "c", "label": "Para mahasiswa baru saja menyelesaikan perjalanan wisata ke benteng tua" },
+            { "id": "d", "label": "Para peneliti menerima penghargaan kedokteran dan astronomi di Baghdad" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُدِيرُ نَفْسُهُ (Taukid) + بَلْ ('Athaf ralat) + ثُمَّ ('Athaf urutan)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u35-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Tawabi' 1",
+          "prompt": "Pilih kalimat dengan i'rab Taukid Ma'nawi dan Na'at Kalimat yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "قَرَأَ الطُّلَّابُ كُلُّهُمْ كِتَابًا يُعَلِّمُ تَنْظِيمَ الْوَقْتِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "قَرَأَ الطُّلَّابُ كُلَّهُمْ كِتَابًا يُعَلِّمُ تَنْظِيمَ الْوَقْتِ" },
+            { "id": "c", "label": "Opsi C", "arabic": "شَكَرْتُ الْمُدِيرَ نَفْسُهُ عَلَى نَصِيحَتِهِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "سَلَّمْتُ عَلَى الطُّلَّابِ جَمِيعُهُمْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الطُّلَّابُ كُلُّهُمْ (sama-sama marfu') + كِتَابًا يُعَلِّمُ (Na'at kalimat setelah isim nakirah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u35-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Taukid",
+          "prompt": "Dengarkan audio lalu ketik kalimat bermuatan Taukid Ma'nawi berikut tanpa petunjuk:",
+          "audioText": "حَضَرَ الْمُدِيرُ نَفْسُهُ وَشَكَرَ الطُّلَّابَ كُلَّهُمْ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "حَضَرَ الْمُدِيرُ نَفْسُهُ وَشَكَرَ الطُّلَّابَ كُلَّهُمْ",
+          "acceptableAnswers": ["حضر المدير نفسه وشكر الطلاب كلهم", "حَضَرَ الْمُدِيرُ نَفْسُهُ وَشَكَرَ الطُّلَّابَ كُلَّهُمْ"],
+          "grammarNote": "الْمُدِيرُ نَفْسُهُ (marfu') + الطُّلَّابَ كُلَّهُمْ (manshub)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u35-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat manajemen waktu berikut untuk membuka Checkpoint 5:",
+          "arabicPhrase": "نُنَظِّمُ أَوْقَاتَنَا كُلَّهَا فَنَبْدَأُ بِالْأَهَمِّ ثُمَّ نُرَاجِعُ الدُّرُوسَ",
+          "transliteration": "Nunaẓẓimu auqātanā kullahā fanabda'u bil-ahammi tsumma nurāji'ud-durūsa",
+          "indonesianMeaning": "Kami mengatur seluruh waktu kami lalu langsung mulai dari yang terpenting kemudian mengulang pelajaran",
+          "hideHints": true,
+          "acceptableNormalized": ["ننظم اوقاتنا كلها", "فنبدا بالاهم ثم نراجع", "اوقاتنا كلها"],
+          "grammarNote": "Mumtaz! Unit 35 tuntas dan Checkpoint 5 (Ujian Paruh Section 3 · Level B1) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

@@ -230,6 +230,14 @@ export interface TypingImlaStep {
   weakWordRef?: WeakWordSeed;
 }
 
+export interface TabirGrammarRuleCheck {
+  id: string;
+  label: string;
+  description?: string;
+  /** Arabic markers/words checked (after normalization) by local fallback evaluator */
+  patterns: string[];
+}
+
 export interface TabirEditorStep {
   kind: "tabir_editor";
   id: string;
@@ -245,17 +253,23 @@ export interface TabirEditorStep {
     meaning: string;
   }>;
   targetKeywords?: string[];
+  /** Optional unit-target grammar pattern checklist (used heavily in Level B1–B2) */
+  grammarChecklist?: TabirGrammarRuleCheck[];
   sampleReference: string;
   grammarNote: string;
 }
 
 export interface StoryWordToken {
   arabic: string;
+  /** Optional fully vowelized form shown when "Bantuan Harakat Penuh" is toggled on */
+  arabicFull?: string;
   transliteration: string;
   meaning: string;
   grammarTag?: string;
   /** Optional 3-letter Arabic root (Jadzr), e.g. "ك-ت-ب" (introduced in Unit 28 & B1–B2) */
   root?: string;
+  /** Optional morphological template (Wazan), e.g. "أَفْعَلَ", "اِسْتَفْعَلَ", "فَاعِلٌ" (introduced in B1) */
+  wazan?: string;
   /** Optional grammatical part of speech (Jenis Kata), e.g. "Fi'il Madhi", "Isim Fa'il" */
   pos?: string;
 }
@@ -264,6 +278,10 @@ export interface StoryParagraph {
   id: string;
   speaker?: string;
   fullArabic: string;
+  /** Optional partial-harakat paragraph text (default view in Section 3 B1) */
+  textPartial?: string;
+  /** Optional full-harakat paragraph text (revealed via "Bantuan Harakat Penuh") */
+  textFull?: string;
   fullIndonesian: string;
   words: StoryWordToken[];
 }
@@ -276,6 +294,10 @@ export interface InteractiveStoryStep {
   posterImage: string;
   contextNote: string;
   partialHarakatNote?: string;
+  /** Defaults to true when paragraphs carry textPartial/textFull or arabicFull */
+  defaultPartialHarakat?: boolean;
+  /** Disables the full-harakat helper button (auto-enforced during Unit Test & Checkpoint) */
+  disableFullHarakatToggle?: boolean;
   paragraphs: StoryParagraph[];
   comprehensionQuestion: {
     prompt: string;

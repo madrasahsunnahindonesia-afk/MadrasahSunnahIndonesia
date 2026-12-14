@@ -202,9 +202,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                         {SECTIONS.map((sec) => {
                           const selected = sec.id === activeSection.id;
                           const secUnlocked = isSectionUnlocked(sec.id);
-                          const isB1Ready =
-                            sec.id === 3 && sec.status === "preview" && secUnlocked;
-                          const statusLabel = isB1Ready
+                          const isB2Ready =
+                            sec.id === 4 && sec.status === "preview" && secUnlocked;
+                          const statusLabel = isB2Ready
                             ? "TERBUKA"
                             : sec.status === "preview"
                               ? "PRATINJAU"
@@ -233,7 +233,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                                 <span
                                   className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
                                     (sec.status === "active" && secUnlocked) ||
-                                    isB1Ready
+                                    isB2Ready
                                       ? "bg-[#1b4332] text-[#fcfaf5]"
                                       : sec.status === "active"
                                         ? "bg-[#f9efe6] text-[#9a4e1c] border border-[#dfbfa6]"
