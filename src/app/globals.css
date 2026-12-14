@@ -1,26 +1,292 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-paper: #fcfaf5;
+  --bg-surface: #f6f1e6;
+  --bg-card: #ffffff;
+  --border-editorial: #d6ccb8;
+  --border-subtle: #e6dfd0;
+
+  --accent-forest: #1b4332;
+  --accent-forest-deep: #122e22;
+  --accent-forest-soft: #eaf3ee;
+  --accent-forest-border: #a8c9b8;
+
+  --accent-terracotta: #9a4e1c;
+  --accent-terracotta-deep: #723813;
+  --accent-terracotta-soft: #f9efe6;
+  --accent-terracotta-border: #dfbfa6;
+
+  --text-primary: #1f2421;
+  --text-secondary: #5c6660;
+  --text-muted: #7c857f;
+
+  --status-danger: #b42318;
+  --status-danger-deep: #891911;
+  --status-danger-soft: #fdf2f1;
+  --status-danger-border: #eab7b2;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--bg-paper);
+  --color-surface: var(--bg-surface);
+  --color-card: var(--bg-card);
+  --color-editorial: var(--border-editorial);
+  --color-forest: var(--accent-forest);
+  --color-forest-deep: var(--accent-forest-deep);
+  --color-forest-soft: var(--accent-forest-soft);
+  --color-terracotta: var(--accent-terracotta);
+  --color-terracotta-deep: var(--accent-terracotta-deep);
+  --color-terracotta-soft: var(--accent-terracotta-soft);
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-danger: var(--status-danger);
+  --color-danger-soft: var(--status-danger-soft);
+
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-arabic: var(--font-noto-naskh-arabic), "Noto Naskh Arabic", "Amiri", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-paper);
+  color: var(--text-primary);
+  font-family: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Editorial Arabic Typography with ample room for full Harakat (Tashkeel) */
+.font-arabic {
+  font-family: var(--font-noto-naskh-arabic), "Noto Naskh Arabic", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.05;
+  font-feature-settings: "kern" 1, "liga" 1, "mark" 1, "mkmk" 1;
+}
+
+.font-arabic-compact {
+  font-family: var(--font-noto-naskh-arabic), "Noto Naskh Arabic", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 1.75;
+  font-feature-settings: "kern" 1, "liga" 1, "mark" 1, "mkmk" 1;
+}
+
+/* Editorial Card: flat crisp 1.5px border, zero heavy shadows or glow */
+.editorial-card {
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-editorial);
+  border-radius: 16px;
+}
+
+/* Tactile Duolingo-style Flat Editorial Buttons (solid bottom lip, no blur shadow) */
+.btn-primary {
+  background-color: var(--accent-forest);
+  color: #fcfaf5;
+  border: 1.5px solid var(--accent-forest-deep);
+  border-bottom-width: 4px;
+  border-radius: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  transition: transform 90ms ease, border-bottom-width 90ms ease, background-color 120ms ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-forest-deep);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-primary:disabled {
+  background-color: #d6ccb8;
+  border-color: #c2b69e;
+  color: #7c857f;
+  cursor: not-allowed;
+}
+
+.btn-terracotta {
+  background-color: var(--accent-terracotta);
+  color: #fcfaf5;
+  border: 1.5px solid var(--accent-terracotta-deep);
+  border-bottom-width: 4px;
+  border-radius: 14px;
+  font-weight: 700;
+  transition: transform 90ms ease, border-bottom-width 90ms ease, background-color 120ms ease;
+  cursor: pointer;
+}
+
+.btn-terracotta:hover:not(:disabled) {
+  background-color: var(--accent-terracotta-deep);
+}
+
+.btn-terracotta:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-danger {
+  background-color: var(--status-danger);
+  color: #fcfaf5;
+  border: 1.5px solid var(--status-danger-deep);
+  border-bottom-width: 4px;
+  border-radius: 14px;
+  font-weight: 700;
+  transition: transform 90ms ease, border-bottom-width 90ms ease, background-color 120ms ease;
+  cursor: pointer;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: var(--status-danger-deep);
+}
+
+.btn-danger:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-secondary {
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  border: 1.5px solid var(--border-editorial);
+  border-bottom-width: 3.5px;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: transform 90ms ease, border-bottom-width 90ms ease, background-color 120ms ease, border-color 120ms ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--bg-surface);
+  border-color: #bfb299;
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: translateY(1.5px);
+  border-bottom-width: 2px;
+}
+
+/* Tactile Option Card (Quiz choices & word bank tiles) */
+.choice-tile {
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-editorial);
+  border-bottom-width: 3.5px;
+  border-radius: 14px;
+  transition: background-color 110ms ease, border-color 110ms ease, transform 90ms ease;
+  cursor: pointer;
+}
+
+.choice-tile:hover:not(:disabled) {
+  background-color: var(--bg-surface);
+  border-color: #b7a88d;
+}
+
+.choice-tile:active:not(:disabled) {
+  transform: translateY(1.5px);
+  border-bottom-width: 2px;
+}
+
+.choice-tile[data-selected="true"] {
+  background-color: var(--accent-forest-soft);
+  border-color: var(--accent-forest);
+  color: var(--accent-forest-deep);
+}
+
+.choice-tile[data-state="correct"] {
+  background-color: var(--accent-forest-soft);
+  border-color: var(--accent-forest);
+  color: var(--accent-forest-deep);
+}
+
+.choice-tile[data-state="wrong"] {
+  background-color: var(--status-danger-soft);
+  border-color: var(--status-danger);
+  color: var(--status-danger);
+}
+
+/* Node Circle Tactile Button on Winding Path */
+.path-node-btn {
+  border-radius: 9999px;
+  border-style: solid;
+  border-width: 2px;
+  border-bottom-width: 6px;
+  transition: transform 100ms ease, border-bottom-width 100ms ease;
+  cursor: pointer;
+}
+
+.path-node-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  border-bottom-width: 3px;
+}
+
+/* Subtle editorial fade-up for lesson transitions */
+@keyframes editorialEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.animate-editorial-enter {
+  animation: editorialEnter 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes drawerSlideUp {
+  from {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-drawer-up {
+  animation: drawerSlideUp 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Subtle bobbing for the active node "MULAI" tag — clean editorial motion */
+@keyframes gentleBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-gentle-bob {
+  animation: gentleBob 2.2s ease-in-out infinite;
+}
+
+/* Custom thin warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-editorial);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bfb299;
 }

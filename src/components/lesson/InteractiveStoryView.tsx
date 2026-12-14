@@ -1,0 +1,228 @@
+"use client";
+
+import React, { useState } from "react";
+import { Volume2, Languages, BookOpen } from "lucide-react";
+import { InteractiveStoryStep, StoryWordToken } from "@/types/curriculum";
+import { playArabicAudio } from "@/lib/audio";
+
+interface InteractiveStoryViewProps {
+  step: InteractiveStoryStep;
+  audioMuted: boolean;
+  selectedOptionId: string | null;
+  checkedState: "idle" | "correct" | "wrong";
+  onSelectOption: (optionId: string) => void;
+}
+
+export function InteractiveStoryView({
+  step,
+  audioMuted,
+  selectedOptionId,
+  checkedState,
+  onSelectOption,
+}: InteractiveStoryViewProps) {
+  const [inspectedWord, setInspectedWord] = useState<StoryWordToken | null>(
+    null
+  );
+  const [showAllTranslations, setShowAllTranslations] = useState(false);
+
+  const handleInspectWord = (word: StoryWordToken) => {
+    setInspectedWord(word);
+    playArabicAudio({ text: word.arabic, muted: audioMuted });
+  };
+
+  return (
+    <div className="space-y-5 animate-editorial-enter">
+      {/* Story Header */}
+      <div className="editorial-card overflow-hidden bg-[#ffffff]">
+        <div className="grid sm:grid-cols-[200px_1fr] items-stretch">
+          <div className="aspect-[16/10] sm:aspect-auto bg-[#f6f1e6] border-b sm:border-b-0 sm:border-r border-[#d6ccb8]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={step.posterImage}
+              alt={step.title}
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="p-4 sm:p-5 flex flex-col justify-between gap-2">
+            <div>
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
+                <BookOpen className="w-3.5 h-3.5" />
+                <span>Story Interaktif · Qira&apos;ah</span>
+              </div>
+              <h1 className="text-lg sm:text-xl font-bold text-[#1f2421] mt-1">
+                {step.title}
+              </h1>
+              <p
+                className="font-arabic-compact text-xl sm:text-2xl font-bold text-[#1b4332] text-right"
+                dir="rtl"
+              >
+                {step.arabicTitle}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[#e6dfd0]">
+              <p className="text-xs text-[#5c6660]">{step.contextNote}</p>
+              <button
+                type="button"
+                onClick={() => setShowAllTranslations((v) => !v)}
+                className="px-2.5 py-1.5 rounded-lg bg-[#f6f1e6] border border-[#d6ccb8] text-[11px] font-semibold text-[#1f2421] inline-flex items-center gap-1 cursor-pointer hover:border-[#1b4332]"
+              >
+                <Languages className="w-3.5 h-3.5 text-[#1b4332]" />
+                <span>
+                  {showAllTranslations
+                    ? "Sembunyi Terjemahan"
+                    : "Tampil Terjemahan"}
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Word Inspection Bar (Appears when any Arabic word is clicked) */}
+      <div
+        id="story-word-popover"
+        className={`p-4 rounded-2xl border-[1.5px] transition-colors ${
+          inspectedWord
+            ? "bg-[#f9efe6] border-[#9a4e1c]"
+            : "bg-[#f6f1e6] border-[#d6ccb8]"
+        }`}
+      >
+        {inspectedWord ? (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <button
+                type="button"
+                onClick={() =>
+                  playArabicAudio({
+                    text: inspectedWord.arabic,
+                    muted: audioMuted,
+                  })
+                }
+                aria-label="Putar kata terpilih"
+                className="w-10 h-10 rounded-xl bg-[#9a4e1c] border border-[#723813] text-[#fcfaf5] flex items-center justify-center cursor-pointer shrink-0"
+              >
+                <Volume2 className="w-5 h-5" />
+              </button>
+              <div>
+                <div className="flex items-center gap-2 flex-wrap">
+                  <span className="text-sm sm:text-base font-bold text-[#1f2421]">
+                    {inspectedWord.meaning}
+                  </span>
+                  {inspectedWord.grammarTag && (
+                    <span className="px-2 py-0.5 rounded-full bg-[#ffffff] border border-[#dfbfa6] text-[11px] font-semibold text-[#9a4e1c]">
+                      {inspectedWord.grammarTag}
+                    </span>
+                  )}
+                </div>
+                <p className="text-xs text-[#5c6660]">
+                  Pelafalan: {inspectedWord.transliteration}
+                </p>
+              </div>
+            </div>
+            <span
+              className="font-arabic-compact text-2xl sm:text-3xl font-bold text-[#1b4332]"
+              dir="rtl"
+            >
+              {inspectedWord.arabic}
+            </span>
+          </div>
+        ) : (
+          <p className="text-xs sm:text-sm text-[#5c6660] text-center">
+            Sentuh atau klik kata Arab mana saja di bawah untuk melihat arti,
+            kaidah, dan mendengarkan audionya.
+          </p>
+        )}
+      </div>
+
+      {/* Story Dialogue Paragraphs with Clickable Word Tokens */}
+      <div className="editorial-card p-4 sm:p-5 space-y-4">
+        {step.paragraphs.map((para) => (
+          <div
+            key={para.id}
+            className="p-3.5 rounded-xl bg-[#fcfaf5] border border-[#e6dfd0] space-y-2"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
+                {para.speaker ?? "Narasi"}
+              </span>
+              <button
+                type="button"
+                onClick={() =>
+                  playArabicAudio({ text: para.fullArabic, muted: audioMuted })
+                }
+                className="px-2.5 py-1 rounded-lg bg-[#ffffff] border border-[#d6ccb8] text-[11px] font-semibold text-[#1b4332] inline-flex items-center gap-1 cursor-pointer hover:border-[#1b4332]"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+                <span>Simak Kalimat</span>
+              </button>
+            </div>
+
+            <div className="flex flex-wrap gap-x-2 gap-y-1.5" dir="rtl">
+              {para.words.map((word, wIdx) => {
+                const isInspected =
+                  inspectedWord?.arabic === word.arabic &&
+                  inspectedWord?.meaning === word.meaning;
+                return (
+                  <button
+                    key={`${para.id}-${wIdx}`}
+                    type="button"
+                    onClick={() => handleInspectWord(word)}
+                    className={`font-arabic-compact text-xl sm:text-2xl font-semibold px-2 py-0.5 rounded-lg border-b-2 border-dotted transition-colors cursor-pointer ${
+                      isInspected
+                        ? "bg-[#eaf3ee] text-[#1b4332] border-[#1b4332]"
+                        : "text-[#1f2421] border-[#bfb299] hover:bg-[#f6f1e6] hover:border-[#1b4332]"
+                    }`}
+                  >
+                    {word.arabic}
+                  </button>
+                );
+              })}
+            </div>
+
+            {showAllTranslations && (
+              <p className="text-xs sm:text-sm text-[#5c6660] pt-1 border-t border-[#e6dfd0]">
+                {para.fullIndonesian}
+              </p>
+            )}
+          </div>
+        ))}
+      </div>
+
+      {/* Story Comprehension Check */}
+      <div className="editorial-card p-4 sm:p-5 space-y-3">
+        <p className="text-xs font-bold uppercase tracking-wider text-[#1b4332]">
+          Cek Pemahaman Bacaan
+        </p>
+        <p className="text-sm sm:text-base font-bold text-[#1f2421]">
+          {step.comprehensionQuestion.prompt}
+        </p>
+        <div className="grid gap-2.5">
+          {step.comprehensionQuestion.options.map((opt) => {
+            const selected = selectedOptionId === opt.id;
+            let stateAttr: "correct" | "wrong" | undefined;
+            if (checkedState !== "idle") {
+              if (opt.id === step.comprehensionQuestion.correctOptionId) {
+                stateAttr = "correct";
+              } else if (selected) {
+                stateAttr = "wrong";
+              }
+            }
+            return (
+              <button
+                key={opt.id}
+                type="button"
+                disabled={checkedState !== "idle"}
+                data-selected={selected ? "true" : "false"}
+                data-state={stateAttr}
+                onClick={() => onSelectOption(opt.id)}
+                className="choice-tile w-full text-left px-4 py-3 text-sm font-semibold text-[#1f2421]"
+              >
+                {opt.label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,1042 @@
+{
+  "unitId": "u01",
+  "unitNumber": 1,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "التَّحِيَّةُ وَالتَّعَارُفُ",
+  "indonesianTitle": "Sapaan & Perkenalan",
+  "guidebook": {
+    "unitId": "u01",
+    "arabicTitle": "التَّحِيَّةُ وَالتَّعَارُفُ",
+    "indonesianTitle": "Panduan Unit 1 · Sapaan & Perkenalan",
+    "overview": "Pada unit fondasi ini, Anda mempelajari frasa salam Fusha yang paling sering dipakai dalam pertemuan pertama, cara memperkenalkan nama serta menanyakan kabar, dan satu kaidah inti Bahasa Arab: membedakan akhiran lawan bicara laki-laki (-كَ) dan perempuan (-كِ).",
+    "phrases": [
+      {
+        "arabic": "السَّلَامُ عَلَيْكُمْ",
+        "transliteration": "As-salāmu 'alaikum",
+        "indonesian": "Semoga keselamatan atas kalian",
+        "usage": "Salam pembuka universal setiap waktu"
+      },
+      {
+        "arabic": "وَعَلَيْكُمُ السَّلَامُ",
+        "transliteration": "Wa 'alaikumus-salām",
+        "indonesian": "Dan atas kalian juga keselamatan",
+        "usage": "Jawaban standar atas salam"
+      },
+      {
+        "arabic": "صَبَاحُ الْخَيْرِ / صَبَاحُ النُّورِ",
+        "transliteration": "Shabāḥul-khair / Shabāḥun-nūr",
+        "indonesian": "Selamat pagi / Balasan selamat pagi",
+        "usage": "Sapaan pagi yang sopan dan hangat"
+      },
+      {
+        "arabic": "مَا اسْمُكَ؟ / مَا اسْمُكِ؟",
+        "transliteration": "Masmuka? / Masmuki?",
+        "indonesian": "Siapa namamu? (lk / pr)",
+        "usage": "Menanyakan nama sesuai gender lawan bicara"
+      },
+      {
+        "arabic": "اِسْمِي خَالِدٌ",
+        "transliteration": "Ismī Khālidun",
+        "indonesian": "Nama saya Khalid",
+        "usage": "Akhiran ـِي berarti 'milik saya' (sama untuk lk & pr)"
+      },
+      {
+        "arabic": "كَيْفَ حَالُكَ؟ / كَيْفَ حَالُكِ؟",
+        "transliteration": "Kaifa ḥāluka? / Kaifa ḥāluki?",
+        "indonesian": "Bagaimana kabarmu? (lk / pr)",
+        "usage": "Menanyakan kabar kepada teman atau kolega"
+      },
+      {
+        "arabic": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ",
+        "transliteration": "Bikhairin, wal-ḥamdu lillāh",
+        "indonesian": "Baik, segala puji bagi Allah",
+        "usage": "Jawaban kabar yang santun dalam Fusha"
+      },
+      {
+        "arabic": "تَشَرَّفْنَا",
+        "transliteration": "Tasyarrafnā",
+        "indonesian": "Senang berkenalan denganmu",
+        "usage": "Ungkapan kehormatan setelah saling mengenal"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Akhiran ـكَ (Mudzakkar) vs ـكِ (Mu'annats)",
+      "explanation": "Dalam Bahasa Arab Fusha, kata ganti 'kamu' yang menempel di akhir kata benda berubah harakatnya bergantung kepada siapa Anda berbicara. Fathah (ـكَ / ka) ditujukan untuk laki-laki (mudzakkar), sedangkan Kasrah (ـكِ / ki) ditujukan untuk perempuan (mu'annats).",
+      "rows": [
+        {
+          "label": "Namamu",
+          "masculine": "اِسْمُكَ",
+          "masculineMeaning": "namamu (laki-laki)",
+          "feminine": "اِسْمُكِ",
+          "feminineMeaning": "namamu (perempuan)"
+        },
+        {
+          "label": "Kabarmu",
+          "masculine": "حَالُكَ",
+          "masculineMeaning": "kabarmu (laki-laki)",
+          "feminine": "حَالُكِ",
+          "feminineMeaning": "kabarmu (perempuan)"
+        },
+        {
+          "label": "Selamat datang (balasan)",
+          "masculine": "أَهْلًا بِكَ",
+          "masculineMeaning": "selamat datang (kepada lk)",
+          "feminine": "أَهْلًا بِكِ",
+          "feminineMeaning": "selamat datang (kepada pr)"
+        },
+        {
+          "label": "Kamu (kata ganti berdiri sendiri)",
+          "masculine": "أَنْتَ",
+          "masculineMeaning": "kamu (laki-laki)",
+          "feminine": "أَنْتِ",
+          "feminineMeaning": "kamu (perempuan)"
+        }
+      ],
+      "memoryTip": "Ingat pola harakat sederhana: Fathah di atas (ـكَ / أَنْتَ) untuk laki-laki, Kasrah di bawah (ـكِ / أَنْتِ) untuk perempuan. Untuk 'saya' (اِسْمِي / أَنَا) bentuknya sama bagi keduanya!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 1",
+      "letters": ["ا", "ب", "ت", "ث", "س", "ص"],
+      "joinExample": "س + ل + ا + م ← سَلَامٌ",
+      "note": "Huruf Alif (ا) hanya menyambung dengan huruf sebelumnya (sebelah kanan), tidak pernah menyambung ke kiri."
+    },
+    "culturalNote": "Nama perempuan Arab seperti خَوْلَةُ (Khaulah) tidak memakai tanwin di akhirnya dalam kaidah Fusha (mamnu' minash-sharf), berbeda dengan خَالِدٌ (Khalid) yang bertanwin."
+  },
+  "nodes": [
+    {
+      "id": "u01-n1",
+      "unitId": "u01",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Video AI #1 · Dialog Sapaan",
+      "arabicTitle": "الِاسْتِمَاعُ: حِوَارُ التَّعَارُفِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan perkenalan Khalid & Khaulah dengan subtitle harakat penuh, lalu jawab 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u01-n1-s1",
+          "badge": "Video AI #1 · Istima'",
+          "title": "Perkenalan Pertama di Pelataran Kampus",
+          "subtitle": "Simak dialog Khalid dan Khaulah. Aktifkan terjemahan Indonesia bila perlu.",
+          "posterImage": "/images/unit1-dialog.jpg",
+          "durationLabel": "0:48",
+          "dialogLines": [
+            {
+              "id": "d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ! صَبَاحُ الْخَيْرِ.",
+              "transliteration": "As-salāmu 'alaikum! Shabāḥul-khair.",
+              "indonesian": "Semoga keselamatan atas kalian! Selamat pagi.",
+              "durationSec": 4
+            },
+            {
+              "id": "d2",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "وَعَلَيْكُمُ السَّلَامُ! صَبَاحُ النُّورِ.",
+              "transliteration": "Wa 'alaikumus-salām! Shabāḥun-nūr.",
+              "indonesian": "Dan atas kalian juga keselamatan! Selamat pagi.",
+              "durationSec": 4
+            },
+            {
+              "id": "d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "اِسْمِي خَالِدٌ. مَا اسْمُكِ؟",
+              "transliteration": "Ismī Khālidun. Masmuki?",
+              "indonesian": "Nama saya Khalid. Siapa namamu? (kepada perempuan)",
+              "durationSec": 4,
+              "highlightToken": "اسْمُكِ"
+            },
+            {
+              "id": "d4",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "اِسْمِي خَوْلَةُ. كَيْفَ حَالُكَ يَا خَالِدُ؟",
+              "transliteration": "Ismī Khaulatu. Kaifa ḥāluka yā Khālidu?",
+              "indonesian": "Nama saya Khaulah. Bagaimana kabarmu, wahai Khalid?",
+              "durationSec": 5,
+              "highlightToken": "حَالُكَ"
+            },
+            {
+              "id": "d5",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ. وَكَيْفَ حَالُكِ أَنْتِ؟",
+              "transliteration": "Bikhairin, wal-ḥamdu lillāh. Wa kaifa ḥāluki anti?",
+              "indonesian": "Baik, segala puji bagi Allah. Dan bagaimana kabarmu?",
+              "durationSec": 5,
+              "highlightToken": "حَالُكِ"
+            },
+            {
+              "id": "d6",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "أَنَا بِخَيْرٍ، شُكْرًا. تَشَرَّفْنَا يَا خَالِدُ!",
+              "transliteration": "Anā bikhairin, syukran. Tasyarrafnā yā Khālidu!",
+              "indonesian": "Saya baik, terima kasih. Senang berkenalan, Khalid!",
+              "durationSec": 5
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Berdasarkan dialog tadi, apa balasan yang diucapkan Khaulah untuk sapaan صَبَاحُ الْخَيْرِ?",
+          "arabicPrompt": "صَبَاحُ الْخَيْرِ",
+          "audioText": "صَبَاحُ الْخَيْرِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Selamat pagi (balasan)", "arabic": "صَبَاحُ النُّورِ" },
+            { "id": "b", "label": "Sampai jumpa lagi", "arabic": "إِلَى اللِّقَاءِ" },
+            { "id": "c", "label": "Sama-sama", "arabic": "عَفْوًا" },
+            { "id": "d", "label": "Nama saya Khalid", "arabic": "اِسْمِي خَالِدٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Sapaan صَبَاحُ الْخَيْرِ (selamat pagi) lazim dibalas dengan صَبَاحُ النُّورِ (pagi yang bercahaya).",
+          "weakWordRef": {
+            "id": "ww-sabah-nur",
+            "unitId": "u01",
+            "arabic": "صَبَاحُ النُّورِ",
+            "transliteration": "Shabāḥun-nūr",
+            "meaning": "Selamat pagi (balasan)",
+            "grammarNote": "Balasan baku untuk صَبَاحُ الْخَيْرِ adalah صَبَاحُ النُّورِ.",
+            "distractorMeanings": ["Selamat malam", "Sampai jumpa", "Terima kasih banyak"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Ketika Khalid bertanya nama kepada Khaulah, frasa mana yang ia ucapkan?",
+          "audioText": "مَا اسْمُكِ؟",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Untuk laki-laki", "arabic": "مَا اسْمُكَ؟" },
+            { "id": "b", "label": "Untuk perempuan", "arabic": "مَا اسْمُكِ؟" },
+            { "id": "c", "label": "Untuk diri sendiri", "arabic": "اِسْمِي خَالِدٌ" },
+            { "id": "d", "label": "Menanyakan kabar", "arabic": "كَيْفَ حَالُكَ؟" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "Karena Khaulah adalah perempuan (mu'annats), Khalid memakai akhiran kasrah ـكِ pada مَا اسْمُكِ؟.",
+          "weakWordRef": {
+            "id": "ww-masmuki",
+            "unitId": "u01",
+            "arabic": "مَا اسْمُكِ؟",
+            "transliteration": "Masmuki?",
+            "meaning": "Siapa namamu? (untuk perempuan)",
+            "grammarNote": "Akhiran ـكِ (kasrah) digunakan saat menyapa lawan bicara perempuan.",
+            "distractorMeanings": [
+              "Siapa namamu? (untuk laki-laki)",
+              "Bagaimana kabarmu?",
+              "Dari mana asalmu?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u01-n2",
+      "unitId": "u01",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih telinga dengan kecepatan normal & kura-kura, lalu susun blok kata Arab dari kanan ke kiri.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/9",
+          "prompt": "Dengarkan audio berikut (coba tombol kura-kura bila terlalu cepat) lalu pilih artinya:",
+          "arabicPrompt": "السَّلَامُ عَلَيْكُمْ",
+          "audioText": "السَّلَامُ عَلَيْكُمْ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Semoga keselamatan atas kalian" },
+            { "id": "b", "label": "Selamat tidur" },
+            { "id": "c", "label": "Sampai bertemu besok" },
+            { "id": "d", "label": "Terima kasih kembali" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "السَّلَامُ عَلَيْكُمْ adalah salam pembuka utama dalam Bahasa Arab Fusha.",
+          "weakWordRef": {
+            "id": "ww-salam",
+            "unitId": "u01",
+            "arabic": "السَّلَامُ عَلَيْكُمْ",
+            "transliteration": "As-salāmu 'alaikum",
+            "meaning": "Semoga keselamatan atas kalian",
+            "grammarNote": "Salam pembuka yang dibalas dengan وَعَلَيْكُمُ السَّلَامُ.",
+            "distractorMeanings": ["Selamat datang", "Sampai jumpa", "Bagaimana kabarmu?"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Arti · 2/9",
+          "prompt": "Apa arti frasa yang diucapkan dalam audio berikut?",
+          "arabicPrompt": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ",
+          "audioText": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Dari mana asalmu?" },
+            { "id": "b", "label": "Baik, segala puji bagi Allah" },
+            { "id": "c", "label": "Selamat datang di kampus" },
+            { "id": "d", "label": "Nama saya Khaulah" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "بِخَيْرٍ secara harfiah berarti 'dalam kebaikan', digunakan untuk menjawab pertanyaan kabar.",
+          "weakWordRef": {
+            "id": "ww-bikhair",
+            "unitId": "u01",
+            "arabic": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ",
+            "transliteration": "Bikhairin, wal-ḥamdu lillāh",
+            "meaning": "Baik, segala puji bagi Allah",
+            "grammarNote": "Ungkapan standar untuk menjawab كَيْفَ حَالُكَ/كِ.",
+            "distractorMeanings": ["Selamat pagi", "Senang berkenalan", "Sama-sama"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u01-n2-s3",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 3/9",
+          "prompt": "Susun blok kata Arab berikut dari kanan ke kiri:",
+          "sourceSentence": "Nama saya Khalid.",
+          "audioText": "اِسْمِي خَالِدٌ",
+          "correctTokens": ["اِسْمِي", "خَالِدٌ"],
+          "distractorTokens": ["اِسْمُكَ", "خَوْلَةُ", "شُكْرًا"],
+          "grammarNote": "Akhiran ـِي pada اِسْمِي menunjukkan kepemilikan 'milik saya' (Nama saya).",
+          "weakWordRef": {
+            "id": "ww-ismi",
+            "unitId": "u01",
+            "arabic": "اِسْمِي",
+            "transliteration": "Ismī",
+            "meaning": "Nama saya",
+            "grammarNote": "Akhiran ya' sukun (ـِي) berarti 'milik saya', berlaku untuk laki-laki dan perempuan.",
+            "distractorMeanings": ["Namamu (laki-laki)", "Namamu (perempuan)", "Kabarku"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n2-s4",
+          "maharah": "istima",
+          "badge": "Audio Arti · 4/9",
+          "prompt": "Simak audio berikut lalu pilih arti yang paling tepat:",
+          "arabicPrompt": "أَهْلًا وَسَهْلًا",
+          "audioText": "أَهْلًا وَسَهْلًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Selamat jalan" },
+            { "id": "b", "label": "Terima kasih" },
+            { "id": "c", "label": "Selamat datang" },
+            { "id": "d", "label": "Selamat sore" }
+          ],
+          "correctOptionId": "c",
+          "grammarNote": "أَهْلًا وَسَهْلًا adalah ungkapan penyambutan hangat ('Selamat datang').",
+          "weakWordRef": {
+            "id": "ww-ahlan",
+            "unitId": "u01",
+            "arabic": "أَهْلًا وَسَهْلًا",
+            "transliteration": "Ahlan wa sahlan",
+            "meaning": "Selamat datang",
+            "grammarNote": "Biasanya dibalas dengan أَهْلًا بِكَ (untuk lk) atau أَهْلًا بِكِ (untuk pr).",
+            "distractorMeanings": ["Selamat tinggal", "Selamat pagi", "Sampai jumpa"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u01-n2-s5",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 5/9",
+          "prompt": "Susun salam pagi berikut dalam bahasa Arab:",
+          "sourceSentence": "Selamat pagi (sapaan pembuka).",
+          "audioText": "صَبَاحُ الْخَيْرِ",
+          "correctTokens": ["صَبَاحُ", "الْخَيْرِ"],
+          "distractorTokens": ["مَسَاءُ", "النُّورِ", "بِخَيْرٍ"],
+          "grammarNote": "صَبَاحُ الْخَيْرِ berarti 'pagi kebaikan' (selamat pagi), sedangkan صَبَاحُ النُّورِ adalah balasannya."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n2-s6",
+          "maharah": "istima",
+          "badge": "Audio Arti · 6/9",
+          "prompt": "Apa makna ungkapan berikut saat berkenalan?",
+          "arabicPrompt": "تَشَرَّفْنَا",
+          "audioText": "تَشَرَّفْنَا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Permisi / maaf" },
+            { "id": "b", "label": "Senang berkenalan denganmu" },
+            { "id": "c", "label": "Siapa namamu?" },
+            { "id": "d", "label": "Saya dari Indonesia" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "تَشَرَّفْنَا berasal dari akar ش-ر-ف (kehormatan), bermakna 'kami merasa terhormat / senang berkenalan'.",
+          "weakWordRef": {
+            "id": "ww-tasyarrafna",
+            "unitId": "u01",
+            "arabic": "تَشَرَّفْنَا",
+            "transliteration": "Tasyarrafnā",
+            "meaning": "Senang berkenalan denganmu",
+            "grammarNote": "Diucapkan setelah saling menyebutkan nama dalam perkenalan.",
+            "distractorMeanings": ["Terima kasih", "Selamat sore", "Semoga selamat"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u01-n2-s7",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 7/9",
+          "prompt": "Susun pertanyaan kabar untuk lawan bicara laki-laki:",
+          "sourceSentence": "Bagaimana kabarmu, wahai Khalid?",
+          "audioText": "كَيْفَ حَالُكَ يَا خَالِدُ؟",
+          "correctTokens": ["كَيْفَ", "حَالُكَ", "يَا", "خَالِدُ؟"],
+          "distractorTokens": ["حَالُكِ", "مَا", "خَوْلَةُ"],
+          "grammarNote": "Kata panggil يَا (wahai) diikuti nama tanpa tanwin (يَا خَالِدُ), dan حَالُكَ memakai fathah untuk laki-laki."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n2-s8",
+          "maharah": "istima",
+          "badge": "Audio Arti · 8/9",
+          "prompt": "Pilih pasangan arti yang tepat untuk ungkapan perpisahan berikut:",
+          "arabicPrompt": "إِلَى اللِّقَاءِ",
+          "audioText": "إِلَى اللِّقَاءِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sampai jumpa" },
+            { "id": "b", "label": "Selamat pagi" },
+            { "id": "c", "label": "Bagaimana kabarmu?" },
+            { "id": "d", "label": "Nama saya Khalid" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِلَى اللِّقَاءِ (sampai pertemuan berikutnya) sering dibalas dengan مَعَ السَّلَامَةِ (semoga selamat di jalan).",
+          "weakWordRef": {
+            "id": "ww-ilalliqa",
+            "unitId": "u01",
+            "arabic": "إِلَى اللِّقَاءِ",
+            "transliteration": "Ilal-liqā'",
+            "meaning": "Sampai jumpa",
+            "grammarNote": "Ungkapan berpamitan yang santun dalam Bahasa Arab Fusha.",
+            "distractorMeanings": ["Selamat datang", "Selamat pagi", "Baik alhamdulillah"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u01-n2-s9",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 9/9",
+          "prompt": "Susun kalimat perkenalan diri berikut ke dalam bahasa Arab:",
+          "sourceSentence": "Saya dari Indonesia.",
+          "audioText": "أَنَا مِنْ إِنْدُونِيسِيَا",
+          "correctTokens": ["أَنَا", "مِنْ", "إِنْدُونِيسِيَا"],
+          "distractorTokens": ["أَنْتَ", "إِلَى", "خَالِدٌ"],
+          "grammarNote": "أَنَا (saya) + مِنْ (dari) + nama negara. Pola ini sama untuk pembicara laki-laki maupun perempuan."
+        }
+      ]
+    },
+    {
+      "id": "u01-n3",
+      "unitId": "u01",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Video AI #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: كَافُ الْمُخَاطَبِ",
+      "maharahLabel": "Kaidah Mikro (Nahwu)",
+      "shortDescription": "Bedah interaktif akhiran -كَ (laki-laki) vs -كِ (perempuan) lengkap dengan ringkasan Guidebook.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u01-n3-s1",
+          "badge": "Video AI #2 · Bedah Kaidah Mikro",
+          "title": "Membedakan Lawan Bicara: ـكَ vs ـكِ",
+          "arabicTitle": "الْفَرْقُ بَيْنَ (ـكَ) وَ (ـكِ)",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "اُنْظُرْ إِلَى آخِرِ الْكَلِمَةِ: اِسْمُكَ وَاِسْمُكِ.",
+              "transliteration": "Unzhur ilā ākhiril-kalimah: ismuka wa ismuki.",
+              "indonesian": "Perhatikan akhir katanya: ismuka (namamu lk) dan ismuki (namamu pr).",
+              "durationSec": 5,
+              "highlightToken": "اِسْمُكَ"
+            },
+            {
+              "id": "g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِلْمُذَكَّرِ نَسْتَعْمِلُ الْفَتْحَةَ: كَيْفَ حَالُكَ يَا خَالِدُ؟",
+              "transliteration": "Lil-mudzakkar nasta'milul-fatḥah: kaifa ḥāluka yā Khālidu?",
+              "indonesian": "Untuk laki-laki kita memakai harakat fathah: Kaifa ḥāluka yā Khālidu?",
+              "durationSec": 5,
+              "highlightToken": "حَالُكَ"
+            },
+            {
+              "id": "g3",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "وَلِلْمُؤَنَّثِ نَسْتَعْمِلُ الْكَسْرَةَ: كَيْفَ حَالُكِ يَا خَوْلَةُ؟",
+              "transliteration": "Wa lil-mu'annats nasta'milul-kasrah: kaifa ḥāluki yā Khaulatu?",
+              "indonesian": "Dan untuk perempuan kita memakai harakat kasrah: Kaifa ḥāluki yā Khaulatu?",
+              "durationSec": 5,
+              "highlightToken": "حَالُكِ"
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook: Akhiran Kepemilikan 'Kamu'",
+          "ruleSummary": "Tambahkan ـكَ (dibaca ka) di akhir kata benda bila berbicara kepada laki-laki, dan ـكِ (dibaca ki) bila berbicara kepada perempuan.",
+          "comparisons": [
+            {
+              "label": "Menanyakan Nama",
+              "masculine": "مَا اسْمُكَ؟",
+              "masculineMeaning": "Siapa namamu? (ke Khalid)",
+              "feminine": "مَا اسْمُكِ؟",
+              "feminineMeaning": "Siapa namamu? (ke Khaulah)"
+            },
+            {
+              "label": "Menanyakan Kabar",
+              "masculine": "كَيْفَ حَالُكَ؟",
+              "masculineMeaning": "Apa kabarmu? (ke Khalid)",
+              "feminine": "كَيْفَ حَالُكِ؟",
+              "feminineMeaning": "Apa kabarmu? (ke Khaulah)"
+            },
+            {
+              "label": "Menanyakan Asal",
+              "masculine": "مِنْ أَيْنَ أَنْتَ؟",
+              "masculineMeaning": "Dari mana kamu? (ke Khalid)",
+              "feminine": "مِنْ أَيْنَ أَنْتِ؟",
+              "feminineMeaning": "Dari mana kamu? (ke Khaulah)"
+            }
+          ],
+          "keyTakeaway": "Satu harakat saja (fathah vs kasrah) sudah mengubah gender sapaan dalam Bahasa Arab Fusha!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Pemahaman Kaidah · 1/2",
+          "prompt": "Harakat apa yang dipakai pada huruf كَ/كِ saat kita berbicara kepada seorang perempuan (mu'annats)?",
+          "options": [
+            { "id": "a", "label": "Fathah (ـكَ / ka)" },
+            { "id": "b", "label": "Kasrah (ـكِ / ki)" },
+            { "id": "c", "label": "Dammah (ـكُ / ku)" },
+            { "id": "d", "label": "Sukun (ـكْ / k)" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "Kasrah (ـكِ / ki) adalah penanda khusus lawan bicara perempuan tunggal (mufrad mu'annats)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Pemahaman Kaidah · 2/2",
+          "prompt": "Apakah kata اِسْمِي (nama saya) berubah bila diucapkan oleh laki-laki atau perempuan?",
+          "arabicPrompt": "اِسْمِي خَالِدٌ · اِسْمِي خَوْلَةُ",
+          "options": [
+            { "id": "a", "label": "Tidak berubah, keduanya tetap memakai اِسْمِي" },
+            { "id": "b", "label": "Berubah menjadi اِسْمِكِ untuk perempuan" },
+            { "id": "c", "label": "Berubah menjadi اِسْمُكَ untuk laki-laki" },
+            { "id": "d", "label": "Ditambah ta' marbuthah di akhir" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kata ganti orang pertama (أَنَا dan akhiran ـِي) bersifat netral: sama bagi laki-laki maupun perempuan."
+        }
+      ]
+    },
+    {
+      "id": "u01-n4",
+      "unitId": "u01",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Nahwu-Sharf)",
+      "shortDescription": "Terapkan pola mudzakkar (-كَ / أَنْتَ) vs mu'annats (-كِ / أَنْتِ) dalam 5 konteks nyata.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Anda bertemu mahasiswi baru bernama Khaulah. Pilih kalimat sapaan yang paling tepat:",
+          "options": [
+            { "id": "a", "label": "Bagaimana kabarmu, Khaulah?", "arabic": "كَيْفَ حَالُكِ يَا خَوْلَةُ؟" },
+            { "id": "b", "label": "Bagaimana kabarmu, Khaulah?", "arabic": "كَيْفَ حَالُكَ يَا خَوْلَةُ؟" },
+            { "id": "c", "label": "Bagaimana kabarku, Khaulah?", "arabic": "كَيْفَ حَالِي يَا خَوْلَةُ؟" },
+            { "id": "d", "label": "Siapa namaku?", "arabic": "مَا اسْمِي؟" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Karena lawan bicaranya Khaulah (perempuan), gunakan حَالُكِ berharakat kasrah.",
+          "weakWordRef": {
+            "id": "ww-haluki",
+            "unitId": "u01",
+            "arabic": "كَيْفَ حَالُكِ؟",
+            "transliteration": "Kaifa ḥāluki?",
+            "meaning": "Bagaimana kabarmu? (perempuan)",
+            "grammarNote": "Akhiran ـكِ (kasrah) wajib dipakai saat menanyakan kabar kepada perempuan.",
+            "distractorMeanings": [
+              "Bagaimana kabarmu? (laki-laki)",
+              "Siapa namamu? (laki-laki)",
+              "Selamat datang"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Lengkapi pertanyaan berikut yang ditujukan kepada Khalid (laki-laki):",
+          "arabicPrompt": "مِنْ أَيْنَ _____ يَا خَالِدُ؟",
+          "options": [
+            { "id": "a", "label": "kamu (perempuan)", "arabic": "أَنْتِ" },
+            { "id": "b", "label": "kamu (laki-laki)", "arabic": "أَنْتَ" },
+            { "id": "c", "label": "saya", "arabic": "أَنَا" },
+            { "id": "d", "label": "namaku", "arabic": "اِسْمِي" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "أَنْتَ (berfathah) digunakan untuk kamu laki-laki, sedangkan أَنْتِ (berkasrah) untuk kamu perempuan.",
+          "weakWordRef": {
+            "id": "ww-anta",
+            "unitId": "u01",
+            "arabic": "مِنْ أَيْنَ أَنْتَ؟",
+            "transliteration": "Min aina anta?",
+            "meaning": "Dari mana asalmu? (laki-laki)",
+            "grammarNote": "أَنْتَ (fathah) = kamu laki-laki; أَنْتِ (kasrah) = kamu perempuan.",
+            "distractorMeanings": [
+              "Dari mana asalmu? (perempuan)",
+              "Saya dari Indonesia",
+              "Siapa namamu?"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Khaulah berkata أَهْلًا وَسَهْلًا (Selamat datang). Bagaimana balasan Khalid kepada Khaulah?",
+          "arabicPrompt": "خَوْلَةُ: أَهْلًا وَسَهْلًا! ← خَالِدٌ: _____",
+          "options": [
+            { "id": "a", "label": "Kepada laki-laki", "arabic": "أَهْلًا بِكَ" },
+            { "id": "b", "label": "Kepada perempuan", "arabic": "أَهْلًا بِكِ" },
+            { "id": "c", "label": "Sampai jumpa", "arabic": "إِلَى اللِّقَاءِ" },
+            { "id": "d", "label": "Selamat pagi", "arabic": "صَبَاحُ الْخَيْرِ" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "Yang menentukan ـكَ atau ـكِ adalah gender LAWAN BICARA (Khaulah = perempuan), bukan gender pembicara."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u01-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/5",
+          "prompt": "Susun pertanyaan berikut untuk lawan bicara PEREMPUAN:",
+          "sourceSentence": "Dari mana kamu berasal, wahai Khaulah?",
+          "audioText": "مِنْ أَيْنَ أَنْتِ يَا خَوْلَةُ؟",
+          "correctTokens": ["مِنْ", "أَيْنَ", "أَنْتِ", "يَا", "خَوْلَةُ؟"],
+          "distractorTokens": ["أَنْتَ", "خَالِدُ؟", "مَا"],
+          "grammarNote": "Gunakan أَنْتِ (kasrah) karena menyapa Khaulah (mu'annats)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Deteksi Kesalahan · 5/5",
+          "prompt": "Manakah kalimat yang SALAH secara kaidah gender dalam Bahasa Arab Fusha?",
+          "options": [
+            { "id": "a", "label": "Kalimat 1", "arabic": "مَا اسْمُكَ يَا خَالِدُ؟" },
+            { "id": "b", "label": "Kalimat 2", "arabic": "مَا اسْمُكِ يَا خَوْلَةُ؟" },
+            { "id": "c", "label": "Kalimat 3", "arabic": "كَيْفَ حَالُكَ يَا خَوْلَةُ؟" },
+            { "id": "d", "label": "Kalimat 4", "arabic": "أَنَا مِنْ إِنْدُونِيسِيَا" }
+          ],
+          "correctOptionId": "c",
+          "grammarNote": "كَيْفَ حَالُكَ يَا خَوْلَةُ tidak selaras karena حَالُكَ (laki-laki) dipasangkan dengan خَوْلَةُ (perempuan); seharusnya حَالُكِ."
+        }
+      ]
+    },
+    {
+      "id": "u01-n5",
+      "unitId": "u01",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · Khat A1",
+      "arabicTitle": "مَهَارَةُ الْكِتَابَةِ: ا ب ت ث س ص",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Latih guratan 6 huruf (ا ب ت ث س ص) di papan kanvas + 4 bentuk posisi & kuis sambung kata سَلَامٌ.",
+      "xpReward": 35,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "letter_tracing",
+          "id": "u01-n5-s1",
+          "letterId": "alif",
+          "prompt": "Tebalkan huruf Alif (ا) dari atas lurus menuju garis dasar:",
+          "arabicChar": "ا",
+          "name": "Alif (أَلِف)",
+          "soundHint": "Vokal panjang ā / penyangga hamzah",
+          "strokeGuide": "Tarik satu garis lurus vertikal dari garis atas ke garis dasar. Alif tidak pernah menyambung ke kiri.",
+          "forms": { "isolated": "ا", "initial": "ا", "medial": "ـا", "final": "ـا" },
+          "exampleWord": { "arabic": "أَهْلًا", "transliteration": "ahlan", "meaning": "selamat datang" },
+          "grammarNote": "Alif termasuk 6 huruf non-sambung ke kiri (ا د ذ ر ز و): ia menerima sambungan dari kanan (ـا), tetapi terputus setelahnya."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u01-n5-s2",
+          "letterId": "ba",
+          "prompt": "Tebalkan huruf Ba' (ب) dari kanan ke kiri, lalu bubuhkan 1 titik di bawah:",
+          "arabicChar": "ب",
+          "name": "Ba' (بَاء)",
+          "soundHint": "Bunyi 'b' — kedua bibir rapat",
+          "strokeGuide": "Mulai di kanan atas garis dasar, tarik datar ke kiri, naik sedikit, lalu beri 1 titik di bawah tengah.",
+          "forms": { "isolated": "ب", "initial": "بـ", "medial": "ـبـ", "final": "ـب" },
+          "exampleWord": { "arabic": "بِخَيْرٍ", "transliteration": "bikhairin", "meaning": "baik" },
+          "grammarNote": "Di awal dan tengah kata (بـ / ـبـ), badan Ba' memendek menjadi satu gigi dengan 1 titik di bawah."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u01-n5-s3",
+          "letterId": "ta",
+          "prompt": "Tebalkan huruf Ta' (ت) dengan 2 titik sejajar di atas badan huruf:",
+          "arabicChar": "ت",
+          "name": "Ta' (تَاء)",
+          "soundHint": "Bunyi 't' lembut di pangkal gigi atas",
+          "strokeGuide": "Bentuk lengkung perahu duduk di garis dasar sama persis seperti Ba', dibedakan oleh 2 titik di atas.",
+          "forms": { "isolated": "ت", "initial": "تـ", "medial": "ـتـ", "final": "ـت" },
+          "exampleWord": { "arabic": "تَشَرَّفْنَا", "transliteration": "tasyarrafnā", "meaning": "senang berkenalan" },
+          "grammarNote": "Huruf ب ت ث adalah satu keluarga bentuk (perahu); jumlah dan posisi titiklah yang membedakan bunyinya."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u01-n5-s4",
+          "letterId": "tsa",
+          "prompt": "Tebalkan huruf Tsa' (ث) dengan 3 titik segitiga di atasnya:",
+          "arabicChar": "ث",
+          "name": "Tsa' (ثَاء)",
+          "soundHint": "Bunyi 'ts/th' — ujung lidah menyentuh ujung gigi seri atas",
+          "strokeGuide": "Tulis perahu datar di garis dasar dari kanan ke kiri, lalu letakkan 3 titik membentuk piramida kecil di atas.",
+          "forms": { "isolated": "ث", "initial": "ثـ", "medial": "ـثـ", "final": "ـث" },
+          "exampleWord": { "arabic": "ثَلَاثَةٌ", "transliteration": "tsalātsatun", "meaning": "tiga" },
+          "grammarNote": "Perhatikan makhraj ث: ujung lidah sedikit dijepit ujung gigi depan agar berbeda dari bunyi س (sin)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u01-n5-s5",
+          "letterId": "sin",
+          "prompt": "Tebalkan huruf Sin (س) — dua gigi kecil di garis dasar diikuti mangkuk ke bawah:",
+          "arabicChar": "س",
+          "name": "Sin (سِين)",
+          "soundHint": "Bunyi 's' tipis yang jernih",
+          "strokeGuide": "Tarik dua lengkung kecil di atas garis dasar dari kanan ke kiri, lalu buat lengkung ekor besar turun sedikit di bawah garis.",
+          "forms": { "isolated": "س", "initial": "سـ", "medial": "ـسـ", "final": "ـس" },
+          "exampleWord": { "arabic": "سَلَامٌ", "transliteration": "salāmun", "meaning": "keselamatan" },
+          "grammarNote": "Saat berada di awal kata seperti سَلَامٌ, mangkuk ekor Sin menghilang dan berubah menjadi lengan sambung datar (سـ)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u01-n5-s6",
+          "letterId": "shad",
+          "prompt": "Tebalkan huruf Shad (ص) — kepala oval memanjang diikuti satu gigi kecil dan mangkuk:",
+          "arabicChar": "ص",
+          "name": "Shad (صَاد)",
+          "soundHint": "Bunyi 'sh' tebal (isti'la' — pangkal lidah naik)",
+          "strokeGuide": "Buat lengkung oval dari kiri ke kanan atas lalu balik rata ke kiri di garis dasar, tambah satu gigi kecil lalu ekor mangkuk turun.",
+          "forms": { "isolated": "ص", "initial": "صـ", "medial": "ـصـ", "final": "ـص" },
+          "exampleWord": { "arabic": "صَبَاحٌ", "transliteration": "shabāḥun", "meaning": "pagi hari" },
+          "grammarNote": "Di awal kata صَبَاحٌ (صـ), selalu sisakan satu gigi kecil setelah oval kepala Shad sebelum menyambung huruf berikutnya."
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u01-n5-s7",
+          "prompt": "Kuis Sambung Huruf 1/2: Pilih bentuk sambung yang benar untuk huruf-huruf berikut!",
+          "isolatedLetters": ["س", "ل", "ا", "م"],
+          "targetWord": "سَلَامٌ",
+          "meaning": "keselamatan / damai",
+          "options": [
+            { "id": "a", "arabic": "سَلَامٌ", "isCorrect": true },
+            { "id": "b", "arabic": "سَلَامْـ", "isCorrect": false },
+            { "id": "c", "arabic": "سـلـام", "isCorrect": false },
+            { "id": "d", "arabic": "مَالَسٌ", "isCorrect": false }
+          ],
+          "grammarNote": "س + ل + ا membentuk ligatur khusus Lam-Alif (لَا), dan karena Alif tidak menyambung ke kiri, huruf م berdiri sendiri di akhir: سَلَامٌ.",
+          "weakWordRef": {
+            "id": "ww-salam-join",
+            "unitId": "u01",
+            "arabic": "سَلَامٌ",
+            "transliteration": "Salāmun",
+            "meaning": "Keselamatan / damai",
+            "grammarNote": "Tersusun dari س + ل + ا + م; ل dan ا menyatu menjadi لَا, sedangkan م terpisah setelah ا.",
+            "distractorMeanings": ["Pagi hari", "Nama saya", "Terima kasih"]
+          }
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u01-n5-s8",
+          "prompt": "Kuis Sambung Huruf 2/2: Gabungkan 4 huruf ini menjadi kata 'pagi hari':",
+          "isolatedLetters": ["ص", "ب", "ا", "ح"],
+          "targetWord": "صَبَاحٌ",
+          "meaning": "pagi hari",
+          "options": [
+            { "id": "a", "arabic": "صَـبَـاحٌ", "isCorrect": false },
+            { "id": "b", "arabic": "صَبَاحٌ", "isCorrect": true },
+            { "id": "c", "arabic": "حَابَصٌ", "isCorrect": false },
+            { "id": "d", "arabic": "سَبَاحٌ", "isCorrect": false }
+          ],
+          "grammarNote": "صـ menyambung ke ـبـ, lalu ـبـ menyambung ke ـا (صَبَا), dan huruf ح berdiri utuh setelah Alif: صَبَاحٌ."
+        }
+      ]
+    },
+    {
+      "id": "u01-n6",
+      "unitId": "u01",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca kisah klik-kata di perpustakaan kampus, lalu latih pelafalan dengan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u01-n6-s1",
+          "title": "Pertemuan di Perpustakaan Kampus",
+          "arabicTitle": "لِقَاءٌ فِي الْمَكْتَبَةِ",
+          "posterImage": "/images/unit1-story.jpg",
+          "contextNote": "Klik kata Arab mana saja di bawah ini untuk melihat arti, transliterasi, dan mendengarkan pelafalannya.",
+          "paragraphs": [
+            {
+              "id": "p1",
+              "speaker": "Khālid",
+              "fullArabic": "السَّلَامُ عَلَيْكُمْ! أَهْلًا وَسَهْلًا.",
+              "fullIndonesian": "Semoga keselamatan atas kalian! Selamat datang.",
+              "words": [
+                { "arabic": "السَّلَامُ", "transliteration": "As-salāmu", "meaning": "Keselamatan", "grammarTag": "Ism (Ma'rifah)" },
+                { "arabic": "عَلَيْكُمْ!", "transliteration": "'alaikum", "meaning": "atas kalian", "grammarTag": "Jar + Dhamir" },
+                { "arabic": "أَهْلًا", "transliteration": "ahlan", "meaning": "keluarga / selamat", "grammarTag": "Ungkapan salam" },
+                { "arabic": "وَسَهْلًا.", "transliteration": "wa sahlan", "meaning": "dan mudah (datang)", "grammarTag": "Ungkapan salam" }
+              ]
+            },
+            {
+              "id": "p2",
+              "speaker": "Khaulah",
+              "fullArabic": "وَعَلَيْكُمُ السَّلَامُ! أَهْلًا بِكَ.",
+              "fullIndonesian": "Dan atas kalian juga keselamatan! Selamat datang kembali (lk).",
+              "words": [
+                { "arabic": "وَعَلَيْكُمُ", "transliteration": "Wa 'alaikumul", "meaning": "Dan atas kalian", "grammarTag": "Balasan salam" },
+                { "arabic": "السَّلَامُ!", "transliteration": "salāmu", "meaning": "keselamatan", "grammarTag": "Ism" },
+                { "arabic": "أَهْلًا", "transliteration": "ahlan", "meaning": "selamat datang", "grammarTag": "Ungkapan" },
+                { "arabic": "بِكَ.", "transliteration": "bika", "meaning": "untukmu (laki-laki)", "grammarTag": "Akhiran ـكَ (Mudzakkar)" }
+              ]
+            },
+            {
+              "id": "p3",
+              "speaker": "Khālid",
+              "fullArabic": "أَنَا خَالِدٌ، مِنْ إِنْدُونِيسِيَا. وَمِنْ أَيْنَ أَنْتِ؟",
+              "fullIndonesian": "Saya Khalid, dari Indonesia. Dan dari mana asalmu (pr)?",
+              "words": [
+                { "arabic": "أَنَا", "transliteration": "Anā", "meaning": "Saya", "grammarTag": "Dhamir Orang 1" },
+                { "arabic": "خَالِدٌ،", "transliteration": "Khālidun", "meaning": "Khalid", "grammarTag": "Nama (Mudzakkar)" },
+                { "arabic": "مِنْ", "transliteration": "min", "meaning": "dari", "grammarTag": "Huruf Jar" },
+                { "arabic": "إِنْدُونِيسِيَا.", "transliteration": "Indūnīsiyā", "meaning": "Indonesia", "grammarTag": "Nama Negara" },
+                { "arabic": "وَمِنْ", "transliteration": "wa min", "meaning": "dan dari", "grammarTag": "Athaf + Jar" },
+                { "arabic": "أَيْنَ", "transliteration": "aina", "meaning": "mana", "grammarTag": "Kata Tanya" },
+                { "arabic": "أَنْتِ؟", "transliteration": "anti", "meaning": "kamu (perempuan)", "grammarTag": "Dhamir Mu'annats" }
+              ]
+            },
+            {
+              "id": "p4",
+              "speaker": "Khaulah",
+              "fullArabic": "اِسْمِي خَوْلَةُ، أَنَا مِنْ إِنْدُونِيسِيَا أَيْضًا. تَشَرَّفْنَا!",
+              "fullIndonesian": "Nama saya Khaulah, saya dari Indonesia juga. Senang berkenalan!",
+              "words": [
+                { "arabic": "اِسْمِي", "transliteration": "Ismī", "meaning": "Nama saya", "grammarTag": "Akhiran ـِي" },
+                { "arabic": "خَوْلَةُ،", "transliteration": "Khaulatu", "meaning": "Khaulah", "grammarTag": "Nama (Mu'annats)" },
+                { "arabic": "أَنَا", "transliteration": "anā", "meaning": "saya", "grammarTag": "Dhamir Orang 1" },
+                { "arabic": "مِنْ", "transliteration": "min", "meaning": "dari", "grammarTag": "Huruf Jar" },
+                { "arabic": "إِنْدُونِيسِيَا", "transliteration": "Indūnīsiyā", "meaning": "Indonesia", "grammarTag": "Nama Negara" },
+                { "arabic": "أَيْضًا.", "transliteration": "aidhan", "meaning": "juga", "grammarTag": "Keterangan" },
+                { "arabic": "تَشَرَّفْنَا!", "transliteration": "Tasyarrafnā", "meaning": "Senang berkenalan", "grammarTag": "Ungkapan sopan" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Dari bacaan di atas, apa kesamaan antara Khalid dan Khaulah?",
+            "options": [
+              { "id": "a", "label": "Keduanya sama-sama berasal dari Indonesia" },
+              { "id": "b", "label": "Keduanya baru saja berpamitan pulang" },
+              { "id": "c", "label": "Khaulah adalah dosen pengajar di kelas" },
+              { "id": "d", "label": "Khalid tidak menyebutkan namanya" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "Kata أَيْضًا (juga) pada أَنَا مِنْ إِنْدُونِيسِيَا أَيْضًا menunjukkan Khaulah juga berasal dari Indonesia seperti Khalid."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u01-n6-s2",
+          "prompt": "Tantangan Bicara 1/2: Dengarkan contoh, lalu tekan mikrofon dan tirukan dengan lantang:",
+          "arabicPhrase": "السَّلَامُ عَلَيْكُمْ، كَيْفَ حَالُكَ؟",
+          "transliteration": "As-salāmu 'alaikum, kaifa ḥāluka?",
+          "indonesianMeaning": "Semoga keselamatan atas kalian, bagaimana kabarmu? (lk)",
+          "acceptableNormalized": ["السلام عليكم", "كيف حالك", "السلام", "حالك"],
+          "grammarNote": "Latih artikulasi 'حَ' (ḥā) dari tengah tenggorokan pada kata حَالُكَ agar terdengar jernih."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u01-n6-s3",
+          "prompt": "Tantangan Bicara 2/2: Ucapkan kalimat perkenalan diri berikut:",
+          "arabicPhrase": "اِسْمِي خَالِدٌ، تَشَرَّفْنَا",
+          "transliteration": "Ismī Khālidun, tasyarrafnā",
+          "indonesianMeaning": "Nama saya Khalid, senang berkenalan",
+          "acceptableNormalized": ["اسمي خالد", "تشرفنا", "اسمي", "خالد"],
+          "grammarNote": "Tekankan tasydid (huruf ganda) pada huruf رّ dalam kata تَشَرَّفْنَا (ta-syar-raf-nā)."
+        }
+      ]
+    },
+    {
+      "id": "u01-n7",
+      "unitId": "u01",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الْأُولَى",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 2!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio berikut tanpa teks, lalu pilih arti yang tepat:",
+          "audioText": "صَبَاحُ النُّورِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Selamat pagi (balasan)" },
+            { "id": "b", "label": "Selamat sore" },
+            { "id": "c", "label": "Sampai jumpa lagi" },
+            { "id": "d", "label": "Siapa namamu?" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صَبَاحُ النُّورِ adalah balasan standar untuk صَبَاحُ الْخَيْرِ.",
+          "weakWordRef": {
+            "id": "ww-sabah-nur",
+            "unitId": "u01",
+            "arabic": "صَبَاحُ النُّورِ",
+            "transliteration": "Shabāḥun-nūr",
+            "meaning": "Selamat pagi (balasan)",
+            "grammarNote": "Balasan baku untuk صَبَاحُ الْخَيْرِ adalah صَبَاحُ النُّورِ.",
+            "distractorMeanings": ["Selamat malam", "Sampai jumpa", "Terima kasih"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Kaidah Gender",
+          "prompt": "Pilih pertanyaan yang tepat bila Anda berbicara kepada Khaulah (perempuan):",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَا اسْمُكَ وَمِنْ أَيْنَ أَنْتَ؟" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَا اسْمُكِ وَمِنْ أَيْنَ أَنْتِ؟" },
+            { "id": "c", "label": "Opsi C", "arabic": "مَا اسْمُكَ وَمِنْ أَيْنَ أَنْتِ؟" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَا اسْمُكِ وَمِنْ أَيْنَ أَنْتَ؟" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "Kedua pronomina (اسْمُكِ dan أَنْتِ) harus selaras berkasrah untuk lawan bicara perempuan.",
+          "weakWordRef": {
+            "id": "ww-masmuki",
+            "unitId": "u01",
+            "arabic": "مَا اسْمُكِ؟",
+            "transliteration": "Masmuki?",
+            "meaning": "Siapa namamu? (untuk perempuan)",
+            "grammarNote": "Gunakan akhiran ـكِ dan أَنْتِ untuk lawan bicara perempuan.",
+            "distractorMeanings": ["Siapa namamu? (laki-laki)", "Bagaimana kabarmu?", "Selamat datang"]
+          }
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u01-n7-s3",
+          "prompt": "Ujian Kitabah · Sambungkan huruf-huruf berikut menjadi satu kata utuh:",
+          "isolatedLetters": ["س", "ل", "ا", "م"],
+          "targetWord": "سَلَامٌ",
+          "meaning": "keselamatan / damai",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "arabic": "سَلَامٌ", "isCorrect": true },
+            { "id": "b", "arabic": "سـلـاـم", "isCorrect": false },
+            { "id": "c", "arabic": "صَلَامٌ", "isCorrect": false },
+            { "id": "d", "arabic": "مَلَاسٌ", "isCorrect": false }
+          ],
+          "grammarNote": "سـ + ـلَا + مٌ = سَلَامٌ (huruf Alif tidak menyambung ke huruf م setelahnya)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u01-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun terjemahan Arab dari kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Baik, segala puji bagi Allah.",
+          "hideHints": true,
+          "correctTokens": ["بِخَيْرٍ،", "وَالْحَمْدُ", "لِلَّهِ"],
+          "distractorTokens": ["شُكْرًا", "عَفْوًا", "أَنْتَ"],
+          "grammarNote": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ adalah jawaban kabar yang paling santun dalam Bahasa Arab Fusha."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u01-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah (Pemahaman Bacaan)",
+          "prompt": "Baca penggalan dialog berikut: «اِسْمِي خَوْلَةُ، أَنَا مِنْ إِنْدُونِيسِيَا، تَشَرَّفْنَا.» Manakah pernyataan yang BENAR?",
+          "arabicPrompt": "اِسْمِي خَوْلَةُ، أَنَا مِنْ إِنْدُونِيسِيَا، تَشَرَّفْنَا.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Pembicara bernama Khaulah, dari Indonesia, dan mengucapkan senang berkenalan" },
+            { "id": "b", "label": "Pembicara menanyakan nama lawan bicaranya" },
+            { "id": "c", "label": "Pembicara berpamitan karena hendak pulang" },
+            { "id": "d", "label": "Pembicara bernama Khalid dari Mesir" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اِسْمِي (nama saya) + مِنْ إِنْدُونِيسِيَا (dari Indonesia) + تَشَرَّفْنَا (senang berkenalan)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u01-n7-s6",
+          "maharah": "kalam",
+          "badge": "Ujian · Produksi Kalimat",
+          "prompt": "Susun kalimat untuk menanyakan nama kepada teman LAKI-LAKI:",
+          "sourceSentence": "Siapa namamu? (kepada laki-laki)",
+          "hideHints": true,
+          "correctTokens": ["مَا", "اسْمُكَ؟"],
+          "distractorTokens": ["اسْمُكِ؟", "كَيْفَ", "حَالُكَ؟"],
+          "grammarNote": "مَا اسْمُكَ؟ memakai kata tanya مَا (apa/siapa untuk nama) dan akhiran ـكَ untuk laki-laki."
+        }
+      ]
+    }
+  ]
+}
