@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useMemo, useRef, useState } from "react";
 import {
   Flame,
   Star,
@@ -14,6 +14,13 @@ import {
   Award,
   BookOpen,
   Lock,
+  Headphones,
+  Mic,
+  PenTool,
+  Download,
+  Upload,
+  Printer,
+  Unlock,
 } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
 import { useProgress } from "@/context/ProgressContext";
@@ -25,30 +32,210 @@ export default function ProfilPage() {
     progress,
     getCompletedNodeCount,
     isUnitCompleted,
+    isSectionUnlocked,
     hasBadge,
     toggleAdminPreview,
     toggleAudioMute,
     refillHearts,
+    importProgressJson,
     resetProgress,
   } = useProgress();
 
   const [confirmReset, setConfirmReset] = useState(false);
+  const [backupNotice, setBackupNotice] = useState<{
+    type: "success" | "error";
+    text: string;
+  } | null>(null);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const playableUnits = SECTION_1_UNITS.filter((u) => u.hasFullContent);
-  const totalCompletedNodes = Object.keys(progress.completedNodes).length;
-  const totalPlayableNodes = playableUnits.length * 7;
+  const section1Units = SECTION_1_UNITS;
+  const totalSection1Nodes = section1Units.length * 7; // 14 * 7 = 98
+
+  const {
+    completedUnitsCount,
+    completedSection1Nodes,
+    maharahMetrics,
+  } = useMemo(() => {
+    let totalNodes = 0;
+    let unitsDone = 0;
+
+    let istimaDone = 0;
+    let qiraahDone = 0;
+    let kitabahDone = 0;
+    let kalamDone = 0;
+
+    for (const u of section1Units) {
+      const nDone = getCompletedNodeCount(u.id);
+      totalNodes += nDone;
+      if (isUnitCompleted(u.id)) unitsDone += 1;
+
+      const has = (num: number) => Boolean(progress.completedNodes[`${u.id}-n${num}`]);
+      if (has(1)) istimaDone += 1;
+      if (has(2)) istimaDone += 1;
+
+      if (has(3)) qiraahDone += 1;
+      if (has(4)) qiraahDone += 1;
+      if (has(6)) qiraahDone += 1;
+
+      if (has(5)) kitabahDone += 1;
+      if (has(7)) kitabahDone += 1;
+
+      if (has(6)) kalamDone += 1;
+      if (has(7)) kalamDone += 1;
+    }
+
+    const istimaMax = section1Units.length * 2; // 28
+    const qiraahMax = section1Units.length * 3; // 42
+    const kitabahMax = section1Units.length * 2; // 28
+    const kalamMax = section1Units.length * 2; // 28
+
+    return {
+      completedUnitsCount: unitsDone,
+      completedSection1Nodes: totalNodes,
+      maharahMetrics: [
+        {
+          id: "istima",
+          label: "Istima'",
+          subtitle: "Menyimak Dialog & Audio",
+          arabic: "الِاسْتِمَاعُ",
+          done: istimaDone,
+          total: istimaMax,
+          pct: Math.round((istimaDone / istimaMax) * 100),
+          icon: Headphones,
+          accent: "bg-[#1b4332]",
+          badgeBg: "bg-[#eaf3ee] text-[#1b4332]",
+        },
+        {
+          id: "kalam",
+          label: "Kalam",
+          subtitle: "Shadowing & Ujian Lisan",
+          arabic: "الْكَلَامُ",
+          done: kalamDone,
+          total: kalamMax,
+          pct: Math.round((kalamDone / kalamMax) * 100),
+          icon: Mic,
+          accent: "bg-[#9a4e1c]",
+          badgeBg: "bg-[#f9efe6] text-[#9a4e1c]",
+        },
+        {
+          id: "qiraah",
+          label: "Qira'ah",
+          subtitle: "Kaidah, Pola & Story",
+          arabic: "الْقِرَاءَةُ",
+          done: qiraahDone,
+          total: qiraahMax,
+          pct: Math.round((qiraahDone / qiraahMax) * 100),
+          icon: BookOpen,
+          accent: "bg-[#1b4332]",
+          badgeBg: "bg-[#eaf3ee] text-[#1b4332]",
+        },
+        {
+          id: "kitabah",
+          label: "Kitabah",
+          subtitle: "Tracing, Imla' & Ta'bir",
+          arabic: "الْكِتَابَةُ",
+          done: kitabahDone,
+          total: kitabahMax,
+          pct: Math.round((kitabahDone / kitabahMax) * 100),
+          icon: PenTool,
+          accent: "bg-[#9a4e1c]",
+          badgeBg: "bg-[#f9efe6] text-[#9a4e1c]",
+        },
+      ],
+    };
+  }, [section1Units, progress.completedNodes, getCompletedNodeCount, isUnitCompleted]);
+
+  const section1Pct = Math.round(
+    (completedSection1Nodes / totalSection1Nodes) * 100
+  );
+
   const cp1Badge = progress.earnedBadges.find(
     (b) => b.id === "fondasi-paruh-1"
   );
+  const cp2Badge = progress.earnedBadges.find((b) => b.id === "fondasi-a1");
+  const section2Unlocked = isSectionUnlocked(2);
+
+  const handleExportProgress = () => {
+    try {
+      const payload = JSON.stringify(
+        {
+          app: "lisan-arab-mandiri",
+          exportedAt: new Date().toISOString(),
+          version: 3,
+          progress,
+        },
+        null,
+        2
+      );
+      const blob = new Blob([payload], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      const today = new Date().toISOString().slice(0, 10);
+      a.href = url;
+      a.download = `lisan-arab-progres-${today}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      setBackupNotice({
+        type: "success",
+        text: `File backup lisan-arab-progres-${today}.json berhasil diunduh.`,
+      });
+    } catch {
+      setBackupNotice({
+        type: "error",
+        text: "Gagal mengekspor file progres JSON.",
+      });
+    }
+  };
+
+  const handleImportFileChange = async (
+    e: React.ChangeEvent<HTMLInputElement>
+  ) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const raw = await file.text();
+      const parsed = JSON.parse(raw) as Record<string, unknown>;
+      const inner =
+        parsed &&
+        typeof parsed === "object" &&
+        "progress" in parsed &&
+        parsed.progress &&
+        typeof parsed.progress === "object"
+          ? JSON.stringify(parsed.progress)
+          : raw;
+
+      const res = importProgressJson(inner);
+      if (res.ok) {
+        setBackupNotice({
+          type: "success",
+          text: `Progres dari "${file.name}" berhasil dipulihkan!`,
+        });
+      } else {
+        setBackupNotice({
+          type: "error",
+          text: res.message || "Gagal mengimpor file progres.",
+        });
+      }
+    } catch {
+      setBackupNotice({
+        type: "error",
+        text: "File yang dipilih bukan JSON progres Lisan yang valid.",
+      });
+    } finally {
+      e.target.value = "";
+    }
+  };
 
   return (
     <AppShell>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-5 pb-12 space-y-6">
         {/* Header */}
-        <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
+        <div className="no-print flex flex-wrap items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-              Rekam Jejak, Lencana &amp; Pengaturan
+              Analitik 4 Maharah, Lencana &amp; Pengaturan
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
               Profil &amp; Progres Belajar
@@ -63,7 +250,7 @@ export default function ProfilPage() {
         </div>
 
         {/* Core Stats Strip */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div className="no-print grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div className="editorial-card p-4">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#9a4e1c]">
               <Flame className="w-4 h-4 fill-[#9a4e1c]" />
@@ -85,41 +272,169 @@ export default function ProfilPage() {
           <div className="editorial-card p-4">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#1b4332]">
               <CheckCircle2 className="w-4 h-4" />
-              <span>Node Tuntas</span>
+              <span>Node A1 Tuntas</span>
             </div>
             <p className="text-2xl font-bold text-[#1f2421] mt-1.5 tabular-nums">
-              {totalCompletedNodes}
+              {completedSection1Nodes}
               <span className="text-sm font-medium text-[#5c6660]">
                 {" "}
-                / {totalPlayableNodes}
+                / {totalSection1Nodes}
               </span>
             </p>
           </div>
           <div className="editorial-card p-4">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#1b4332]">
               <BookOpen className="w-4 h-4" />
-              <span>Unit Terbuka</span>
+              <span>Unit A1 Tuntas</span>
             </div>
             <p className="text-2xl font-bold text-[#1f2421] mt-1.5 tabular-nums">
-              {progress.adminPreviewMode
-                ? TOTAL_CURRICULUM_STATS.totalUnits
-                : progress.unlockedUnits.length}
+              {completedUnitsCount}
               <span className="text-sm font-medium text-[#5c6660]">
                 {" "}
-                / {TOTAL_CURRICULUM_STATS.totalUnits}
+                / 14 Unit
               </span>
             </p>
           </div>
         </div>
 
-        {/* Lencana Pencapaian (Fondasi Paruh 1) */}
+        {/* Overall Section 1 Progress Bar (X/14 Unit & Y/98 Node) */}
+        <section
+          id="section-1-overall-progress"
+          className="print-certificate-sheet editorial-card p-5 sm:p-6 space-y-4 bg-[#ffffff]"
+        >
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
+                Kemajuan Keseluruhan Section 1 (Level A1)
+              </p>
+              <h2 className="text-lg sm:text-xl font-bold text-[#1f2421] mt-0.5">
+                {completedUnitsCount} / 14 Unit Tuntas ·{" "}
+                {completedSection1Nodes} / {totalSection1Nodes} Node
+              </h2>
+            </div>
+            <div className="flex items-center gap-2">
+              {section2Unlocked && (
+                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#eaf3ee] border border-[#1b4332] text-xs font-bold text-[#1b4332]">
+                  <Unlock className="w-3.5 h-3.5" />
+                  Section 2 (A2) Terbuka
+                </span>
+              )}
+              <span className="px-3 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums">
+                {section1Pct}%
+              </span>
+            </div>
+          </div>
+
+          <div className="h-3.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
+            <div
+              className="h-full bg-[#1b4332] rounded-full transition-all duration-300"
+              style={{ width: `${Math.max(2, section1Pct)}%` }}
+            />
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5c6660]">
+            <span>
+              Total kurikulum penuh: {TOTAL_CURRICULUM_STATS.totalUnits} Unit (4
+              Section A1–B2)
+            </span>
+            {cp2Badge && (
+              <button
+                type="button"
+                onClick={() => window.print()}
+                className="no-print inline-flex items-center gap-1.5 font-bold text-[#1b4332] hover:underline cursor-pointer"
+              >
+                <Printer className="w-3.5 h-3.5" />
+                <span>Cetak Ringkasan Pencapaian A1</span>
+              </button>
+            )}
+          </div>
+        </section>
+
+        {/* 4 Kartu Penguasaan Maharah (Analitik Nyata dari Progres Node) */}
+        <section
+          id="maharah-analytics-section"
+          className="editorial-card p-5 sm:p-6 space-y-4"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 className="text-base font-bold text-[#1f2421]">
+                Analitik Penguasaan 4 Maharah (Section 1)
+              </h2>
+              <p className="text-xs text-[#5c6660] mt-0.5">
+                Dihitung otomatis dari ketuntasan Node Istima&apos;, Kalam,
+                Qira&apos;ah, dan Kitabah di Unit 1–14.
+              </p>
+            </div>
+            <span className="text-xs font-bold text-[#1b4332]">
+              Data Real-time
+            </span>
+          </div>
+
+          <div className="grid sm:grid-cols-2 gap-3.5">
+            {maharahMetrics.map((m) => {
+              const Icon = m.icon;
+              return (
+                <div
+                  key={m.id}
+                  id={`maharah-card-${m.id}`}
+                  className="p-4 rounded-2xl bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] space-y-3"
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-center gap-2.5">
+                      <div
+                        className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${m.badgeBg}`}
+                      >
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <div>
+                        <p className="text-sm font-bold text-[#1f2421]">
+                          {m.label}
+                        </p>
+                        <p className="text-[11px] text-[#5c6660]">
+                          {m.subtitle}
+                        </p>
+                      </div>
+                    </div>
+                    <div className="text-right">
+                      <p
+                        className="font-arabic-compact text-base font-bold text-[#1b4332]"
+                        dir="rtl"
+                      >
+                        {m.arabic}
+                      </p>
+                      <p className="text-xs font-bold text-[#1f2421] tabular-nums">
+                        {m.pct}%
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="h-2.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
+                    <div
+                      className={`h-full rounded-full transition-all duration-300 ${m.accent}`}
+                      style={{ width: `${m.pct}%` }}
+                    />
+                  </div>
+
+                  <div className="flex items-center justify-between text-[11px] text-[#5c6660]">
+                    <span>Node kompetensi tuntas</span>
+                    <strong className="text-[#1f2421] tabular-nums">
+                      {m.done} / {m.total}
+                    </strong>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Lencana Pencapaian (Fondasi Paruh 1 & Fondasi A1) */}
         <section className="editorial-card p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-bold text-[#1f2421]">
               Lencana Pencapaian Checkpoint
             </h2>
             <span className="text-xs font-bold text-[#9a4e1c]">
-              {progress.earnedBadges.length} Diraih
+              {progress.earnedBadges.length} / 2 Section 1 Diraih
             </span>
           </div>
           <div className="grid sm:grid-cols-2 gap-3">
@@ -161,41 +476,56 @@ export default function ProfilPage() {
               </div>
             </div>
 
-            <div className="p-4 rounded-2xl border-[1.5px] bg-[#fcfaf5] border-[#d6ccb8] flex items-center gap-3.5 opacity-80">
-              <div className="w-12 h-12 rounded-xl bg-[#f6f1e6] text-[#7c857f] flex items-center justify-center shrink-0">
-                <Lock className="w-5 h-5" />
+            <div
+              className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
+                hasBadge("fondasi-a1")
+                  ? "bg-[#eaf3ee] border-[#1b4332]"
+                  : "bg-[#fcfaf5] border-[#d6ccb8]"
+              }`}
+            >
+              <div
+                className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${
+                  hasBadge("fondasi-a1")
+                    ? "bg-[#1b4332] text-[#fcfaf5]"
+                    : "bg-[#f6f1e6] text-[#7c857f]"
+                }`}
+              >
+                {hasBadge("fondasi-a1") ? (
+                  <Award className="w-6 h-6" />
+                ) : (
+                  <Lock className="w-5 h-5" />
+                )}
               </div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-[#1f2421]">
-                  Tuntas A1 Fondasi
-                </p>
+                <p className="text-sm font-bold text-[#1f2421]">Fondasi A1</p>
                 <p
-                  className="font-arabic-compact text-sm font-bold text-[#5c6660]"
+                  className="font-arabic-compact text-sm font-bold text-[#1b4332]"
                   dir="rtl"
                 >
                   إِتْقَانُ الْمُسْتَوَى الْأَسَاسِيِّ
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5">
-                  Lulus Checkpoint 2 setelah Unit 14 (Tahap 3)
+                  {cp2Badge
+                    ? `Lulus Checkpoint 2 (${cp2Badge.scorePercent}%) · Section 2 Terbuka!`
+                    : "Lulus ujian Checkpoint 2 (≥80%) setelah Unit 14"}
                 </p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Progres Unit 1–7 Paruh Pertama */}
-        <section className="editorial-card p-5 space-y-4">
+        {/* Ketuntasan Seluruh Unit 1–14 */}
+        <section className="no-print editorial-card p-5 space-y-4">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-bold text-[#1f2421]">
-              Ketuntasan Unit 1–7 (Section 1 · A1)
+              Ketuntasan Unit 1–14 (Section 1 · A1)
             </h2>
             <span className="text-xs font-bold text-[#1b4332]">
-              {Math.round((totalCompletedNodes / totalPlayableNodes) * 100)}%
-              Paruh 1
+              {completedUnitsCount}/14 Unit · {section1Pct}%
             </span>
           </div>
           <div className="grid sm:grid-cols-2 gap-2.5">
-            {playableUnits.map((u) => {
+            {section1Units.map((u) => {
               const count = getCompletedNodeCount(u.id);
               const done = isUnitCompleted(u.id);
               return (
@@ -227,10 +557,10 @@ export default function ProfilPage() {
           </div>
         </section>
 
-        {/* Pengaturan & Mode Pratinjau Admin */}
-        <section className="editorial-card p-5 sm:p-6 space-y-5">
+        {/* Pengaturan, Backup JSON & Mode Pratinjau Admin */}
+        <section className="no-print editorial-card p-5 sm:p-6 space-y-5">
           <h2 className="text-base font-bold text-[#1f2421]">
-            Pengaturan &amp; Pengujian Kurikulum
+            Pengaturan, Backup Progres &amp; Pengujian Kurikulum
           </h2>
 
           {/* Mode Pratinjau Admin Toggle */}
@@ -244,9 +574,9 @@ export default function ProfilPage() {
                   Mode Pratinjau Admin
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Membuka seluruh Unit 1–7 (49 Node), Checkpoint 1, serta nyawa
-                  tak terbatas agar Anda dapat menguji seluruh alur secara
-                  langsung.
+                  Membuka seluruh Unit 1–14 (98 Node), Checkpoint 1, Checkpoint
+                  2, serta nyawa tak terbatas agar Anda dapat menguji seluruh
+                  alur secara langsung.
                 </p>
               </div>
             </div>
@@ -270,6 +600,66 @@ export default function ProfilPage() {
                 }`}
               />
             </button>
+          </div>
+
+          {/* Export / Import Progres (JSON) */}
+          <div className="p-4 rounded-2xl bg-[#f6f1e6] border-[1.5px] border-[#d6ccb8] space-y-3">
+            <div className="flex items-start gap-3">
+              <Database className="w-5 h-5 text-[#1b4332] shrink-0 mt-0.5" />
+              <div className="flex-1 min-w-0">
+                <p className="text-sm font-bold text-[#1f2421]">
+                  Backup &amp; Pulihkan Progres (JSON)
+                </p>
+                <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
+                  Unduh seluruh XP, streak, 98 Node, lencana, dan Weak Words ke
+                  file JSON sebelum migrasi cloud Supabase, atau pulihkan dari
+                  backup sebelumnya.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2.5">
+              <button
+                id="export-progress-btn"
+                type="button"
+                onClick={handleExportProgress}
+                className="btn-primary px-4 py-2 text-xs inline-flex items-center gap-1.5"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Export Progres (JSON)</span>
+              </button>
+
+              <input
+                ref={fileInputRef}
+                id="import-progress-input"
+                type="file"
+                accept="application/json,.json"
+                onChange={handleImportFileChange}
+                className="hidden"
+              />
+              <button
+                id="import-progress-btn"
+                type="button"
+                onClick={() => fileInputRef.current?.click()}
+                className="btn-secondary px-4 py-2 text-xs inline-flex items-center gap-1.5"
+              >
+                <Upload className="w-3.5 h-3.5 text-[#1b4332]" />
+                <span>Import Progres (JSON)</span>
+              </button>
+            </div>
+
+            {backupNotice && (
+              <p
+                id="backup-status-msg"
+                className={`text-xs font-semibold ${
+                  backupNotice.type === "success"
+                    ? "text-[#1b4332]"
+                    : "text-[#b42318]"
+                }`}
+              >
+                {backupNotice.text}
+              </p>
+            )}
           </div>
 
           {/* Audio Effects Toggle */}
@@ -321,22 +711,6 @@ export default function ProfilPage() {
             </button>
           </div>
 
-          {/* Storage Service Status */}
-          <div className="p-3.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] flex items-start gap-3">
-            <Database className="w-4 h-4 text-[#1b4332] shrink-0 mt-0.5" />
-            <div className="text-xs text-[#5c6660] leading-relaxed">
-              <strong className="text-[#1f2421]">
-                Penyimpanan Lokal Aktif (Siap Migrasi Supabase):
-              </strong>{" "}
-              Progres Unit 1–7, Checkpoint 1, Lencana, dan Weak Words disimpan
-              melalui abstraksi{" "}
-              <code className="font-mono px-1 bg-[#ffffff] rounded border border-[#d6ccb8]">
-                src/lib/storage.ts
-              </code>
-              .
-            </div>
-          </div>
-
           {/* Reset Progress */}
           <div className="pt-2 flex flex-wrap items-center justify-between gap-3">
             <div>
@@ -362,6 +736,7 @@ export default function ProfilPage() {
                   onClick={() => {
                     resetProgress();
                     setConfirmReset(false);
+                    setBackupNotice(null);
                   }}
                   className="btn-danger px-4 py-2 text-xs"
                 >

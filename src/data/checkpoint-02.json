@@ -1,0 +1,200 @@
+{
+  "id": "cp02",
+  "checkpointNumber": 2,
+  "title": "Checkpoint 2 · Ujian Kenaikan ke Section 2 (Level A2)",
+  "arabicTitle": "الِاخْتِبَارُ النِّهَائِيُّ لِلْمُسْتَوَى الْأَوَّلِ (A1)",
+  "subtitle": "12 soal komprehensif lintas Unit 1–14 mencakup 4 maharah (Istima', Qira'ah, Kitabah Imla', Kalam) tanpa hint. Skor ≥80% menganugerahkan lencana Fondasi A1 & membuka Section 2 (Level A2).",
+  "unitsCovered": "Unit 1 – Unit 14 (Seluruh Section 1 · Level A1)",
+  "passThresholdPercent": 80,
+  "xpReward": 150,
+  "badgeId": "fondasi-a1",
+  "badgeTitle": "Fondasi A1",
+  "badgeArabic": "إِتْقَانُ الْمُسْتَوَى الْأَسَاسِيِّ",
+  "unlocksSectionId": 2,
+  "isSectionGraduation": true,
+  "estimatedVocabMastered": 210,
+  "steps": [
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s1",
+      "maharah": "istima",
+      "badge": "Soal 1/12 · Istima' (Unit 1–2)",
+      "prompt": "Dengarkan audio perkenalan berikut tanpa teks lalu pilih pernyataan yang benar:",
+      "audioText": "اسْمِي خَوْلَةُ، أَنَا إِنْدُونِيسِيَّةٌ وَأَسْكُنُ فِي جَاكَرْتَا",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Namanya Khaulah, berkebangsaan Indonesia, dan tinggal di Jakarta" },
+        { "id": "b", "label": "Namanya Khalid, dari Mesir, dan tinggal di Kairo" },
+        { "id": "c", "label": "Ia seorang dokter perempuan di rumah sakit" },
+        { "id": "d", "label": "Ia akan pergi ke bandara pukul tujuh pagi" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "اسْمِي خَوْلَةُ + إِنْدُونِيسِيَّةٌ (Ya' nisbah mu'annats) + أَسْكُنُ فِي جَاكَرْتَا."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s2",
+      "maharah": "istima",
+      "badge": "Soal 2/12 · Istima' (Unit 8 & 12)",
+      "prompt": "Dengarkan audio transaksi berikut tanpa teks lalu pilih isi kalimatnya:",
+      "audioText": "لَا أَشْرَبُ الْقَهْوَةَ، أُرِيدُ أَنْ أَشْتَرِيَ الشَّايَ بِعِشْرِينَ رِيَالًا",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Saya tidak minum kopi, saya ingin membeli teh seharga 20 riyal" },
+        { "id": "b", "label": "Saya minum kopi dan roti seharga 50 riyal" },
+        { "id": "c", "label": "Saya ingin membeli buku baru seharga 100 riyal" },
+        { "id": "d", "label": "Teh di restoran ini sangat panas dan mahal" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "لَا أَشْرَبُ (nafi mudhari') + أُرِيدُ أَنْ أَشْتَرِيَ (manshub) + بِعِشْرِينَ رِيَالًا (20 riyal)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s3",
+      "maharah": "istima",
+      "badge": "Soal 3/12 · Istima' (Unit 13–14)",
+      "prompt": "Dengarkan audio laporan cuaca & rencana berikut lalu pilih maknanya:",
+      "audioText": "نَزَلَ الْمَطَرُ أَمْسِ، وَغَدًا سَأُسَافِرُ إِلَى الْبَحْرِ",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Kemarin hujan turun, dan besok saya akan bepergian ke pantai/laut" },
+        { "id": "b", "label": "Hari ini cuaca sangat panas di musim dingin" },
+        { "id": "c", "label": "Besok hujan akan turun di sekolah" },
+        { "id": "d", "label": "Kemarin saya telah pulang dari pasar" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "نَزَلَ الْمَطَرُ أَمْسِ (Madhi) + غَدًا سَأُسَافِرُ (Mustaqbal)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s4",
+      "maharah": "qiraah",
+      "badge": "Soal 4/12 · Kaidah & Qira'ah (Unit 4–5)",
+      "prompt": "Pilih kalimat dengan kaidah Ma'rifah-Nakirah, Dzarf, dan Isyarah yang 100% tepat:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "تِلْكَ الْحَقِيبَةُ الْجَدِيدَةُ تَحْتَ الْمَكْتَبِ" },
+        { "id": "b", "label": "Opsi B", "arabic": "ذٰلِكَ الْحَقِيبَةٌ تَحْتَ الْمَكْتَبُ" },
+        { "id": "c", "label": "Opsi C", "arabic": "تِلْكَ حَقِيبَةُ تَحْتَ الْمَكْتَبَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "هٰذَا الْحَقِيبَةُ الْجَدِيدُ عَلَى مَكْتَبٌ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "تِلْكَ + الْحَقِيبَةُ الْجَدِيدَةُ (mu'annats ma'rifah) + تَحْتَ الْمَكْتَبِ (kasrah setelah dzarf)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s5",
+      "maharah": "qiraah",
+      "badge": "Soal 5/12 · Kaidah & Qira'ah (Unit 8–9)",
+      "prompt": "Pilih urutan perintah shalat yang tepat menggunakan Fi'il Amr dan kata sambung ثُمَّ:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "قُمْ يَا خَالِدُ، تَوَضَّأْ ثُمَّ اذْهَبْ إِلَى الْمَسْجِدِ" },
+        { "id": "b", "label": "Opsi B", "arabic": "قَامَ يَا خَالِدُ، يَتَوَضَّأُ ثُمَّ أَذْهَبُ إِلَى الْمَسْجِدُ" },
+        { "id": "c", "label": "Opsi C", "arabic": "اذْهَبْ لَا تَوَضَّأْ فِي الْمَسْجِدَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "قُمْ ثُمَّ أَكَلَ الْخُبْزُ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "قُمْ (bangunlah), تَوَضَّأْ (berwudhulah), ثُمَّ (kemudian), اذْهَبْ (pergilah) semuanya Fi'il Amr."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s6",
+      "maharah": "qiraah",
+      "badge": "Soal 6/12 · Kaidah & Qira'ah (Unit 10)",
+      "prompt": "Manakah susunan Idhofah (kepemilikan) dan Na'at-Man'ut (sifat) yang benar harakatnya?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "كِتَابُ الطَّالِبِ عَلَى الطَّاوِلَةِ، وَهُوَ كِتَابٌ مُفِيدٌ" },
+        { "id": "b", "label": "Opsi B", "arabic": "الْكِتَابُ الطَّالِبُ عَلَى الطَّاوِلَةِ، وَهُوَ كِتَابٌ مُفِيدَةٌ" },
+        { "id": "c", "label": "Opsi C", "arabic": "كِتَابٌ الطَّالِبَ، وَهُوَ كِتَابٌ مُفِيدِ" },
+        { "id": "d", "label": "Opsi D", "arabic": "كِتَابُ الطَّالِبٌ، وَهُوَ الْكِتَابُ مُفِيدٌ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "Idhofah: كِتَابُ الطَّالِبِ (mudhaf tanpa الـ/tanwin, mudhaf ilaih kasrah); Na'at-Man'ut: كِتَابٌ مُفِيدٌ."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s7",
+      "maharah": "qiraah",
+      "badge": "Soal 7/12 · Kaidah & Qira'ah (Unit 11)",
+      "prompt": "Pilih kalimat Jamak Salim (Mudzakkar & Mu'annats) yang tepat:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "هُمْ مُدَرِّسُونَ مَاهِرُونَ وَهُنَّ طَالِبَاتٌ مُجْتَهِدَاتٌ" },
+        { "id": "b", "label": "Opsi B", "arabic": "هُمْ مُدَرِّسَاتٌ وَهُنَّ طَالِبُونَ" },
+        { "id": "c", "label": "Opsi C", "arabic": "هُنَّ مُدَرِّسُونَ وَهُمْ طَالِبَةٌ" },
+        { "id": "d", "label": "Opsi D", "arabic": "نَحْنُ مُدَرِّسٌ وَطَالِبَةٌ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "هُمْ + مُدَرِّسُونَ مَاهِرُونَ (ـونَ) dan هُنَّ + طَالِبَاتٌ مُجْتَهِدَاتٌ (ـاتٌ)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp02-s8",
+      "maharah": "qiraah",
+      "badge": "Soal 8/12 · Bacaan Harakat Parsial (Unit 13–14)",
+      "prompt": "Baca kalimat harakat parsial berikut: «أمس كَانَ الْجَوُّ بَارِدًا، واليوم نَحْنُ في البيت، وغدا سَوْفَ نَزُورُ جَدَّنَا.» Pernyataan mana yang benar?",
+      "arabicPrompt": "أمس كَانَ الْجَوُّ بَارِدًا، واليوم نَحْنُ في البيت، وغدا سَوْفَ نَزُورُ جَدَّنَا.",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Kemarin dingin, hari ini mereka di rumah, dan besok akan mengunjungi kakek" },
+        { "id": "b", "label": "Kemarin panas, hari ini di pasar, dan besok ke sekolah" },
+        { "id": "c", "label": "Kemarin mengunjungi kakek dan besok cuaca dingin" },
+        { "id": "d", "label": "Mereka pergi ke bandara kemarin sore" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "Memadukan harakat parsial pada kata akrab (أمس، واليوم، في البيت، وغدا) dengan 3 dimensi waktu."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp02-s9",
+      "maharah": "kitabah",
+      "badge": "Soal 9/12 · Kitabah Imla' (Unit 10)",
+      "prompt": "Dengarkan audio frasa Idhofah berikut lalu ketik menggunakan Keyboard Arab (2 kata):",
+      "audioText": "كِتَابُ الطَّالِبِ",
+      "hideHints": true,
+      "expectedArabic": "كِتَابُ الطَّالِبِ",
+      "acceptableAnswers": ["كتاب الطالب", "كِتَابُ الطَّالِبِ"],
+      "grammarNote": "كِتَابُ الطَّالِبِ = buku milik siswa (Idhofah)."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp02-s10",
+      "maharah": "kitabah",
+      "badge": "Soal 10/12 · Kitabah Transformasi Jamak (Unit 11)",
+      "prompt": "Ubah kata tunggal مُدَرِّسٌ (seorang guru lk) menjadi Jamak Mudzakkar Salim lalu ketik (1 kata):",
+      "audioText": "مُدَرِّسُونَ",
+      "hideHints": true,
+      "expectedArabic": "مُدَرِّسُونَ",
+      "acceptableAnswers": ["مدرسون", "مُدَرِّسُونَ"],
+      "grammarNote": "مُدَرِّسٌ → مُدَرِّسُونَ (Jamak Mudzakkar Salim + ـونَ)."
+    },
+    {
+      "kind": "word_bank",
+      "id": "cp02-s11",
+      "maharah": "kitabah",
+      "badge": "Soal 11/12 · Susun Kalimat RTL (Unit 12 & 14)",
+      "prompt": "Susun kalimat Bahasa Arab berikut tanpa petunjuk:",
+      "sourceSentence": "Saya akan pergi ke pasar besok dan membeli buku baru.",
+      "hideHints": true,
+      "correctTokens": ["سَأَذْهَبُ", "إِلَى", "السُّوقِ", "غَدًا", "وَأَشْتَرِي", "كِتَابًا", "جَدِيدًا"],
+      "distractorTokens": ["ذَهَبْتُ", "أَمْسِ", "جَدِيدَةٌ"],
+      "grammarNote": "سَأَذْهَبُ ... غَدًا (Mustaqbal) + كِتَابًا جَدِيدًا (Maf'ul Bih & Na'at mudzakkar manshub)."
+    },
+    {
+      "kind": "voice_shadowing",
+      "id": "cp02-s12",
+      "prompt": "Soal 12/12 · Kalam Penutup A1: Ucapkan pernyataan kelulusan Section 1 berikut dengan mantap:",
+      "arabicPhrase": "تَعَلَّمْتُ اللُّغَةَ الْعَرَبِيَّةَ وَسَوْفَ أُوَاصِلُ إِلَى الْمُسْتَوَى الثَّانِي",
+      "transliteration": "Ta'allamtul-lughatal-'arabiyyata wa saufa uwāshilu ilal-mustawats-tsānī",
+      "indonesianMeaning": "Saya telah mempelajari Bahasa Arab dan saya akan melanjutkan ke Level Kedua",
+      "hideHints": true,
+      "acceptableNormalized": ["تعلمت اللغة العربية", "سوف اواصل", "المستوى الثاني", "اللغة العربية"],
+      "grammarNote": "تَعَلَّمْتُ (Fi'il Madhi) + سَوْفَ أُوَاصِلُ (Mustaqbal). Mumtaz atas ketuntasan seluruh Section 1 (Level A1)!"
+    }
+  ]
+}

@@ -11,8 +11,13 @@ import {
   RotateCcw,
   Unlock,
   Flag,
+  Printer,
+  BookOpen,
+  Star,
+  Sparkles,
 } from "lucide-react";
 import { CheckpointExamContent, LessonStep } from "@/types/curriculum";
+import { SECTION_1_UNITS } from "@/data/section1-units";
 import { useProgress } from "@/context/ProgressContext";
 import {
   hasArabicHarakat,
@@ -27,9 +32,10 @@ import {
 import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
 
-interface Checkpoint1ModalProps {
+interface CheckpointExamModalProps {
   exam: CheckpointExamContent;
   onClose: () => void;
+  onOpenSection2?: () => void;
 }
 
 function deterministicShuffle<T>(items: T[], seedStr: string): T[] {
@@ -48,8 +54,13 @@ function deterministicShuffle<T>(items: T[], seedStr: string): T[] {
   return arr;
 }
 
-export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
-  const { progress, completeCheckpoint, recordMistake } = useProgress();
+export function CheckpointExamModal({
+  exam,
+  onClose,
+  onOpenSection2,
+}: CheckpointExamModalProps) {
+  const { progress, isUnitCompleted, completeCheckpoint, recordMistake } =
+    useProgress();
 
   const [stepIdx, setStepIdx] = useState(0);
   const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
@@ -81,6 +92,11 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
       currentStep.id
     );
   }, [currentStep]);
+
+  const completedSection1Units = useMemo(
+    () => SECTION_1_UNITS.filter((u) => isUnitCompleted(u.id)).length,
+    [isUnitCompleted]
+  );
 
   const resetStep = () => {
     stopArabicAudio();
@@ -203,7 +219,7 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
       return;
     }
 
-    // Finalize Checkpoint 1
+    // Finalize Checkpoint
     const scorePct = Math.round((correctCount / exam.steps.length) * 100);
     const passed = scorePct >= exam.passThresholdPercent;
     setFinished(true);
@@ -218,6 +234,7 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
         badgeTitle: exam.badgeTitle,
         badgeArabic: exam.badgeArabic,
         unlockNextUnitId: exam.unlocksUnitId,
+        unlockNextSectionId: exam.unlocksSectionId,
       });
     } else {
       playWrongSound(progress.audioMuted);
@@ -231,6 +248,12 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
     setFinished(false);
   };
 
+  const handlePrintSummary = () => {
+    if (typeof window !== "undefined") {
+      window.print();
+    }
+  };
+
   const scorePct = Math.round((correctCount / exam.steps.length) * 100);
   const passed = scorePct >= exam.passThresholdPercent;
   const progressPct = finished
@@ -239,6 +262,12 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
         ((stepIdx + (feedback.status !== "idle" ? 1 : 0)) / exam.steps.length) *
           100
       );
+
+  const isGraduationCelebration = Boolean(exam.isSectionGraduation && passed);
+  const displayUnitsMastered = Math.max(
+    completedSection1Units,
+    exam.isSectionGraduation ? 14 : completedSection1Units
+  );
 
   return (
     <div
@@ -249,7 +278,7 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
     >
       <div className="w-full max-w-3xl bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] rounded-2xl max-h-[94vh] flex flex-col overflow-hidden animate-editorial-enter">
         {/* Top Exam Header */}
-        <div className="px-4 sm:px-6 py-4 bg-[#f6f1e6] border-b-[1.5px] border-[#d6ccb8] flex items-center gap-3">
+        <div className="no-print px-4 sm:px-6 py-4 bg-[#f6f1e6] border-b-[1.5px] border-[#d6ccb8] flex items-center gap-3">
           <button
             id="close-checkpoint-modal-btn"
             type="button"
@@ -257,7 +286,7 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
               stopArabicAudio();
               onClose();
             }}
-            aria-label="Tutup Ujian Checkpoint 1"
+            aria-label={`Tutup ${exam.title}`}
             className="p-2 rounded-xl bg-[#ffffff] border border-[#d6ccb8] text-[#5c6660] hover:text-[#1f2421] cursor-pointer shrink-0"
           >
             <X className="w-4 h-4" />
@@ -272,7 +301,9 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
                 {exam.title} · Tanpa Hint
               </span>
               <span className="text-xs font-bold text-[#1f2421] tabular-nums shrink-0">
-                {finished ? `${exam.steps.length}/${exam.steps.length}` : `${stepIdx + 1}/${exam.steps.length}`}
+                {finished
+                  ? `${exam.steps.length}/${exam.steps.length}`
+                  : `${stepIdx + 1}/${exam.steps.length}`}
               </span>
             </div>
             <div className="h-2.5 rounded-full bg-[#ffffff] border border-[#d6ccb8] overflow-hidden">
@@ -287,102 +318,278 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
         {/* Scrollable Exam Body */}
         <div className="flex-1 overflow-y-auto p-4 sm:p-6">
           {finished ? (
-            <div className="py-4 max-w-lg mx-auto text-center space-y-5 animate-editorial-enter">
-              <div
-                className={`w-20 h-20 mx-auto rounded-2xl border-2 flex items-center justify-center ${
-                  passed
-                    ? "bg-[#eaf3ee] border-[#1b4332] text-[#1b4332]"
-                    : "bg-[#fdf2f1] border-[#b42318] text-[#b42318]"
-                }`}
-              >
-                {passed ? (
-                  <Award className="w-10 h-10" />
-                ) : (
-                  <RotateCcw className="w-9 h-9" />
-                )}
-              </div>
-
-              <div>
-                <p
-                  className="font-arabic-compact text-3xl font-bold text-[#1b4332]"
-                  dir="rtl"
+            isGraduationCelebration ? (
+              /* SECTION 1 (LEVEL A1) GRADUATION CELEBRATION & PRINTABLE SUMMARY */
+              <div className="py-2 max-w-xl mx-auto space-y-5 animate-editorial-enter">
+                <div
+                  id="section-1-graduation-sheet"
+                  className="print-certificate-sheet editorial-card p-6 sm:p-8 bg-[#ffffff] border-2 border-[#1b4332] text-center space-y-5"
                 >
-                  {passed ? "مَبْرُوكٌ! أَتْمَمْتَ النِّصْفَ الْأَوَّلَ" : "حَاوِلْ مَرَّةً أُخْرَى"}
-                </p>
-                <h2 className="text-2xl font-bold text-[#1f2421] mt-2">
-                  {passed
-                    ? "Lulus Checkpoint 1!"
-                    : "Skor Belum Mencapai 80%"}
-                </h2>
-                <p className="text-sm text-[#5c6660] mt-1">
-                  Skor akhir Anda: <strong>{scorePct}%</strong> ({correctCount}/
-                  {exam.steps.length} benar). Syarat kelulusan minimal{" "}
-                  {exam.passThresholdPercent}%.
-                </p>
-              </div>
-
-              {passed && (
-                <div className="space-y-3 text-left">
-                  <div className="p-4 rounded-2xl bg-[#f9efe6] border-[1.5px] border-[#9a4e1c] flex items-center gap-3.5">
-                    <div className="w-12 h-12 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] flex items-center justify-center shrink-0">
-                      <Flag className="w-6 h-6" />
+                  <div className="flex items-center justify-between border-b border-[#e6dfd0] pb-3 text-left">
+                    <div className="flex items-center gap-2">
+                      <div className="w-8 h-8 rounded-lg bg-[#1b4332] text-[#fcfaf5] flex items-center justify-center font-arabic-compact font-bold">
+                        ل
+                      </div>
+                      <div>
+                        <p className="text-xs font-bold text-[#1f2421]">
+                          Lisan · Pembelajaran Arab Mandiri
+                        </p>
+                        <p className="text-[10px] text-[#5c6660] uppercase tracking-wider">
+                          Ringkasan Kelulusan Level A1
+                        </p>
+                      </div>
                     </div>
-                    <div>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#9a4e1c]">
-                        Lencana Baru Diraih (+{exam.xpReward} XP)
-                      </span>
-                      <p className="text-base font-bold text-[#1f2421]">
-                        {exam.badgeTitle}
+                    <span className="px-2.5 py-1 rounded-full bg-[#eaf3ee] border border-[#1b4332] text-[11px] font-bold text-[#1b4332]">
+                      Skor Ujian {scorePct}%
+                    </span>
+                  </div>
+
+                  <div className="w-20 h-20 mx-auto rounded-2xl bg-[#eaf3ee] border-2 border-[#1b4332] text-[#1b4332] flex items-center justify-center">
+                    <Award className="w-10 h-10" />
+                  </div>
+
+                  <div>
+                    <p
+                      className="font-arabic-compact text-3xl sm:text-4xl font-bold text-[#1b4332]"
+                      dir="rtl"
+                    >
+                      مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الْأَوَّلَ
+                    </p>
+                    <h2 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-2">
+                      Lulus Section 1 (Level A1)!
+                    </h2>
+                    <p className="text-xs sm:text-sm text-[#5c6660] mt-1.5 leading-relaxed">
+                      Anda telah menuntaskan seluruh kompetensi fondasi Bahasa
+                      Arab Fusha (Istima&apos;, Qira&apos;ah, Kitabah, dan
+                      Kalam) lintas Unit 1 hingga Unit 14 dengan hasil{" "}
+                      <strong>
+                        {correctCount}/{exam.steps.length} benar ({scorePct}%)
+                      </strong>
+                      .
+                    </p>
+                  </div>
+
+                  {/* Achievement Badge Card */}
+                  <div className="p-4 rounded-2xl bg-[#f9efe6] border-[1.5px] border-[#9a4e1c] flex items-center justify-between gap-3 text-left">
+                    <div className="flex items-center gap-3">
+                      <div className="w-12 h-12 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] flex items-center justify-center shrink-0">
+                        <Sparkles className="w-6 h-6" />
+                      </div>
+                      <div>
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-[#9a4e1c]">
+                          Lencana Kelulusan (+{exam.xpReward} XP)
+                        </span>
+                        <p className="text-base font-bold text-[#1f2421]">
+                          Lencana {exam.badgeTitle}
+                        </p>
+                      </div>
+                    </div>
+                    <p
+                      className="font-arabic-compact text-base sm:text-lg font-bold text-[#9a4e1c] text-right"
+                      dir="rtl"
+                    >
+                      {exam.badgeArabic}
+                    </p>
+                  </div>
+
+                  {/* 3 Graduation KPI Cards */}
+                  <div className="grid grid-cols-3 gap-2.5 text-left">
+                    <div className="p-3.5 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8]">
+                      <div className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-[#9a4e1c]">
+                        <Star className="w-3 h-3" />
+                        <span>Total XP</span>
+                      </div>
+                      <p className="text-xl font-bold text-[#1f2421] mt-1 tabular-nums">
+                        {progress.xp}
                       </p>
-                      <p
-                        className="font-arabic-compact text-sm font-bold text-[#9a4e1c]"
-                        dir="rtl"
-                      >
-                        {exam.badgeArabic}
+                    </div>
+                    <div className="p-3.5 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8]">
+                      <div className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-[#1b4332]">
+                        <CheckCircle2 className="w-3 h-3" />
+                        <span>Unit Tuntas</span>
+                      </div>
+                      <p className="text-xl font-bold text-[#1b4332] mt-1 tabular-nums">
+                        {displayUnitsMastered}/14
+                      </p>
+                    </div>
+                    <div className="p-3.5 rounded-xl bg-[#fcfaf5] border border-[#d6ccb8]">
+                      <div className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-[#1b4332]">
+                        <BookOpen className="w-3 h-3" />
+                        <span>Kosakata</span>
+                      </div>
+                      <p className="text-xl font-bold text-[#1f2421] mt-1 tabular-nums">
+                        ~{exam.estimatedVocabMastered ?? 210}+
                       </p>
                     </div>
                   </div>
 
-                  <div className="p-4 rounded-2xl bg-[#1b4332] text-[#fcfaf5] flex items-center gap-3.5">
+                  {/* Section 2 Unlocked Confirmation */}
+                  <div className="p-4 rounded-2xl bg-[#1b4332] text-[#fcfaf5] text-left flex items-center gap-3.5">
                     <div className="w-11 h-11 rounded-xl bg-[#122e22] flex items-center justify-center shrink-0">
                       <Unlock className="w-5 h-5" />
                     </div>
                     <div>
                       <p className="text-[11px] font-bold uppercase tracking-wider text-[#f6f1e6]/80">
-                        Akses Paruh Kedua Terbuka
+                        Kenaikan Level Terbuka Otomatis
                       </p>
                       <p className="text-sm font-bold">
-                        Unit 8 (الطَّعَامُ وَالشَّرَابُ — Makanan &amp; Minuman)
-                        kini terbuka di Jalur Belajar!
+                        Section 2 (Level A2 · Harian) kini berstatus
+                        &ldquo;Terbuka · Siap Dimulai&rdquo;!
                       </p>
                     </div>
                   </div>
-                </div>
-              )}
 
-              <div className="flex flex-col sm:flex-row gap-3 pt-2">
-                {!passed && (
+                  <p className="text-[11px] text-[#5c6660] pt-1">
+                    Dicatat pada{" "}
+                    {new Date().toLocaleDateString("id-ID", {
+                      day: "numeric",
+                      month: "long",
+                      year: "numeric",
+                    })}{" "}
+                    · Sistem Mastery Unlock 100% Mandiri
+                  </p>
+                </div>
+
+                {/* Action Buttons (Hidden in print) */}
+                <div className="no-print flex flex-col sm:flex-row gap-2.5">
+                  <button
+                    id="print-a1-certificate-btn"
+                    type="button"
+                    onClick={handlePrintSummary}
+                    className="flex-1 btn-secondary py-3 text-sm inline-flex items-center justify-center gap-2"
+                  >
+                    <Printer className="w-4 h-4 text-[#1b4332]" />
+                    <span>Cetak / Simpan Ringkasan</span>
+                  </button>
+                  {onOpenSection2 ? (
+                    <button
+                      id="graduation-open-section2-btn"
+                      type="button"
+                      onClick={() => {
+                        onClose();
+                        onOpenSection2();
+                      }}
+                      className="flex-1 btn-primary py-3 text-sm"
+                    >
+                      Lihat Section 2 (Level A2)
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={onClose}
+                      className="flex-1 btn-primary py-3 text-sm"
+                    >
+                      Kembali ke Jalur Belajar
+                    </button>
+                  )}
+                </div>
+              </div>
+            ) : (
+              /* STANDARD CHECKPOINT 1 PASS OR FAIL SCREEN */
+              <div className="py-4 max-w-lg mx-auto text-center space-y-5 animate-editorial-enter">
+                <div
+                  className={`w-20 h-20 mx-auto rounded-2xl border-2 flex items-center justify-center ${
+                    passed
+                      ? "bg-[#eaf3ee] border-[#1b4332] text-[#1b4332]"
+                      : "bg-[#fdf2f1] border-[#b42318] text-[#b42318]"
+                  }`}
+                >
+                  {passed ? (
+                    <Award className="w-10 h-10" />
+                  ) : (
+                    <RotateCcw className="w-9 h-9" />
+                  )}
+                </div>
+
+                <div>
+                  <p
+                    className="font-arabic-compact text-3xl font-bold text-[#1b4332]"
+                    dir="rtl"
+                  >
+                    {passed
+                      ? "مَبْرُوكٌ! أَتْمَمْتَ النِّصْفَ الْأَوَّلَ"
+                      : "حَاوِلْ مَرَّةً أُخْرَى"}
+                  </p>
+                  <h2 className="text-2xl font-bold text-[#1f2421] mt-2">
+                    {passed
+                      ? `Lulus Checkpoint ${exam.checkpointNumber}!`
+                      : `Skor Belum Mencapai ${exam.passThresholdPercent}%`}
+                  </h2>
+                  <p className="text-sm text-[#5c6660] mt-1">
+                    Skor akhir Anda: <strong>{scorePct}%</strong> ({correctCount}
+                    /{exam.steps.length} benar). Syarat kelulusan minimal{" "}
+                    {exam.passThresholdPercent}%.
+                  </p>
+                </div>
+
+                {passed && (
+                  <div className="space-y-3 text-left">
+                    <div className="p-4 rounded-2xl bg-[#f9efe6] border-[1.5px] border-[#9a4e1c] flex items-center gap-3.5">
+                      <div className="w-12 h-12 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] flex items-center justify-center shrink-0">
+                        <Flag className="w-6 h-6" />
+                      </div>
+                      <div>
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#9a4e1c]">
+                          Lencana Baru Diraih (+{exam.xpReward} XP)
+                        </span>
+                        <p className="text-base font-bold text-[#1f2421]">
+                          {exam.badgeTitle}
+                        </p>
+                        <p
+                          className="font-arabic-compact text-sm font-bold text-[#9a4e1c]"
+                          dir="rtl"
+                        >
+                          {exam.badgeArabic}
+                        </p>
+                      </div>
+                    </div>
+
+                    {exam.unlocksUnitId && (
+                      <div className="p-4 rounded-2xl bg-[#1b4332] text-[#fcfaf5] flex items-center gap-3.5">
+                        <div className="w-11 h-11 rounded-xl bg-[#122e22] flex items-center justify-center shrink-0">
+                          <Unlock className="w-5 h-5" />
+                        </div>
+                        <div>
+                          <p className="text-[11px] font-bold uppercase tracking-wider text-[#f6f1e6]/80">
+                            Akses Paruh Kedua Terbuka
+                          </p>
+                          <p className="text-sm font-bold">
+                            Unit 8 (الطَّعَامُ وَالشَّرَابُ — Makanan &amp;
+                            Minuman) kini terbuka di Jalur Belajar!
+                          </p>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                <div className="flex flex-col sm:flex-row gap-3 pt-2">
+                  {!passed && (
+                    <button
+                      type="button"
+                      onClick={handleRestart}
+                      className="flex-1 btn-terracotta py-3 text-sm inline-flex items-center justify-center gap-2"
+                    >
+                      <RotateCcw className="w-4 h-4" />
+                      <span>Ulangi Checkpoint {exam.checkpointNumber}</span>
+                    </button>
+                  )}
                   <button
                     type="button"
-                    onClick={handleRestart}
-                    className="flex-1 btn-terracotta py-3 text-sm inline-flex items-center justify-center gap-2"
+                    onClick={onClose}
+                    className="flex-1 btn-primary py-3 text-sm"
                   >
-                    <RotateCcw className="w-4 h-4" />
-                    <span>Ulangi Checkpoint 1</span>
+                    Kembali ke Peta Jalur Belajar
                   </button>
-                )}
-                <button
-                  type="button"
-                  onClick={onClose}
-                  className="flex-1 btn-primary py-3 text-sm"
-                >
-                  Kembali ke Peta Jalur Belajar
-                </button>
+                </div>
               </div>
-            </div>
+            )
           ) : (
             currentStep && (
-              <div key={currentStep.id} className="space-y-5 animate-editorial-enter">
+              <div
+                key={currentStep.id}
+                className="space-y-5 animate-editorial-enter"
+              >
                 {/* Multiple Choice */}
                 {currentStep.kind === "multiple_choice" && (
                   <>
@@ -397,7 +604,8 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
                       </h2>
                     </div>
 
-                    {(currentStep.arabicPrompt || currentStep.showAudioControls) && (
+                    {(currentStep.arabicPrompt ||
+                      currentStep.showAudioControls) && (
                       <div className="editorial-card p-5 flex flex-col items-center gap-3.5 text-center">
                         {currentStep.arabicPrompt && (
                           <p
@@ -407,38 +615,39 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
                             {currentStep.arabicPrompt}
                           </p>
                         )}
-                        {currentStep.showAudioControls && currentStep.audioText && (
-                          <div className="flex flex-wrap justify-center gap-2">
-                            <button
-                              type="button"
-                              onClick={() =>
-                                playArabicAudio({
-                                  text: currentStep.audioText!,
-                                  slow: false,
-                                  muted: progress.audioMuted,
-                                })
-                              }
-                              className="btn-primary px-4 py-2 text-xs sm:text-sm inline-flex items-center gap-1.5"
-                            >
-                              <Volume2 className="w-4 h-4" />
-                              <span>Normal (1x)</span>
-                            </button>
-                            <button
-                              type="button"
-                              onClick={() =>
-                                playArabicAudio({
-                                  text: currentStep.audioText!,
-                                  slow: true,
-                                  muted: progress.audioMuted,
-                                })
-                              }
-                              className="btn-secondary px-3.5 py-2 text-xs sm:text-sm inline-flex items-center gap-1.5"
-                            >
-                              <Turtle className="w-4 h-4 text-[#1b4332]" />
-                              <span>Lambat (0.75x)</span>
-                            </button>
-                          </div>
-                        )}
+                        {currentStep.showAudioControls &&
+                          currentStep.audioText && (
+                            <div className="flex flex-wrap justify-center gap-2">
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  playArabicAudio({
+                                    text: currentStep.audioText!,
+                                    slow: false,
+                                    muted: progress.audioMuted,
+                                  })
+                                }
+                                className="btn-primary px-4 py-2 text-xs sm:text-sm inline-flex items-center gap-1.5"
+                              >
+                                <Volume2 className="w-4 h-4" />
+                                <span>Normal (1x)</span>
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  playArabicAudio({
+                                    text: currentStep.audioText!,
+                                    slow: true,
+                                    muted: progress.audioMuted,
+                                  })
+                                }
+                                className="btn-secondary px-3.5 py-2 text-xs sm:text-sm inline-flex items-center gap-1.5"
+                              >
+                                <Turtle className="w-4 h-4 text-[#1b4332]" />
+                                <span>Lambat (0.75x)</span>
+                              </button>
+                            </div>
+                          )}
                       </div>
                     )}
 
@@ -447,7 +656,8 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
                         const sel = selectedOptionId === opt.id;
                         let st: "correct" | "wrong" | undefined;
                         if (feedback.status !== "idle") {
-                          if (opt.id === currentStep.correctOptionId) st = "correct";
+                          if (opt.id === currentStep.correctOptionId)
+                            st = "correct";
                           else if (sel) st = "wrong";
                         }
                         return (
@@ -632,10 +842,15 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
                             disabled={used || feedback.status !== "idle"}
                             onClick={() => {
                               playTapSound(progress.audioMuted);
-                              setSelectedWordIndices((prev) => [...prev, poolIdx]);
+                              setSelectedWordIndices((prev) => [
+                                ...prev,
+                                poolIdx,
+                              ]);
                             }}
                             className={`choice-tile px-3.5 py-1.5 font-arabic-compact text-xl font-bold ${
-                              used ? "opacity-25 cursor-default" : "text-[#1f2421]"
+                              used
+                                ? "opacity-25 cursor-default"
+                                : "text-[#1f2421]"
                             }`}
                           >
                             {tok}
@@ -664,7 +879,7 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
 
         {/* Sticky Modal Footer Action / Feedback */}
         {!finished && (
-          <div className="shrink-0">
+          <div className="no-print shrink-0">
             {feedback.status === "idle" ? (
               <div className="px-4 sm:px-6 py-4 bg-[#f6f1e6] border-t-[1.5px] border-[#d6ccb8] flex items-center justify-between gap-3">
                 <p className="text-xs text-[#5c6660] hidden sm:block">
@@ -732,7 +947,9 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
                     feedback.status === "correct" ? "btn-primary" : "btn-danger"
                   }`}
                 >
-                  {stepIdx + 1 < exam.steps.length ? "Lanjutkan" : "Lihat Hasil"}
+                  {stepIdx + 1 < exam.steps.length
+                    ? "Lanjutkan"
+                    : "Lihat Hasil"}
                 </button>
               </div>
             )}
@@ -742,3 +959,6 @@ export function Checkpoint1Modal({ exam, onClose }: Checkpoint1ModalProps) {
     </div>
   );
 }
+
+/** Backwards-compatible export alias */
+export const Checkpoint1Modal = CheckpointExamModal;

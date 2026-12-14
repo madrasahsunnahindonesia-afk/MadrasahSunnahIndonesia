@@ -78,6 +78,19 @@ export function InteractiveStoryView({
         </div>
       </div>
 
+      {/* Partial Harakat Transition Notice (e.g., Unit 14) */}
+      {step.partialHarakatNote && (
+        <div
+          id="partial-harakat-banner"
+          className="p-3.5 rounded-2xl bg-[#eaf3ee] border-[1.5px] border-[#1b4332] flex items-start gap-2.5 text-xs sm:text-sm text-[#122e22]"
+        >
+          <span className="px-2 py-0.5 rounded-md bg-[#1b4332] text-[#fcfaf5] text-[10px] font-bold uppercase tracking-wider shrink-0 mt-0.5">
+            Harakat Parsial
+          </span>
+          <p className="leading-relaxed">{step.partialHarakatNote}</p>
+        </div>
+      )}
+
       {/* Word Inspection Bar (Appears when any Arabic word is clicked) */}
       <div
         id="story-word-popover"

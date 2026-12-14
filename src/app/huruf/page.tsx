@@ -399,20 +399,29 @@ export default function HurufPage() {
           </div>
         )}
 
-        {/* TAB 3: LEVEL B1-B2 TA'BIR EDITOR */}
+        {/* TAB 3: UNIT 14 & LEVEL B1-B2 TA'BIR EDITOR */}
         {activeTab === "b1b2" && (
           <div className="animate-editorial-enter">
             <TabirEditor
               level="B1"
-              topicArabic="التَّعَارُفُ وَالْحَيَاةُ الْجَامِعِيَّةُ"
-              prompt="Tulis paragraf pendek (2–4 kalimat) memperkenalkan diri, asal negara, dan aktivitas harian Anda:"
+              badge="Ta'bir Bebas · Unit 14 & Level B1–B2"
+              topicArabic="خُطَّتِي فِي الْعُطْلَةِ وَالدِّرَاسَةِ"
+              prompt="Tulis 3 kalimat pendek Bahasa Arab tentang rencana liburan atau aktivitas belajar Anda:"
               guidelines={[
-                "Gunakan minimal 8 kata Bahasa Arab Fusha yang jelas.",
-                "Sertakan ungkapan salam pembuka dan kata sambung (وَ / ثُمَّ / أَيْضًا).",
-                "Klik tombol Koreksi untuk menguji endpoint API /api/kitabah/review (Imla', I'rab, Uslub).",
+                "Tulis minimal 3 kalimat pendek (minimal 9 kata Arab Fusha).",
+                "Gunakan kata sambung (وَ / ثُمَّ) atau penanda waktu (أَمْسِ / الْيَوْمَ / سَـ / سَوْفَ).",
+                "Klik tombol Periksa Tulisan untuk koreksi Imla', Nahwu-Sharf, dan Saran Fusha via /api/check-tabir.",
               ]}
-              minWords={8}
-              sampleReference="السَّلَامُ عَلَيْكُمْ، اِسْمِي خَالِدٌ وَأَنَا إِنْدُونِيسِيٌّ. أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا، ثُمَّ أَقْرَأُ الْكِتَابَ مَسَاءً أَيْضًا."
+              minWords={9}
+              minSentences={3}
+              promptHints={[
+                { arabic: "السَّلَامُ عَلَيْكُمْ، اِسْمِي خَالِدٌ", meaning: "Salam, nama saya Khalid" },
+                { arabic: "سَأُسَافِرُ فِي الْعُطْلَةِ", meaning: "Saya akan bepergian saat liburan" },
+                { arabic: "أَقْرَأُ الْكِتَابَ مَسَاءً", meaning: "Saya membaca buku di malam hari" },
+              ]}
+              targetKeywords={["العطلة", "سأسافر", "أقرأ", "المدرسة", "أسرتي"]}
+              audioMuted={progress.audioMuted}
+              sampleReference="السَّلَامُ عَلَيْكُمْ، اِسْمِي خَالِدٌ وَأَنَا إِنْدُونِيسِيٌّ. أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا، ثُمَّ أَقْرَأُ الْكِتَابَ مَسَاءً. وَسَأُسَافِرُ مَعَ أُسْرَتِي فِي الْعُطْلَةِ الْقَادِمَةِ."
             />
           </div>
         )}

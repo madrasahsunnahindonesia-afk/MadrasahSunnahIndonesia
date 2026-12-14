@@ -13,6 +13,7 @@ import {
   computeNextStreak,
   getProgressSnapshot,
   getServerProgressSnapshot,
+  sanitizeProgressState,
   subscribeProgress,
   upsertWeakWord,
   writeProgressSnapshot,
@@ -21,6 +22,7 @@ import {
 interface ProgressContextValue {
   progress: UserProgressState;
   hydrated: boolean;
+  isSectionUnlocked: (sectionId: number) => boolean;
   isUnitUnlocked: (unitId: string) => boolean;
   isUnitCompleted: (unitId: string) => boolean;
   isNodeCompleted: (nodeId: string) => boolean;
@@ -44,6 +46,7 @@ interface ProgressContextValue {
     badgeTitle: string;
     badgeArabic: string;
     unlockNextUnitId?: string;
+    unlockNextSectionId?: number;
   }) => void;
   recordMistake: (seed: WeakWordSeed) => void;
   markWeakWordMastered: (weakWordId: string) => void;
@@ -53,6 +56,7 @@ interface ProgressContextValue {
   toggleAudioMute: () => void;
   toggleAdminPreview: () => void;
   setActiveSectionId: (sectionId: number) => void;
+  importProgressJson: (rawJson: string) => { ok: boolean; message: string };
   resetProgress: () => void;
 }
 
@@ -79,6 +83,18 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       writeProgressSnapshot(next);
     },
     []
+  );
+
+  const isSectionUnlocked = useCallback(
+    (sectionId: number) => {
+      if (sectionId === 1) return true;
+      if (progress.unlockedSections.includes(sectionId)) return true;
+      if (sectionId === 2 && Boolean(progress.completedCheckpoints["cp02"])) {
+        return true;
+      }
+      return false;
+    },
+    [progress.unlockedSections, progress.completedCheckpoints]
   );
 
   const isUnitUnlocked = useCallback(
@@ -202,6 +218,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       badgeTitle,
       badgeArabic,
       unlockNextUnitId,
+      unlockNextSectionId,
     }: {
       checkpointId: string;
       xpEarned: number;
@@ -210,6 +227,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       badgeTitle: string;
       badgeArabic: string;
       unlockNextUnitId?: string;
+      unlockNextSectionId?: number;
     }) => {
       persist((prev) => {
         const existing = prev.completedCheckpoints[checkpointId];
@@ -221,6 +239,12 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           unlockNextUnitId && !prev.unlockedUnits.includes(unlockNextUnitId)
             ? [...prev.unlockedUnits, unlockNextUnitId]
             : prev.unlockedUnits;
+
+        const nextUnlockedSections =
+          unlockNextSectionId &&
+          !prev.unlockedSections.includes(unlockNextSectionId)
+            ? [...prev.unlockedSections, unlockNextSectionId]
+            : prev.unlockedSections;
 
         const alreadyHasBadge = prev.earnedBadges.some((b) => b.id === badgeId);
         const nextBadges = alreadyHasBadge
@@ -246,6 +270,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           streak: nextStreak.streak,
           lastActivityDate: nextStreak.lastActivityDate,
           unlockedUnits: nextUnlockedUnits,
+          unlockedSections: nextUnlockedSections,
           earnedBadges: nextBadges,
           completedCheckpoints: {
             ...prev.completedCheckpoints,
@@ -343,6 +368,30 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     [persist]
   );
 
+  const importProgressJson = useCallback((rawJson: string) => {
+    try {
+      const parsed = JSON.parse(rawJson) as unknown;
+      const sanitized = sanitizeProgressState(parsed);
+      if (!sanitized) {
+        return {
+          ok: false,
+          message:
+            "Format berkas JSON tidak dikenali sebagai cadangan progres Lisan.",
+        };
+      }
+      writeProgressSnapshot(sanitized);
+      return {
+        ok: true,
+        message: `Progres berhasil dipulihkan (${sanitized.xp} XP · ${Object.keys(sanitized.completedNodes).length} Node selesai).`,
+      };
+    } catch {
+      return {
+        ok: false,
+        message: "Berkas JSON rusak atau tidak dapat dibaca.",
+      };
+    }
+  }, []);
+
   const resetProgress = useCallback(() => {
     clearProgressSnapshot();
   }, []);
@@ -351,6 +400,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     () => ({
       progress,
       hydrated,
+      isSectionUnlocked,
       isUnitUnlocked,
       isUnitCompleted,
       isNodeCompleted,
@@ -369,11 +419,13 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       toggleAudioMute,
       toggleAdminPreview,
       setActiveSectionId,
+      importProgressJson,
       resetProgress,
     }),
     [
       progress,
       hydrated,
+      isSectionUnlocked,
       isUnitUnlocked,
       isUnitCompleted,
       isNodeCompleted,
@@ -392,6 +444,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       toggleAudioMute,
       toggleAdminPreview,
       setActiveSectionId,
+      importProgressJson,
       resetProgress,
     ]
   );

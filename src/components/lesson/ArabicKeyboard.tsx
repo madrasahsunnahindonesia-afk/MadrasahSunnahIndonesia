@@ -29,10 +29,19 @@ export interface ArabicKeyboardProps {
   audioUrl?: string;
   indonesianHint?: string;
   hideHints?: boolean;
+  hideInput?: boolean;
+  showPunctuation?: boolean;
   audioMuted?: boolean;
   disabled?: boolean;
   inputId?: string;
 }
+
+const PUNCTUATION_KEYS = [
+  { char: ".", label: "Titik" },
+  { char: "،", label: "Koma Arab" },
+  { char: "؟", label: "Tanya Arab" },
+  { char: "\n", label: "Baris Baru" },
+];
 
 /**
  * Reusable on-screen Arabic Keyboard component with full Hijaiyah letters,
@@ -45,6 +54,8 @@ export function ArabicKeyboard({
   audioUrl,
   indonesianHint,
   hideHints = false,
+  hideInput = false,
+  showPunctuation = false,
   audioMuted = false,
   disabled = false,
   inputId = "arabic-imla-input",
@@ -109,29 +120,31 @@ export function ArabicKeyboard({
       )}
 
       {/* RTL Input Display */}
-      <div className="editorial-card p-4 bg-[#ffffff]">
-        <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-          <label
-            htmlFor={inputId}
-            className="text-[11px] font-bold uppercase tracking-wider text-[#5c6660]"
-          >
-            Ketik Jawaban Arab (Keyboard Virtual / Fisik)
-          </label>
-          <span className="text-[11px] text-[#5c6660]">
-            Harakat opsional · Ejaan tetap dinilai
-          </span>
+      {!hideInput && (
+        <div className="editorial-card p-4 bg-[#ffffff]">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+            <label
+              htmlFor={inputId}
+              className="text-[11px] font-bold uppercase tracking-wider text-[#5c6660]"
+            >
+              Ketik Jawaban Arab (Keyboard Virtual / Fisik)
+            </label>
+            <span className="text-[11px] text-[#5c6660]">
+              Harakat opsional · Ejaan tetap dinilai
+            </span>
+          </div>
+          <input
+            id={inputId}
+            type="text"
+            dir="rtl"
+            disabled={disabled}
+            value={value}
+            onChange={(e) => onChange(e.target.value)}
+            placeholder="اُكْتُبْ هُنَا..."
+            className="w-full font-arabic-compact text-2xl sm:text-3xl font-bold text-[#1b4332] bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] focus:border-[#1b4332] focus:outline-none rounded-xl px-4 py-3 text-right"
+          />
         </div>
-        <input
-          id={inputId}
-          type="text"
-          dir="rtl"
-          disabled={disabled}
-          value={value}
-          onChange={(e) => onChange(e.target.value)}
-          placeholder="اُكْتُبْ هُنَا..."
-          className="w-full font-arabic-compact text-2xl sm:text-3xl font-bold text-[#1b4332] bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] focus:border-[#1b4332] focus:outline-none rounded-xl px-4 py-3 text-right"
-        />
-      </div>
+      )}
 
       {/* On-Screen Virtual Arabic Keyboard */}
       <div
@@ -174,6 +187,23 @@ export function ArabicKeyboard({
             ))}
           </div>
         ))}
+
+        {/* Optional Punctuation Row for Ta'bir Composition */}
+        {showPunctuation && (
+          <div className="flex flex-wrap items-center justify-center gap-1.5 pt-0.5">
+            {PUNCTUATION_KEYS.map((pk) => (
+              <button
+                key={pk.label}
+                type="button"
+                disabled={disabled}
+                onClick={() => appendChar(pk.char)}
+                className="px-3 h-8 rounded-lg bg-[#eaf3ee] border border-[#a8c9b8] text-xs font-bold text-[#1b4332] hover:bg-[#ffffff] cursor-pointer disabled:opacity-50"
+              >
+                {pk.char === "\n" ? "↵ Baris Baru" : `${pk.char} ${pk.label}`}
+              </button>
+            ))}
+          </div>
+        )}
 
         {/* Space + Backspace + Clear */}
         <div className="flex items-center justify-center gap-2 pt-1">

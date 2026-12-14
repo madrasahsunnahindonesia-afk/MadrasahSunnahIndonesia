@@ -290,3 +290,25 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #bfb299;
 }
+
+/* Clean Editorial Print Stylesheet for Section 1 (Level A1) Graduation Summary */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1f2421 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-certificate-sheet {
+    position: static !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: 2px solid #1b4332 !important;
+    background: #fcfaf5 !important;
+    padding: 24px !important;
+    box-shadow: none !important;
+  }
+}

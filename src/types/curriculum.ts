@@ -231,10 +231,18 @@ export interface TypingImlaStep {
 export interface TabirEditorStep {
   kind: "tabir_editor";
   id: string;
+  badge?: string;
+  level?: CefrLevel;
   prompt: string;
   topicArabic: string;
   guidelines: string[];
   minWords: number;
+  minSentences?: number;
+  promptHints?: Array<{
+    arabic: string;
+    meaning: string;
+  }>;
+  targetKeywords?: string[];
   sampleReference: string;
   grammarNote: string;
 }
@@ -261,6 +269,7 @@ export interface InteractiveStoryStep {
   arabicTitle: string;
   posterImage: string;
   contextNote: string;
+  partialHarakatNote?: string;
   paragraphs: StoryParagraph[];
   comprehensionQuestion: {
     prompt: string;
@@ -363,7 +372,10 @@ export interface CheckpointExamContent {
   badgeId: string;
   badgeTitle: string;
   badgeArabic: string;
-  unlocksUnitId: string;
+  unlocksUnitId?: string;
+  unlocksSectionId?: number;
+  isSectionGraduation?: boolean;
+  estimatedVocabMastered?: number;
   steps: LessonStep[];
 }
 
@@ -421,6 +433,7 @@ export interface UserProgressState {
   >;
   earnedBadges: EarnedBadgeRecord[];
   unlockedUnits: string[];
+  unlockedSections: number[];
   weakWords: WeakWordRecord[];
   audioMuted: boolean;
   adminPreviewMode: boolean;

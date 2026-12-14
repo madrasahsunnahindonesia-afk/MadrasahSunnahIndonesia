@@ -1,0 +1,714 @@
+{
+  "unitId": "u10",
+  "unitNumber": 10,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الدِّرَاسَةُ وَالْمَوَادُّ",
+  "indonesianTitle": "Pelajaran & Jadwal",
+  "guidebook": {
+    "unitId": "u10",
+    "arabicTitle": "الدِّرَاسَةُ وَالْمَوَادُّ",
+    "indonesianTitle": "Panduan Unit 10 · Pelajaran & Jadwal",
+    "overview": "Unit 10 membahas mata pelajaran (Bahasa Arab, Sejarah, Matematika) serta membedakan dua struktur frasa inti Bahasa Arab: Na'at–Man'ut (kata benda + sifat) dan Idhofah dua isim (frasa kepemilikan/sandaran).",
+    "phrases": [
+      {
+        "arabic": "كِتَابٌ جَدِيدٌ",
+        "transliteration": "Kitābun jadīdun",
+        "indonesian": "Buku yang baru",
+        "usage": "Na'at–Man'ut: keduanya Nakirah, Mudzakkar, & Dammah"
+      },
+      {
+        "arabic": "مَادَّةٌ مُفِيدَةٌ",
+        "transliteration": "Māddatun mufīdatun",
+        "indonesian": "Mata pelajaran yang bermanfaat",
+        "usage": "Na'at–Man'ut: keduanya Mu'annats (ber-ة)"
+      },
+      {
+        "arabic": "كِتَابُ الطَّالِبِ",
+        "transliteration": "Kitābuth-thālibi",
+        "indonesian": "Bukunya pelajar / buku siswa",
+        "usage": "Idhofah: kata 1 tanpa الـ & tanwin; kata 2 kasrah"
+      },
+      {
+        "arabic": "قَلَمُ الْأُسْتَاذِ",
+        "transliteration": "Qalamul-ustādzi",
+        "indonesian": "Pena milik ustadz",
+        "usage": "Idhofah dua isim"
+      },
+      {
+        "arabic": "جَدْوَلُ الدُّرُوسِ",
+        "transliteration": "Jadwalud-durūsi",
+        "indonesian": "Jadwal pelajaran",
+        "usage": "جَدْوَلُ (mudhaf) + الدُّرُوسِ (mudhaf ilaih kasrah)"
+      },
+      {
+        "arabic": "مَادَّةُ التَّارِيخِ وَالرِّيَاضِيَّاتِ",
+        "transliteration": "Māddatut-tārīkhi war-riyādhiyyāti",
+        "indonesian": "Mata pelajaran sejarah dan matematika",
+        "usage": "التَّارِيخُ = sejarah; الرِّيَاضِيَّاتُ = matematika"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Na'at–Man'ut (كِتَابٌ جَدِيدٌ) vs Idhofah (كِتَابُ الطَّالِبِ)",
+      "explanation": "Pada Na'at–Man'ut (benda + sifat), sifat selalu menyamai benda yang disifati dalam 4 hal (gender, ma'rifah/nakirah, jumlah, dan harakat akhir): كِتَابٌ جَدِيدٌ atau الْكِتَابُ الْجَدِيدُ. Pada Idhofah (benda 1 milik benda 2), kata pertama (mudhaf) TIDAK boleh memakai الـ dan TIDAK bertanwin, sedangkan kata kedua (mudhaf ilaih) selalu berharakat kasrah: كِتَابُ الطَّالِبِ.",
+      "colLeftHeader": "Na'at–Man'ut (Sifat)",
+      "colRightHeader": "Idhofah (Kepemilikan)",
+      "rows": [
+        {
+          "label": "Buku",
+          "masculine": "كِتَابٌ جَدِيدٌ",
+          "masculineMeaning": "buku yang baru",
+          "feminine": "كِتَابُ الطَّالِبِ",
+          "feminineMeaning": "buku milik pelajar"
+        },
+        {
+          "label": "Pelajaran",
+          "masculine": "دَرْسٌ سَهْلٌ",
+          "masculineMeaning": "pelajaran yang mudah",
+          "feminine": "دَرْسُ التَّارِيخِ",
+          "feminineMeaning": "pelajaran sejarah"
+        },
+        {
+          "label": "Mata Pelajaran",
+          "masculine": "مَادَّةٌ مُفِيدَةٌ",
+          "masculineMeaning": "pelajaran bermanfaat",
+          "feminine": "جَدْوَلُ الدُّرُوسِ",
+          "feminineMeaning": "jadwal pelajaran"
+        }
+      ],
+      "memoryTip": "Ciri kilat Idhofah: kata pertama polos (tanpa الـ dan tanpa tanwin, mis. كِتَابُ) + kata kedua kasrah (الطَّالِبِ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 10",
+      "letters": ["كِتَابٌ جَدِيدٌ", "كِتَابُ الطَّالِبِ", "دَرْسٌ سَهْلٌ", "قَلَمُ الْأُسْتَاذِ"],
+      "joinExample": "Na'at (كِتَابٌ جَدِيدٌ) vs Idhofah (كِتَابُ الطَّالِبِ)",
+      "note": "Perhatikan perbedaan tanwin pada Na'at (كِتَابٌ) vs dammah tunggal pada Idhofah (كِتَابُ)."
+    },
+    "culturalNote": "Nama-nama mata pelajaran seperti اللُّغَةُ الْعَرَبِيَّةُ (Bahasa Arab), التَّارِيخُ (Sejarah), dan الرِّيَاضِيَّاتُ (Matematika) sering digabung dalam idhofah مَادَّةُ ... (mata pelajaran ...)."
+  },
+  "nodes": [
+    {
+      "id": "u10-n1",
+      "unitId": "u10",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Jadwal Pelajaran",
+      "arabicTitle": "الِاسْتِمَاعُ: جَدْوَلُ الدُّرُوسِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan Khalid & Khaulah memeriksa jadwal pelajaran di perpustakaan + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u10-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Menyusun Jadwal Mata Pelajaran",
+          "subtitle": "Perhatikan frasa Na'at–Man'ut (كِتَابٌ جَدِيدٌ) dan Idhofah (كِتَابُ الطَّالِبِ).",
+          "posterImage": "/images/unit10-dirasah.jpg",
+          "durationLabel": "0:47",
+          "dialogLines": [
+            {
+              "id": "u10d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "هٰذَا جَدْوَلُ الدُّرُوسِ! عِنْدَنَا مَادَّةُ التَّارِيخِ الْيَوْمَ.",
+              "transliteration": "Hādzā jadwalud-durūsi! 'Indanā māddatut-tārīkhil-yauma.",
+              "indonesian": "Ini jadwal pelajarannya! Kita ada mata pelajaran sejarah hari ini.",
+              "durationSec": 5,
+              "highlightToken": "جَدْوَلُ الدُّرُوسِ"
+            },
+            {
+              "id": "u10d2",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "التَّارِيخُ مَادَّةٌ مُفِيدَةٌ! وَهَلْ عِنْدَكَ كِتَابُ الطَّالِبِ؟",
+              "transliteration": "At-tārīkhu māddatun mufīdatun! Wa hal 'indaka kitābuth-thālibi?",
+              "indonesian": "Sejarah mata pelajaran yang bermanfaat! Apakah kamu punya buku siswa?",
+              "durationSec": 5,
+              "highlightToken": "كِتَابُ الطَّالِبِ"
+            },
+            {
+              "id": "u10d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "نَعَمْ، هٰذَا كِتَابٌ جَدِيدٌ، وَذٰلِكَ قَلَمُ الْأُسْتَاذِ عَلَى الْمَكْتَبِ.",
+              "transliteration": "Na'am, hādzā kitābun jadīdun, wa dzālika qalamul-ustādzi 'alal-maktabi.",
+              "indonesian": "Ya, ini buku baru, dan itu pena ustadz di atas meja.",
+              "durationSec": 5,
+              "highlightToken": "كِتَابٌ جَدِيدٌ"
+            },
+            {
+              "id": "u10d4",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "دَرْسُ اللُّغَةِ الْعَرَبِيَّةِ سَهْلٌ وَجَمِيلٌ، أَمَّا الرِّيَاضِيَّاتُ فَمُهِمَّةٌ أَيْضًا.",
+              "transliteration": "Darsul-lughatil-'arabiyyati sahlun wa jamīlun, ammar-riyādhiyyātu famuhimmatun aidhan.",
+              "indonesian": "Pelajaran Bahasa Arab mudah dan indah, adapun matematika juga penting.",
+              "durationSec": 6
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa arti dari frasa idhofah جَدْوَلُ الدُّرُوسِ?",
+          "arabicPrompt": "جَدْوَلُ الدُّرُوسِ",
+          "audioText": "جَدْوَلُ الدُّرُوسِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jadwal pelajaran" },
+            { "id": "b", "label": "Buku baru" },
+            { "id": "c", "label": "Pena guru" },
+            { "id": "d", "label": "Ruang kelas" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "جَدْوَلُ (jadwal, mudhaf) + الدُّرُوسِ (pelajaran-pelajaran, mudhaf ilaih kasrah).",
+          "weakWordRef": {
+            "id": "ww-u10-jadwal",
+            "unitId": "u10",
+            "arabic": "جَدْوَلُ الدُّرُوسِ",
+            "transliteration": "Jadwalud-durūsi",
+            "meaning": "Jadwal pelajaran",
+            "grammarNote": "Susunan idhofah: kata pertama tanpa الـ dan tanwin, kata kedua kasrah.",
+            "distractorMeanings": ["Buku yang baru", "Pelajaran yang mudah", "Kamar tidur"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Mata pelajaran apa yang disebut Khaulah 'مَادَّةٌ مُفِيدَةٌ' (mata pelajaran bermanfaat)?",
+          "audioText": "التَّارِيخُ مَادَّةٌ مُفِيدَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sejarah (التَّارِيخُ)" },
+            { "id": "b", "label": "Matematika (الرِّيَاضِيَّاتُ)" },
+            { "id": "c", "label": "Geografi" },
+            { "id": "d", "label": "Olahraga" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "التَّارِيخُ = sejarah; مُفِيدَةٌ = bermanfaat (mu'annats mengikuti مَادَّةٌ)."
+        }
+      ]
+    },
+    {
+      "id": "u10-n2",
+      "unitId": "u10",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْمَوَادُّ الدِّرَاسِيَّةُ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata studi & jadwal lalu susun frasa Na'at–Man'ut dan Idhofah RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "كِتَابُ الطَّالِبِ",
+          "audioText": "كِتَابُ الطَّالِبِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Buku milik pelajar / buku siswa" },
+            { "id": "b", "label": "Buku yang baru" },
+            { "id": "c", "label": "Pena ustadz" },
+            { "id": "d", "label": "Pelajar itu rajin" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كِتَابُ الطَّالِبِ adalah idhofah dua isim.",
+          "weakWordRef": {
+            "id": "ww-u10-kitab-talib",
+            "unitId": "u10",
+            "arabic": "كِتَابُ الطَّالِبِ",
+            "transliteration": "Kitābuth-thālibi",
+            "meaning": "Buku milik pelajar",
+            "grammarNote": "Mudhaf (كِتَابُ) tanpa tanwin & tanpa الـ, mudhaf ilaih (الطَّالِبِ) kasrah.",
+            "distractorMeanings": ["Buku yang baru", "Pelajaran yang mudah", "Jadwal ujian"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u10-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Frasa RTL · 2/6",
+          "prompt": "Susun frasa Na'at–Man'ut berikut dari kanan ke kiri:",
+          "sourceSentence": "Ini adalah buku yang baru.",
+          "audioText": "هٰذَا كِتَابٌ جَدِيدٌ",
+          "correctTokens": ["هٰذَا", "كِتَابٌ", "جَدِيدٌ"],
+          "distractorTokens": ["جَدِيدَةٌ", "الْجَدِيدُ", "كِتَابُ"],
+          "grammarNote": "كِتَابٌ جَدِيدٌ sama-sama Nakirah (tanwin) dan Mudzakkar."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari دَرْسٌ سَهْلٌ?",
+          "arabicPrompt": "دَرْسٌ سَهْلٌ",
+          "audioText": "دَرْسٌ سَهْلٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pelajaran yang mudah" },
+            { "id": "b", "label": "Pelajaran yang sulit" },
+            { "id": "c", "label": "Sekolah yang besar" },
+            { "id": "d", "label": "Buku catatan guru" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَهْلٌ = mudah (lawannya صَعْبٌ = sulit)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u10-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Frasa RTL · 4/6",
+          "prompt": "Susun frasa Idhofah berikut:",
+          "sourceSentence": "Itu pena ustadz.",
+          "audioText": "ذٰلِكَ قَلَمُ الْأُسْتَاذِ",
+          "correctTokens": ["ذٰلِكَ", "قَلَمُ", "الْأُسْتَاذِ"],
+          "distractorTokens": ["قَلَمٌ", "الْأُسْتَاذُ", "تِلْكَ"],
+          "grammarNote": "قَلَمُ (tanpa tanwin) + الْأُسْتَاذِ (kasrah) membentuk idhofah."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih arti yang tepat untuk الرِّيَاضِيَّاتُ:",
+          "arabicPrompt": "الرِّيَاضِيَّاتُ",
+          "audioText": "الرِّيَاضِيَّاتُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Matematika" },
+            { "id": "b", "label": "Sejarah" },
+            { "id": "c", "label": "Bahasa Arab" },
+            { "id": "d", "label": "Perpustakaan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الرِّيَاضِيَّاتُ berarti ilmu matematika."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u10-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Ini mata pelajaran yang bermanfaat.",
+          "audioText": "هٰذِهِ مَادَّةٌ مُفِيدَةٌ",
+          "correctTokens": ["هٰذِهِ", "مَادَّةٌ", "مُفِيدَةٌ"],
+          "distractorTokens": ["هٰذَا", "مُفِيدٌ", "الْمَادَّةُ"],
+          "grammarNote": "مَادَّةٌ مُفِيدَةٌ selaras mu'annats dan nakirah."
+        }
+      ]
+    },
+    {
+      "id": "u10-n3",
+      "unitId": "u10",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: النَّعْتُ وَالْإِضَافَةُ",
+      "maharahLabel": "Kaidah Mikro (Nahwu)",
+      "shortDescription": "Bedah tuntas perbedaan Na'at–Man'ut (كِتَابٌ جَدِيدٌ) vs Idhofah (كِتَابُ الطَّالِبِ).",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u10-n3-s1",
+          "badge": "Kaidah Mikro #2 · Nahwu",
+          "title": "Na'at–Man'ut vs Idhofah Dua Isim",
+          "arabicTitle": "كِتَابٌ جَدِيدٌ · كِتَابُ الطَّالِبِ",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u10g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "النَّعْتُ يَتْبَعُ الْمَنْعُوتَ فِي كُلِّ شَيْءٍ: كِتَابٌ جَدِيدٌ، مَادَّةٌ مُفِيدَةٌ.",
+              "transliteration": "An-na'tu yatba'ul-man'ūta fī kulli syai'in: kitābun jadīdun, māddatun mufīdatun.",
+              "indonesian": "Na'at (sifat) selalu mengikuti Man'ut (benda) dalam gender, ma'rifah/nakirah, dan harakat.",
+              "durationSec": 5
+            },
+            {
+              "id": "u10g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "أَمَّا الْإِضَافَةُ: الْأَوَّلُ بِلَا (الْـ) وَبِلَا تَنْوِينٍ، وَالثَّانِي مَجْرُورٌ: كِتَابُ الطَّالِبِ.",
+              "transliteration": "Ammal-idhāfatu: al-awwalu bilā (al-) wa bilā tanwīnin, wats-tsānī majrūrun: kitābuth-thālibi.",
+              "indonesian": "Adapun Idhofah: kata pertama tanpa الـ & tanwin, kata kedua kasrah: كِتَابُ الطَّالِبِ.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 10",
+          "ruleSummary": "Na'at–Man'ut menyamakan bentuk kedua kata (كِتَابٌ جَدِيدٌ), sedangkan Idhofah menyandarkan benda pertama (polos tanpa الـ/tanwin) kepada benda kedua yang berkasrah (كِتَابُ الطَّالِبِ).",
+          "colLeftHeader": "Na'at–Man'ut (Sifat)",
+          "colRightHeader": "Idhofah (Milik/Sandaran)",
+          "comparisons": [
+            {
+              "label": "Buku",
+              "masculine": "كِتَابٌ جَدِيدٌ",
+              "masculineMeaning": "buku yang baru",
+              "feminine": "كِتَابُ الطَّالِبِ",
+              "feminineMeaning": "buku siswa"
+            },
+            {
+              "label": "Pena",
+              "masculine": "قَلَمٌ جَمِيلٌ",
+              "masculineMeaning": "pena yang bagus",
+              "feminine": "قَلَمُ الْأُسْتَاذِ",
+              "feminineMeaning": "pena ustadz"
+            },
+            {
+              "label": "Pelajaran",
+              "masculine": "دَرْسٌ سَهْلٌ",
+              "masculineMeaning": "pelajaran mudah",
+              "feminine": "دَرْسُ التَّارِيخِ",
+              "feminineMeaning": "pelajaran sejarah"
+            }
+          ],
+          "keyTakeaway": "Trik cepat membedakan: كِتَابٌ جَدِيدٌ (sama-sama tanwin = sifat) vs كِتَابُ الطَّالِبِ (polos + kasrah = idhofah)!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Manakah struktur IDHOFAH ('ruang kepala sekolah') yang benar?",
+          "options": [
+            { "id": "a", "label": "Mudhaf polos + kasrah", "arabic": "غُرْفَةُ الْمُدِيرِ" },
+            { "id": "b", "label": "Mudhaf bertanwin", "arabic": "غُرْفَةٌ الْمُدِيرِ" },
+            { "id": "c", "label": "Mudhaf pakai الْـ", "arabic": "الْغُرْفَةُ الْمُدِيرِ" },
+            { "id": "d", "label": "Kata kedua dammah", "arabic": "غُرْفَةُ الْمُدِيرُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غُرْفَةُ (tanpa الـ & tanpa tanwin) + الْمُدِيرِ (kasrah) adalah syarat wajib Idhofah."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Pilih Na'at–Man'ut Ma'rifah yang tepat untuk 'buku yang baru itu':",
+          "options": [
+            { "id": "a", "label": "Keduanya ber-الْـ", "arabic": "الْكِتَابُ الْجَدِيدُ" },
+            { "id": "b", "label": "Hanya kata 1 ber-الْـ", "arabic": "الْكِتَابُ جَدِيدٌ" },
+            { "id": "c", "label": "Tidak selaras gender", "arabic": "الْكِتَابُ الْجَدِيدَةُ" },
+            { "id": "d", "label": "Idhofah", "arabic": "كِتَابُ الْجَدِيدِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْكِتَابُ الْجَدِيدُ = frasa 'buku yang baru itu' (sedangkan الْكِتَابُ جَدِيدٌ adalah kalimat lengkap 'Buku itu baru')."
+        }
+      ]
+    },
+    {
+      "id": "u10-n4",
+      "unitId": "u10",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Na'at & Idhofah)",
+      "shortDescription": "Bedakan dan terapkan Na'at–Man'ut vs Idhofah dalam 4 soal penerapan.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Frasa «مَادَّةٌ مُفِيدَةٌ» termasuk pola apa?",
+          "options": [
+            { "id": "a", "label": "Na'at–Man'ut (kata benda + sifat)" },
+            { "id": "b", "label": "Idhofah (kepemilikan dua isim)" },
+            { "id": "c", "label": "Fi'il Amr (kata perintah)" },
+            { "id": "d", "label": "Kalimat Nafi (negatif)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُفِيدَةٌ menyifati مَادَّةٌ dan keduanya sama-sama mu'annats bertanwin."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Lengkapi frasa Idhofah «دَرْسُ _____» (pelajaran sejarah):",
+          "options": [
+            { "id": "a", "label": "Kasrah", "arabic": "التَّارِيخِ" },
+            { "id": "b", "label": "Dammah", "arabic": "التَّارِيخُ" },
+            { "id": "c", "label": "Fathah", "arabic": "التَّارِيخَ" },
+            { "id": "d", "label": "Tanwin dammah", "arabic": "تَارِيخٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Mudhaf ilaih (kata kedua dalam idhofah) selalu majrur/kasrah: دَرْسُ التَّارِيخِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Pilih Na'at yang sesuai untuk «مَدْرَسَةٌ _____» (sekolah yang besar):",
+          "options": [
+            { "id": "a", "label": "Mu'annats nakirah", "arabic": "كَبِيرَةٌ" },
+            { "id": "b", "label": "Mudzakkar", "arabic": "كَبِيرٌ" },
+            { "id": "c", "label": "Ma'rifah", "arabic": "الْكَبِيرَةُ" },
+            { "id": "d", "label": "Kasrah", "arabic": "كَبِيرَةٍ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَدْرَسَةٌ (mu'annats, nakirah, dammah) → sifatnya wajib كَبِيرَةٌ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u10-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Buku pelajar itu ada di atas meja.",
+          "audioText": "كِتَابُ الطَّالِبِ عَلَى الْمَكْتَبِ",
+          "correctTokens": ["كِتَابُ", "الطَّالِبِ", "عَلَى", "الْمَكْتَبِ"],
+          "distractorTokens": ["كِتَابٌ", "الطَّالِبُ", "جَدِيدٌ"],
+          "grammarNote": "كِتَابُ الطَّالِبِ (idhofah sebagai subjek) + عَلَى الْمَكْتَبِ (khabar)."
+        }
+      ]
+    },
+    {
+      "id": "u10-n5",
+      "unitId": "u10",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · Frasa 2 Kata",
+      "arabicTitle": "الْكِتَابَةُ: النَّعْتُ وَالْإِضَافَةُ",
+      "maharahLabel": "Kitabah (Imla' Frasa)",
+      "shortDescription": "Ketik 4 frasa sifat (Na'at–Man'ut) & Idhofah 2 kata dengan ArabicKeyboard.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u10-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Frasa Na'at · 1/4",
+          "prompt": "Ketik frasa Na'at–Man'ut 'buku yang baru' (كِتَابٌ جَدِيدٌ):",
+          "audioText": "كِتَابٌ جَدِيدٌ",
+          "indonesianHint": "buku yang baru (كِتَابٌ جَدِيدٌ)",
+          "expectedArabic": "كِتَابٌ جَدِيدٌ",
+          "acceptableAnswers": ["كتاب جديد", "كِتَابٌ جَدِيدٌ"],
+          "grammarNote": "Penulisan berharakat lengkap: كِتَابٌ جَدِيدٌ (keduanya nakirah & mudzakkar)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u10-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Frasa Idhofah · 2/4",
+          "prompt": "Ketik frasa Idhofah 'buku pelajar' (كِتَابُ الطَّالِبِ):",
+          "audioText": "كِتَابُ الطَّالِبِ",
+          "indonesianHint": "buku milik pelajar (كِتَابُ الطَّالِبِ)",
+          "expectedArabic": "كِتَابُ الطَّالِبِ",
+          "acceptableAnswers": ["كتاب الطالب", "كِتَابُ الطَّالِبِ"],
+          "grammarNote": "Penulisan berharakat lengkap: كِتَابُ الطَّالِبِ (mudhaf polos + mudhaf ilaih kasrah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u10-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Frasa Na'at · 3/4",
+          "prompt": "Ketik frasa Na'at–Man'ut 'pelajaran yang mudah' (دَرْسٌ سَهْلٌ):",
+          "audioText": "دَرْسٌ سَهْلٌ",
+          "indonesianHint": "pelajaran yang mudah (دَرْسٌ سَهْلٌ)",
+          "expectedArabic": "دَرْسٌ سَهْلٌ",
+          "acceptableAnswers": ["درس سهل", "دَرْسٌ سَهْلٌ"],
+          "grammarNote": "Penulisan berharakat lengkap: دَرْسٌ سَهْلٌ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u10-n5-s4",
+          "maharah": "kitabah",
+          "badge": "Frasa Idhofah · 4/4",
+          "prompt": "Ketik frasa Idhofah 'pena ustadz' (قَلَمُ الْأُسْتَاذِ):",
+          "audioText": "قَلَمُ الْأُسْتَاذِ",
+          "indonesianHint": "pena ustadz (قَلَمُ الْأُسْتَاذِ)",
+          "expectedArabic": "قَلَمُ الْأُسْتَاذِ",
+          "acceptableAnswers": ["قلم الاستاذ", "قلم الأستاذ", "قَلَمُ الْأُسْتَاذِ"],
+          "grammarNote": "Penulisan berharakat lengkap: قَلَمُ الْأُسْتَاذِ."
+        }
+      ]
+    },
+    {
+      "id": "u10-n6",
+      "unitId": "u10",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca cerita belajar di perpustakaan (klik tiap kata) + Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u10-n6-s1",
+          "title": "Di Meja Belajar Perpustakaan",
+          "arabicTitle": "عَلَى مَكْتَبِ الْمَكْتَبَةِ",
+          "posterImage": "/images/unit10-dirasah.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya (1x / 0.75x).",
+          "paragraphs": [
+            {
+              "id": "u10p1",
+              "speaker": "Narasi",
+              "fullArabic": "عَلَى الْمَكْتَبِ كِتَابٌ جَدِيدٌ وَجَدْوَلُ الدُّرُوسِ. هٰذَا كِتَابُ الطَّالِبِ.",
+              "fullIndonesian": "Di atas meja ada sebuah buku baru dan jadwal pelajaran. Ini buku siswa.",
+              "words": [
+                { "arabic": "عَلَى", "transliteration": "'Alā", "meaning": "Di atas", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمَكْتَبِ", "transliteration": "al-maktabi", "meaning": "meja", "grammarTag": "Majrur" },
+                { "arabic": "كِتَابٌ", "transliteration": "kitābun", "meaning": "sebuah buku", "grammarTag": "Man'ut" },
+                { "arabic": "جَدِيدٌ", "transliteration": "jadīdun", "meaning": "yang baru", "grammarTag": "Na'at (Sifat)" },
+                { "arabic": "وَجَدْوَلُ", "transliteration": "wa jadwalu", "meaning": "dan jadwal", "grammarTag": "Mudhaf" },
+                { "arabic": "الدُّرُوسِ.", "transliteration": "ad-durūsi", "meaning": "pelajaran", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "هٰذَا", "transliteration": "Hādzā", "meaning": "Ini", "grammarTag": "Isyarah" },
+                { "arabic": "كِتَابُ", "transliteration": "kitābu", "meaning": "buku milik", "grammarTag": "Mudhaf" },
+                { "arabic": "الطَّالِبِ.", "transliteration": "ath-thālibi", "meaning": "pelajar", "grammarTag": "Mudhaf Ilaih" }
+              ]
+            },
+            {
+              "id": "u10p2",
+              "speaker": "Narasi",
+              "fullArabic": "الْيَوْمَ نَدْرُسُ مَادَّةَ التَّارِيخِ وَالرِّيَاضِيَّاتِ. التَّارِيخُ دَرْسٌ سَهْلٌ وَمُفِيدٌ.",
+              "fullIndonesian": "Hari ini kita belajar pelajaran sejarah dan matematika. Sejarah adalah pelajaran yang mudah dan bermanfaat.",
+              "words": [
+                { "arabic": "الْيَوْمَ", "transliteration": "Al-yauma", "meaning": "Hari ini", "grammarTag": "Zharaf Zaman" },
+                { "arabic": "نَدْرُسُ", "transliteration": "nadrusu", "meaning": "kita belajar", "grammarTag": "Mudhari' نَحْنُ" },
+                { "arabic": "مَادَّةَ", "transliteration": "māddata", "meaning": "mata pelajaran", "grammarTag": "Maf'ul Bih + Mudhaf" },
+                { "arabic": "التَّارِيخِ", "transliteration": "at-tārīkhi", "meaning": "sejarah", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "وَالرِّيَاضِيَّاتِ.", "transliteration": "war-riyādhiyyāti", "meaning": "dan matematika", "grammarTag": "Athaf" },
+                { "arabic": "التَّارِيخُ", "transliteration": "At-tārīkhu", "meaning": "Sejarah", "grammarTag": "Mubtada'" },
+                { "arabic": "دَرْسٌ", "transliteration": "darsun", "meaning": "pelajaran", "grammarTag": "Khabar / Man'ut" },
+                { "arabic": "سَهْلٌ", "transliteration": "sahlun", "meaning": "yang mudah", "grammarTag": "Na'at" },
+                { "arabic": "وَمُفِيدٌ.", "transliteration": "wa mufīdun", "meaning": "dan bermanfaat", "grammarTag": "Na'at" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Dua mata pelajaran apa yang dipelajari hari ini menurut bacaan?",
+            "options": [
+              { "id": "a", "label": "Sejarah dan Matematika (التَّارِيخُ وَالرِّيَاضِيَّاتُ)" },
+              { "id": "b", "label": "Fisika dan Kimia" },
+              { "id": "c", "label": "Seni dan Olahraga" },
+              { "id": "d", "label": "Hanya Bahasa Arab" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "نَدْرُسُ مَادَّةَ التَّارِيخِ وَالرِّيَاضِيَّاتِ = kita belajar sejarah dan matematika."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u10-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat yang memadukan Na'at dan Idhofah berikut:",
+          "arabicPhrase": "هٰذَا كِتَابُ الطَّالِبِ، وَهُوَ كِتَابٌ جَدِيدٌ",
+          "transliteration": "Hādzā kitābuth-thālibi, wa huwa kitābun jadīdun",
+          "indonesianMeaning": "Ini buku pelajar, dan ia adalah buku yang baru",
+          "acceptableNormalized": ["هذا كتاب الطالب", "كتاب جديد", "كتاب الطالب"],
+          "grammarNote": "Rasakan beda ritme antara كِتَابُ الطَّالِبِ (tanpa tanwin) dan كِتَابٌ جَدِيدٌ (bertanwin)."
+        }
+      ]
+    },
+    {
+      "id": "u10-n7",
+      "unitId": "u10",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 10 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الْعَاشِرَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 11!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih artinya:",
+          "audioText": "قَلَمُ الْأُسْتَاذِ عَلَى الْمَكْتَبِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Pena ustadz ada di atas meja" },
+            { "id": "b", "label": "Buku baru itu di dalam tas" },
+            { "id": "c", "label": "Jadwal pelajaran sangat mudah" },
+            { "id": "d", "label": "Saya membaca sejarah di masjid" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قَلَمُ الْأُسْتَاذِ = pena ustadz (idhofah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Na'at vs Idhofah",
+          "prompt": "Pilih pasangan frasa yang KEDUANYA benar secara nahwu:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَادَّةٌ مُفِيدَةٌ · كِتَابُ الطَّالِبِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَادَّةٌ مُفِيدٌ · كِتَابٌ الطَّالِبُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الْمَادَّةُ مُفِيدَةٌ · الْكِتَابُ الطَّالِبِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَادَّةُ مُفِيدَةٍ · كِتَابُ الطَّالِبُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَادَّةٌ مُفِيدَةٌ (na'at-man'ut mu'annats) dan كِتَابُ الطَّالِبِ (idhofah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u10-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian · Kitabah Idhofah (Tanpa Hint)",
+          "prompt": "Dengarkan audio lalu ketik frasa 2 kata tersebut:",
+          "audioText": "كِتَابُ الطَّالِبِ",
+          "hideHints": true,
+          "expectedArabic": "كِتَابُ الطَّالِبِ",
+          "acceptableAnswers": ["كتاب الطالب", "كِتَابُ الطَّالِبِ"],
+          "grammarNote": "Penulisan berharakat lengkap: كِتَابُ الطَّالِبِ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u10-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Ini adalah buku yang baru.",
+          "hideHints": true,
+          "correctTokens": ["هٰذَا", "كِتَابٌ", "جَدِيدٌ"],
+          "distractorTokens": ["جَدِيدَةٌ", "الْكِتَابُ", "الطَّالِبِ"],
+          "grammarNote": "هٰذَا كِتَابٌ جَدِيدٌ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u10-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «التَّارِيخُ دَرْسٌ سَهْلٌ وَجَدْوَلُ الدُّرُوسِ نَظِيفٌ.» Apa maknanya?",
+          "arabicPrompt": "التَّارِيخُ دَرْسٌ سَهْلٌ وَجَدْوَلُ الدُّرُوسِ نَظِيفٌ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Sejarah adalah pelajaran yang mudah dan jadwal pelajaran itu rapi/bersih" },
+            { "id": "b", "label": "Matematika adalah pelajaran yang sulit" },
+            { "id": "c", "label": "Buku ustadz ada di ruang kepala sekolah" },
+            { "id": "d", "label": "Saya tidak suka mata pelajaran sejarah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "دَرْسٌ سَهْلٌ = pelajaran mudah; جَدْوَلُ الدُّرُوسِ = jadwal pelajaran."
+        }
+      ]
+    }
+  ]
+}

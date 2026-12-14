@@ -41,6 +41,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const {
     progress,
+    isSectionUnlocked,
     toggleAudioMute,
     setActiveSectionId,
     refillHearts,
@@ -57,7 +58,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-[#fcfaf5] text-[#1f2421] flex flex-col lg:flex-row">
       {/* Desktop Clean Editorial Sidebar */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-[#f6f1e6] border-r-[1.5px] border-[#d6ccb8] z-30">
+      <aside className="no-print hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-[#f6f1e6] border-r-[1.5px] border-[#d6ccb8] z-30">
         <div className="px-6 pt-6 pb-5 border-b border-[#e6dfd0]">
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-10 h-10 rounded-xl bg-[#1b4332] border border-[#122e22] flex items-center justify-center shrink-0">
@@ -153,7 +154,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Main Content Area */}
       <div className="flex-1 lg:pl-64 flex flex-col min-h-screen min-w-0 overflow-x-clip">
         {/* Sticky Editorial Top Bar */}
-        <header className="sticky top-0 z-20 bg-[#fcfaf5] border-b-[1.5px] border-[#d6ccb8]">
+        <header className="no-print sticky top-0 z-20 bg-[#fcfaf5] border-b-[1.5px] border-[#d6ccb8]">
           <div className="max-w-5xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
             {/* Left: Mobile Brand + Section Selector */}
             <div className="flex items-center gap-2 min-w-0 shrink-0">
@@ -200,6 +201,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       <div className="space-y-1">
                         {SECTIONS.map((sec) => {
                           const selected = sec.id === activeSection.id;
+                          const secUnlocked = isSectionUnlocked(sec.id);
+                          const statusLabel =
+                            sec.status === "active"
+                              ? "AKTIF"
+                              : secUnlocked
+                                ? "TERBUKA"
+                                : "PRATINJAU";
                           return (
                             <button
                               key={sec.id}
@@ -221,14 +229,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                                 </span>
                                 <span
                                   className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                                    sec.status === "active"
+                                    sec.status === "active" || secUnlocked
                                       ? "bg-[#1b4332] text-[#fcfaf5]"
                                       : "bg-[#f6f1e6] text-[#5c6660] border border-[#d6ccb8]"
                                   }`}
                                 >
-                                  {sec.status === "active"
-                                    ? "AKTIF"
-                                    : "PRATINJAU"}
+                                  {statusLabel}
                                 </span>
                               </div>
                               <p
@@ -381,7 +387,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Mobile Bottom Navigation Bar */}
       <nav
         aria-label="Navigasi Mobile"
-        className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[#fcfaf5] border-t-[1.5px] border-[#d6ccb8]"
+        className="no-print lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[#fcfaf5] border-t-[1.5px] border-[#d6ccb8]"
       >
         <div className="grid grid-cols-4 max-w-lg mx-auto">
           {NAV_ITEMS.map((item) => {

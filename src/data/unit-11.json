@@ -1,0 +1,704 @@
+{
+  "unitId": "u11",
+  "unitNumber": 11,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْمِهَنُ وَالْعَمَلُ",
+  "indonesianTitle": "Profesi & Pekerjaan",
+  "guidebook": {
+    "unitId": "u11",
+    "arabicTitle": "الْمِهَنُ وَالْعَمَلُ",
+    "indonesianTitle": "Panduan Unit 11 · Profesi & Pekerjaan",
+    "overview": "Unit 11 membahas kosakata profesi dan dunia kerja, memperkenalkan kata ganti jamak (نَحْنُ 'kami', هُمْ 'mereka lk', هُنَّ 'mereka pr'), serta dua pola jamak beraturan: Jamak Mudzakkar Salim (ـونَ) dan Jamak Mu'annats Salim (ـاتٌ).",
+    "phrases": [
+      {
+        "arabic": "نَحْنُ طُلَّابٌ مُجْتَهِدُونَ",
+        "transliteration": "Naḥnu thullābun mujtahidūna",
+        "indonesian": "Kami adalah para pelajar yang rajin",
+        "usage": "نَحْنُ = kami/kita (sama untuk lk & pr)"
+      },
+      {
+        "arabic": "هُمْ مُدَرِّسُونَ فِي الْمَدْرَسَةِ",
+        "transliteration": "Hum mudarrisūna fil-madrasati",
+        "indonesian": "Mereka (lk) adalah para guru di sekolah",
+        "usage": "مُدَرِّسٌ (tunggal) → مُدَرِّسُونَ (jamak mudzakkar salim)"
+      },
+      {
+        "arabic": "هُمْ مُهَنْدِسُونَ مَاهِرُونَ",
+        "transliteration": "Hum muhandisūna māhirūna",
+        "indonesian": "Mereka (lk) adalah para insinyur yang mahir",
+        "usage": "مُهَنْدِسٌ → مُهَنْدِسُونَ"
+      },
+      {
+        "arabic": "هُنَّ طَالِبَاتٌ مُجْتَهِدَاتٌ",
+        "transliteration": "Hunna thālibātun mujtahidātun",
+        "indonesian": "Mereka (pr) adalah para mahasiswi yang rajin",
+        "usage": "طَالِبَةٌ (tunggal) → طَالِبَاتٌ (jamak mu'annats salim)"
+      },
+      {
+        "arabic": "هُنَّ طَبِيبَاتٌ فِي الْمُسْتَشْفَى",
+        "transliteration": "Hunna thabībātun fil-mustasyfā",
+        "indonesian": "Mereka (pr) adalah para dokter di rumah sakit",
+        "usage": "طَبِيبَةٌ → طَبِيبَاتٌ; الْمُسْتَشْفَى = rumah sakit"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Dhamir Jamak (نَحْنُ، هُمْ) & Jamak Salim (ـونَ / ـاتٌ)",
+      "explanation": "Untuk membentuk Jamak Mudzakkar Salim (≥3 laki-laki), cukup tambahkan ـونَ di akhir kata tunggal: مُدَرِّسٌ → مُدَرِّسُونَ. Untuk Jamak Mu'annats Salim (≥3 perempuan), hapus ة lalu tambahkan ـاتٌ: طَالِبَةٌ → طَالِبَاتٌ. Gunakan نَحْنُ ('kami') dan هُمْ ('mereka lk') / هُنَّ ('mereka pr').",
+      "colLeftHeader": "Tunggal (Mufrad)",
+      "colRightHeader": "Jamak Salim (ـونَ / ـاتٌ)",
+      "rows": [
+        {
+          "label": "Guru (lk)",
+          "masculine": "مُدَرِّسٌ",
+          "masculineMeaning": "seorang guru (lk)",
+          "feminine": "مُدَرِّسُونَ",
+          "feminineMeaning": "para guru (lk)"
+        },
+        {
+          "label": "Insinyur (lk)",
+          "masculine": "مُهَنْدِسٌ",
+          "masculineMeaning": "seorang insinyur (lk)",
+          "feminine": "مُهَنْدِسُونَ",
+          "feminineMeaning": "para insinyur (lk)"
+        },
+        {
+          "label": "Mahasiswi (pr)",
+          "masculine": "طَالِبَةٌ",
+          "masculineMeaning": "seorang mahasiswi",
+          "feminine": "طَالِبَاتٌ",
+          "feminineMeaning": "para mahasiswi"
+        },
+        {
+          "label": "Dokter (pr)",
+          "masculine": "طَبِيبَةٌ",
+          "masculineMeaning": "seorang dokter (pr)",
+          "feminine": "طَبِيبَاتٌ",
+          "feminineMeaning": "para dokter (pr)"
+        }
+      ],
+      "memoryTip": "Rumus cepat Jamak Salim: Laki-laki tambah ـونَ (ūna), Perempuan ganti ة jadi ـاتٌ (ātun)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 11",
+      "letters": ["مُدَرِّسُونَ", "طَالِبَاتٌ", "مُهَنْدِسُونَ", "طَبِيبَاتٌ"],
+      "joinExample": "مُدَرِّسٌ ← مُدَرِّسُونَ · طَالِبَةٌ ← طَالِبَاتٌ",
+      "note": "Latih mengubah kata tunggal profesi menjadi bentuk jamak salim dan mengetiknya dengan ArabicKeyboard."
+    },
+    "culturalNote": "Apabila suatu kelompok terdiri dari laki-laki dan perempuan bersama-sama, Bahasa Arab memakai dhamir هُمْ dan bentuk jamak mudzakkar."
+  },
+  "nodes": [
+    {
+      "id": "u11-n1",
+      "unitId": "u11",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Dunia Profesi",
+      "arabicTitle": "الِاسْتِمَاعُ: الْمِهَنُ وَالْعَمَلُ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan tentang para guru, dokter, dan insinyur di lingkungan kampus + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u11-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Mengenal Berbagai Profesi di Sekitar Kita",
+          "subtitle": "Perhatikan dhamir jamak نَحْنُ / هُمْ / هُنَّ dan akhiran jamak ـونَ / ـاتٌ.",
+          "posterImage": "/images/unit11-mihan.jpg",
+          "durationLabel": "0:47",
+          "dialogLines": [
+            {
+              "id": "u11d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "مَنْ هٰؤُلَاءِ يَا أَحْمَدُ؟",
+              "transliteration": "Man hā'ulā'i yā Aḥmadu?",
+              "indonesian": "Siapa mereka ini, wahai Ahmad?",
+              "durationSec": 4
+            },
+            {
+              "id": "u11d2",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "هُمْ مُدَرِّسُونَ وَمُهَنْدِسُونَ، يَعْمَلُونَ فِي الْمَدِينَةِ.",
+              "transliteration": "Hum mudarrisūna wa muhandisūna, ya'malūna fil-madīnati.",
+              "indonesian": "Mereka adalah para guru dan para insinyur, bekerja di kota.",
+              "durationSec": 5,
+              "highlightToken": "مُدَرِّسُونَ"
+            },
+            {
+              "id": "u11d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "وَمَنْ تِلْكَ الطَّبِيبَاتُ فِي الْعِيَادَةِ؟",
+              "transliteration": "Wa man tilkath-thabībātu fil-'iyādati?",
+              "indonesian": "Dan siapa para dokter perempuan di klinik itu?",
+              "durationSec": 4,
+              "highlightToken": "الطَّبِيبَاتُ"
+            },
+            {
+              "id": "u11d4",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "هُنَّ طَبِيبَاتٌ مَاهِرَاتٌ، وَنَحْنُ نَتَعَلَّمُ مِنْهُمْ كَثِيرًا.",
+              "transliteration": "Hunna thabībātun māhirātun, wa naḥnu nata'allamu minhum katsīran.",
+              "indonesian": "Mereka adalah para dokter (pr) yang mahir, dan kami belajar banyak dari mereka.",
+              "durationSec": 5,
+              "highlightToken": "نَحْنُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa arti dari هُمْ مُدَرِّسُونَ وَمُهَنْدِسُونَ?",
+          "arabicPrompt": "هُمْ مُدَرِّسُونَ وَمُهَنْدِسُونَ",
+          "audioText": "هُمْ مُدَرِّسُونَ وَمُهَنْدِسُونَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Mereka adalah para guru dan para insinyur" },
+            { "id": "b", "label": "Mereka adalah para dokter perempuan" },
+            { "id": "c", "label": "Kami adalah mahasiswa baru" },
+            { "id": "d", "label": "Dia adalah seorang guru" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هُمْ = mereka (lk), مُدَرِّسُونَ = para guru, مُهَنْدِسُونَ = para insinyur.",
+          "weakWordRef": {
+            "id": "ww-u11-mudarrisun",
+            "unitId": "u11",
+            "arabic": "مُدَرِّسُونَ / طَالِبَاتٌ",
+            "transliteration": "Mudarrisūna / Thālibātun",
+            "meaning": "Para guru (lk) / Para mahasiswi (pr)",
+            "grammarNote": "Jamak mudzakkar salim ditambah ـونَ; jamak mu'annats salim mengganti ة menjadi ـاتٌ.",
+            "distractorMeanings": ["Seorang guru dan siswi", "Kami pergi ke kantor", "Pasar dan harga"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Kata ganti apakah yang dipakai untuk 'kami / kita'?",
+          "audioText": "نَحْنُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kami / kita", "arabic": "نَحْنُ" },
+            { "id": "b", "label": "Mereka (lk)", "arabic": "هُمْ" },
+            { "id": "c", "label": "Saya", "arabic": "أَنَا" },
+            { "id": "d", "label": "Dia (pr)", "arabic": "هِيَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَحْنُ digunakan untuk 'kami/kita', berlaku untuk laki-laki maupun perempuan."
+        }
+      ]
+    },
+    {
+      "id": "u11-n2",
+      "unitId": "u11",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الْمِهَنِ وَالْجَمْعِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata profesi bentuk tunggal & jamak lalu susun kalimat RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "مُهَنْدِسُونَ",
+          "audioText": "مُهَنْدِسُونَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Para insinyur / arsitek (lk)" },
+            { "id": "b", "label": "Para dokter (pr)" },
+            { "id": "c", "label": "Seorang guru" },
+            { "id": "d", "label": "Para pelajar (pr)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُهَنْدِسٌ (tunggal) → مُهَنْدِسُونَ (jamak mudzakkar salim)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u11-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat jamak berikut dari kanan ke kiri:",
+          "sourceSentence": "Mereka (lk) adalah para guru di sekolah.",
+          "audioText": "هُمْ مُدَرِّسُونَ فِي الْمَدْرَسَةِ",
+          "correctTokens": ["هُمْ", "مُدَرِّسُونَ", "فِي", "الْمَدْرَسَةِ"],
+          "distractorTokens": ["هُنَّ", "مُدَرِّسٌ", "مُدَرِّسَاتٌ"],
+          "grammarNote": "هُمْ + مُدَرِّسُونَ (jamak mudzakkar salim)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa makna dari طَبِيبَاتٌ فِي الْمُسْتَشْفَى?",
+          "arabicPrompt": "طَبِيبَاتٌ فِي الْمُسْتَشْفَى",
+          "audioText": "طَبِيبَاتٌ فِي الْمُسْتَشْفَى",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Para dokter perempuan di rumah sakit" },
+            { "id": "b", "label": "Para pegawai di kantor" },
+            { "id": "c", "label": "Para insinyur di masjid" },
+            { "id": "d", "label": "Para guru di kelas" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُسْتَشْفَى = rumah sakit; طَبِيبَاتٌ = para dokter perempuan."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u11-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Kami adalah para pegawai yang rajin.",
+          "audioText": "نَحْنُ مُوَظَّفُونَ مُجْتَهِدُونَ",
+          "correctTokens": ["نَحْنُ", "مُوَظَّفُونَ", "مُجْتَهِدُونَ"],
+          "distractorTokens": ["أَنَا", "مُوَظَّفٌ", "مُجْتَهِدَاتٌ"],
+          "grammarNote": "مُوَظَّفٌ (pegawai) → مُوَظَّفُونَ (para pegawai), sifatnya ikut jamak مُجْتَهِدُونَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih arti yang tepat untuk طَالِبَاتٌ مُجْتَهِدَاتٌ:",
+          "arabicPrompt": "طَالِبَاتٌ مُجْتَهِدَاتٌ",
+          "audioText": "طَالِبَاتٌ مُجْتَهِدَاتٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Para mahasiswi yang rajin" },
+            { "id": "b", "label": "Para insinyur yang mahir" },
+            { "id": "c", "label": "Seorang dokter perempuan" },
+            { "id": "d", "label": "Para guru laki-laki" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "طَالِبَةٌ مُجْتَهِدَةٌ → jamaknya طَالِبَاتٌ مُجْتَهِدَاتٌ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u11-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Mereka (pr) adalah para mahasiswi di kampus.",
+          "audioText": "هُنَّ طَالِبَاتٌ فِي الْجَامِعَةِ",
+          "correctTokens": ["هُنَّ", "طَالِبَاتٌ", "فِي", "الْجَامِعَةِ"],
+          "distractorTokens": ["هُمْ", "طَالِبَةٌ", "الْمُسْتَشْفَى"],
+          "grammarNote": "هُنَّ + طَالِبَاتٌ (jamak mu'annats salim) + فِي الْجَامِعَةِ (di universitas/kampus)."
+        }
+      ]
+    },
+    {
+      "id": "u11-n3",
+      "unitId": "u11",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْجَمْعُ السَّالِمُ وَالضَّمَائِرُ",
+      "maharahLabel": "Kaidah Mikro (Sharf)",
+      "shortDescription": "Bedah dhamir jamak (نَحْنُ، هُمْ) serta Jamak Mudzakkar & Mu'annats Salim.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u11-n3-s1",
+          "badge": "Kaidah Mikro #2 · Sharf",
+          "title": "Dhamir Jamak & Jamak Salim (ـونَ / ـاتٌ)",
+          "arabicTitle": "نَحْنُ · هُمْ · مُدَرِّسُونَ · طَالِبَاتٌ",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u11g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِجَمْعِ الْمُذَكَّرِ السَّالِمِ نَزِيدُ (ـونَ): مُدَرِّسٌ ← مُدَرِّسُونَ، مُهَنْدِسٌ ← مُهَنْدِسُونَ.",
+              "transliteration": "Lijam'il-mudzakkaris-sālimi nazīdu (-ūna): mudarrisun → mudarrisūna.",
+              "indonesian": "Untuk jamak mudzakkar salim tambahkan ـونَ di akhir kata tunggal.",
+              "durationSec": 5
+            },
+            {
+              "id": "u11g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "وَلِجَمْعِ الْمُؤَنَّثِ السَّالِمِ نَسْتَبْدِلُ (ة) بِـ (ـاتٌ): طَالِبَةٌ ← طَالِبَاتٌ، طَبِيبَةٌ ← طَبِيبَاتٌ.",
+              "transliteration": "Wa lijam'il-mu'annatsis-sālimi nastabdilu (ة) bi (-ātun): thālibatun → thālibātun.",
+              "indonesian": "Untuk jamak mu'annats salim ganti ة dengan ـاتٌ.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 11",
+          "ruleSummary": "Jamak Salim menjaga keutuhan bentuk kata tunggal: tambah ـونَ untuk laki-laki dan ganti ة dengan ـاتٌ untuk perempuan. Pasangkan dengan نَحْنُ ('kami') dan هُمْ / هُنَّ ('mereka').",
+          "colLeftHeader": "Tunggal (Mufrad)",
+          "colRightHeader": "Jamak Salim",
+          "comparisons": [
+            {
+              "label": "Guru (lk)",
+              "masculine": "مُدَرِّسٌ",
+              "masculineMeaning": "1 guru laki-laki",
+              "feminine": "مُدَرِّسُونَ",
+              "feminineMeaning": "para guru laki-laki"
+            },
+            {
+              "label": "Mahasiswi (pr)",
+              "masculine": "طَالِبَةٌ",
+              "masculineMeaning": "1 mahasiswi",
+              "feminine": "طَالِبَاتٌ",
+              "feminineMeaning": "para mahasiswi"
+            },
+            {
+              "label": "Dokter (pr)",
+              "masculine": "طَبِيبَةٌ",
+              "masculineMeaning": "1 dokter perempuan",
+              "feminine": "طَبِيبَاتٌ",
+              "feminineMeaning": "para dokter perempuan"
+            }
+          ],
+          "keyTakeaway": "Jangan lupa menghapus ة sebelum menambahkan ـاتٌ (طَالِبَةٌ → طَالِبَاتٌ, bukan طَالِبَةَاتٌ)!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Bentuk jamak mudzakkar salim dari مُوَظَّفٌ (pegawai lk) adalah:",
+          "options": [
+            { "id": "a", "label": "Tambah ـونَ", "arabic": "مُوَظَّفُونَ" },
+            { "id": "b", "label": "Tambah ـاتٌ", "arabic": "مُوَظَّفَاتٌ" },
+            { "id": "c", "label": "Mu'annats tunggal", "arabic": "مُوَظَّفَةٌ" },
+            { "id": "d", "label": "Ma'rifah tunggal", "arabic": "الْمُوَظَّفُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُوَظَّفٌ + ـونَ = مُوَظَّفُونَ (para pegawai laki-laki)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Bentuk jamak mu'annats salim dari مُدَرِّسَةٌ (guru pr) adalah:",
+          "options": [
+            { "id": "a", "label": "Ganti ة → ـاتٌ", "arabic": "مُدَرِّسَاتٌ" },
+            { "id": "b", "label": "Tambah ـونَ", "arabic": "مُدَرِّسُونَ" },
+            { "id": "c", "label": "Salah eja", "arabic": "مُدَرِّسَةَاتٌ" },
+            { "id": "d", "label": "Tunggal", "arabic": "مُدَرِّسَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُدَرِّسَةٌ → hapus ة lalu tambah ـاتٌ → مُدَرِّسَاتٌ."
+        }
+      ]
+    },
+    {
+      "id": "u11-n4",
+      "unitId": "u11",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Jamak Salim)",
+      "shortDescription": "Latih pencocokan dhamir jamak dan pola ـونَ / ـاتٌ dalam 4 soal.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Pilih kalimat yang benar secara kesesuaian dhamir & jamak:",
+          "options": [
+            { "id": "a", "label": "Opsi 1", "arabic": "هُمْ مُهَنْدِسُونَ مَاهِرُونَ" },
+            { "id": "b", "label": "Opsi 2", "arabic": "هُمْ مُهَنْدِسٌ مَاهِرٌ" },
+            { "id": "c", "label": "Opsi 3", "arabic": "هُوَ مُهَنْدِسُونَ" },
+            { "id": "d", "label": "Opsi 4", "arabic": "هُمْ طَبِيبَاتٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هُمْ (mereka lk) berpasangan dengan مُهَنْدِسُونَ مَاهِرُونَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Lengkapi: «نَحْنُ _____ فِي الْمَدْرَسَةِ» (Kami para guru perempuan):",
+          "options": [
+            { "id": "a", "label": "Para guru (pr)", "arabic": "مُدَرِّسَاتٌ" },
+            { "id": "b", "label": "Seorang guru (pr)", "arabic": "مُدَرِّسَةٌ" },
+            { "id": "c", "label": "Seorang guru (lk)", "arabic": "مُدَرِّسٌ" },
+            { "id": "d", "label": "Para guru (lk)", "arabic": "مُدَرِّسُونَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَحْنُ (kami) + مُدَرِّسَاتٌ (para guru perempuan)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Manakah perubahan tunggal → jamak yang SALAH?",
+          "options": [
+            { "id": "a", "label": "Pasangan 1", "arabic": "مُدَرِّسٌ ← مُدَرِّسُونَ" },
+            { "id": "b", "label": "Pasangan 2", "arabic": "طَالِبَةٌ ← طَالِبَاتٌ" },
+            { "id": "c", "label": "Pasangan 3", "arabic": "مُهَنْدِسَةٌ ← مُهَنْدِسُونَ" },
+            { "id": "d", "label": "Pasangan 4", "arabic": "طَبِيبَةٌ ← طَبِيبَاتٌ" }
+          ],
+          "correctOptionId": "c",
+          "grammarNote": "مُهَنْدِسَةٌ (mu'annats) jamaknya adalah مُهَنْدِسَاتٌ, bukan مُهَنْدِسُونَ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u11-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Mereka (pr) adalah para dokter yang mahir.",
+          "audioText": "هُنَّ طَبِيبَاتٌ مَاهِرَاتٌ",
+          "correctTokens": ["هُنَّ", "طَبِيبَاتٌ", "مَاهِرَاتٌ"],
+          "distractorTokens": ["هُمْ", "طَبِيبَةٌ", "مَاهِرُونَ"],
+          "grammarNote": "هُنَّ + طَبِيبَاتٌ + مَاهِرَاتٌ (selaras jamak mu'annats)."
+        }
+      ]
+    },
+    {
+      "id": "u11-n5",
+      "unitId": "u11",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · Ubah ke Jamak",
+      "arabicTitle": "الْكِتَابَةُ: مِنَ الْمُفْرَدِ إِلَى الْجَمْعِ",
+      "maharahLabel": "Kitabah (Transformasi Jamak)",
+      "shortDescription": "Ubah & ketik ulang 4 kata profesi tunggal menjadi bentuk Jamak Salim dengan ArabicKeyboard.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u11-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Ubah ke Jamak · 1/4",
+          "prompt": "Ubah «مُدَرِّسٌ» (seorang guru lk) menjadi Jamak Mudzakkar Salim lalu ketik:",
+          "audioText": "مُدَرِّسُونَ",
+          "indonesianHint": "مُدَرِّسٌ ← ... (tambahkan ـونَ)",
+          "expectedArabic": "مُدَرِّسُونَ",
+          "acceptableAnswers": ["مدرسون", "مُدَرِّسُونَ"],
+          "grammarNote": "مُدَرِّسٌ ← مُدَرِّسُونَ (para guru laki-laki)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u11-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Ubah ke Jamak · 2/4",
+          "prompt": "Ubah «طَالِبَةٌ» (seorang mahasiswi) menjadi Jamak Mu'annats Salim lalu ketik:",
+          "audioText": "طَالِبَاتٌ",
+          "indonesianHint": "طَالِبَةٌ ← ... (ganti ة dengan ـاتٌ)",
+          "expectedArabic": "طَالِبَاتٌ",
+          "acceptableAnswers": ["طالبات", "طَالِبَاتٌ"],
+          "grammarNote": "طَالِبَةٌ ← طَالِبَاتٌ (para mahasiswi)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u11-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Ubah ke Jamak · 3/4",
+          "prompt": "Ubah «مُهَنْدِسٌ» (seorang insinyur lk) menjadi Jamak Mudzakkar Salim lalu ketik:",
+          "audioText": "مُهَنْدِسُونَ",
+          "indonesianHint": "مُهَنْدِسٌ ← ... (tambahkan ـونَ)",
+          "expectedArabic": "مُهَنْدِسُونَ",
+          "acceptableAnswers": ["مهندسون", "مُهَنْدِسُونَ"],
+          "grammarNote": "مُهَنْدِسٌ ← مُهَنْدِسُونَ (para insinyur laki-laki)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u11-n5-s4",
+          "maharah": "kitabah",
+          "badge": "Ubah ke Jamak · 4/4",
+          "prompt": "Ubah «طَبِيبَةٌ» (seorang dokter pr) menjadi Jamak Mu'annats Salim lalu ketik:",
+          "audioText": "طَبِيبَاتٌ",
+          "indonesianHint": "طَبِيبَةٌ ← ... (ganti ة dengan ـاتٌ)",
+          "expectedArabic": "طَبِيبَاتٌ",
+          "acceptableAnswers": ["طبيبات", "طَبِيبَاتٌ"],
+          "grammarNote": "طَبِيبَةٌ ← طَبِيبَاتٌ (para dokter perempuan)."
+        }
+      ]
+    },
+    {
+      "id": "u11-n6",
+      "unitId": "u11",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca profil para pekerja di kota (klik tiap kata) + latihan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u11-n6-s1",
+          "title": "Para Profesional di Kota Kami",
+          "arabicTitle": "الْعَامِلُونَ فِي مَدِينَتِنَا",
+          "posterImage": "/images/unit11-mihan.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya (1x / 0.75x).",
+          "paragraphs": [
+            {
+              "id": "u11p1",
+              "speaker": "Narasi",
+              "fullArabic": "فِي مَدِينَتِنَا مُدَرِّسُونَ وَمُهَنْدِسُونَ مُجْتَهِدُونَ. هُمْ يَعْمَلُونَ بِإِخْلَاصٍ.",
+              "fullIndonesian": "Di kota kami ada para guru dan para insinyur yang rajin. Mereka bekerja dengan tulus.",
+              "words": [
+                { "arabic": "فِي", "transliteration": "Fī", "meaning": "Di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "مَدِينَتِنَا", "transliteration": "madīnatinā", "meaning": "kota kami", "grammarTag": "Idhofah" },
+                { "arabic": "مُدَرِّسُونَ", "transliteration": "mudarrisūna", "meaning": "para guru (lk)", "grammarTag": "Jamak Mudzakkar" },
+                { "arabic": "وَمُهَنْدِسُونَ", "transliteration": "wa muhandisūna", "meaning": "dan para insinyur", "grammarTag": "Jamak Mudzakkar" },
+                { "arabic": "مُجْتَهِدُونَ.", "transliteration": "mujtahidūna", "meaning": "yang rajin", "grammarTag": "Sifat Jamak" },
+                { "arabic": "هُمْ", "transliteration": "Hum", "meaning": "Mereka (lk)", "grammarTag": "Dhamir Jamak" },
+                { "arabic": "يَعْمَلُونَ", "transliteration": "ya'malūna", "meaning": "bekerja", "grammarTag": "Mudhari' Jamak" },
+                { "arabic": "بِإِخْلَاصٍ.", "transliteration": "bi-ikhlāshin", "meaning": "dengan tulus", "grammarTag": "Jar Majrur" }
+              ]
+            },
+            {
+              "id": "u11p2",
+              "speaker": "Narasi",
+              "fullArabic": "وَفِي الْمُسْتَشْفَى طَبِيبَاتٌ مَاهِرَاتٌ، وَنَحْنُ نَحْتَرِمُ جَمِيعَ الْمِهَنِ.",
+              "fullIndonesian": "Dan di rumah sakit ada para dokter perempuan yang mahir, dan kami menghormati seluruh profesi.",
+              "words": [
+                { "arabic": "وَفِي", "transliteration": "Wa fī", "meaning": "Dan di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمُسْتَشْفَى", "transliteration": "al-mustasyfā", "meaning": "rumah sakit", "grammarTag": "Tempat" },
+                { "arabic": "طَبِيبَاتٌ", "transliteration": "thabībātun", "meaning": "para dokter (pr)", "grammarTag": "Jamak Mu'annats" },
+                { "arabic": "مَاهِرَاتٌ،", "transliteration": "māhirātun", "meaning": "yang mahir", "grammarTag": "Sifat Jamak Pr" },
+                { "arabic": "وَنَحْنُ", "transliteration": "wa naḥnu", "meaning": "dan kami", "grammarTag": "Dhamir Jamak" },
+                { "arabic": "نَحْتَرِمُ", "transliteration": "naḥtarimu", "meaning": "menghormati", "grammarTag": "Mudhari' نَحْنُ" },
+                { "arabic": "جَمِيعَ", "transliteration": "jamī'a", "meaning": "seluruh", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "الْمِهَنِ.", "transliteration": "al-mihani", "meaning": "profesi-profesi", "grammarTag": "Mudhaf Ilaih" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Di manakah para dokter perempuan (طَبِيبَاتٌ) bekerja menurut bacaan?",
+            "options": [
+              { "id": "a", "label": "Di rumah sakit (فِي الْمُسْتَشْفَى)" },
+              { "id": "b", "label": "Di perpustakaan" },
+              { "id": "c", "label": "Di pasar" },
+              { "id": "d", "label": "Di rumah" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "وَفِي الْمُسْتَشْفَى طَبِيبَاتٌ مَاهِرَاتٌ = di rumah sakit ada para dokter perempuan yang mahir."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u11-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat jamak berikut dengan jelas:",
+          "arabicPhrase": "نَحْنُ طُلَّابٌ، وَهُمْ مُدَرِّسُونَ مَاهِرُونَ",
+          "transliteration": "Naḥnu thullābun, wa hum mudarrisūna māhirūna",
+          "indonesianMeaning": "Kami para pelajar, dan mereka para guru yang mahir",
+          "acceptableNormalized": ["نحن طلاب", "هم مدرسون ماهرون", "مدرسون"],
+          "grammarNote": "Panjangkan vokal ū pada akhiran ـونَ (mudarrisūna māhirūna)."
+        }
+      ]
+    },
+    {
+      "id": "u11-n7",
+      "unitId": "u11",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 11 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الْحَادِيَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 12!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih artinya:",
+          "audioText": "هُنَّ طَالِبَاتٌ مُجْتَهِدَاتٌ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Mereka (pr) adalah para mahasiswi yang rajin" },
+            { "id": "b", "label": "Mereka (lk) adalah para insinyur yang mahir" },
+            { "id": "c", "label": "Kami adalah para guru di sekolah" },
+            { "id": "d", "label": "Dia seorang dokter perempuan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هُنَّ طَالِبَاتٌ مُجْتَهِدَاتٌ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Jamak Salim",
+          "prompt": "Pilih pasangan bentuk jamak salim yang BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مُوَظَّفٌ ← مُوَظَّفُونَ · طَبِيبَةٌ ← طَبِيبَاتٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "مُوَظَّفٌ ← مُوَظَّفَاتٌ · طَبِيبَةٌ ← طَبِيبُونَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "طَالِبَةٌ ← طَالِبَةَاتٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مُهَنْدِسٌ ← مُهَنْدِسَاتٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Mudzakkar + ـونَ (مُوَظَّفُونَ), Mu'annats ganti ة → ـاتٌ (طَبِيبَاتٌ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u11-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian · Kitabah Jamak (Tanpa Hint)",
+          "prompt": "Ubah «مُدَرِّسٌ» menjadi bentuk jamak mudzakkar salim dan ketik:",
+          "audioText": "مُدَرِّسُونَ",
+          "hideHints": true,
+          "expectedArabic": "مُدَرِّسُونَ",
+          "acceptableAnswers": ["مدرسون", "مُدَرِّسُونَ"],
+          "grammarNote": "مُدَرِّسٌ ← مُدَرِّسُونَ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u11-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Mereka (lk) adalah para insinyur di kota.",
+          "hideHints": true,
+          "correctTokens": ["هُمْ", "مُهَنْدِسُونَ", "فِي", "الْمَدِينَةِ"],
+          "distractorTokens": ["هُنَّ", "مُهَنْدِسٌ", "مُهَنْدِسَاتٌ"],
+          "grammarNote": "هُمْ مُهَنْدِسُونَ فِي الْمَدِينَةِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u11-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «نَحْنُ مُدَرِّسَاتٌ فِي الْمَدْرَسَةِ.» Siapakah pembicaranya?",
+          "arabicPrompt": "نَحْنُ مُدَرِّسَاتٌ فِي الْمَدْرَسَةِ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Sekelompok guru perempuan" },
+            { "id": "b", "label": "Seorang guru laki-laki" },
+            { "id": "c", "label": "Sekelompok dokter laki-laki" },
+            { "id": "d", "label": "Satu orang mahasiswi" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَحْنُ (kami) + مُدَرِّسَاتٌ (para guru perempuan)."
+        }
+      ]
+    }
+  ]
+}

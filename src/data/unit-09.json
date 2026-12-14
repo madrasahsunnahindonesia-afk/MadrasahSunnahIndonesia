@@ -1,0 +1,703 @@
+{
+  "unitId": "u09",
+  "unitNumber": 9,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الصَّلَاةُ وَالْمَسْجِدُ",
+  "indonesianTitle": "Shalat & Masjid",
+  "guidebook": {
+    "unitId": "u09",
+    "arabicTitle": "الصَّلَاةُ وَالْمَسْجِدُ",
+    "indonesianTitle": "Panduan Unit 9 · Shalat & Masjid",
+    "overview": "Unit 9 melatih kata kerja perintah dasar (Fi'il Amr) dalam konteks ibadah shalat dan masjid, serta membedakan kata sambung وَ ('dan', bersamaan) dengan ثُمَّ ('kemudian', berurutan dengan jeda).",
+    "phrases": [
+      {
+        "arabic": "قُمْ وَتَوَضَّأْ!",
+        "transliteration": "Qum wa tawadhdha'!",
+        "indonesian": "Bangunlah dan berwudhulah!",
+        "usage": "قُمْ = bangunlah; تَوَضَّأْ = berwudhulah (keduanya sukun di akhir)"
+      },
+      {
+        "arabic": "تَوَضَّأْ ثُمَّ اذْهَبْ إِلَى الْمَسْجِدِ",
+        "transliteration": "Tawadhdha' tsummadz-hab ilal-masjidi",
+        "indonesian": "Berwudhulah, kemudian pergilah ke masjid",
+        "usage": "ثُمَّ menunjukkan urutan kegiatan bertahap"
+      },
+      {
+        "arabic": "صَلِّ الْفَجْرَ فِي الْمَسْجِدِ",
+        "transliteration": "Shalil-fajra fil-masjidi",
+        "indonesian": "Shalatlah Subuh di masjid",
+        "usage": "صَلِّ = shalatlah (fi'il amr berakhiran kasrah)"
+      },
+      {
+        "arabic": "اِقْرَأِ الْقُرْآنَ بَعْدَ الصَّلَاةِ",
+        "transliteration": "Iqra'il-Qur'āna ba'dash-shalāti",
+        "indonesian": "Bacalah Al-Qur'an setelah shalat",
+        "usage": "اِقْرَأْ = bacalah"
+      },
+      {
+        "arabic": "حَيَّ عَلَى الصَّلَاةِ",
+        "transliteration": "Ḥayya 'alash-shalāh",
+        "indonesian": "Mari menunaikan shalat",
+        "usage": "Seruan adzan yang akrab di telinga"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Amr Dasar (قُمْ، اذْهَبْ، تَوَضَّأْ) & Athaf (وَ، ثُمَّ)",
+      "explanation": "Fi'il Amr adalah kata kerja perintah kepada lawan bicara laki-laki tunggal (أَنْتَ) yang umumnya berakhiran sukun: قُمْ (bangunlah), اِذْهَبْ (pergilah), تَوَضَّأْ (berwudhulah), اِقْرَأْ (bacalah). Kata sambung وَ berarti 'dan', sedangkan ثُمَّ berarti 'kemudian' (menunjukkan urutan waktu).",
+      "colLeftHeader": "Fi'il Mudhari' (أَنْتَ)",
+      "colRightHeader": "Fi'il Amr (Perintah!)",
+      "rows": [
+        {
+          "label": "Bangun / Berdiri",
+          "masculine": "تَقُومُ",
+          "masculineMeaning": "kamu bangun",
+          "feminine": "قُمْ",
+          "feminineMeaning": "bangunlah!"
+        },
+        {
+          "label": "Pergi",
+          "masculine": "تَذْهَبُ",
+          "masculineMeaning": "kamu pergi",
+          "feminine": "اِذْهَبْ",
+          "feminineMeaning": "pergilah!"
+        },
+        {
+          "label": "Berwudhu",
+          "masculine": "تَتَوَضَّأُ",
+          "masculineMeaning": "kamu berwudhu",
+          "feminine": "تَوَضَّأْ",
+          "feminineMeaning": "berwudhulah!"
+        },
+        {
+          "label": "Membaca",
+          "masculine": "تَقْرَأُ",
+          "masculineMeaning": "kamu membaca",
+          "feminine": "اِقْرَأْ",
+          "feminineMeaning": "bacalah!"
+        }
+      ],
+      "memoryTip": "Ciri khas Fi'il Amr dasar: huruf terakhir bersukun (قُمْ، اِذْهَبْ، تَوَضَّأْ، اِقْرَأْ)! Gunakan ثُمَّ saat satu aktivitas selesai dulu sebelum aktivitas berikutnya."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 9",
+      "letters": ["قُمْ وَتَوَضَّأْ", "تَوَضَّأْ ثُمَّ اذْهَبْ", "اِذْهَبْ إِلَى الْمَسْجِدِ"],
+      "joinExample": "Imla' Audio: قُمْ وَتَوَضَّأْ ثُمَّ اذْهَبْ",
+      "note": "Latih mengetik frasa 2–3 kata perintah yang dirangkai وَ atau ثُمَّ melalui Keyboard Arab Virtual."
+    },
+    "culturalNote": "Saat hamzah washal pada اِذْهَبْ berada di tengah kalimat setelah ثُمَّ, ia langsung disambung bacaannya: tsummadz-hab (ثُمَّ اذْهَبْ)."
+  },
+  "nodes": [
+    {
+      "id": "u09-n1",
+      "unitId": "u09",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Menuju Masjid",
+      "arabicTitle": "الِاسْتِمَاعُ: إِلَى الْمَسْجِدِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan ayah & Khalid menjelang adzan Subuh + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u09-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Persiapan Shalat Berjamaah di Masjid",
+          "subtitle": "Perhatikan fi'il amr (قُمْ، تَوَضَّأْ، اِذْهَبْ) serta kata sambung وَ dan ثُمَّ.",
+          "posterImage": "/images/unit9-masjid.jpg",
+          "durationLabel": "0:45",
+          "dialogLines": [
+            {
+              "id": "u9d1",
+              "speaker": "Ayah (Umar)",
+              "speakerRole": "male",
+              "arabic": "يَا خَالِدُ، حَانَ وَقْتُ الْفَجْرِ! قُمْ وَتَوَضَّأْ.",
+              "transliteration": "Yā Khālidu, ḥāna waqtul-fajri! Qum wa tawadhdha'.",
+              "indonesian": "Wahai Khalid, waktu Subuh telah tiba! Bangunlah dan berwudhulah.",
+              "durationSec": 5,
+              "highlightToken": "قُمْ وَتَوَضَّأْ"
+            },
+            {
+              "id": "u9d2",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "حَاضِرٌ يَا أَبِي! أَيْنَ السَّجَّادَةُ؟",
+              "transliteration": "Ḥādhirun yā abī! Ainas-sajjādatu?",
+              "indonesian": "Siap, Ayah! Di mana sajadahnya?",
+              "durationSec": 4
+            },
+            {
+              "id": "u9d3",
+              "speaker": "Ayah (Umar)",
+              "speakerRole": "male",
+              "arabic": "السَّجَّادَةُ فِي الْغُرْفَةِ. تَوَضَّأْ ثُمَّ اذْهَبْ إِلَى الْمَسْجِدِ.",
+              "transliteration": "As-sajjādatu fil-ghurfati. Tawadhdha' tsummadz-hab ilal-masjidi.",
+              "indonesian": "Sajadah ada di kamar. Berwudhulah, kemudian pergilah ke masjid.",
+              "durationSec": 5,
+              "highlightToken": "ثُمَّ اذْهَبْ"
+            },
+            {
+              "id": "u9d4",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "سَمْعًا وَطَاعَةً. نُصَلِّي الْفَجْرَ ثُمَّ نَقْرَأُ الْقُرْآنَ.",
+              "transliteration": "Sam'an wa thā'atan. Nushallil-fajra tsumma naqra'ul-Qur'āna.",
+              "indonesian": "Baik Ayah. Kita shalat Subuh kemudian membaca Al-Qur'an.",
+              "durationSec": 5
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa dua perintah pertama yang diucapkan Ayah kepada Khalid?",
+          "arabicPrompt": "قُمْ وَتَوَضَّأْ",
+          "audioText": "قُمْ وَتَوَضَّأْ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Bangunlah dan berwudhulah" },
+            { "id": "b", "label": "Makanlah dan minumlah" },
+            { "id": "c", "label": "Bacalah dan tulislah" },
+            { "id": "d", "label": "Duduklah dan pulanglah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قُمْ = bangunlah, وَ = dan, تَوَضَّأْ = berwudhulah.",
+          "weakWordRef": {
+            "id": "ww-u9-qum-tawadda",
+            "unitId": "u09",
+            "arabic": "قُمْ وَتَوَضَّأْ",
+            "transliteration": "Qum wa tawadhdha'",
+            "meaning": "Bangunlah dan berwudhulah",
+            "grammarNote": "Keduanya adalah Fi'il Amr berakhiran sukun yang dirangkai dengan وَ.",
+            "distractorMeanings": ["Pergilah ke sekolah", "Bacalah Al-Qur'an", "Tidurlah di kamar"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa arti kata sambung ثُمَّ pada «تَوَضَّأْ ثُمَّ اذْهَبْ»?",
+          "audioText": "تَوَضَّأْ ثُمَّ اذْهَبْ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kemudian (berurutan)" },
+            { "id": "b", "label": "Tidak (penafian)" },
+            { "id": "c", "label": "Apakah (tanya)" },
+            { "id": "d", "label": "Di bawah (tempat)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ثُمَّ berarti 'kemudian', dipakai saat urutan pekerjaan dilakukan bertahap."
+        }
+      ]
+    },
+    {
+      "id": "u09-n2",
+      "unitId": "u09",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الصَّلَاةِ وَالْأَمْرِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kuasai fi'il amr ibadah & kosakata masjid lalu susun kalimat perintah RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "اِذْهَبْ إِلَى الْمَسْجِدِ",
+          "audioText": "اِذْهَبْ إِلَى الْمَسْجِدِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pergilah ke masjid" },
+            { "id": "b", "label": "Pulanglah ke rumah" },
+            { "id": "c", "label": "Bacalah buku itu" },
+            { "id": "d", "label": "Minumlah air" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اِذْهَبْ adalah bentuk perintah (amr) dari تَذْهَبُ.",
+          "weakWordRef": {
+            "id": "ww-u9-idzhab",
+            "unitId": "u09",
+            "arabic": "اِذْهَبْ إِلَى الْمَسْجِدِ",
+            "transliteration": "Idz-hab ilal-masjidi",
+            "meaning": "Pergilah ke masjid",
+            "grammarNote": "اِذْهَبْ berakhiran sukun sebagai Fi'il Amr, dan الْمَسْجِدِ berkasrah setelah إِلَى.",
+            "distractorMeanings": ["Saya pergi ke sekolah", "Bangunlah dari tidur", "Shalatlah di rumah"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u09-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat perintah berurutan berikut:",
+          "sourceSentence": "Berwudhulah, kemudian pergilah ke masjid.",
+          "audioText": "تَوَضَّأْ ثُمَّ اذْهَبْ إِلَى الْمَسْجِدِ",
+          "correctTokens": ["تَوَضَّأْ", "ثُمَّ", "اذْهَبْ", "إِلَى", "الْمَسْجِدِ"],
+          "distractorTokens": ["أَذْهَبُ", "لَا", "الْمَطْبَخِ"],
+          "grammarNote": "تَوَضَّأْ + ثُمَّ (kemudian) + اذْهَبْ إِلَى الْمَسْجِدِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari السَّجَّادَةُ وَالْأَذَانُ?",
+          "arabicPrompt": "السَّجَّادَةُ وَالْأَذَانُ",
+          "audioText": "السَّجَّادَةُ وَالْأَذَانُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sajadah dan adzan" },
+            { "id": "b", "label": "Roti dan kurma" },
+            { "id": "c", "label": "Buku dan jadwal" },
+            { "id": "d", "label": "Pintu dan jendela" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "السَّجَّادَةُ = sajadah, الْأَذَانُ = panggilan adzan."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u09-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun perintah membaca berikut:",
+          "sourceSentence": "Bacalah Al-Qur'an setelah shalat.",
+          "audioText": "اِقْرَأِ الْقُرْآنَ بَعْدَ الصَّلَاةِ",
+          "correctTokens": ["اِقْرَأِ", "الْقُرْآنَ", "بَعْدَ", "الصَّلَاةِ"],
+          "distractorTokens": ["أَقْرَأُ", "قُمْ", "تَحْتَ"],
+          "grammarNote": "اِقْرَأْ (bacalah) berkasrah sementara (اِقْرَأِ) saat bertemu الْقُرْآنَ agar mudah diucapkan."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih makna frasa berikut:",
+          "arabicPrompt": "صَلِّ الظُّهْرَ فِي الْمَسْجِدِ",
+          "audioText": "صَلِّ الظُّهْرَ فِي الْمَسْجِدِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Shalatlah Zuhur di masjid" },
+            { "id": "b", "label": "Bangunlah di pagi hari" },
+            { "id": "c", "label": "Pulanglah dari pasar" },
+            { "id": "d", "label": "Tulislah pelajaran di buku" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صَلِّ = shalatlah (fi'il amr), الظُّهْرَ = shalat Zuhur."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u09-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun kalimat perintah ringkas berikut:",
+          "sourceSentence": "Bangunlah dan berwudhulah!",
+          "audioText": "قُمْ وَتَوَضَّأْ",
+          "correctTokens": ["قُمْ", "وَتَوَضَّأْ"],
+          "distractorTokens": ["ثُمَّ", "أَقُومُ", "الْمَسْجِدِ"],
+          "grammarNote": "قُمْ وَتَوَضَّأْ merangkai dua fi'il amr memakai وَ."
+        }
+      ]
+    },
+    {
+      "id": "u09-n3",
+      "unitId": "u09",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: فِعْلُ الْأَمْرِ وَالْعَطْفُ",
+      "maharahLabel": "Kaidah Mikro (Sharf)",
+      "shortDescription": "Bedah pembentukan Fi'il Amr (قُمْ، اذْهَبْ، تَوَضَّأْ) dan perbedaan وَ vs ثُمَّ.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u09-n3-s1",
+          "badge": "Kaidah Mikro #2 · Sharf",
+          "title": "Fi'il Amr Dasar & Kata Sambung وَ / ثُمَّ",
+          "arabicTitle": "قُمْ · اِذْهَبْ · تَوَضَّأْ · وَ · ثُمَّ",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u9g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "فِعْلُ الْأَمْرِ لِلطَّلَبِ، وَآخِرُهُ سَاكِنٌ: تَذْهَبُ ← اِذْهَبْ، تَقُومُ ← قُمْ.",
+              "transliteration": "Fi'lul-amri lith-thalabi, wa ākhiruhu sākinun: tadzhabu → idz-hab, taqūmu → qum.",
+              "indonesian": "Fi'il amr untuk memerintah/mengajak, berakhiran sukun: تَذْهَبُ → اِذْهَبْ, تَقُومُ → قُمْ.",
+              "durationSec": 5
+            },
+            {
+              "id": "u9g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "(وَ) لِلْجَمْعِ، وَ(ثُمَّ) لِلتَّرْتِيبِ مَعَ التَّرَاخِي: تَوَضَّأْ ثُمَّ صَلِّ.",
+              "transliteration": "(Wa) lil-jam'i, wa (tsumma) lit-tartībi ma'at-tarākhī: tawadhdha' tsumma shalli.",
+              "indonesian": "وَ untuk menggabungkan, sedangkan ثُمَّ untuk urutan bertahap: berwudhulah kemudian shalatlah.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 9",
+          "ruleSummary": "Fi'il Amr untuk lawan bicara laki-laki berakhiran sukun (قُمْ، اِذْهَبْ، تَوَضَّأْ، اِقْرَأْ). Gunakan وَ ('dan') atau ثُمَّ ('kemudian') untuk menghubungkan perintah.",
+          "colLeftHeader": "Mudhari' (أَنْتَ)",
+          "colRightHeader": "Fi'il Amr (Perintah)",
+          "comparisons": [
+            {
+              "label": "Bangun",
+              "masculine": "تَقُومُ",
+              "masculineMeaning": "kamu bangun",
+              "feminine": "قُمْ",
+              "feminineMeaning": "bangunlah!"
+            },
+            {
+              "label": "Pergi",
+              "masculine": "تَذْهَبُ",
+              "masculineMeaning": "kamu pergi",
+              "feminine": "اِذْهَبْ",
+              "feminineMeaning": "pergilah!"
+            },
+            {
+              "label": "Berwudhu",
+              "masculine": "تَتَوَضَّأُ",
+              "masculineMeaning": "kamu berwudhu",
+              "feminine": "تَوَضَّأْ",
+              "feminineMeaning": "berwudhulah!"
+            }
+          ],
+          "keyTakeaway": "Jangan tertukar: أَذْهَبُ (saya pergi) vs اِذْهَبْ (pergilah! — berakhiran sukun dan hamzah washal kasrah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Manakah bentuk Fi'il Amr ('Pergilah!') yang benar?",
+          "options": [
+            { "id": "a", "label": "Fi'il Amr (sukun)", "arabic": "اِذْهَبْ" },
+            { "id": "b", "label": "Mudhari' أَنَا", "arabic": "أَذْهَبُ" },
+            { "id": "c", "label": "Mudhari' هُوَ", "arabic": "يَذْهَبُ" },
+            { "id": "d", "label": "Mudhari' أَنْتَ", "arabic": "تَذْهَبُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "اِذْهَبْ adalah Fi'il Amr yang berakhiran sukun pada huruf بْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Kata sambung manakah yang menekankan urutan bertahap ('kemudian')?",
+          "options": [
+            { "id": "a", "label": "Kemudian", "arabic": "ثُمَّ" },
+            { "id": "b", "label": "Tidak", "arabic": "لَا" },
+            { "id": "c", "label": "Di atas", "arabic": "عَلَى" },
+            { "id": "d", "label": "Dari", "arabic": "مِنْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ثُمَّ berarti 'kemudian' (urutan bertahap), sedangkan وَ berarti 'dan'."
+        }
+      ]
+    },
+    {
+      "id": "u09-n4",
+      "unitId": "u09",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Fi'il Amr)",
+      "shortDescription": "Terapkan bentuk Fi'il Amr dan kata sambung وَ / ثُمَّ dalam 4 soal.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Bentuk perintah ('Tulislah!') dari kata kerja تَكْتُبُ adalah:",
+          "options": [
+            { "id": "a", "label": "Tulislah!", "arabic": "اُكْتُبْ" },
+            { "id": "b", "label": "Saya menulis", "arabic": "أَكْتُبُ" },
+            { "id": "c", "label": "Dia menulis", "arabic": "يَكْتُبُ" },
+            { "id": "d", "label": "Kamu menulis", "arabic": "تَكْتُبُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَكْتُبُ → اُكْتُبْ (berakhiran sukun; hamzah washal berdammah mengikuti huruf tengah تُ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Pilih urutan ibadah yang paling logis dengan ثُمَّ:",
+          "options": [
+            { "id": "a", "label": "Opsi 1", "arabic": "تَوَضَّأْ ثُمَّ صَلِّ فِي الْمَسْجِدِ" },
+            { "id": "b", "label": "Opsi 2", "arabic": "صَلِّ ثُمَّ تَوَضَّأْ" },
+            { "id": "c", "label": "Opsi 3", "arabic": "تَوَضَّأْ لَا صَلِّ" },
+            { "id": "d", "label": "Opsi 4", "arabic": "أَتَوَضَّأُ قُمْ الْمَسْجِدِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَوَضَّأْ ثُمَّ صَلِّ فِي الْمَسْجِدِ = berwudhulah kemudian shalatlah di masjid."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Bentuk Fi'il Amr dari تَقُومُ (bangun) adalah:",
+          "options": [
+            { "id": "a", "label": "Bangunlah!", "arabic": "قُمْ" },
+            { "id": "b", "label": "Saya bangun", "arabic": "أَقُومُ" },
+            { "id": "c", "label": "Dia bangun", "arabic": "يَقُومُ" },
+            { "id": "d", "label": "Pergilah!", "arabic": "اِذْهَبْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَقُومُ menjadi قُمْ (waw panjang gugur karena pertemuan dua sukun)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u09-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat perintah berikut dari kanan ke kiri:",
+          "sourceSentence": "Bangunlah, kemudian pergilah ke masjid.",
+          "audioText": "قُمْ ثُمَّ اذْهَبْ إِلَى الْمَسْجِدِ",
+          "correctTokens": ["قُمْ", "ثُمَّ", "اذْهَبْ", "إِلَى", "الْمَسْجِدِ"],
+          "distractorTokens": ["أَذْهَبُ", "تَقُومُ", "مِنْ"],
+          "grammarNote": "قُمْ ثُمَّ اذْهَبْ إِلَى الْمَسْجِدِ."
+        }
+      ]
+    },
+    {
+      "id": "u09-n5",
+      "unitId": "u09",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · Imla' Perintah",
+      "arabicTitle": "الْإِمْلَاءُ: فِعْلُ الْأَمْرِ وَالْعَطْفُ",
+      "maharahLabel": "Kitabah (Imla' Audio)",
+      "shortDescription": "Dengarkan audio dan ketik frasa pendek 2–3 kata perintah + kata sambung dengan ArabicKeyboard.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u09-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Imla' Audio · 1/3",
+          "prompt": "Dengarkan audio lalu ketik frasa 2 kata perintah berikut:",
+          "audioText": "قُمْ وَتَوَضَّأْ",
+          "indonesianHint": "Bangunlah dan berwudhulah (قُمْ وَتَوَضَّأْ)",
+          "expectedArabic": "قُمْ وَتَوَضَّأْ",
+          "acceptableAnswers": ["قم وتوضأ", "قم وتوضا", "قُمْ وَتَوَضَّأْ", "قم و توضأ", "قم و توضا"],
+          "grammarNote": "Penulisan berharakat lengkap: قُمْ وَتَوَضَّأْ (وَ selalu ditulis menempel dengan kata sesudahnya)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u09-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Imla' Audio · 2/3",
+          "prompt": "Dengarkan audio lalu ketik frasa 3 kata perintah berurutan berikut:",
+          "audioText": "تَوَضَّأْ ثُمَّ اذْهَبْ",
+          "indonesianHint": "Berwudhulah kemudian pergilah (تَوَضَّأْ ثُمَّ اذْهَبْ)",
+          "expectedArabic": "تَوَضَّأْ ثُمَّ اذْهَبْ",
+          "acceptableAnswers": ["توضأ ثم اذهب", "توضا ثم اذهب", "تَوَضَّأْ ثُمَّ اذْهَبْ", "توضأ ثم إذهب"],
+          "grammarNote": "Penulisan berharakat lengkap: تَوَضَّأْ ثُمَّ اذْهَبْ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u09-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Imla' Audio · 3/3",
+          "prompt": "Dengarkan audio lalu ketik perintah menuju masjid berikut:",
+          "audioText": "اِذْهَبْ إِلَى الْمَسْجِدِ",
+          "indonesianHint": "Pergilah ke masjid (اِذْهَبْ إِلَى الْمَسْجِدِ)",
+          "expectedArabic": "اِذْهَبْ إِلَى الْمَسْجِدِ",
+          "acceptableAnswers": ["اذهب الى المسجد", "اذهب إلى المسجد", "اِذْهَبْ إِلَى الْمَسْجِدِ"],
+          "grammarNote": "Penulisan berharakat lengkap: اِذْهَبْ إِلَى الْمَسْجِدِ."
+        }
+      ]
+    },
+    {
+      "id": "u09-n6",
+      "unitId": "u09",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca kisah pagi di masjid (klik tiap kata) + latihan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u09-n6-s1",
+          "title": "Waktu Subuh di Masjid",
+          "arabicTitle": "وَقْتُ الْفَجْرِ فِي الْمَسْجِدِ",
+          "posterImage": "/images/unit9-masjid.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya (1x / 0.75x).",
+          "paragraphs": [
+            {
+              "id": "u9p1",
+              "speaker": "Ayah",
+              "fullArabic": "يَا زَيْدُ، سَمِعْنَا الْأَذَانَ. قُمْ وَتَوَضَّأْ، ثُمَّ اذْهَبْ مَعَ أَخِيكَ إِلَى الْمَسْجِدِ.",
+              "fullIndonesian": "Wahai Zaid, kita sudah mendengar adzan. Bangunlah dan berwudhulah, kemudian pergilah bersama kakakmu ke masjid.",
+              "words": [
+                { "arabic": "يَا", "transliteration": "Yā", "meaning": "Wahai", "grammarTag": "Nida'" },
+                { "arabic": "زَيْدُ،", "transliteration": "Zaidu", "meaning": "Zaid", "grammarTag": "Nama" },
+                { "arabic": "سَمِعْنَا", "transliteration": "sami'nā", "meaning": "kita mendengar", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "الْأَذَانَ.", "transliteration": "al-adzāna", "meaning": "adzan", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "قُمْ", "transliteration": "Qum", "meaning": "Bangunlah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "وَتَوَضَّأْ،", "transliteration": "wa tawadhdha'", "meaning": "dan berwudhulah", "grammarTag": "Athaf + Amr" },
+                { "arabic": "ثُمَّ", "transliteration": "tsumma", "meaning": "kemudian", "grammarTag": "Athaf Urutan" },
+                { "arabic": "اذْهَبْ", "transliteration": "idz-hab", "meaning": "pergilah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "مَعَ", "transliteration": "ma'a", "meaning": "bersama", "grammarTag": "Zharaf" },
+                { "arabic": "أَخِيكَ", "transliteration": "akhīka", "meaning": "saudaramu", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "ke", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمَسْجِدِ.", "transliteration": "al-masjidi", "meaning": "masjid", "grammarTag": "Majrur" }
+              ]
+            },
+            {
+              "id": "u9p2",
+              "speaker": "Ayah",
+              "fullArabic": "صَلِّ الْفَجْرَ جَمَاعَةً، ثُمَّ اقْرَأِ الْقُرْآنَ بِهُدُوءٍ.",
+              "fullIndonesian": "Shalatlah Subuh berjamaah, kemudian bacalah Al-Qur'an dengan tenang.",
+              "words": [
+                { "arabic": "صَلِّ", "transliteration": "Shalli", "meaning": "Shalatlah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "الْفَجْرَ", "transliteration": "al-fajra", "meaning": "Subuh", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "جَمَاعَةً،", "transliteration": "jamā'atan", "meaning": "berjamaah", "grammarTag": "Hal" },
+                { "arabic": "ثُمَّ", "transliteration": "tsumma", "meaning": "kemudian", "grammarTag": "Athaf" },
+                { "arabic": "اقْرَأِ", "transliteration": "iqra'i", "meaning": "bacalah", "grammarTag": "Fi'il Amr" },
+                { "arabic": "الْقُرْآنَ", "transliteration": "al-Qur'āna", "meaning": "Al-Qur'an", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "بِهُدُوءٍ.", "transliteration": "bihudū'in", "meaning": "dengan tenang", "grammarTag": "Jar Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang diminta Ayah setelah Zaid selesai shalat Subuh berjamaah?",
+            "options": [
+              { "id": "a", "label": "Membaca Al-Qur'an dengan tenang (اقْرَأِ الْقُرْآنَ بِهُدُوءٍ)" },
+              { "id": "b", "label": "Langsung pergi ke pasar" },
+              { "id": "c", "label": "Tidur kembali di kamar" },
+              { "id": "d", "label": "Minum kopi di dapur" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "ثُمَّ اقْرَأِ الْقُرْآنَ بِهُدُوءٍ = kemudian bacalah Al-Qur'an dengan tenang."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u09-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat perintah berurutan berikut:",
+          "arabicPhrase": "قُمْ وَتَوَضَّأْ، ثُمَّ اذْهَبْ إِلَى الْمَسْجِدِ",
+          "transliteration": "Qum wa tawadhdha', tsummadz-hab ilal-masjidi",
+          "indonesianMeaning": "Bangunlah dan berwudhulah, kemudian pergilah ke masjid",
+          "acceptableNormalized": ["قم وتوضأ", "ثم اذهب الى المسجد", "اذهب الى المسجد", "توضأ"],
+          "grammarNote": "Perhatikan tasydid pada ضَّ (tawadhdha') dan ثُمَّ (tsumma)."
+        }
+      ]
+    },
+    {
+      "id": "u09-n7",
+      "unitId": "u09",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 9 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ التَّاسِعَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 10!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih artinya:",
+          "audioText": "تَوَضَّأْ ثُمَّ صَلِّ فِي الْمَسْجِدِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Berwudhulah kemudian shalatlah di masjid" },
+            { "id": "b", "label": "Makanlah roti kemudian minum teh" },
+            { "id": "c", "label": "Bangunlah kemudian bacalah buku" },
+            { "id": "d", "label": "Saya pulang dari masjid siang hari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَوَضَّأْ (berwudhulah) + ثُمَّ (kemudian) + صَلِّ فِي الْمَسْجِدِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Fi'il Amr",
+          "prompt": "Manakah deretan kata yang SEMUANYA berbentuk Fi'il Amr?",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "قُمْ · اِذْهَبْ · تَوَضَّأْ · اِقْرَأْ" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَقُومُ · أَذْهَبُ · أَتَوَضَّأُ · أَقْرَأُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "يَقُومُ · يَذْهَبُ · يَقْرَأُ · يَكْتُبُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "قُمْ · تَذْهَبُ · يَشْرَبُ · مَسْجِدٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Keempatnya berakhiran sukun dan bermakna perintah (Fi'il Amr)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u09-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian · Kitabah Imla' (Tanpa Hint)",
+          "prompt": "Dengarkan audio dan ketik frasa perintah 2 kata tersebut:",
+          "audioText": "قُمْ وَتَوَضَّأْ",
+          "hideHints": true,
+          "expectedArabic": "قُمْ وَتَوَضَّأْ",
+          "acceptableAnswers": ["قم وتوضأ", "قم وتوضا", "قُمْ وَتَوَضَّأْ"],
+          "grammarNote": "Penulisan berharakat lengkap: قُمْ وَتَوَضَّأْ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u09-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat perintah berikut tanpa petunjuk:",
+          "sourceSentence": "Bacalah Al-Qur'an setelah shalat.",
+          "hideHints": true,
+          "correctTokens": ["اِقْرَأِ", "الْقُرْآنَ", "بَعْدَ", "الصَّلَاةِ"],
+          "distractorTokens": ["أَقْرَأُ", "قُمْ", "لَا"],
+          "grammarNote": "اِقْرَأِ الْقُرْآنَ بَعْدَ الصَّلَاةِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u09-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «اِذْهَبْ إِلَى الْمَسْجِدِ ثُمَّ صَلِّ الظُّهْرَ.» Urutan yang benar adalah:",
+          "arabicPrompt": "اِذْهَبْ إِلَى الْمَسْجِدِ ثُمَّ صَلِّ الظُّهْرَ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Pergi ke masjid dulu, kemudian shalat Zuhur" },
+            { "id": "b", "label": "Shalat Zuhur dulu, kemudian pergi ke masjid" },
+            { "id": "c", "label": "Tidak pergi ke masjid" },
+            { "id": "d", "label": "Pulang ke rumah lalu tidur" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ثُمَّ menunjukkan urutan: pergi ke masjid terlebih dahulu, lalu shalat Zuhur."
+        }
+      ]
+    }
+  ]
+}

@@ -363,9 +363,11 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     }
   };
 
-  // Next unit metadata when passing Unit Test (Unit 1..6 -> Unit 2..7; Unit 7 -> Checkpoint 1)
+  // Next unit metadata when passing Unit Test:
+  // Unit 1..6 -> Unit 2..7; Unit 7 -> Checkpoint 1 (which unlocks Unit 8);
+  // Unit 8..13 -> Unit 9..14; Unit 14 -> Checkpoint 2 (which unlocks Section 2).
   const nextUnitMeta =
-    unit.unitNumber >= 1 && unit.unitNumber <= 6
+    unit.unitNumber >= 1 && unit.unitNumber <= 13 && unit.unitNumber !== 7
       ? SECTION_1_UNITS.find((u) => u.unitNumber === unit.unitNumber + 1) ?? null
       : null;
 
@@ -472,6 +474,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
       : 0;
     const isUnitTest = node.type === "spiral_unit_test";
     const unlocksCheckpoint1 = isUnitTest && unit.unitNumber === 7;
+    const unlocksCheckpoint2 = isUnitTest && unit.unitNumber === 14;
 
     return (
       <div className="min-h-screen bg-[#fcfaf5] flex items-center justify-center p-5">
@@ -531,7 +534,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
             </div>
           </div>
 
-          {/* Mastery Unlock Banner (Unit 2..7 OR Checkpoint 1) */}
+          {/* Mastery Unlock Banner (Unit 2..7, 9..14 OR Checkpoint 1 / Checkpoint 2) */}
           {testPassed && isUnitTest && nextUnitMeta && (
             <div className="p-4 rounded-xl bg-[#1b4332] text-[#fcfaf5] text-left flex items-center gap-3.5">
               <div className="w-11 h-11 rounded-xl bg-[#122e22] flex items-center justify-center shrink-0">
@@ -561,6 +564,23 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 <p className="text-sm font-bold mt-0.5">
                   Checkpoint 1 (Ujian Paruh Section 1 · 10 Soal 4 Maharah) kini
                   terbuka di Peta Jalur Belajar!
+                </p>
+              </div>
+            </div>
+          )}
+
+          {testPassed && unlocksCheckpoint2 && (
+            <div className="p-4 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] text-left flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#723813] flex items-center justify-center shrink-0">
+                <Flag className="w-5 h-5 text-[#fcfaf5]" />
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-[#f9efe6]">
+                  Seluruh 14 Unit Section 1 (A1) Tuntas!
+                </p>
+                <p className="text-sm font-bold mt-0.5">
+                  Checkpoint 2 (Ujian Kenaikan ke Section 2 · 12 Soal 4 Maharah)
+                  kini terbuka di Peta Jalur Belajar!
                 </p>
               </div>
             </div>
@@ -1065,15 +1085,21 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
               </div>
             )}
 
-            {/* 8. LEVEL B1–B2 TA'BIR EDITOR */}
+            {/* 8. TA'BIR EDITOR (Unit 14 A1 & Level B1–B2) */}
             {currentStep.kind === "tabir_editor" && (
               <TabirEditor
+                badge={currentStep.badge}
+                level={currentStep.level ?? unit.level}
                 topicArabic={currentStep.topicArabic}
                 prompt={currentStep.prompt}
                 guidelines={currentStep.guidelines}
                 minWords={currentStep.minWords}
+                minSentences={currentStep.minSentences}
+                promptHints={currentStep.promptHints}
+                targetKeywords={currentStep.targetKeywords}
                 sampleReference={currentStep.sampleReference}
-                onReviewed={() => setTabirReady(true)}
+                audioMuted={progress.audioMuted}
+                onReviewed={(_score, passed) => setTabirReady(passed)}
               />
             )}
 

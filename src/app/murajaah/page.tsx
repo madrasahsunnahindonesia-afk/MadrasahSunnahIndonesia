@@ -10,12 +10,18 @@ import {
   Heart,
   XCircle,
   BookOpen,
+  Search,
+  X,
 } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
 import { useProgress } from "@/context/ProgressContext";
-import { getUnitWeakWordSeeds } from "@/data/registry";
+import {
+  getAllGlossaryEntries,
+  getUnitWeakWordSeeds,
+} from "@/data/registry";
 import { SECTION_1_UNITS } from "@/data/section1-units";
 import {
+  normalizeArabic,
   playArabicAudio,
   playCompleteSound,
   playCorrectSound,
@@ -28,7 +34,7 @@ interface DrillCard extends WeakWordSeed {
 }
 
 const UNIT_FILTERS = [
-  { id: "all", label: "Semua Unit" },
+  { id: "all", label: "Semua Unit (1–14)" },
   ...SECTION_1_UNITS.filter((u) => u.hasFullContent).map((u) => ({
     id: u.id,
     label: `Unit ${u.unitNumber}`,
@@ -40,11 +46,34 @@ function getUnitLabel(unitId: string): string {
   return Number.isFinite(num) && num > 0 ? `Unit ${num}` : "Unit 1";
 }
 
+function matchesSearchQuery(
+  query: string,
+  arabic: string,
+  indonesian: string,
+  transliteration: string,
+  extra?: string
+): boolean {
+  const trimmed = query.trim();
+  if (!trimmed) return true;
+  const lower = trimmed.toLowerCase();
+  const normQuery = normalizeArabic(trimmed);
+
+  if (indonesian.toLowerCase().includes(lower)) return true;
+  if (transliteration.toLowerCase().includes(lower)) return true;
+  if (extra && extra.toLowerCase().includes(lower)) return true;
+  if (normQuery && normalizeArabic(arabic).includes(normQuery)) return true;
+  if (arabic.includes(trimmed)) return true;
+  return false;
+}
+
 export default function MurajaahPage() {
   const { progress, markWeakWordMastered, addBonusXp, refillHearts } =
     useProgress();
 
   const [selectedUnitFilter, setSelectedUnitFilter] = useState<string>("all");
+  const [searchQuery, setSearchQuery] = useState<string>("");
+  const [showAllGlossary, setShowAllGlossary] = useState(false);
+
   const [inDrill, setInDrill] = useState(false);
   const [drillDeck, setDrillDeck] = useState<DrillCard[]>([]);
   const [drillIdx, setDrillIdx] = useState(0);
@@ -60,15 +89,62 @@ export default function MurajaahPage() {
   );
 
   const filteredActiveWeak = useMemo(() => {
-    if (selectedUnitFilter === "all") return allActiveWeak;
-    return allActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
-  }, [allActiveWeak, selectedUnitFilter]);
+    const byUnit =
+      selectedUnitFilter === "all"
+        ? allActiveWeak
+        : allActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
+    return byUnit.filter((w) =>
+      matchesSearchQuery(
+        searchQuery,
+        w.arabic,
+        w.meaning,
+        w.transliteration,
+        w.grammarNote
+      )
+    );
+  }, [allActiveWeak, selectedUnitFilter, searchQuery]);
 
   const filteredMasteredWeak = useMemo(() => {
     const mastered = progress.weakWords.filter((w) => w.masteredInReview);
-    if (selectedUnitFilter === "all") return mastered;
-    return mastered.filter((w) => w.unitId === selectedUnitFilter);
-  }, [progress.weakWords, selectedUnitFilter]);
+    const byUnit =
+      selectedUnitFilter === "all"
+        ? mastered
+        : mastered.filter((w) => w.unitId === selectedUnitFilter);
+    return byUnit.filter((w) =>
+      matchesSearchQuery(
+        searchQuery,
+        w.arabic,
+        w.meaning,
+        w.transliteration,
+        w.grammarNote
+      )
+    );
+  }, [progress.weakWords, selectedUnitFilter, searchQuery]);
+
+  const allGlossary = useMemo(
+    () =>
+      getAllGlossaryEntries(
+        selectedUnitFilter === "all" ? undefined : selectedUnitFilter
+      ),
+    [selectedUnitFilter]
+  );
+
+  const filteredGlossary = useMemo(() => {
+    return allGlossary.filter((entry) =>
+      matchesSearchQuery(
+        searchQuery,
+        entry.arabic,
+        entry.indonesian,
+        entry.transliteration,
+        `${entry.unitTitle} ${entry.note}`
+      )
+    );
+  }, [allGlossary, searchQuery]);
+
+  const visibleGlossary =
+    searchQuery.trim() || showAllGlossary
+      ? filteredGlossary
+      : filteredGlossary.slice(0, 12);
 
   const countByUnit = useMemo(() => {
     const counts: Record<string, number> = { all: allActiveWeak.length };
@@ -91,16 +167,20 @@ export default function MurajaahPage() {
 
   /**
    * Builds a 5–8 question mixed review quiz automatically prioritizing
-   * the user's recorded Weak Words across all units (or the active unit filter)
-   * and blending cross-unit spiral seeds when fewer than 5 mistakes exist.
+   * the user's recorded Weak Words across Units 1–14 (or the active unit filter)
+   * and blending cross-unit spiral seeds when fewer than 6 mistakes exist.
    */
   const startWeakWordsQuiz = () => {
     const chosen: DrillCard[] = [];
     const seenIds = new Set<string>();
 
-    // 1. Prioritize user's actual mistakes (up to 8 questions)
+    const unitActiveWeak =
+      selectedUnitFilter === "all"
+        ? allActiveWeak
+        : allActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
+
     const prioritizedWeak =
-      filteredActiveWeak.length > 0 ? filteredActiveWeak : allActiveWeak;
+      unitActiveWeak.length > 0 ? unitActiveWeak : allActiveWeak;
 
     for (const w of prioritizedWeak) {
       if (chosen.length >= 8) break;
@@ -110,7 +190,6 @@ export default function MurajaahPage() {
       }
     }
 
-    // 2. Ensure quiz always has 5–8 questions by topping up from Unit 1–7 spiral seeds
     const targetMin = 6;
     if (chosen.length < targetMin) {
       const unitSeeds = getUnitWeakWordSeeds(
@@ -176,14 +255,14 @@ export default function MurajaahPage() {
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-              Retensi Spaced &amp; Muraja&apos;ah Lintas Unit (1–7)
+              Retensi Spaced &amp; Muraja&apos;ah Lintas Unit (1–14)
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
-              Muraja&apos;ah &amp; Kata Lemah
+              Muraja&apos;ah &amp; Bank Kosakata A1
             </h1>
             <p className="text-sm text-[#5c6660] mt-1">
-              Saring catatan kesalahan berdasarkan unit, atau jalankan kuis
-              otomatis 5–8 soal untuk menguasai kembali seluruh Weak Words Anda.
+              Saring catatan kesalahan dari Unit 1–14, cari kosakata
+              Arab/Indonesia, atau jalankan kuis otomatis 5–8 soal Weak Words.
             </p>
           </div>
           <p
@@ -395,7 +474,7 @@ export default function MurajaahPage() {
                   <span>
                     {allActiveWeak.length > 0
                       ? `${allActiveWeak.length} Kata Lemah Lintas Unit Siap Dilatih`
-                      : "Sesi Kuis Otomatis 6 Soal Lintas Unit 1–7"}
+                      : "Sesi Kuis Otomatis 6 Soal Lintas Unit 1–14"}
                   </span>
                 </div>
                 <p className="text-sm text-[#5c6660]">
@@ -416,7 +495,30 @@ export default function MurajaahPage() {
               </button>
             </div>
 
-            {/* Filter per Unit (Semua / Unit 1–7) */}
+            {/* Live Search Bar (Arabic & Indonesian) */}
+            <div className="relative">
+              <Search className="w-4 h-4 text-[#5c6660] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                id="murajaah-search-input"
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Cari kosakata Arab (dengan/tanpa harakat) atau arti Indonesia... mis. liburan, مطر, buku, بكم"
+                className="w-full pl-10 pr-10 py-3 rounded-2xl bg-[#ffffff] border-[1.5px] border-[#d6ccb8] focus:border-[#1b4332] focus:outline-none text-sm text-[#1f2421] placeholder:text-[#7c857f]"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  aria-label="Hapus pencarian"
+                  onClick={() => setSearchQuery("")}
+                  className="absolute right-3 top-1/2 -translate-y-1/2 p-1 rounded-lg text-[#5c6660] hover:text-[#1f2421] cursor-pointer"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+
+            {/* Filter per Unit (Semua / Unit 1–14) */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
               {UNIT_FILTERS.map((uf) => {
                 const active = selectedUnitFilter === uf.id;
@@ -426,8 +528,11 @@ export default function MurajaahPage() {
                     key={uf.id}
                     id={`murajaah-filter-${uf.id}`}
                     type="button"
-                    onClick={() => setSelectedUnitFilter(uf.id)}
-                    className={`px-3 py-2 rounded-xl border-[1.5px] text-xs font-bold whitespace-nowrap transition-colors cursor-pointer inline-flex items-center gap-1.5 ${
+                    onClick={() => {
+                      setSelectedUnitFilter(uf.id);
+                      setShowAllGlossary(false);
+                    }}
+                    className={`px-3 py-2 rounded-xl border-[1.5px] text-xs font-bold whitespace-nowrap transition-colors cursor-pointer inline-flex items-center gap-1.5 shrink-0 ${
                       active
                         ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
                         : "bg-[#ffffff] border-[#d6ccb8] text-[#5c6660] hover:border-[#1b4332] hover:text-[#1f2421]"
@@ -460,15 +565,16 @@ export default function MurajaahPage() {
                 <div className="editorial-card p-6 text-center space-y-2">
                   <BookOpen className="w-8 h-8 mx-auto text-[#1b4332]" />
                   <p className="text-sm font-bold text-[#1f2421]">
-                    {selectedUnitFilter === "all"
-                      ? "Belum ada catatan kesalahan aktif."
-                      : `Tidak ada kesalahan aktif pada ${getUnitLabel(selectedUnitFilter)}.`}
+                    {searchQuery.trim()
+                      ? `Tidak ada catatan kesalahan yang cocok dengan "${searchQuery}".`
+                      : selectedUnitFilter === "all"
+                        ? "Belum ada catatan kesalahan aktif."
+                        : `Tidak ada kesalahan aktif pada ${getUnitLabel(selectedUnitFilter)}.`}
                   </p>
                   <p className="text-xs text-[#5c6660] max-w-md mx-auto leading-relaxed">
-                    Saat Anda menjawab keliru di Unit 1–7 maupun Checkpoint 1,
-                    kata tersebut otomatis tercatat di sini. Anda tetap bisa
-                    menekan tombol <strong>Latih Kesalahan Saya</strong> untuk
-                    kuis penyegaran lintas unit.
+                    Saat Anda menjawab keliru di Unit 1–14 maupun Checkpoint
+                    1–2, kata tersebut otomatis tercatat di sini. Gunakan Bank
+                    Kosakata di bawah untuk muraja&apos;ah mandiri kapan saja.
                   </p>
                 </div>
               ) : (
@@ -577,6 +683,115 @@ export default function MurajaahPage() {
                 </div>
               </section>
             )}
+
+            {/* Searchable Glossary / Bank Kosakata & Frasa Inti Unit 1–14 */}
+            <section className="space-y-3 pt-2 border-t border-[#e6dfd0]">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-sm font-bold uppercase tracking-wider text-[#5c6660]">
+                  Bank Kosakata &amp; Frasa Inti{" "}
+                  {selectedUnitFilter === "all"
+                    ? "Unit 1–14"
+                    : getUnitLabel(selectedUnitFilter)}{" "}
+                  ({filteredGlossary.length})
+                </h2>
+                {searchQuery.trim() && (
+                  <span className="text-xs font-semibold text-[#1b4332]">
+                    Hasil pencarian untuk &ldquo;{searchQuery}&rdquo;
+                  </span>
+                )}
+              </div>
+
+              {filteredGlossary.length === 0 ? (
+                <div className="editorial-card p-6 text-center text-sm text-[#5c6660]">
+                  Tidak ada kosakata yang cocok dengan kata kunci &ldquo;
+                  {searchQuery}&rdquo;. Coba kata lain seperti{" "}
+                  <strong>pasar</strong>, <strong>hujan</strong>,{" "}
+                  <strong>سفر</strong>, atau <strong>كتاب</strong>.
+                </div>
+              ) : (
+                <>
+                  <div className="grid sm:grid-cols-2 gap-3">
+                    {visibleGlossary.map((entry) => (
+                      <div
+                        key={entry.id}
+                        className="editorial-card p-4 flex flex-col justify-between gap-2.5 bg-[#ffffff]"
+                      >
+                        <div className="flex items-start justify-between gap-3">
+                          <span className="px-2 py-0.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] text-[10px] font-bold text-[#9a4e1c] shrink-0">
+                            Unit {entry.unitNumber} · {entry.unitTitle}
+                          </span>
+                          <div className="flex items-center gap-1 shrink-0">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                playArabicAudio({
+                                  text: entry.arabic,
+                                  slow: false,
+                                  muted: progress.audioMuted,
+                                })
+                              }
+                              aria-label={`Putar normal ${entry.transliteration}`}
+                              title="Normal (1x)"
+                              className="p-1.5 rounded-lg bg-[#f6f1e6] border border-[#d6ccb8] text-[#1b4332] cursor-pointer hover:border-[#1b4332]"
+                            >
+                              <Volume2 className="w-3.5 h-3.5" />
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                playArabicAudio({
+                                  text: entry.arabic,
+                                  slow: true,
+                                  muted: progress.audioMuted,
+                                })
+                              }
+                              aria-label={`Putar lambat ${entry.transliteration}`}
+                              title="Lambat (0.75x)"
+                              className="p-1.5 rounded-lg bg-[#f6f1e6] border border-[#d6ccb8] text-[#5c6660] cursor-pointer hover:border-[#1b4332] hover:text-[#1b4332]"
+                            >
+                              <Turtle className="w-3.5 h-3.5" />
+                            </button>
+                          </div>
+                        </div>
+
+                        <p
+                          className="font-arabic-compact text-xl sm:text-2xl font-bold text-[#1b4332] text-right"
+                          dir="rtl"
+                        >
+                          {entry.arabic}
+                        </p>
+
+                        <div className="space-y-0.5">
+                          <p className="text-sm font-bold text-[#1f2421]">
+                            {entry.indonesian}
+                          </p>
+                          <p className="text-xs text-[#5c6660]">
+                            {entry.transliteration}
+                          </p>
+                          <p className="text-[11px] text-[#5c6660] pt-1 border-t border-[#e6dfd0]">
+                            {entry.note}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {!searchQuery.trim() && filteredGlossary.length > 12 && (
+                    <div className="text-center pt-1">
+                      <button
+                        type="button"
+                        onClick={() => setShowAllGlossary((v) => !v)}
+                        className="btn-secondary px-5 py-2.5 text-xs"
+                      >
+                        {showAllGlossary
+                          ? "Tampilkan Lebih Ringkas"
+                          : `Tampilkan Seluruh ${filteredGlossary.length} Frasa Inti`}
+                      </button>
+                    </div>
+                  )}
+                </>
+              )}
+            </section>
           </>
         )}
       </div>

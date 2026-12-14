@@ -1,0 +1,719 @@
+{
+  "unitId": "u13",
+  "unitNumber": 13,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْجَوُّ وَالْفُصُولُ",
+  "indonesianTitle": "Cuaca & Musim",
+  "guidebook": {
+    "unitId": "u13",
+    "arabicTitle": "الْجَوُّ وَالْفُصُولُ",
+    "indonesianTitle": "Panduan Unit 13 · Cuaca & Musim",
+    "overview": "Unit 13 memperkenalkan kosakata cuaca dan empat musim (الصَّيْفُ، الشِّتَاءُ، الرَّبِيعُ، الْخَرِيفُ), kata kerja lampau dasar atau Fi'il Madhi (ذَهَبَ، نَزَلَ، كَانَ) beserta bentuk 'saya' (ذَهَبْتُ), serta keterangan waktu (Dzarf Zaman: الْيَوْمَ، أَمْسِ، غَدًا).",
+    "phrases": [
+      {
+        "arabic": "كَانَ الْجَوُّ بَارِدًا أَمْسِ",
+        "transliteration": "Kānal-jawwu bāridan amsi",
+        "indonesian": "Cuacanya dingin kemarin",
+        "usage": "كَانَ = dahulu/tadi (lampau), khabar-nya berfathah (بَارِدًا)"
+      },
+      {
+        "arabic": "نَزَلَ الْمَطَرُ فِي الْمَسَاءِ",
+        "transliteration": "Nazalal-matharu fil-masā'i",
+        "indonesian": "Hujan turun di sore/malam hari",
+        "usage": "نَزَلَ = telah turun (fi'il madhi mudzakkar)"
+      },
+      {
+        "arabic": "الْجَوُّ حَارٌّ الْيَوْمَ فِي الصَّيْفِ",
+        "transliteration": "Al-jawwu ḥārrun al-yauma fish-shaifi",
+        "indonesian": "Cuaca panas hari ini di musim panas",
+        "usage": "الْيَوْمَ = hari ini (dzarf zaman berfathah)"
+      },
+      {
+        "arabic": "ذَهَبَ خَالِدٌ إِلَى الْحَدِيقَةِ أَمْسِ",
+        "transliteration": "Dzahaba Khālidun ilal-ḥadīqati amsi",
+        "indonesian": "Khalid telah pergi ke taman kemarin",
+        "usage": "ذَهَبَ = telah pergi (هُوَ); أَمْسِ = kemarin"
+      },
+      {
+        "arabic": "فِي فَصْلِ الرَّبِيعِ الْجَوُّ مُعْتَدِلٌ",
+        "transliteration": "Fī fashlir-rabī'i al-jawwu mu'tadilun",
+        "indonesian": "Pada musim semi cuacanya sejuk/sedang",
+        "usage": "الرَّبِيعُ = musim semi, الشِّتَاءُ = musim dingin, الْخَرِيفُ = musim gugur"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Madhi Dasar (ذَهَبَ، نَزَلَ، كَانَ) & Dzarf Zaman",
+      "explanation": "Fi'il Madhi menyatakan kejadian yang telah berlalu (lampau). Untuk هُوَ (dia lk), pola dasarnya 3 huruf berfathah: ذَهَبَ (pergi), نَزَلَ (turun), كَانَ (adalah/tadi). Untuk هِيَ tambah تْ (ذَهَبَتْ), dan untuk أَنَا tambah تُ (ذَهَبْتُ). Padukan dengan Dzarf Zaman: أَمْسِ (kemarin), الْيَوْمَ (hari ini), غَدًا (besok).",
+      "colLeftHeader": "Fi'il Madhi (Lampau)",
+      "colRightHeader": "Dzarf Zaman & Contoh",
+      "rows": [
+        {
+          "label": "Pergi (lampau)",
+          "masculine": "ذَهَبَ / ذَهَبْتُ",
+          "masculineMeaning": "dia (lk) / saya telah pergi",
+          "feminine": "ذَهَبْتُ إِلَى السُّوقِ أَمْسِ",
+          "feminineMeaning": "saya pergi ke pasar kemarin"
+        },
+        {
+          "label": "Turun (hujan)",
+          "masculine": "نَزَلَ الْمَطَرُ",
+          "masculineMeaning": "hujan telah turun",
+          "feminine": "نَزَلَ الْمَطَرُ أَمْسِ",
+          "feminineMeaning": "hujan turun kemarin"
+        },
+        {
+          "label": "Adalah (lampau)",
+          "masculine": "كَانَ الْجَوُّ بَارِدًا",
+          "masculineMeaning": "cuacanya tadi dingin",
+          "feminine": "كَانَ الْجَوُّ حَارًّا أَمْسِ",
+          "feminineMeaning": "cuacanya kemarin panas"
+        },
+        {
+          "label": "Waktu (Dzarf)",
+          "masculine": "أَمْسِ · الْيَوْمَ · غَدًا",
+          "masculineMeaning": "kemarin · hari ini · besok",
+          "feminine": "الْجَوُّ جَمِيلٌ الْيَوْمَ",
+          "feminineMeaning": "cuaca indah hari ini"
+        }
+      ],
+      "memoryTip": "أَمْسِ (kemarin) selalu cocok dengan Fi'il Madhi (ذَهَبَ، نَزَلَ، كَانَ); dan setelah كَانَ, kata sifatnya berfathah tanwin (بَارِدًا / حَارًّا)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 13",
+      "letters": ["نَزَلَ", "كَانَ", "ذَهَبَ", "أَمْسِ"],
+      "joinExample": "نَزَلَ الْمَطَرُ أَمْسِ · كَانَ الْجَوُّ حَارًّا",
+      "note": "Latih mengetik kalimat pendek berpola Fi'il Madhi sesuai konteks cuaca menggunakan ArabicKeyboard."
+    },
+    "culturalNote": "Di negeri Arab yang bermusim empat, فَصْلُ الرَّبِيعِ (musim semi) sangat digemari untuk tamasya keluarga karena udaranya مُعْتَدِلٌ (sejuk/nyaman)."
+  },
+  "nodes": [
+    {
+      "id": "u13-n1",
+      "unitId": "u13",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Cuaca Hari Ini & Kemarin",
+      "arabicTitle": "الِاسْتِمَاعُ: كَيْفَ الْجَوُّ؟",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak obrolan tentang hujan kemarin dan cuaca hari ini + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u13-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Bercerita Tentang Hujan Kemarin & Cuaca Hari Ini",
+          "subtitle": "Perhatikan Fi'il Madhi (نَزَلَ، كَانَ، ذَهَبْتُ) dan keterangan waktu (أَمْسِ، الْيَوْمَ، غَدًا).",
+          "posterImage": "/images/unit13-jaww.jpg",
+          "durationLabel": "0:48",
+          "dialogLines": [
+            {
+              "id": "u13d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "كَيْفَ كَانَ الْجَوُّ أَمْسِ يَا خَوْلَةُ؟",
+              "transliteration": "Kaifa kānal-jawwu amsi yā Khaulatu?",
+              "indonesian": "Bagaimana cuaca kemarin, wahai Khaulah?",
+              "durationSec": 4,
+              "highlightToken": "كَانَ"
+            },
+            {
+              "id": "u13d2",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "كَانَ الْجَوُّ بَارِدًا، وَنَزَلَ الْمَطَرُ فِي الْمَسَاءِ.",
+              "transliteration": "Kānal-jawwu bāridan, wa nazalal-matharu fil-masā'i.",
+              "indonesian": "Cuacanya dingin, dan hujan turun di sore hari.",
+              "durationSec": 5,
+              "highlightToken": "نَزَلَ"
+            },
+            {
+              "id": "u13d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "وَالْيَوْمَ الْجَوُّ مُعْتَدِلٌ وَجَمِيلٌ فِي فَصْلِ الرَّبِيعِ!",
+              "transliteration": "Wal-yauma al-jawwu mu'tadilun wa jamīlun fī fashlir-rabī'i!",
+              "indonesian": "Dan hari ini cuacanya sejuk dan indah di musim semi!",
+              "durationSec": 5,
+              "highlightToken": "الْيَوْمَ"
+            },
+            {
+              "id": "u13d4",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "نَعَمْ، ذَهَبْتُ أَمْسِ إِلَى الْمَكْتَبَةِ وَسَأَذْهَبُ غَدًا إِلَى الْحَدِيقَةِ.",
+              "transliteration": "Na'am, dzahabtu amsi ilal-maktabati wa sa'adzhabu ghadan ilal-ḥadīqati.",
+              "indonesian": "Ya, kemarin saya pergi ke perpustakaan dan besok saya akan pergi ke taman.",
+              "durationSec": 5,
+              "highlightToken": "غَدًا"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa yang terjadi kemarin sore menurut Khaulah?",
+          "arabicPrompt": "نَزَلَ الْمَطَرُ فِي الْمَسَاءِ",
+          "audioText": "نَزَلَ الْمَطَرُ فِي الْمَسَاءِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Hujan turun di sore/malam hari" },
+            { "id": "b", "label": "Cuaca sangat panas di pagi hari" },
+            { "id": "c", "label": "Salju turun di musim panas" },
+            { "id": "d", "label": "Pasar tutup kemarin" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَزَلَ = telah turun (Fi'il Madhi), الْمَطَرُ = hujan.",
+          "weakWordRef": {
+            "id": "ww-u13-nazala",
+            "unitId": "u13",
+            "arabic": "نَزَلَ الْمَطَرُ أَمْسِ",
+            "transliteration": "Nazalal-matharu amsi",
+            "meaning": "Hujan turun kemarin",
+            "grammarNote": "نَزَلَ adalah Fi'il Madhi (lampau), cocok dipadukan dengan أَمْسِ (kemarin).",
+            "distractorMeanings": ["Hujan akan turun besok", "Cuaca panas hari ini", "Musim dingin tiba"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Urutan arti yang tepat dari أَمْسِ · الْيَوْمَ · غَدًا adalah:",
+          "arabicPrompt": "أَمْسِ · الْيَوْمَ · غَدًا",
+          "audioText": "أَمْسِ، الْيَوْمَ، غَدًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kemarin · Hari ini · Besok" },
+            { "id": "b", "label": "Pagi · Siang · Malam" },
+            { "id": "c", "label": "Besok · Kemarin · Hari ini" },
+            { "id": "d", "label": "Panas · Dingin · Sejuk" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَمْسِ = kemarin, الْيَوْمَ = hari ini, غَدًا = besok."
+        }
+      ]
+    },
+    {
+      "id": "u13-n2",
+      "unitId": "u13",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الْجَوِّ وَالْمَاضِي",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata musim, cuaca, dan fi'il madhi lalu susun kalimat lampau RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio musim berikut lalu pilih artinya:",
+          "arabicPrompt": "فَصْلُ الشِّتَاءِ",
+          "audioText": "فَصْلُ الشِّتَاءِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Musim dingin" },
+            { "id": "b", "label": "Musim panas" },
+            { "id": "c", "label": "Musim semi" },
+            { "id": "d", "label": "Musim gugur" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الشِّتَاءُ = musim dingin, الصَّيْفُ = musim panas, الرَّبِيعُ = semi, الْخَرِيفُ = gugur.",
+          "weakWordRef": {
+            "id": "ww-u13-fusul",
+            "unitId": "u13",
+            "arabic": "الصَّيْفُ · الشِّتَاءُ · الرَّبِيعُ",
+            "transliteration": "Ash-shaifu · Asy-syitā'u · Ar-rabī'u",
+            "meaning": "Musim panas · Musim dingin · Musim semi",
+            "grammarNote": "Empat musim (الْفُصُولُ الْأَرْبَعَةُ) ditambah الْخَرِيفُ (musim gugur).",
+            "distractorMeanings": ["Kemarin · Hari ini · Besok", "Pagi · Sore · Malam", "Hujan · Angin · Matahari"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u13-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat lampau berikut dari kanan ke kiri:",
+          "sourceSentence": "Cuacanya dingin kemarin.",
+          "audioText": "كَانَ الْجَوُّ بَارِدًا أَمْسِ",
+          "correctTokens": ["كَانَ", "الْجَوُّ", "بَارِدًا", "أَمْسِ"],
+          "distractorTokens": ["بَارِدٌ", "غَدًا", "نَزَلَ"],
+          "grammarNote": "كَانَ + الْجَوُّ (isim kāna, dhammah) + بَارِدًا (khabar kāna, fathah tanwin) + أَمْسِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari الْجَوُّ حَارٌّ الْيَوْمَ?",
+          "arabicPrompt": "الْجَوُّ حَارٌّ الْيَوْمَ",
+          "audioText": "الْجَوُّ حَارٌّ الْيَوْمَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Cuaca panas hari ini" },
+            { "id": "b", "label": "Cuaca dingin kemarin" },
+            { "id": "c", "label": "Hujan turun besok" },
+            { "id": "d", "label": "Cuaca sejuk di taman" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "حَارٌّ = panas, بَارِدٌ = dingin, مُعْتَدِلٌ = sejuk/sedang."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u13-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat Fi'il Madhi berikut:",
+          "sourceSentence": "Khalid telah pergi ke taman kemarin.",
+          "audioText": "ذَهَبَ خَالِدٌ إِلَى الْحَدِيقَةِ أَمْسِ",
+          "correctTokens": ["ذَهَبَ", "خَالِدٌ", "إِلَى", "الْحَدِيقَةِ", "أَمْسِ"],
+          "distractorTokens": ["يَذْهَبُ", "غَدًا", "نَزَلَ"],
+          "grammarNote": "ذَهَبَ (Fi'il Madhi) cocok dengan keterangan lampau أَمْسِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Apa perbedaan ذَهَبَ dan ذَهَبْتُ?",
+          "arabicPrompt": "ذَهَبَ / ذَهَبْتُ",
+          "audioText": "ذَهَبَ، ذَهَبْتُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "ذَهَبَ = dia (lk) telah pergi; ذَهَبْتُ = saya telah pergi" },
+            { "id": "b", "label": "ذَهَبَ = saya pergi; ذَهَبْتُ = dia pergi" },
+            { "id": "c", "label": "Keduanya berarti 'akan pergi'" },
+            { "id": "d", "label": "ذَهَبْتُ berarti 'pergilah!'" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Akhiran ـتُ pada Fi'il Madhi menandai subjek 'saya' (أَنَا): ذَهَبْتُ، قَرَأْتُ، كَتَبْتُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Cuaca · 6/6",
+          "prompt": "Di musim apakah bunga-bunga bermekaran dan udara terasa مُعْتَدِلٌ (sejuk)?",
+          "options": [
+            { "id": "a", "label": "Musim semi", "arabic": "فَصْلُ الرَّبِيعِ" },
+            { "id": "b", "label": "Musim panas", "arabic": "فَصْلُ الصَّيْفِ" },
+            { "id": "c", "label": "Musim gugur", "arabic": "فَصْلُ الْخَرِيفِ" },
+            { "id": "d", "label": "Tengah malam", "arabic": "مُنْتَصَفُ اللَّيْلِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الرَّبِيعُ = musim semi, cuacanya مُعْتَدِلٌ (sejuk/nyaman)."
+        }
+      ]
+    },
+    {
+      "id": "u13-n3",
+      "unitId": "u13",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْفِعْلُ الْمَاضِي وَظَرْفُ الزَّمَانِ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Bedah pola Fi'il Madhi (ذَهَبَ، نَزَلَ، كَانَ) dan penggunaan Dzarf Zaman (أَمْسِ، الْيَوْمَ، غَدًا).",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u13-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 13",
+          "title": "Fi'il Madhi Dasar & Dzarf Zaman",
+          "arabicTitle": "الْفِعْلُ الْمَاضِي وَظَرْفُ الزَّمَانِ",
+          "posterImage": "/images/unit13-jaww.jpg",
+          "videoLines": [
+            {
+              "id": "u13g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "الْفِعْلُ الْمَاضِي يَدُلُّ عَلَى حَدَثٍ فِي الزَّمَنِ الْمَاضِي، مِثْلُ: ذَهَبَ، نَزَلَ، كَانَ.",
+              "transliteration": "Al-fi'lul-māḍī yadullu 'alā ḥadatsin fiz-zamanil-māḍī, mitslu: dzahaba, nazala, kāna.",
+              "indonesian": "Fi'il Madhi menunjukkan kejadian di waktu lampau, seperti: telah pergi, telah turun, adalah/tadi.",
+              "durationSec": 5,
+              "highlightToken": "الْمَاضِي"
+            },
+            {
+              "id": "u13g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "نَقُولُ: نَزَلَ الْمَطَرُ أَمْسِ، وَالْجَوُّ جَمِيلٌ الْيَوْمَ، وَبَعْدَ «كَانَ» يَكُونُ الْخَبَرُ مَنْصُوبًا: كَانَ الْجَوُّ حَارًّا.",
+              "transliteration": "Naqūlu: nazalal-matharu amsi, wal-jawwu jamīlun al-yauma, wa ba'da 'kāna' yakūnul-khabaru manshūban: kānal-jawwu ḥārran.",
+              "indonesian": "Kita katakan: hujan turun kemarin, cuaca indah hari ini, dan khabar sesudah 'kāna' berfathah: cuacanya tadi panas.",
+              "durationSec": 6,
+              "highlightToken": "حَارًّا"
+            }
+          ],
+          "ruleTitle": "Tasrif Singkat Fi'il Madhi & Pengaruh كَانَ",
+          "ruleSummary": "Fi'il Madhi berubah di AKHIR kata (berbeda dengan Mudhari' yang berubah di awal): هُوَ ذَهَبَ، هِيَ ذَهَبَتْ، أَنَا ذَهَبْتُ. Sementara كَانَ membuat kalimat nominal menjadi lampau dan mengubah predikatnya ke fathah (بَارِدٌ → كَانَ الْجَوُّ بَارِدًا).",
+          "colLeftHeader": "Subjek / Kalimat Kini",
+          "colRightHeader": "Bentuk Lampau (Madhi)",
+          "comparisons": [
+            {
+              "label": "هُوَ (dia lk)",
+              "masculine": "يَذْهَبُ الْيَوْمَ",
+              "masculineMeaning": "dia pergi hari ini",
+              "feminine": "ذَهَبَ أَمْسِ",
+              "feminineMeaning": "dia telah pergi kemarin"
+            },
+            {
+              "label": "أَنَا (saya)",
+              "masculine": "أَذْهَبُ الْيَوْمَ",
+              "masculineMeaning": "saya pergi hari ini",
+              "feminine": "ذَهَبْتُ أَمْسِ",
+              "feminineMeaning": "saya telah pergi kemarin"
+            },
+            {
+              "label": "هِيَ (dia pr)",
+              "masculine": "تَذْهَبُ الْيَوْمَ",
+              "masculineMeaning": "dia (pr) pergi hari ini",
+              "feminine": "ذَهَبَتْ أَمْسِ",
+              "feminineMeaning": "dia (pr) telah pergi kemarin"
+            },
+            {
+              "label": "كَانَ (nominal lampau)",
+              "masculine": "الْجَوُّ بَارِدٌ الْيَوْمَ",
+              "masculineMeaning": "cuaca dingin hari ini",
+              "feminine": "كَانَ الْجَوُّ بَارِدًا أَمْسِ",
+              "feminineMeaning": "cuacanya dingin kemarin"
+            }
+          ],
+          "keyTakeaway": "Mudhari' berubah di DEPAN (أَ/تَ/يَ), sedangkan Madhi berubah di BELAKANG (ـَ / ـتْ / ـتُ). Dan setelah كَانَ, predikatnya berfathah!"
+        }
+      ]
+    },
+    {
+      "id": "u13-n4",
+      "unitId": "u13",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْمَاضِي وَكَانَ",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Latih mencocokkan Fi'il Madhi dengan subjeknya, harakat khabar كَانَ, dan Dzarf Zaman.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi: «كَانَ الْجَوُّ ___ أَمْسِ.» (panas)",
+          "arabicPrompt": "كَانَ الْجَوُّ ___ أَمْسِ.",
+          "options": [
+            { "id": "a", "label": "Manshub fathah", "arabic": "حَارًّا" },
+            { "id": "b", "label": "Dhammah", "arabic": "حَارٌّ" },
+            { "id": "c", "label": "Kasrah", "arabic": "حَارٍّ" },
+            { "id": "d", "label": "Mu'annats", "arabic": "حَارَّةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Khabar كَانَ wajib manshub (fathah): كَانَ الْجَوُّ حَارًّا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Pilih Fi'il Madhi yang tepat untuk subjek أَنَا: «أَنَا ___ إِلَى الْمَسْجِدِ أَمْسِ.»",
+          "arabicPrompt": "أَنَا ___ إِلَى الْمَسْجِدِ أَمْسِ.",
+          "options": [
+            { "id": "a", "label": "Akhiran ـتُ (saya)", "arabic": "ذَهَبْتُ" },
+            { "id": "b", "label": "Untuk هُوَ", "arabic": "ذَهَبَ" },
+            { "id": "c", "label": "Untuk هِيَ", "arabic": "ذَهَبَتْ" },
+            { "id": "d", "label": "Fi'il Amr", "arabic": "اذْهَبْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Subjek أَنَا pada Fi'il Madhi memakai akhiran ـتُ: ذَهَبْتُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Keterangan waktu mana yang tepat untuk kalimat «نَزَلَ الْمَطَرُ ___»?",
+          "arabicPrompt": "نَزَلَ الْمَطَرُ ___.",
+          "options": [
+            { "id": "a", "label": "Kemarin (lampau)", "arabic": "أَمْسِ" },
+            { "id": "b", "label": "Besok (masa depan)", "arabic": "غَدًا" },
+            { "id": "c", "label": "Sekarang sedang", "arabic": "سَوْفَ" },
+            { "id": "d", "label": "Berapa harga", "arabic": "بِكَمْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَزَلَ adalah kata kerja lampau, sehingga selaras dengan أَمْسِ (kemarin)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Lengkapi untuk subjek perempuan (خَوْلَةُ): «___ خَوْلَةُ إِلَى السُّوقِ أَمْسِ.»",
+          "arabicPrompt": "___ خَوْلَةُ إِلَى السُّوقِ أَمْسِ.",
+          "options": [
+            { "id": "a", "label": "Madhi mu'annats (ـتْ)", "arabic": "ذَهَبَتْ" },
+            { "id": "b", "label": "Madhi mudzakkar", "arabic": "ذَهَبَ" },
+            { "id": "c", "label": "Madhi saya", "arabic": "ذَهَبْتُ" },
+            { "id": "d", "label": "Mudhari' saya", "arabic": "أَذْهَبُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Fi'il Madhi untuk subjek perempuan (خَوْلَةُ / هِيَ) mendapat Ta' Ta'nits sukun: ذَهَبَتْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Manakah kalimat cuaca lampau yang 100% tepat?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "كَانَ الْجَوُّ جَمِيلًا أَمْسِ وَنَزَلَ الْمَطَرُ لَيْلًا." },
+            { "id": "b", "label": "Opsi B", "arabic": "كَانَ الْجَوُّ جَمِيلٌ غَدًا وَنَزَلَ الْمَطَرُ." },
+            { "id": "c", "label": "Opsi C", "arabic": "كَانَتْ الْجَوُّ جَمِيلًا أَمْسِ." },
+            { "id": "d", "label": "Opsi D", "arabic": "نَزَلَتْ الْمَطَرُ غَدًا فِي الصَّبَاحِ." }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْجَوُّ & الْمَطَرُ keduanya mudzakkar (pakai كَانَ & نَزَلَ), dan جَمِيلًا berfathah tanwin."
+        }
+      ]
+    },
+    {
+      "id": "u13-n5",
+      "unitId": "u13",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah · Ketik Kalimat Madhi",
+      "arabicTitle": "الْكِتَابَةُ: جُمَلُ الْمَاضِي",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Ketik kalimat pendek berpola Fi'il Madhi berdasarkan konteks cuaca memakai ArabicKeyboard.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u13-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Konteks Madhi · 1/3",
+          "prompt": "Konteks: Kemarin hujan turun. Ketik kalimat lampau Arabnya (3 kata):",
+          "audioText": "نَزَلَ الْمَطَرُ أَمْسِ",
+          "indonesianHint": "Hujan turun kemarin (نَزَلَ الْمَطَرُ أَمْسِ)",
+          "expectedArabic": "نَزَلَ الْمَطَرُ أَمْسِ",
+          "acceptableAnswers": ["نزل المطر امس", "نزل المطر أمس", "نَزَلَ الْمَطَرُ أَمْسِ"],
+          "grammarNote": "نَزَلَ (telah turun) + الْمَطَرُ (hujan) + أَمْسِ (kemarin)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u13-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Konteks Madhi · 2/3",
+          "prompt": "Konteks: Cuacanya dingin (lampau). Ketik kalimat Arab dengan كَانَ (3 kata):",
+          "audioText": "كَانَ الْجَوُّ بَارِدًا",
+          "indonesianHint": "Cuacanya tadi dingin (كَانَ الْجَوُّ بَارِدًا)",
+          "expectedArabic": "كَانَ الْجَوُّ بَارِدًا",
+          "acceptableAnswers": ["كان الجو باردا", "كَانَ الْجَوُّ بَارِدًا"],
+          "grammarNote": "كَانَ الْجَوُّ بَارِدًا — perhatikan alif tanwin fathah di akhir بَارِدًا."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u13-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Konteks Madhi · 3/3",
+          "prompt": "Konteks: Khalid telah pergi kemarin. Ketik kalimat lampaunya (3 kata):",
+          "audioText": "ذَهَبَ خَالِدٌ أَمْسِ",
+          "indonesianHint": "Khalid telah pergi kemarin (ذَهَبَ خَالِدٌ أَمْسِ)",
+          "expectedArabic": "ذَهَبَ خَالِدٌ أَمْسِ",
+          "acceptableAnswers": ["ذهب خالد امس", "ذهب خالد أمس", "ذَهَبَ خَالِدٌ أَمْسِ"],
+          "grammarNote": "ذَهَبَ خَالِدٌ أَمْسِ (Fi'il Madhi + Fa'il + Dzarf Zaman)."
+        }
+      ]
+    },
+    {
+      "id": "u13-n6",
+      "unitId": "u13",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: يَوْمٌ مُمْتِعٌ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca catatan singkat tentang perubahan cuaca kemarin dan hari ini, lalu latih Kalam.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u13-n6-s1",
+          "title": "Hujan Kemarin & Cerah Hari Ini",
+          "arabicTitle": "مَطَرُ أَمْسِ وَشَمْسُ الْيَوْمِ",
+          "posterImage": "/images/unit13-jaww.jpg",
+          "contextNote": "Klik tiap kata untuk arti dan dengarkan audio dengan pilihan kecepatan 1x atau 0.75x.",
+          "paragraphs": [
+            {
+              "id": "u13-p1",
+              "speaker": "Narator",
+              "fullArabic": "أَمْسِ كَانَ الْجَوُّ بَارِدًا فِي الصَّبَاحِ، وَنَزَلَ الْمَطَرُ غَزِيرًا.",
+              "fullIndonesian": "Kemarin cuacanya dingin di pagi hari, dan hujan turun dengan deras.",
+              "words": [
+                { "arabic": "أَمْسِ", "transliteration": "Amsi", "meaning": "kemarin", "grammarTag": "Dzarf Zaman" },
+                { "arabic": "كَانَ", "transliteration": "kāna", "meaning": "adalah (lampau)", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "الْجَوُّ", "transliteration": "al-jawwu", "meaning": "cuaca", "grammarTag": "Isim Kāna" },
+                { "arabic": "بَارِدًا", "transliteration": "bāridan", "meaning": "dingin", "grammarTag": "Khabar Kāna" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di / pada", "grammarTag": "Harf Jarr" },
+                { "arabic": "الصَّبَاحِ،", "transliteration": "ash-shabāḥi,", "meaning": "pagi hari,", "grammarTag": "Majrur" },
+                { "arabic": "وَنَزَلَ", "transliteration": "wa nazala", "meaning": "dan telah turun", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "الْمَطَرُ", "transliteration": "al-matharu", "meaning": "hujan", "grammarTag": "Fa'il" },
+                { "arabic": "غَزِيرًا.", "transliteration": "ghazīran.", "meaning": "deras / lebat.", "grammarTag": "Hal" }
+              ]
+            },
+            {
+              "id": "u13-p2",
+              "speaker": "Narator",
+              "fullArabic": "لِذٰلِكَ جَلَسَ خَالِدٌ فِي الْبَيْتِ وَقَرَأَ كِتَابًا نَافِعًا.",
+              "fullIndonesian": "Oleh karena itu Khalid duduk di rumah dan membaca sebuah buku yang bermanfaat.",
+              "words": [
+                { "arabic": "لِذٰلِكَ", "transliteration": "Lidzālika", "meaning": "oleh karena itu", "grammarTag": "Penghubung" },
+                { "arabic": "جَلَسَ", "transliteration": "jalasa", "meaning": "telah duduk", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "خَالِدٌ", "transliteration": "Khālidun", "meaning": "Khalid", "grammarTag": "Fa'il" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di dalam", "grammarTag": "Harf Jarr" },
+                { "arabic": "الْبَيْتِ", "transliteration": "al-baiti", "meaning": "rumah", "grammarTag": "Majrur" },
+                { "arabic": "وَقَرَأَ", "transliteration": "wa qara'a", "meaning": "dan telah membaca", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "كِتَابًا", "transliteration": "kitāban", "meaning": "buku", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "نَافِعًا.", "transliteration": "nāfi'an.", "meaning": "bermanfaat.", "grammarTag": "Na'at" }
+              ]
+            },
+            {
+              "id": "u13-p3",
+              "speaker": "Narator",
+              "fullArabic": "أَمَّا الْيَوْمَ فَالْجَوُّ مُعْتَدِلٌ وَالشَّمْسُ مُشْرِقَةٌ، وَذَهَبَ إِلَى الْحَدِيقَةِ.",
+              "fullIndonesian": "Adapun hari ini cuacanya sejuk dan matahari bersinar cerah, dan ia pergi ke taman.",
+              "words": [
+                { "arabic": "أَمَّا", "transliteration": "Ammā", "meaning": "adapun", "grammarTag": "Partikel" },
+                { "arabic": "الْيَوْمَ", "transliteration": "al-yauma", "meaning": "hari ini", "grammarTag": "Dzarf Zaman" },
+                { "arabic": "فَالْجَوُّ", "transliteration": "fal-jawwu", "meaning": "maka cuacanya", "grammarTag": "Mubtada'" },
+                { "arabic": "مُعْتَدِلٌ", "transliteration": "mu'tadilun", "meaning": "sejuk / sedang", "grammarTag": "Khabar" },
+                { "arabic": "وَالشَّمْسُ", "transliteration": "wasy-syamsu", "meaning": "dan matahari", "grammarTag": "Mubtada'" },
+                { "arabic": "مُشْرِقَةٌ،", "transliteration": "musyriqatun,", "meaning": "bersinar cerah,", "grammarTag": "Khabar" },
+                { "arabic": "وَذَهَبَ", "transliteration": "wa dzahaba", "meaning": "dan ia telah pergi", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "ke", "grammarTag": "Harf Jarr" },
+                { "arabic": "الْحَدِيقَةِ.", "transliteration": "al-ḥadīqati.", "meaning": "taman.", "grammarTag": "Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang dilakukan Khalid kemarin saat hujan deras turun?",
+            "options": [
+              { "id": "a", "label": "Duduk di rumah dan membaca buku yang bermanfaat" },
+              { "id": "b", "label": "Pergi berbelanja ke pasar pagi-pagi" },
+              { "id": "c", "label": "Bermain di taman sepanjang sore" },
+              { "id": "d", "label": "Pergi ke pantai di musim panas" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "جَلَسَ خَالِدٌ فِي الْبَيْتِ وَقَرَأَ كِتَابًا نَافِعًا."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u13-n6-s2",
+          "prompt": "Ucapkan kalimat perbandingan cuaca berikut dengan lantang:",
+          "arabicPhrase": "كَانَ الْجَوُّ بَارِدًا أَمْسِ، وَالْيَوْمَ الْجَوُّ مُعْتَدِلٌ",
+          "transliteration": "Kānal-jawwu bāridan amsi, wal-yauma al-jawwu mu'tadilun",
+          "indonesianMeaning": "Cuacanya dingin kemarin, dan hari ini cuacanya sejuk",
+          "acceptableNormalized": ["كان الجو باردا امس", "واليوم الجو معتدل", "الجو باردا", "الجو معتدل"],
+          "grammarNote": "Perhatikan kontras lampau (كَانَ ... بَارِدًا أَمْسِ) vs kini (الْيَوْمَ ... مُعْتَدِلٌ)."
+        }
+      ]
+    },
+    {
+      "id": "u13-n7",
+      "unitId": "u13",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 13 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الثَّالِثَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 13 tanpa hint mencakup 4 maharah. Skor ≥80% membuka Unit 14.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio cuaca berikut tanpa teks lalu pilih artinya:",
+          "audioText": "نَزَلَ الْمَطَرُ أَمْسِ وَكَانَ الْجَوُّ بَارِدًا",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Hujan turun kemarin dan cuacanya dingin" },
+            { "id": "b", "label": "Matahari cerah hari ini dan cuacanya panas" },
+            { "id": "c", "label": "Hujan akan turun besok pagi" },
+            { "id": "d", "label": "Musim panas datang bulan depan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَزَلَ الْمَطَرُ أَمْسِ (hujan turun kemarin) + كَانَ الْجَوُّ بَارِدًا (cuacanya dingin)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u13-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah",
+          "prompt": "Pilih kalimat dengan bentuk Fi'il Madhi & harakat yang tepat:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "ذَهَبْتُ إِلَى الْمَدْرَسَةِ أَمْسِ وَكَانَ الْجَوُّ حَارًّا" },
+            { "id": "b", "label": "Opsi B", "arabic": "ذَهَبَ أَنَا إِلَى الْمَدْرَسَةِ أَمْسِ وَكَانَ الْجَوُّ حَارٌّ" },
+            { "id": "c", "label": "Opsi C", "arabic": "ذَهَبْتُ إِلَى الْمَدْرَسَةِ غَدًا" },
+            { "id": "d", "label": "Opsi D", "arabic": "كَانَ الْجَوُّ بَارِدٌ أَمْسِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ذَهَبْتُ (saya telah pergi) + أَمْسِ (kemarin) + كَانَ الْجَوُّ حَارًّا (khabar manshub)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u13-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Madhi",
+          "prompt": "Dengarkan audio kalimat lampau berikut lalu ketik tanpa petunjuk:",
+          "audioText": "نَزَلَ الْمَطَرُ أَمْسِ",
+          "hideHints": true,
+          "expectedArabic": "نَزَلَ الْمَطَرُ أَمْسِ",
+          "acceptableAnswers": ["نزل المطر امس", "نزل المطر أمس", "نَزَلَ الْمَطَرُ أَمْسِ"],
+          "grammarNote": "نَزَلَ الْمَطَرُ أَمْسِ = hujan telah turun kemarin."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u13-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Cuaca sejuk hari ini di musim semi.",
+          "hideHints": true,
+          "correctTokens": ["الْجَوُّ", "مُعْتَدِلٌ", "الْيَوْمَ", "فِي", "الرَّبِيعِ"],
+          "distractorTokens": ["كَانَ", "أَمْسِ", "الشِّتَاءِ"],
+          "grammarNote": "الْجَوُّ مُعْتَدِلٌ (mubtada'-khabar kini) + الْيَوْمَ + فِي الرَّبِيعِ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u13-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan kalimat lampau berikut dengan lantang:",
+          "arabicPhrase": "ذَهَبْتُ إِلَى الْحَدِيقَةِ أَمْسِ فِي فَصْلِ الرَّبِيعِ",
+          "transliteration": "Dzahabtu ilal-ḥadīqati amsi fī fashlir-rabī'i",
+          "indonesianMeaning": "Saya pergi ke taman kemarin di musim semi",
+          "hideHints": true,
+          "acceptableNormalized": ["ذهبت الى الحديقة امس", "فصل الربيع", "ذهبت الى الحديقة"],
+          "grammarNote": "Skor ≥80% membuka Unit 14: Liburan & Perjalanan (Unit Penutup Section 1)!"
+        }
+      ]
+    }
+  ]
+}

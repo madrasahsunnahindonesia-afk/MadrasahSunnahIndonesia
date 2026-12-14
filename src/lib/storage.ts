@@ -12,11 +12,68 @@ export const DEFAULT_USER_PROGRESS: UserProgressState = {
   completedCheckpoints: {},
   earnedBadges: [],
   unlockedUnits: ["u01"],
+  unlockedSections: [1],
   weakWords: [],
   audioMuted: false,
   adminPreviewMode: false,
   activeSectionId: 1,
 };
+
+export function sanitizeProgressState(
+  raw: unknown
+): UserProgressState | null {
+  if (!raw || typeof raw !== "object") return null;
+  const candidate =
+    "progress" in raw &&
+    raw.progress &&
+    typeof (raw as { progress: unknown }).progress === "object"
+      ? (raw as { progress: Partial<UserProgressState> }).progress
+      : (raw as Partial<UserProgressState>);
+
+  if (
+    typeof candidate.xp !== "number" &&
+    typeof candidate.completedNodes !== "object"
+  ) {
+    return null;
+  }
+
+  return {
+    ...DEFAULT_USER_PROGRESS,
+    ...candidate,
+    xp: typeof candidate.xp === "number" && candidate.xp >= 0 ? candidate.xp : 0,
+    streak:
+      typeof candidate.streak === "number" && candidate.streak >= 1
+        ? candidate.streak
+        : 1,
+    hearts:
+      typeof candidate.hearts === "number"
+        ? Math.max(0, Math.min(5, candidate.hearts))
+        : 5,
+    completedNodes:
+      candidate.completedNodes && typeof candidate.completedNodes === "object"
+        ? candidate.completedNodes
+        : {},
+    completedCheckpoints:
+      candidate.completedCheckpoints &&
+      typeof candidate.completedCheckpoints === "object"
+        ? candidate.completedCheckpoints
+        : {},
+    earnedBadges: Array.isArray(candidate.earnedBadges)
+      ? candidate.earnedBadges
+      : [],
+    unlockedUnits:
+      Array.isArray(candidate.unlockedUnits) &&
+      candidate.unlockedUnits.length > 0
+        ? candidate.unlockedUnits
+        : ["u01"],
+    unlockedSections:
+      Array.isArray(candidate.unlockedSections) &&
+      candidate.unlockedSections.length > 0
+        ? candidate.unlockedSections
+        : [1],
+    weakWords: Array.isArray(candidate.weakWords) ? candidate.weakWords : [],
+  };
+}
 
 /**
  * Storage Adapter Abstraction.
@@ -38,21 +95,8 @@ class LocalStorageProgressAdapter implements ProgressStorageAdapter {
     try {
       const raw = window.localStorage.getItem(STORAGE_KEY);
       if (!raw) return { ...DEFAULT_USER_PROGRESS };
-      const parsed = JSON.parse(raw) as Partial<UserProgressState>;
-      return {
-        ...DEFAULT_USER_PROGRESS,
-        ...parsed,
-        completedNodes: parsed.completedNodes ?? {},
-        completedCheckpoints: parsed.completedCheckpoints ?? {},
-        earnedBadges: Array.isArray(parsed.earnedBadges)
-          ? parsed.earnedBadges
-          : [],
-        unlockedUnits:
-          Array.isArray(parsed.unlockedUnits) && parsed.unlockedUnits.length > 0
-            ? parsed.unlockedUnits
-            : ["u01"],
-        weakWords: Array.isArray(parsed.weakWords) ? parsed.weakWords : [],
-      };
+      const parsed = JSON.parse(raw) as unknown;
+      return sanitizeProgressState(parsed) ?? { ...DEFAULT_USER_PROGRESS };
     } catch {
       return { ...DEFAULT_USER_PROGRESS };
     }

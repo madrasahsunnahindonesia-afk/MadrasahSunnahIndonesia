@@ -1,0 +1,713 @@
+{
+  "unitId": "u14",
+  "unitNumber": 14,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْعُطْلَةُ وَالسَّفَرُ",
+  "indonesianTitle": "Liburan & Perjalanan",
+  "guidebook": {
+    "unitId": "u14",
+    "arabicTitle": "الْعُطْلَةُ وَالسَّفَرُ",
+    "indonesianTitle": "Panduan Unit 14 · Liburan & Perjalanan",
+    "overview": "Unit penutup Section 1 (Level A1) memadukan tiga dimensi waktu dalam Bahasa Arab sekaligus: Lampau (Madhi: سَافَرْتُ), Kini (Mudhari': أَسْتَعِدُّ), dan Masa Depan (Mustaqbal dengan سَـ / سَوْفَ: سَأُسَافِرُ / سَوْفَ أَزُورُ). Anda juga mulai berlatih Ta'bir (menulis 3 kalimat rencana liburan) serta membaca teks berharakat parsial pada kosakata yang sudah akrab.",
+    "phrases": [
+      {
+        "arabic": "سَأُسَافِرُ إِلَى مَكَّةَ فِي الْعُطْلَةِ",
+        "transliteration": "Sa'usāfiru ilā Makkata fil-'uthlati",
+        "indonesian": "Saya akan bepergian ke Makkah pada waktu liburan",
+        "usage": "سَـ + Fi'il Mudhari' = akan (masa depan dekat)"
+      },
+      {
+        "arabic": "سَوْفَ أَزُورُ جَدِّي وَجَدَّتِي غَدًا",
+        "transliteration": "Saufa azūru jaddī wa jaddatī ghadan",
+        "indonesian": "Saya akan mengunjungi kakek dan nenekku besok",
+        "usage": "سَوْفَ + Fi'il Mudhari' = akan (rencana masa depan)"
+      },
+      {
+        "arabic": "سَافَرْتُ أَمْسِ بِالطَّائِرَةِ إِلَى الْمَدِينَةِ",
+        "transliteration": "Sāfartu amsi bith-thā'irati ilal-Madīnati",
+        "indonesian": "Kemarin saya bepergian dengan pesawat ke Madinah",
+        "usage": "سَافَرْتُ (Madhi) + بِالطَّائِرَةِ (dengan pesawat)"
+      },
+      {
+        "arabic": "أَسْتَعِدُّ الْيَوْمَ وَأَحْمِلُ الْحَقِيبَةَ وَالْجَوَازَ",
+        "transliteration": "Asta'iddu al-yauma wa aḥmilul-ḥaqībata wal-jawāza",
+        "indonesian": "Hari ini saya bersiap-siap dan membawa koper serta paspor",
+        "usage": "الْجَوَازُ = paspor, الْمَطَارُ = bandara, التَّذْكِرَةُ = tiket"
+      },
+      {
+        "arabic": "نَحْنُ نَذْهَبُ إِلَى شَاطِئِ الْبَحْرِ وَالْجَبَلِ",
+        "transliteration": "Naḥnu nadzhabu ilā syāthi'il-baḥri wal-jabali",
+        "indonesian": "Kami pergi ke pantai laut dan gunung",
+        "usage": "شَاطِئُ الْبَحْرِ = pantai, الْعُطْلَةُ = liburan"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Gabungan Madhi, Mudhari' & Mustaqbal (سَـ / سَوْفَ)",
+      "explanation": "Bahasa Arab menyatakan masa depan (Mustaqbal) dengan sangat sederhana: cukup tambahkan awalan سَـ (menempel untuk waktu dekat) atau kata سَوْفَ (terpisah untuk rencana lebih jauh) di depan Fi'il Mudhari'. Bandingkan tiga waktu dalam satu alur cerita!",
+      "colLeftHeader": "Dimensi Waktu",
+      "colRightHeader": "Pola & Contoh Kalimat",
+      "rows": [
+        {
+          "label": "Lampau (Madhi)",
+          "masculine": "ذَهَبْتُ / سَافَرْتُ أَمْسِ",
+          "masculineMeaning": "telah pergi / bepergian kemarin",
+          "feminine": "سَافَرْتُ إِلَى بَانْدُونْج أَمْسِ",
+          "feminineMeaning": "kemarin saya bepergian ke Bandung"
+        },
+        {
+          "label": "Kini (Mudhari')",
+          "masculine": "أَذْهَبُ / أَسْتَعِدُّ الْيَوْمَ",
+          "masculineMeaning": "sedang pergi / bersiap hari ini",
+          "feminine": "أَسْتَعِدُّ لِلسَّفَرِ الْيَوْمَ",
+          "feminineMeaning": "hari ini saya bersiap untuk perjalanan"
+        },
+        {
+          "label": "Dekat (سَـ)",
+          "masculine": "سَأُسَافِرُ غَدًا",
+          "masculineMeaning": "saya akan segera bepergian besok",
+          "feminine": "سَأَذْهَبُ إِلَى الْمَطَارِ صَبَاحًا",
+          "feminineMeaning": "saya akan pergi ke bandara besok pagi"
+        },
+        {
+          "label": "Rencana (سَوْفَ)",
+          "masculine": "سَوْفَ أَزُورُ أُسْرَتِي",
+          "masculineMeaning": "saya akan mengunjungi keluargaku",
+          "feminine": "سَوْفَ نَقْضِي الْعُطْلَةَ مَعًا",
+          "feminineMeaning": "kami akan menghabiskan liburan bersama"
+        }
+      ],
+      "memoryTip": "Rumus 3 Waktu: أَمْسِ → سَافَرْتُ (Madhi) · الْيَوْمَ → أُسَافِرُ (Mudhari') · غَدًا → سَأُسَافِرُ / سَوْفَ أُسَافِرُ (Mustaqbal)."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 14 (Ta'bir Awal)",
+      "letters": ["سَأُسَافِرُ", "سَوْفَ", "الْعُطْلَةُ", "غَدًا"],
+      "joinExample": "سَأُسَافِرُ فِي الْعُطْلَةِ مَعَ أُسْرَتِي.",
+      "note": "Di Node 5 Unit 14 Anda menulis 3 kalimat pendek tentang rencana liburan menggunakan Editor Ta'bir + koreksi terstruktur."
+    },
+    "culturalNote": "Menjelang akhir Level A1, teks bacaan mulai mengurangi harakat pada kata yang sangat sering muncul (seperti في، إلى، أنا، البيت) agar mata Anda terbiasa membaca teks Arab alami."
+  },
+  "nodes": [
+    {
+      "id": "u14-n1",
+      "unitId": "u14",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Rencana Liburan",
+      "arabicTitle": "الِاسْتِمَاعُ: خُطَّةُ الْعُطْلَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan tentang perjalanan lalu, persiapan hari ini, dan rencana liburan besok + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u14-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Merencanakan Liburan Bersama Keluarga",
+          "subtitle": "Perhatikan perpaduan 3 waktu: سَافَرْتُ (lampau), أَسْتَعِدُّ (kini), dan سَأُسَافِرُ / سَوْفَ (masa depan).",
+          "posterImage": "/images/unit14-safar.jpg",
+          "durationLabel": "0:52",
+          "dialogLines": [
+            {
+              "id": "u14d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "إِلَى أَيْنَ سَتُسَافِرُ فِي الْعُطْلَةِ يَا أَحْمَدُ؟",
+              "transliteration": "Ilā aina satusāfiru fil-'uthlati yā Aḥmadu?",
+              "indonesian": "Ke mana kamu akan bepergian pada liburan nanti, wahai Ahmad?",
+              "durationSec": 4,
+              "highlightToken": "سَتُسَافِرُ"
+            },
+            {
+              "id": "u14d2",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "سَأُسَافِرُ غَدًا بِالطَّائِرَةِ مَعَ أُسْرَتِي، وَالْيَوْمَ أَسْتَعِدُّ فِي الْبَيْتِ.",
+              "transliteration": "Sa'usāfiru ghadan bith-thā'irati ma'a usratī, wal-yauma asta'iddu fil-baiti.",
+              "indonesian": "Besok saya akan bepergian naik pesawat bersama keluargaku, dan hari ini saya bersiap di rumah.",
+              "durationSec": 5,
+              "highlightToken": "سَأُسَافِرُ"
+            },
+            {
+              "id": "u14d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "مُمْتَازٌ! وَمَاذَا سَوْفَ تَفْعَلُ هُنَاكَ؟",
+              "transliteration": "Mumtāzun! Wa mādzā saufa taf'alu hunāka?",
+              "indonesian": "Hebat! Dan apa yang akan kamu lakukan di sana?",
+              "durationSec": 4,
+              "highlightToken": "سَوْفَ"
+            },
+            {
+              "id": "u14d4",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "سَوْفَ أَزُورُ جَدِّي ثُمَّ نَذْهَبُ إِلَى شَاطِئِ الْبَحْرِ. سَافَرْتُ إِلَيْهِ الْعَامَ الْمَاضِي أَيْضًا.",
+              "transliteration": "Saufa azūru jaddī tsumma nadzhabu ilā syāthi'il-baḥri. Sāfartu ilaihil-'āmal-māḍī aiḍan.",
+              "indonesian": "Saya akan mengunjungi kakekku kemudian kami pergi ke pantai. Tahun lalu saya juga bepergian ke sana.",
+              "durationSec": 6,
+              "highlightToken": "سَافَرْتُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Dengan kendaraan apa Ahmad akan bepergian besok?",
+          "arabicPrompt": "سَأُسَافِرُ غَدًا بِالطَّائِرَةِ",
+          "audioText": "سَأُسَافِرُ غَدًا بِالطَّائِرَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pesawat terbang (الطَّائِرَةُ)" },
+            { "id": "b", "label": "Kereta api (الْقِطَارُ)" },
+            { "id": "c", "label": "Sepeda (الدَّرَّاجَةُ)" },
+            { "id": "d", "label": "Kapal laut (السَّفِينَةُ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بِالطَّائِرَةِ = dengan pesawat terbang; سَأُسَافِرُ = saya akan bepergian.",
+          "weakWordRef": {
+            "id": "ww-u14-sausafir",
+            "unitId": "u14",
+            "arabic": "سَأُسَافِرُ / سَوْفَ أَزُورُ",
+            "transliteration": "Sa'usāfiru / Saufa azūru",
+            "meaning": "Saya akan bepergian / Saya akan mengunjungi",
+            "grammarNote": "سَـ (menempel) dan سَوْفَ (terpisah) di depan Fi'il Mudhari' bermakna 'akan' (Mustaqbal).",
+            "distractorMeanings": ["Saya telah bepergian", "Pergilah besok!", "Kami duduk di rumah"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Partikel apakah yang menandai waktu masa depan ('akan') pada Fi'il Mudhari'?",
+          "audioText": "سَـ وَسَوْفَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "سَـ dan سَوْفَ", "arabic": "سَـ / سَوْفَ" },
+            { "id": "b", "label": "لَا dan مَا", "arabic": "لَا / مَا" },
+            { "id": "c", "label": "فِي dan مِنْ", "arabic": "فِي / مِنْ" },
+            { "id": "d", "label": "هٰذَا dan تِلْكَ", "arabic": "هٰذَا / تِلْكَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَـ (dekat) dan سَوْفَ (rencana lebih jauh) hanya masuk ke Fi'il Mudhari'."
+        }
+      ]
+    },
+    {
+      "id": "u14-n2",
+      "unitId": "u14",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الْعُطْلَةِ وَالسَّفَرِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata perjalanan dan tiga dimensi waktu lalu susun kalimat RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio kosakata perjalanan berikut lalu pilih artinya:",
+          "arabicPrompt": "الْمَطَارُ وَالتَّذْكِرَةُ",
+          "audioText": "الْمَطَارُ وَالتَّذْكِرَةُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Bandara dan tiket" },
+            { "id": "b", "label": "Pasar dan kemeja" },
+            { "id": "c", "label": "Masjid dan wudhu" },
+            { "id": "d", "label": "Hujan dan musim panas" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمَطَارُ = bandara, التَّذْكِرَةُ = tiket, الْجَوَازُ = paspor.",
+          "weakWordRef": {
+            "id": "ww-u14-safar",
+            "unitId": "u14",
+            "arabic": "الْعُطْلَةُ · الْمَطَارُ · التَّذْكِرَةُ",
+            "transliteration": "Al-'uthlatu · Al-mathāru · At-tadzkiratu",
+            "meaning": "Liburan · Bandara · Tiket",
+            "grammarNote": "Kosakata inti perjalanan (السَّفَرُ) yang sering dipadukan dengan سَأُسَافِرُ.",
+            "distractorMeanings": ["Sekolah · Kelas · Jadwal", "Dokter · Guru · Insinyur", "Panas · Dingin · Hujan"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u14-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat masa depan berikut dari kanan ke kiri:",
+          "sourceSentence": "Saya akan bepergian besok bersama keluargaku.",
+          "audioText": "سَأُسَافِرُ غَدًا مَعَ أُسْرَتِي",
+          "correctTokens": ["سَأُسَافِرُ", "غَدًا", "مَعَ", "أُسْرَتِي"],
+          "distractorTokens": ["سَافَرْتُ", "أَمْسِ", "الْمَطَرُ"],
+          "grammarNote": "سَأُسَافِرُ (akan bepergian) selaras dengan غَدًا (besok)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari سَوْفَ نَزُورُ شَاطِئَ الْبَحْرِ?",
+          "arabicPrompt": "سَوْفَ نَزُورُ شَاطِئَ الْبَحْرِ",
+          "audioText": "سَوْفَ نَزُورُ شَاطِئَ الْبَحْرِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kami akan mengunjungi pantai laut" },
+            { "id": "b", "label": "Saya telah pergi ke pasar" },
+            { "id": "c", "label": "Mereka sedang belajar di sekolah" },
+            { "id": "d", "label": "Hujan turun di gunung kemarin" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَوْفَ نَزُورُ = kami akan mengunjungi, شَاطِئَ الْبَحْرِ = pantai laut (idhofah)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u14-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat rencana liburan dengan سَوْفَ berikut:",
+          "sourceSentence": "Saya akan mengunjungi kakekku pada waktu liburan.",
+          "audioText": "سَوْفَ أَزُورُ جَدِّي فِي الْعُطْلَةِ",
+          "correctTokens": ["سَوْفَ", "أَزُورُ", "جَدِّي", "فِي", "الْعُطْلَةِ"],
+          "distractorTokens": ["أَمْسِ", "زُرْتُ", "بِكَمْ"],
+          "grammarNote": "سَوْفَ + أَزُورُ (Fi'il Mudhari') + جَدِّي + فِي الْعُطْلَةِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio tiga waktu berikut lalu pilih urutan maknanya:",
+          "arabicPrompt": "سَافَرْتُ · أُسَافِرُ · سَأُسَافِرُ",
+          "audioText": "سَافَرْتُ، أُسَافِرُ، سَأُسَافِرُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Telah bepergian · Sedang bepergian · Akan bepergian" },
+            { "id": "b", "label": "Akan bepergian · Telah bepergian · Sedang bepergian" },
+            { "id": "c", "label": "Bepergianlah! · Jangan pergi · Pergi" },
+            { "id": "d", "label": "Pagi · Siang · Malam" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَافَرْتُ (Madhi), أُسَافِرُ (Mudhari'), سَأُسَافِرُ (Mustaqbal)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Kosakata · 6/6",
+          "prompt": "Dokumen apakah yang harus dibawa saat bepergian ke luar negeri (جَوَازُ السَّفَرِ)?",
+          "options": [
+            { "id": "a", "label": "Paspor perjalanan", "arabic": "جَوَازُ السَّفَرِ" },
+            { "id": "b", "label": "Papan tulis", "arabic": "السَّبُّورَةُ" },
+            { "id": "c", "label": "Jadwal pelajaran", "arabic": "جَدْوَلُ الدُّرُوسِ" },
+            { "id": "d", "label": "Piring makan", "arabic": "صَحْنُ الطَّعَامِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "جَوَازُ السَّفَرِ = paspor (susunan idhofah)."
+        }
+      ]
+    },
+    {
+      "id": "u14-n3",
+      "unitId": "u14",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْمَاضِي وَالْمُضَارِعُ وَالْمُسْتَقْبَلُ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Rangkum perpaduan tiga waktu (Madhi, Mudhari', Mustaqbal سَـ / سَوْفَ) sebagai puncak Level A1.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u14-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 14",
+          "title": "Sintesis 3 Waktu: Madhi, Mudhari' & Mustaqbal (سَـ / سَوْفَ)",
+          "arabicTitle": "الْأَزْمِنَةُ الثَّلَاثَةُ فِي اللُّغَةِ الْعَرَبِيَّةِ",
+          "posterImage": "/images/unit14-safar.jpg",
+          "videoLines": [
+            {
+              "id": "u14g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "لِلتَّعْبِيرِ عَنِ الْمُسْتَقْبَلِ نَضَعُ «سَـ» أَوْ «سَوْفَ» قَبْلَ الْفِعْلِ الْمُضَارِعِ فَقَطْ.",
+              "transliteration": "Lit-ta'bīri 'anil-mustaqbali naḍa'u 'sa-' au 'saufa' qablal-fi'lil-muḍāri'i faqaṭ.",
+              "indonesian": "Untuk menyatakan masa depan, kita cukup meletakkan 'sa-' atau 'saufa' sebelum Fi'il Mudhari' saja.",
+              "durationSec": 5,
+              "highlightToken": "الْمُسْتَقْبَلِ"
+            },
+            {
+              "id": "u14g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "أَمْسِ ذَهَبْتُ، وَالْيَوْمَ أَدْرُسُ، وَغَدًا سَأُسَافِرُ أَوْ سَوْفَ أَزُورُ مَدِينَةً جَدِيدَةً.",
+              "transliteration": "Amsi dzahabtu, wal-yauma adrusu, wa ghadan sa'usāfiru au saufa azūru madīnatan jadīdatan.",
+              "indonesian": "Kemarin saya pergi, hari ini saya belajar, dan besok saya akan bepergian atau akan mengunjungi kota baru.",
+              "durationSec": 6,
+              "highlightToken": "سَأُسَافِرُ"
+            }
+          ],
+          "ruleTitle": "Memilih Waktu yang Tepat Sesuai Keterangan Zaman",
+          "ruleSummary": "Di ujung Section 1 ini, Anda sudah menguasai 3 poros waktu kata kerja Arab: Madhi (untuk أَمْسِ / الْعَامَ الْمَاضِي), Mudhari' (untuk الْيَوْمَ / الْآنَ / كُلَّ يَوْمٍ), dan Mustaqbal سَـ / سَوْفَ + Mudhari' (untuk غَدًا / الْعُطْلَةَ الْقَادِمَةَ). Ingat: سَـ dan سَوْفَ TIDAK pernah masuk ke Fi'il Madhi!",
+          "colLeftHeader": "Penanda Waktu",
+          "colRightHeader": "Bentuk Fi'il yang Tepat",
+          "comparisons": [
+            {
+              "label": "أَمْسِ (kemarin)",
+              "masculine": "ذَهَبْتُ / سَافَرْتُ",
+              "masculineMeaning": "Fi'il Madhi (lampau)",
+              "feminine": "كَتَبَ / قَرَأَ",
+              "feminineMeaning": "telah menulis / membaca"
+            },
+            {
+              "label": "الْيَوْمَ / الْآنَ (kini)",
+              "masculine": "أَذْهَبُ / أُسَافِرُ",
+              "masculineMeaning": "Fi'il Mudhari' (kini)",
+              "feminine": "يَكْتُبُ / يَقْرَأُ",
+              "feminineMeaning": "sedang menulis / membaca"
+            },
+            {
+              "label": "غَدًا (besok · dekat)",
+              "masculine": "سَأَذْهَبُ / سَأُسَافِرُ",
+              "masculineMeaning": "سَـ + Mudhari' (menempel)",
+              "feminine": "سَيَكْتُبُ / سَتَقْرَأُ",
+              "feminineMeaning": "akan segera menulis / membaca"
+            },
+            {
+              "label": "الْعُطْلَةَ (rencana)",
+              "masculine": "سَوْفَ أَزُورُ / سَوْفَ نَذْهَبُ",
+              "masculineMeaning": "سَوْفَ + Mudhari' (terpisah)",
+              "feminine": "سَوْفَ أَتَعَلَّمُ الْمُسْتَوَى الثَّانِي",
+              "feminineMeaning": "saya akan mempelajari Level 2"
+            }
+          ],
+          "keyTakeaway": "Jangan gabungkan سَـ / سَوْفَ dengan Fi'il Madhi (SALAH: سَوْفَ سَافَرْتُ). Selalu pasangkan dengan Mudhari' (BENAR: سَوْفَ أُسَافِرُ)!"
+        }
+      ]
+    },
+    {
+      "id": "u14-n4",
+      "unitId": "u14",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْأَزْمِنَةِ الثَّلَاثَةِ",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Uji ketepatan memilih Madhi, Mudhari', dan Mustaqbal (سَـ / سَوْفَ) sesuai keterangan waktu.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi: «غَدًا ___ إِلَى الْمَطَارِ مَعَ أَبِي.» (saya akan pergi)",
+          "arabicPrompt": "غَدًا ___ إِلَى الْمَطَارِ مَعَ أَبِي.",
+          "options": [
+            { "id": "a", "label": "Mustaqbal (سَـ + Mudhari')", "arabic": "سَأَذْهَبُ" },
+            { "id": "b", "label": "Madhi (lampau)", "arabic": "ذَهَبْتُ" },
+            { "id": "c", "label": "Salah gabung Madhi", "arabic": "سَذَهَبْتُ" },
+            { "id": "d", "label": "Fi'il Amr", "arabic": "اذْهَبْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غَدًا (besok) menuntut Mustaqbal: سَـ + أَذْهَبُ = سَأَذْهَبُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Lengkapi: «سَوْفَ ___ جَدَّتِي فِي الْعُطْلَةِ الْقَادِمَةِ.» (kami akan mengunjungi)",
+          "arabicPrompt": "سَوْفَ ___ جَدَّتِي فِي الْعُطْلَةِ الْقَادِمَةِ.",
+          "options": [
+            { "id": "a", "label": "Mudhari' kami (نَـ)", "arabic": "نَزُورُ" },
+            { "id": "b", "label": "Madhi kami", "arabic": "زُرْنَا" },
+            { "id": "c", "label": "Amr", "arabic": "زُرْ" },
+            { "id": "d", "label": "Mudhari' dia (lk)", "arabic": "يَزُورُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Setelah سَوْفَ wajib Fi'il Mudhari'; awalan نَـ menandai subjek 'kami': سَوْفَ نَزُورُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Lengkapi kalimat lampau ini: «أَمْسِ ___ تَذْكِرَةَ السَّفَرِ.» (saya telah membeli)",
+          "arabicPrompt": "أَمْسِ ___ تَذْكِرَةَ السَّفَرِ.",
+          "options": [
+            { "id": "a", "label": "Fi'il Madhi (saya)", "arabic": "اشْتَرَيْتُ" },
+            { "id": "b", "label": "Mustaqbal", "arabic": "سَأَشْتَرِي" },
+            { "id": "c", "label": "Mustaqbal jauh", "arabic": "سَوْفَ أَشْتَرِي" },
+            { "id": "d", "label": "Fi'il Amr", "arabic": "اشْتَرِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَمْسِ (kemarin) berpasangan dengan Fi'il Madhi: اشْتَرَيْتُ (saya telah membeli)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Manakah kalimat gabungan 3 waktu yang 100% tepat secara kaidah?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "سَافَرْتُ أَمْسِ، وَأَسْتَرِيحُ الْيَوْمَ، وَسَوْفَ أَزُورُ الْمَتْحَفَ غَدًا." },
+            { "id": "b", "label": "Opsi B", "arabic": "سَأُسَافِرُ أَمْسِ، وَسَافَرْتُ غَدًا." },
+            { "id": "c", "label": "Opsi C", "arabic": "سَوْفَ ذَهَبْتُ إِلَى الْبَحْرِ غَدًا." },
+            { "id": "d", "label": "Opsi D", "arabic": "أَزُورُ جَدِّي أَمْسِ وَسَافَرْتُ غَدًا." }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَافَرْتُ أَمْسِ (Madhi), أَسْتَرِيحُ الْيَوْمَ (Mudhari'), سَوْفَ أَزُورُ غَدًا (Mustaqbal)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Apa perbedaan utama antara سَـ dan سَوْفَ?",
+          "options": [
+            { "id": "a", "label": "سَـ ditulis menempel (masa depan dekat), سَوْفَ terpisah (rencana lebih jauh)" },
+            { "id": "b", "label": "سَـ untuk laki-laki dan سَوْفَ untuk perempuan" },
+            { "id": "c", "label": "سَـ untuk masa lampau dan سَوْفَ untuk masa depan" },
+            { "id": "d", "label": "سَـ untuk kata benda dan سَوْفَ untuk angka" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Keduanya menandai Mustaqbal pada Fi'il Mudhari'; سَـ menempel di awal kata kerja, sedangkan سَوْفَ terpisah."
+        }
+      ]
+    },
+    {
+      "id": "u14-n5",
+      "unitId": "u14",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah · Ta'bir Rencana Liburan",
+      "arabicTitle": "الْكِتَابَةُ: تَعْبِيرٌ عَنِ الْعُطْلَةِ",
+      "maharahLabel": "Kitabah (Ta'bir Awal)",
+      "shortDescription": "Tulis 3 kalimat pendek Bahasa Arab tentang rencana liburan Anda dan dapatkan koreksi Imla', Nahwu-Sharf, serta saran Fusha.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u14-n5-s1",
+          "badge": "Ta'bir Awal · Level A1 (Unit 14)",
+          "level": "A1",
+          "prompt": "Tulislah 3 kalimat pendek Bahasa Arab tentang rencana liburan Anda (ke mana akan pergi, bersama siapa, dan apa yang akan dilakukan). Gunakan pola سَـ / سَوْفَ dan pisahkan tiap kalimat dengan tanda titik (.) atau baris baru.",
+          "topicArabic": "خُطَّتِي فِي الْعُطْلَةِ الْقَادِمَةِ",
+          "guidelines": [
+            "Tulis minimal 3 kalimat pendek (minimal 9 kata Arab).",
+            "Gunakan penanda masa depan سَـ (mis. سَأُسَافِرُ / سَأَذْهَبُ) atau سَوْفَ.",
+            "Sebutkan tujuan atau aktivitas liburan (mis. الْعُطْلَةُ، أُسْرَتِي، الْبَحْرُ، جَدِّي، غَدًا).",
+            "Klik tombol 'Periksa Tulisan (Korektor AI)' dan raih skor minimal 70 agar bisa lanjut."
+          ],
+          "minWords": 9,
+          "minSentences": 3,
+          "promptHints": [
+            { "arabic": "سَأُسَافِرُ فِي الْعُطْلَةِ", "meaning": "saya akan bepergian di liburan" },
+            { "arabic": "سَوْفَ أَذْهَبُ مَعَ أُسْرَتِي", "meaning": "saya akan pergi bersama keluargaku" },
+            { "arabic": "إِلَى شَاطِئِ الْبَحْرِ", "meaning": "ke pantai laut" },
+            { "arabic": "سَوْفَ أَزُورُ جَدِّي", "meaning": "saya akan mengunjungi kakekku" },
+            { "arabic": "الْجَوُّ جَمِيلٌ هُنَاكَ", "meaning": "cuacanya indah di sana" }
+          ],
+          "targetKeywords": ["سأسافر", "سأذهب", "سوف", "العطلة", "أسرتي", "البحر", "جدي", "غدا", "أزور", "الطائرة"],
+          "sampleReference": "سَأُسَافِرُ فِي الْعُطْلَةِ الْقَادِمَةِ مَعَ أُسْرَتِي. سَوْفَ نَذْهَبُ إِلَى شَاطِئِ الْبَحْرِ بِالسَّيَّارَةِ. وَسَأَزُورُ جَدِّي وَأَقْرَأُ كِتَابًا نَافِعًا هُنَاكَ.",
+          "grammarNote": "Ta'bir awal ini melatih Anda merangkai kalimat utuh dari semua kaidah Unit 1–14: idhofah (أُسْرَتِي، شَاطِئِ الْبَحْرِ), harf jarr, dan Mustaqbal (سَـ / سَوْفَ)."
+        }
+      ]
+    },
+    {
+      "id": "u14-n6",
+      "unitId": "u14",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Harakat Parsial & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: رِحْلَةُ الْعُطْلَةِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Latihan transisi membaca Story dengan harakat parsial pada kata akrab + tantangan bicara Kalam.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u14-n6-s1",
+          "title": "Catatan Perjalanan Khalid & Khaulah",
+          "arabicTitle": "رِحْلَةُ الْعُطْلَةِ السَّعِيدَةِ",
+          "posterImage": "/images/unit14-safar.jpg",
+          "contextNote": "Klik kata mana saja untuk melihat vokal lengkap, transliterasi, dan audio (1x / 0.75x).",
+          "partialHarakatNote": "Mode Transisi A1 → A2: Kata-kata yang sudah sangat sering Anda pelajari (seperti السلام، أنا، في، إلى، البيت، اليوم، أمس) mulai ditampilkan dengan harakat parsial untuk melatih kelancaran membaca teks Arab alami.",
+          "paragraphs": [
+            {
+              "id": "u14-p1",
+              "speaker": "Khālid",
+              "fullArabic": "السلام عليكم! أنا خالد، أمس سَافَرْتُ مع أُسْرَتِي إلى الْمَدِينَةِ بِالْقِطَارِ.",
+              "fullIndonesian": "Assalamu'alaikum! Saya Khalid, kemarin saya bepergian bersama keluargaku ke kota naik kereta.",
+              "words": [
+                { "arabic": "السلام", "transliteration": "As-salāmu", "meaning": "keselamatan (salam)", "grammarTag": "Harakat Parsial · U1" },
+                { "arabic": "عليكم!", "transliteration": "'alaikum!", "meaning": "atas kalian!", "grammarTag": "Harakat Parsial · U1" },
+                { "arabic": "أنا", "transliteration": "anā", "meaning": "saya", "grammarTag": "Dhamir · U1" },
+                { "arabic": "خالد،", "transliteration": "Khālidun,", "meaning": "Khalid,", "grammarTag": "Nama" },
+                { "arabic": "أمس", "transliteration": "amsi", "meaning": "kemarin", "grammarTag": "Dzarf · U13" },
+                { "arabic": "سَافَرْتُ", "transliteration": "sāfartu", "meaning": "saya telah bepergian", "grammarTag": "Fi'il Madhi" },
+                { "arabic": "مع", "transliteration": "ma'a", "meaning": "bersama", "grammarTag": "Dzarf" },
+                { "arabic": "أُسْرَتِي", "transliteration": "usratī", "meaning": "keluargaku", "grammarTag": "Idhofah · U3" },
+                { "arabic": "إلى", "transliteration": "ilā", "meaning": "ke", "grammarTag": "Harf Jarr" },
+                { "arabic": "الْمَدِينَةِ", "transliteration": "al-madīnati", "meaning": "kota", "grammarTag": "Majrur" },
+                { "arabic": "بِالْقِطَارِ.", "transliteration": "bil-qithāri.", "meaning": "dengan kereta api.", "grammarTag": "Jarr Majrur" }
+              ]
+            },
+            {
+              "id": "u14-p2",
+              "speaker": "Khālid",
+              "fullArabic": "اليوم نَحْنُ في البيت، نَسْتَرِيحُ وَنَشْرَبُ الشَّايَ وَنَقْرَأُ الكتاب الجديد.",
+              "fullIndonesian": "Hari ini kami di rumah, kami beristirahat, minum teh, dan membaca buku yang baru.",
+              "words": [
+                { "arabic": "اليوم", "transliteration": "Al-yauma", "meaning": "hari ini", "grammarTag": "Harakat Parsial · U13" },
+                { "arabic": "نَحْنُ", "transliteration": "naḥnu", "meaning": "kami", "grammarTag": "Dhamir · U11" },
+                { "arabic": "في", "transliteration": "fī", "meaning": "di dalam", "grammarTag": "Harf Jarr · U2" },
+                { "arabic": "البيت،", "transliteration": "al-baiti,", "meaning": "rumah,", "grammarTag": "Harakat Parsial · U4" },
+                { "arabic": "نَسْتَرِيحُ", "transliteration": "nastarīḥu", "meaning": "kami beristirahat", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "وَنَشْرَبُ", "transliteration": "wa nasyrabu", "meaning": "dan kami minum", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الشَّايَ", "transliteration": "asy-syāya", "meaning": "teh", "grammarTag": "Maf'ul Bih · U8" },
+                { "arabic": "وَنَقْرَأُ", "transliteration": "wa naqra'u", "meaning": "dan kami membaca", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الكتاب", "transliteration": "al-kitāba", "meaning": "buku", "grammarTag": "Harakat Parsial · U5" },
+                { "arabic": "الجديد.", "transliteration": "al-jadīda.", "meaning": "yang baru.", "grammarTag": "Na'at · U10" }
+              ]
+            },
+            {
+              "id": "u14-p3",
+              "speaker": "Khālid",
+              "fullArabic": "وغدا سَوْفَ نَزُورُ شَاطِئَ الْبَحْرِ، وَسَأَشْتَرِي هَدِيَّةً لِأُمِّي من السوق.",
+              "fullIndonesian": "Dan besok kami akan mengunjungi pantai laut, dan saya akan membeli hadiah untuk ibuku dari pasar.",
+              "words": [
+                { "arabic": "وغدا", "transliteration": "Wa ghadan", "meaning": "dan besok", "grammarTag": "Harakat Parsial · U13" },
+                { "arabic": "سَوْفَ", "transliteration": "saufa", "meaning": "akan", "grammarTag": "Mustaqbal · U14" },
+                { "arabic": "نَزُورُ", "transliteration": "nazūru", "meaning": "kami mengunjungi", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "شَاطِئَ", "transliteration": "syāthi'a", "meaning": "pantai", "grammarTag": "Mudhaf" },
+                { "arabic": "الْبَحْرِ،", "transliteration": "al-baḥri,", "meaning": "laut,", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "وَسَأَشْتَرِي", "transliteration": "wa sa'asytarī", "meaning": "dan saya akan membeli", "grammarTag": "Mustaqbal · U14" },
+                { "arabic": "هَدِيَّةً", "transliteration": "hadiyyatan", "meaning": "hadiah", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "لِأُمِّي", "transliteration": "li'ummī", "meaning": "untuk ibuku", "grammarTag": "Jarr + Idhofah" },
+                { "arabic": "من", "transliteration": "min", "meaning": "dari", "grammarTag": "Harf Jarr · U2" },
+                { "arabic": "السوق.", "transliteration": "as-sūqi.", "meaning": "pasar.", "grammarTag": "Harakat Parsial · U12" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang akan dibeli Khalid dari pasar besok?",
+            "options": [
+              { "id": "a", "label": "Hadiah untuk ibunya (هَدِيَّةً لِأُمِّي)" },
+              { "id": "b", "label": "Tiket kereta api baru" },
+              { "id": "c", "label": "Buku jadwal pelajaran" },
+              { "id": "d", "label": "Kemeja untuk guru" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "«وَسَأَشْتَرِي هَدِيَّةً لِأُمِّي من السوق» = dan saya akan membeli hadiah untuk ibuku dari pasar."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u14-n6-s2",
+          "prompt": "Ucapkan rencana liburan tiga waktu berikut dengan lantang:",
+          "arabicPhrase": "سَافَرْتُ أَمْسِ، وَالْيَوْمَ أَسْتَرِيحُ، وَغَدًا سَوْفَ أَزُورُ الْبَحْرَ",
+          "transliteration": "Sāfartu amsi, wal-yauma astarīḥu, wa ghadan saufa azūrul-baḥra",
+          "indonesianMeaning": "Kemarin saya bepergian, hari ini saya beristirahat, dan besok saya akan mengunjungi pantai/laut",
+          "acceptableNormalized": ["سافرت امس", "اليوم استريح", "سوف ازور البحر", "ازور البحر"],
+          "grammarNote": "Luar biasa! Anda baru saja melafalkan tiga dimensi waktu Bahasa Arab dalam satu tarikan kalimat."
+        }
+      ]
+    },
+    {
+      "id": "u14-n7",
+      "unitId": "u14",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 14 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الرَّابِعَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 14 tanpa hint mencakup 4 maharah. Skor ≥80% membuka Checkpoint 2 (Ujian Kenaikan Section 2).",
+      "xpReward": 60,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih rencana yang disampaikan:",
+          "audioText": "سَأُسَافِرُ غَدًا إِلَى الْمَدِينَةِ بِالطَّائِرَةِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Saya akan bepergian besok ke Madinah naik pesawat" },
+            { "id": "b", "label": "Saya telah pulang kemarin naik kereta" },
+            { "id": "c", "label": "Kami sedang makan di rumah hari ini" },
+            { "id": "d", "label": "Hujan turun deras di bandara kemarin" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَأُسَافِرُ غَدًا (akan bepergian besok) + بِالطَّائِرَةِ (dengan pesawat)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u14-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah",
+          "prompt": "Pilih kalimat Mustaqbal (masa depan) yang benar kaidahnya:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "سَوْفَ نَزُورُ جَدَّنَا فِي الْعُطْلَةِ الْقَادِمَةِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "سَوْفَ زُرْنَا جَدَّنَا فِي الْعُطْلَةِ الْقَادِمَةِ" },
+            { "id": "c", "label": "Opsi C", "arabic": "سَسَافَرْتُ إِلَى الْمَطَارِ غَدًا" },
+            { "id": "d", "label": "Opsi D", "arabic": "ذَهَبْتُ إِلَى الْبَحْرِ غَدًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَوْفَ wajib diikuti Fi'il Mudhari' (نَزُورُ), bukan Fi'il Madhi."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u14-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla'",
+          "prompt": "Dengarkan audio lalu ketik kalimat rencana masa depan berikut tanpa petunjuk:",
+          "audioText": "سَأُسَافِرُ غَدًا",
+          "hideHints": true,
+          "expectedArabic": "سَأُسَافِرُ غَدًا",
+          "acceptableAnswers": ["ساسافر غدا", "سأسافر غدا", "سَأُسَافِرُ غَدًا"],
+          "grammarNote": "سَأُسَافِرُ غَدًا = Saya akan bepergian besok."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u14-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Kami akan pergi ke pantai pada waktu liburan.",
+          "hideHints": true,
+          "correctTokens": ["سَوْفَ", "نَذْهَبُ", "إِلَى", "الْبَحْرِ", "فِي", "الْعُطْلَةِ"],
+          "distractorTokens": ["ذَهَبْنَا", "أَمْسِ", "بِكَمْ"],
+          "grammarNote": "سَوْفَ نَذْهَبُ (kami akan pergi) + إِلَى الْبَحْرِ + فِي الْعُطْلَةِ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u14-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan kalimat penutup Unit 14 berikut dengan lantang:",
+          "arabicPhrase": "سَأُسَافِرُ فِي الْعُطْلَةِ وَسَوْفَ أَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ",
+          "transliteration": "Sa'usāfiru fil-'uthlati wa saufa ata'allamul-lughatal-'arabiyyata",
+          "indonesianMeaning": "Saya akan bepergian saat liburan dan akan terus belajar Bahasa Arab",
+          "hideHints": true,
+          "acceptableNormalized": ["ساسافر في العطلة", "سوف اتعلم اللغة العربية", "اللغة العربية"],
+          "grammarNote": "Mumtaz! Skor ≥80% membuka Checkpoint 2: Ujian Kenaikan Section 2 (Level A2)!"
+        }
+      ]
+    }
+  ]
+}

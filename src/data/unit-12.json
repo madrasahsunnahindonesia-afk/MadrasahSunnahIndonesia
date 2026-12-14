@@ -1,0 +1,706 @@
+{
+  "unitId": "u12",
+  "unitNumber": 12,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "التَّسَوُّقُ وَالسُّوقُ",
+  "indonesianTitle": "Belanja & Harga",
+  "guidebook": {
+    "unitId": "u12",
+    "arabicTitle": "التَّسَوُّقُ وَالسُّوقُ",
+    "indonesianTitle": "Panduan Unit 12 · Belanja & Harga",
+    "overview": "Unit 12 melatih transaksi jual beli sederhana di pasar dan toko buku: mengenal bilangan 11–100 (عِشْرُونَ، ثَلَاثُونَ، خَمْسُونَ، مِائَةٌ), menanyakan harga dengan بِكَمْ هٰذَا؟, serta menyatakan keinginan berbelanja menggunakan pola أُرِيدُ أَنْ + fi'il mudhari' manshub.",
+    "phrases": [
+      {
+        "arabic": "بِكَمْ هٰذَا الْكِتَابُ؟",
+        "transliteration": "Bikam hādzal-kitābu?",
+        "indonesian": "Berapa harga buku ini?",
+        "usage": "بِكَمْ = dengan harga berapa (tanya harga)"
+      },
+      {
+        "arabic": "هٰذَا بِعِشْرِينَ رِيَالًا",
+        "transliteration": "Hādzā bi'isyrīna riyālan",
+        "indonesian": "Ini seharga dua puluh riyal",
+        "usage": "عِشْرُونَ (20) berubah menjadi عِشْرِينَ setelah huruf jarr بِـ"
+      },
+      {
+        "arabic": "أُرِيدُ أَنْ أَشْتَرِيَ قَمِيصًا جَدِيدًا",
+        "transliteration": "Urīdu an asytariya qamīshan jadīdan",
+        "indonesian": "Saya ingin membeli kemeja baru",
+        "usage": "أُرِيدُ أَنْ + fi'il mudhari' berfathah (أَشْتَرِيَ)"
+      },
+      {
+        "arabic": "ثَمَنُ الْحَقِيبَةِ خَمْسُونَ رِيَالًا",
+        "transliteration": "Tsamanul-ḥaqībati khamsūna riyālan",
+        "indonesian": "Harga tas itu lima puluh riyal",
+        "usage": "ثَمَنٌ / سِعْرٌ = harga; خَمْسُونَ = 50"
+      },
+      {
+        "arabic": "هٰذَا غَالٍ، هَلْ عِنْدَكَ أَرْخَصُ؟",
+        "transliteration": "Hādzā ghālin, hal 'indaka arkhashu?",
+        "indonesian": "Ini mahal, apakah Anda punya yang lebih murah?",
+        "usage": "غَالٍ = mahal, رَخِيصٌ = murah, مِائَةٌ = 100"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Angka 11–100, Tanya Harga (بِكَمْ) & Pola أُرِيدُ أَنْ",
+      "explanation": "Untuk bertanya harga, gunakan بِكَمْ + benda. Bilangan puluhan 20–90 berakhiran ـونَ (عِشْرُونَ 20, ثَلَاثُونَ 30, خَمْسُونَ 50, مِائَةٌ 100). Setelah kata أُرِيدُ أَنْ ('saya ingin ...'), kata kerja sesudahnya berakhiran fathah (manshub): أَشْتَرِيَ (membeli), أَدْفَعَ (membayar).",
+      "colLeftHeader": "Pola Tanya / Keinginan",
+      "colRightHeader": "Contoh Transaksi",
+      "rows": [
+        {
+          "label": "Tanya harga",
+          "masculine": "بِكَمْ هٰذَا؟",
+          "masculineMeaning": "berapa harga ini?",
+          "feminine": "خَمْسَةَ عَشَرَ رِيَالًا",
+          "feminineMeaning": "15 riyal (11–19)"
+        },
+        {
+          "label": "Puluhan (20–50)",
+          "masculine": "عِشْرُونَ / ثَلَاثُونَ",
+          "masculineMeaning": "20 / 30",
+          "feminine": "خَمْسُونَ رِيَالًا",
+          "feminineMeaning": "50 riyal"
+        },
+        {
+          "label": "Ratusan (100)",
+          "masculine": "مِائَةُ رِيَالٍ",
+          "masculineMeaning": "100 riyal",
+          "feminine": "الْمَجْمُوعُ مِائَةُ رِيَالٍ",
+          "feminineMeaning": "totalnya 100 riyal"
+        },
+        {
+          "label": "Pola أُرِيدُ أَنْ",
+          "masculine": "أُرِيدُ أَنْ أَشْتَرِيَ",
+          "masculineMeaning": "saya ingin membeli",
+          "feminine": "أُرِيدُ أَنْ أَدْفَعَ الْآنَ",
+          "feminineMeaning": "saya ingin membayar sekarang"
+        }
+      ],
+      "memoryTip": "Ingat pasangan belanja: بِكَمْ (berapa harganya?) → عِشْرُونَ / خَمْسُونَ / مِائَةٌ → أُرِيدُ أَنْ أَشْتَرِيَ (akhiran fathah!)."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 12",
+      "letters": ["بِكَمْ", "عِشْرُونَ", "خَمْسُونَ", "أُرِيدُ أَنْ"],
+      "joinExample": "بِكَمْ هٰذَا؟ · عِشْرُونَ رِيَالًا",
+      "note": "Latih imla' kalimat tanya harga, angka puluhan, dan ungkapan أُرِيدُ أَنْ dengan ArabicKeyboard."
+    },
+    "culturalNote": "Di pasar tradisional Arab, sapaan ramah seperti لَوْ سَمَحْتَ ('permisi/mohon maaf') sebelum bertanya بِكَمْ هٰذَا؟ sangat dianjurkan."
+  },
+  "nodes": [
+    {
+      "id": "u12-n1",
+      "unitId": "u12",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Di Pasar Tradisional",
+      "arabicTitle": "الِاسْتِمَاعُ: فِي السُّوقِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak dialog transaksi antara pembeli dan penjual tentang harga barang + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u12-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Bertanya Harga & Membeli Barang di Pasar",
+          "subtitle": "Perhatikan penggunaan بِكَمْ هٰذَا؟, angka puluhan, dan pola أُرِيدُ أَنْ.",
+          "posterImage": "/images/unit12-suq.jpg",
+          "durationLabel": "0:50",
+          "dialogLines": [
+            {
+              "id": "u12d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ، أُرِيدُ أَنْ أَشْتَرِيَ دَفْتَرًا وَقَلَمًا.",
+              "transliteration": "As-salāmu 'alaikum, urīdu an asytariya daftaran wa qalaman.",
+              "indonesian": "Assalamu'alaikum, saya ingin membeli sebuah buku tulis dan pena.",
+              "durationSec": 5,
+              "highlightToken": "أُرِيدُ أَنْ"
+            },
+            {
+              "id": "u12d2",
+              "speaker": "Al-Bā'i' (Penjual)",
+              "speakerRole": "male",
+              "arabic": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا بِكَ! تَفَضَّلْ هٰذَا الدَّفْتَرَ الْجَمِيلَ.",
+              "transliteration": "Wa 'alaikumus-salām, ahlan bika! Tafaḍḍal hādzad-daftaral-jamīla.",
+              "indonesian": "Wa'alaikumussalam, selamat datang! Silakan lihat buku tulis yang bagus ini.",
+              "durationSec": 5
+            },
+            {
+              "id": "u12d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "بِكَمْ هٰذَا الدَّفْتَرُ وَتِلْكَ الْحَقِيبَةُ؟",
+              "transliteration": "Bikam hādzad-daftaru wa tilkal-ḥaqībatu?",
+              "indonesian": "Berapa harga buku tulis ini dan tas itu?",
+              "durationSec": 4,
+              "highlightToken": "بِكَمْ"
+            },
+            {
+              "id": "u12d4",
+              "speaker": "Al-Bā'i' (Penjual)",
+              "speakerRole": "male",
+              "arabic": "الدَّفْتَرُ بِعِشْرِينَ رِيَالًا وَالْحَقِيبَةُ بِخَمْسِينَ رِيَالًا.",
+              "transliteration": "Ad-daftaru bi'isyrīna riyālan wal-ḥaqībatu bikhamsīna riyālan.",
+              "indonesian": "Buku tulisnya 20 riyal dan tasnya 50 riyal.",
+              "durationSec": 5,
+              "highlightToken": "بِخَمْسِينَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Berapakah harga tas (الْحَقِيبَةُ) yang disebutkan penjual?",
+          "arabicPrompt": "الْحَقِيبَةُ بِخَمْسِينَ رِيَالًا",
+          "audioText": "الْحَقِيبَةُ بِخَمْسِينَ رِيَالًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "50 riyal (خَمْسُونَ)" },
+            { "id": "b", "label": "20 riyal (عِشْرُونَ)" },
+            { "id": "c", "label": "100 riyal (مِائَةٌ)" },
+            { "id": "d", "label": "15 riyal (خَمْسَةَ عَشَرَ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "خَمْسُونَ / خَمْسِينَ = lima puluh (50); عِشْرُونَ / عِشْرِينَ = dua puluh (20).",
+          "weakWordRef": {
+            "id": "ww-u12-bikam",
+            "unitId": "u12",
+            "arabic": "بِكَمْ هٰذَا؟ / خَمْسُونَ",
+            "transliteration": "Bikam hādzā? / Khamsūna",
+            "meaning": "Berapa harga ini? / Lima puluh (50)",
+            "grammarNote": "بِكَمْ untuk menanyakan harga; puluhan 20–90 berakhiran ـونَ atau ـينَ setelah huruf jarr.",
+            "distractorMeanings": ["Pukul berapa sekarang?", "Lima belas (15)", "Di mana pasar?"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa arti dari ungkapan أُرِيدُ أَنْ أَشْتَرِيَ?",
+          "arabicPrompt": "أُرِيدُ أَنْ أَشْتَرِيَ",
+          "audioText": "أُرِيدُ أَنْ أَشْتَرِيَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya ingin membeli" },
+            { "id": "b", "label": "Saya sudah menjual" },
+            { "id": "c", "label": "Berapa harga pasar?" },
+            { "id": "d", "label": "Kami bekerja di toko" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أُرِيدُ (saya ingin) + أَنْ + أَشْتَرِيَ (membeli, manshub fathah)."
+        }
+      ]
+    },
+    {
+      "id": "u12-n2",
+      "unitId": "u12",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ السُّوقِ وَالْأَسْعَارِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kuasai bilangan 11–100 dan kosakata belanja lalu susun kalimat transaksi RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio angka berikut lalu pilih nilai yang tepat:",
+          "arabicPrompt": "ثَلَاثُونَ",
+          "audioText": "ثَلَاثُونَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "30 (tiga puluh)" },
+            { "id": "b", "label": "13 (tiga belas)" },
+            { "id": "c", "label": "50 (lima puluh)" },
+            { "id": "d", "label": "100 (seratus)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ثَلَاثَةٌ (3) → ثَلَاثُونَ (30); أَرْبَعُونَ (40); خَمْسُونَ (50).",
+          "weakWordRef": {
+            "id": "ww-u12-tsalatsun",
+            "unitId": "u12",
+            "arabic": "عِشْرُونَ · ثَلَاثُونَ · مِائَةٌ",
+            "transliteration": "'Isyrūna · Tsalātsūna · Mi'atun",
+            "meaning": "20 · 30 · 100",
+            "grammarNote": "Angka puluhan 20–90 berpola ـونَ, sedangkan 100 adalah مِائَةٌ.",
+            "distractorMeanings": ["2 · 3 · 10", "12 · 13 · 14", "Murah · Mahal · Gratis"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u12-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat tanya harga berikut dari kanan ke kiri:",
+          "sourceSentence": "Berapa harga buku ini?",
+          "audioText": "بِكَمْ هٰذَا الْكِتَابُ؟",
+          "correctTokens": ["بِكَمْ", "هٰذَا", "الْكِتَابُ؟"],
+          "distractorTokens": ["كَمْ", "هٰذِهِ", "الْمَدْرَسَةُ؟"],
+          "grammarNote": "بِكَمْ menanyakan harga, diikuti هٰذَا الْكِتَابُ (mudzakkar)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti dari مِائَةُ رِيَالٍ?",
+          "arabicPrompt": "مِائَةُ رِيَالٍ",
+          "audioText": "مِائَةُ رِيَالٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Seratus riyal (100 riyal)" },
+            { "id": "b", "label": "Sebelas riyal (11 riyal)" },
+            { "id": "c", "label": "Dua puluh riyal (20 riyal)" },
+            { "id": "d", "label": "Sepuluh riyal (10 riyal)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مِائَةٌ = 100; bendanya berbentuk tunggal majrur: مِائَةُ رِيَالٍ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u12-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat keinginan berbelanja berikut:",
+          "sourceSentence": "Saya ingin membeli kemeja baru.",
+          "audioText": "أُرِيدُ أَنْ أَشْتَرِيَ قَمِيصًا جَدِيدًا",
+          "correctTokens": ["أُرِيدُ", "أَنْ", "أَشْتَرِيَ", "قَمِيصًا", "جَدِيدًا"],
+          "distractorTokens": ["أَشْتَرِي", "قَمِيصٌ", "كَبِيرَةٌ"],
+          "grammarNote": "أُرِيدُ أَنْ + أَشْتَرِيَ (fathah) + قَمِيصًا جَدِيدًا (objek manshub & na'at selaras)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Dengarkan audio sifat harga berikut lalu pilih maknanya:",
+          "arabicPrompt": "رَخِيصٌ وَجَيِّدٌ",
+          "audioText": "رَخِيصٌ وَجَيِّدٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Murah dan bagus" },
+            { "id": "b", "label": "Mahal dan lama" },
+            { "id": "c", "label": "Besar dan berat" },
+            { "id": "d", "label": "Cepat dan dekat" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "رَخِيصٌ = murah (lawannya غَالٍ = mahal), جَيِّدٌ = bagus."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Bilangan Belasan · 6/6",
+          "prompt": "Manakah bahasa Arab untuk angka 11 dan 15?",
+          "options": [
+            { "id": "a", "label": "11 dan 15", "arabic": "أَحَدَ عَشَرَ · خَمْسَةَ عَشَرَ" },
+            { "id": "b", "label": "20 dan 50", "arabic": "عِشْرُونَ · خَمْسُونَ" },
+            { "id": "c", "label": "1 dan 5", "arabic": "وَاحِدٌ · خَمْسَةٌ" },
+            { "id": "d", "label": "90 dan 100", "arabic": "تِسْعُونَ · مِائَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Angka 11–19 diakhiri kata عَشَرَ (belas): أَحَدَ عَشَرَ (11), خَمْسَةَ عَشَرَ (15)."
+        }
+      ]
+    },
+    {
+      "id": "u12-n3",
+      "unitId": "u12",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: بِكَمْ وَأُرِيدُ أَنْ",
+      "maharahLabel": "Kaidah Nahwu-Sharf",
+      "shortDescription": "Pahami angka 11–100, kata tanya harga بِكَمْ, dan fi'il manshub sesudah أُرِيدُ أَنْ.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u12-n3-s1",
+          "badge": "Bedah Kaidah Mikro · Unit 12",
+          "title": "Tanya Harga (بِكَمْ), Angka 11–100 & Pola أُرِيدُ أَنْ",
+          "arabicTitle": "الْأَعْدَادُ وَأُسْلُوبُ التَّسَوُّقِ",
+          "posterImage": "/images/unit12-suq.jpg",
+          "videoLines": [
+            {
+              "id": "u12g1",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "لِلسُّؤَالِ عَنِ الثَّمَنِ نَقُولُ: بِكَمْ هٰذَا الْقَمِيصُ؟",
+              "transliteration": "Lis-su'āli 'anits-tsamani naqūlu: bikam hādzal-qamīshu?",
+              "indonesian": "Untuk bertanya harga, kita ucapkan: Berapa harga kemeja ini?",
+              "durationSec": 4,
+              "highlightToken": "بِكَمْ"
+            },
+            {
+              "id": "u12g2",
+              "speaker": "Ustadz Mu'allim",
+              "speakerRole": "narrator",
+              "arabic": "وَبَعْدَ «أُرِيدُ أَنْ» يَكُونُ الْفِعْلُ مَنْصُوبًا بِالْفَتْحَةِ: أُرِيدُ أَنْ أَشْتَرِيَ.",
+              "transliteration": "Wa ba'da 'urīdu an' yakūnul-fi'lu manshūban bil-fatḥati: urīdu an asytariya.",
+              "indonesian": "Dan setelah 'urīdu an', kata kerjanya berharakat fathah (manshub): saya ingin membeli.",
+              "durationSec": 5,
+              "highlightToken": "أَشْتَرِيَ"
+            }
+          ],
+          "ruleTitle": "Pola Transaksi & Manshub Setelah أَنْ",
+          "ruleSummary": "1) كَمْ = berapa jumlah, sedangkan بِكَمْ = berapa harganya. 2) Angka 11–19 berpola satuan + عَشَرَ, puluhan 20–90 berakhiran ـونَ (menjadi ـينَ sesudah بِـ), dan 100 = مِائَةٌ. 3) Partikel أَنْ menashabkan fi'il mudhari' sehingga ujungnya berfathah: أَشْتَرِيَ، أَدْفَعَ، أَذْهَبَ.",
+          "colLeftHeader": "Bentuk Dasar / Tanya",
+          "colRightHeader": "Bentuk Dalam Kalimat",
+          "comparisons": [
+            {
+              "label": "Tanya harga",
+              "masculine": "بِكَمْ هٰذَا؟",
+              "masculineMeaning": "berapa harga ini?",
+              "feminine": "هٰذَا بِعِشْرِينَ رِيَالًا",
+              "feminineMeaning": "ini seharga 20 riyal"
+            },
+            {
+              "label": "Angka 50 & 100",
+              "masculine": "خَمْسُونَ / مِائَةٌ",
+              "masculineMeaning": "50 / 100",
+              "feminine": "السِّعْرُ خَمْسُونَ رِيَالًا",
+              "feminineMeaning": "harganya 50 riyal"
+            },
+            {
+              "label": "أُرِيدُ أَنْ + fi'il",
+              "masculine": "أَشْتَرِي → أَنْ أَشْتَرِيَ",
+              "masculineMeaning": "ingin membeli",
+              "feminine": "أَدْفَعُ → أَنْ أَدْفَعَ",
+              "feminineMeaning": "ingin membayar"
+            }
+          ],
+          "keyTakeaway": "Jangan tertukar: كَمِ السَّاعَةُ (jam berapa?) vs بِكَمْ هٰذَا (berapa harganya?). Setelah أَنْ, ujung fi'il mudhari' wajib fathah!"
+        }
+      ]
+    },
+    {
+      "id": "u12-n4",
+      "unitId": "u12",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْأَعْدَادِ وَبِكَمْ",
+      "maharahLabel": "Penerapan Kaidah",
+      "shortDescription": "Terapkan بِكَمْ, perubahan ـونَ/ـينَ setelah بِـ, dan fi'il manshub sesudah أُرِيدُ أَنْ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/5",
+          "prompt": "Lengkapi: «أُرِيدُ أَنْ ___ قَلَمًا أَزْرَقَ.» (membeli)",
+          "arabicPrompt": "أُرِيدُ أَنْ ___ قَلَمًا أَزْرَقَ.",
+          "options": [
+            { "id": "a", "label": "Manshub fathah", "arabic": "أَشْتَرِيَ" },
+            { "id": "b", "label": "Dhammah", "arabic": "أَشْتَرِيُ" },
+            { "id": "c", "label": "Sukun", "arabic": "أَشْتَرِيْ" },
+            { "id": "d", "label": "Kasrah", "arabic": "أَشْتَرِيِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Partikel أَنْ menashabkan fi'il mudhari' → أَشْتَرِيَ berfathah."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/5",
+          "prompt": "Pilih kata tanya yang paling tepat untuk menanyakan harga baju:",
+          "arabicPrompt": "___ هٰذَا الثَّوْبُ؟",
+          "options": [
+            { "id": "a", "label": "Berapa harganya", "arabic": "بِكَمْ" },
+            { "id": "b", "label": "Kapan", "arabic": "مَتَى" },
+            { "id": "c", "label": "Di mana", "arabic": "أَيْنَ" },
+            { "id": "d", "label": "Siapa", "arabic": "مَنْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بِكَمْ (dengan berapa) khusus dipakai untuk menanyakan harga."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/5",
+          "prompt": "Setelah huruf jarr بِـ, bentuk angka 20 yang tepat adalah:",
+          "arabicPrompt": "الْكِتَابُ بِـ___ رِيَالًا.",
+          "options": [
+            { "id": "a", "label": "Majrur dengan ya'", "arabic": "عِشْرِينَ" },
+            { "id": "b", "label": "Marfu' dengan wawu", "arabic": "عِشْرُونَ" },
+            { "id": "c", "label": "Angka 2", "arabic": "اثْنَانِ" },
+            { "id": "d", "label": "Angka 10", "arabic": "عَشَرَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Puluhan (mulhaq jamak mudzakkar) berubah dari ـونَ menjadi ـينَ setelah huruf jarr بِـ: بِعِشْرِينَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 4/5",
+          "prompt": "Lengkapi: «أُرِيدُ أَنْ ___ الثَّمَنَ الْآنَ.» (membayar)",
+          "arabicPrompt": "أُرِيدُ أَنْ ___ الثَّمَنَ الْآنَ.",
+          "options": [
+            { "id": "a", "label": "Fathah (manshub)", "arabic": "أَدْفَعَ" },
+            { "id": "b", "label": "Dhammah", "arabic": "أَدْفَعُ" },
+            { "id": "c", "label": "Sukun", "arabic": "أَدْفَعْ" },
+            { "id": "d", "label": "Kasrah", "arabic": "أَدْفَعِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَدْفَعُ menjadi أَدْفَعَ (fathah) karena didahului أَنْ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n4-s5",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 5/5",
+          "prompt": "Manakah kalimat transaksi yang 100% sesuai kaidah?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "بِكَمْ هٰذِهِ السَّاعَةُ؟ هِيَ بِمِائَةِ رِيَالٍ." },
+            { "id": "b", "label": "Opsi B", "arabic": "مَتَى هٰذِهِ السَّاعَةُ؟ هِيَ بِمِائَةُ رِيَالٌ." },
+            { "id": "c", "label": "Opsi C", "arabic": "بِكَمْ هٰذَا السَّاعَةُ؟ أُرِيدُ أَنْ أَشْتَرِيُ." },
+            { "id": "d", "label": "Opsi D", "arabic": "بِكَمْ هٰذِهِ السَّاعَةُ؟ هُوَ بِعِشْرُونَ رِيَالًا." }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هٰذِهِ السَّاعَةُ (mu'annats) + هِيَ + بِمِائَةِ رِيَالٍ (majrur idhofah)."
+        }
+      ]
+    },
+    {
+      "id": "u12-n5",
+      "unitId": "u12",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah · Imla' Harga & Angka",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ السُّوقِ",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Ketik kalimat tanya jawab harga dan angka puluhan memakai Keyboard Arab virtual.",
+      "xpReward": 35,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u12-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Imla' Harga · 1/3",
+          "prompt": "Dengarkan audio lalu ketik pertanyaan harga berikut menggunakan Keyboard Arab:",
+          "audioText": "بِكَمْ هٰذَا",
+          "indonesianHint": "Berapa harga ini? (2 kata: بِكَمْ هٰذَا)",
+          "expectedArabic": "بِكَمْ هٰذَا",
+          "acceptableAnswers": ["بكم هذا", "بكم هٰذا", "بِكَمْ هٰذَا", "بِكَمْ هَذَا"],
+          "grammarNote": "بِكَمْ هٰذَا؟ = Berapa harga ini? (هٰذَا ditulis هذا pada keyboard standar)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u12-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Imla' Angka · 2/3",
+          "prompt": "Dengarkan audio harga berikut lalu ketik jawabannya (2 kata):",
+          "audioText": "عِشْرُونَ رِيَالًا",
+          "indonesianHint": "Dua puluh riyal (عِشْرُونَ رِيَالًا)",
+          "expectedArabic": "عِشْرُونَ رِيَالًا",
+          "acceptableAnswers": ["عشرون ريالا", "عِشْرُونَ رِيَالًا", "عشرون ريال"],
+          "grammarNote": "عِشْرُونَ (20) + رِيَالًا (riyal, manshub tanwin alif)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u12-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Imla' Belanja · 3/3",
+          "prompt": "Dengarkan audio lalu ketik frasa keinginan membeli berikut (3 kata):",
+          "audioText": "أُرِيدُ أَنْ أَشْتَرِيَ",
+          "indonesianHint": "Saya ingin membeli (أُرِيدُ أَنْ أَشْتَرِيَ)",
+          "expectedArabic": "أُرِيدُ أَنْ أَشْتَرِيَ",
+          "acceptableAnswers": ["اريد ان اشتري", "أريد أن أشتري", "أُرِيدُ أَنْ أَشْتَرِيَ"],
+          "grammarNote": "أُرِيدُ أَنْ أَشْتَرِيَ (saya ingin membeli, dengan fathah di ujung أَشْتَرِيَ)."
+        }
+      ]
+    },
+    {
+      "id": "u12-n6",
+      "unitId": "u12",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: فِي الْمَكْتَبَةِ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca cerita belanja perlengkapan sekolah dan latih menanyakan harga secara lisan.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u12-n6-s1",
+          "title": "Membeli Kamus di Toko Buku",
+          "arabicTitle": "شِرَاءُ الْمُعْجَمِ فِي الْمَكْتَبَةِ",
+          "posterImage": "/images/unit12-suq.jpg",
+          "contextNote": "Klik kata Arab untuk melihat arti dan dengar pelafalannya (tersedia mode 1x dan 0.75x).",
+          "paragraphs": [
+            {
+              "id": "u12-p1",
+              "speaker": "Khaulah",
+              "fullArabic": "أُرِيدُ أَنْ أَشْتَرِيَ مُعْجَمًا عَرَبِيًّا جَدِيدًا، بِكَمْ هٰذَا؟",
+              "fullIndonesian": "Saya ingin membeli kamus Arab yang baru, berapa harganya ini?",
+              "words": [
+                { "arabic": "أُرِيدُ", "transliteration": "Urīdu", "meaning": "saya ingin", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "أَنْ", "transliteration": "an", "meaning": "untuk / bahwa", "grammarTag": "Harf Nashb" },
+                { "arabic": "أَشْتَرِيَ", "transliteration": "asytariya", "meaning": "membeli", "grammarTag": "Mudhari' Manshub" },
+                { "arabic": "مُعْجَمًا", "transliteration": "mu'jaman", "meaning": "kamus", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "عَرَبِيًّا", "transliteration": "'arabiyyan", "meaning": "berbahasa Arab", "grammarTag": "Na'at" },
+                { "arabic": "جَدِيدًا،", "transliteration": "jadīdan,", "meaning": "baru,", "grammarTag": "Na'at" },
+                { "arabic": "بِكَمْ", "transliteration": "bikam", "meaning": "berapa harga", "grammarTag": "Tanya Harga" },
+                { "arabic": "هٰذَا؟", "transliteration": "hādzā?", "meaning": "ini?", "grammarTag": "Isyarah" }
+              ]
+            },
+            {
+              "id": "u12-p2",
+              "speaker": "Penjual",
+              "fullArabic": "ثَمَنُ الْمُعْجَمِ سَبْعُونَ رِيَالًا، وَالْقَلَمُ بِثَلَاثِينَ رِيَالًا.",
+              "fullIndonesian": "Harga kamus itu 70 riyal, dan pena itu seharga 30 riyal.",
+              "words": [
+                { "arabic": "ثَمَنُ", "transliteration": "Tsamanu", "meaning": "harga", "grammarTag": "Mudhaf" },
+                { "arabic": "الْمُعْجَمِ", "transliteration": "al-mu'jami", "meaning": "kamus itu", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "سَبْعُونَ", "transliteration": "sab'ūna", "meaning": "tujuh puluh (70)", "grammarTag": "Bilangan" },
+                { "arabic": "رِيَالًا،", "transliteration": "riyālan,", "meaning": "riyal,", "grammarTag": "Tamyiz" },
+                { "arabic": "وَالْقَلَمُ", "transliteration": "wal-qalamu", "meaning": "dan pena itu", "grammarTag": "Mubtada'" },
+                { "arabic": "بِثَلَاثِينَ", "transliteration": "bitsalātsīna", "meaning": "seharga tiga puluh (30)", "grammarTag": "Jarr + Bilangan" },
+                { "arabic": "رِيَالًا.", "transliteration": "riyālan.", "meaning": "riyal.", "grammarTag": "Tamyiz" }
+              ]
+            },
+            {
+              "id": "u12-p3",
+              "speaker": "Khaulah",
+              "fullArabic": "إِذَنِ الْمَجْمُوعُ مِائَةُ رِيَالٍ، تَفَضَّلْ وَشُكْرًا.",
+              "fullIndonesian": "Kalau begitu totalnya seratus riyal, silakan dan terima kasih.",
+              "words": [
+                { "arabic": "إِذَنِ", "transliteration": "Idzani", "meaning": "kalau begitu", "grammarTag": "Kata Sambung" },
+                { "arabic": "الْمَجْمُوعُ", "transliteration": "al-majmū'u", "meaning": "total / jumlahnya", "grammarTag": "Isim" },
+                { "arabic": "مِائَةُ", "transliteration": "mi'atu", "meaning": "seratus (100)", "grammarTag": "Bilangan" },
+                { "arabic": "رِيَالٍ،", "transliteration": "riyālin,", "meaning": "riyal,", "grammarTag": "Mudhaf Ilaih" },
+                { "arabic": "تَفَضَّلْ", "transliteration": "tafaḍḍal", "meaning": "silakan (terima)", "grammarTag": "Fi'il Amr" },
+                { "arabic": "وَشُكْرًا.", "transliteration": "wa syukran.", "meaning": "dan terima kasih.", "grammarTag": "Ungkapan" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Berapa total seluruh belanjaan Khaulah (kamus + pena)?",
+            "options": [
+              { "id": "a", "label": "100 riyal (مِائَةُ رِيَالٍ)" },
+              { "id": "b", "label": "50 riyal (خَمْسُونَ رِيَالًا)" },
+              { "id": "c", "label": "20 riyal (عِشْرُونَ رِيَالًا)" },
+              { "id": "d", "label": "15 riyal (خَمْسَةَ عَشَرَ رِيَالًا)" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "70 riyal (سَبْعُونَ) + 30 riyal (ثَلَاثُونَ) = 100 riyal (مِائَةُ رِيَالٍ)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u12-n6-s2",
+          "prompt": "Ucapkan kalimat transaksi berikut dengan jelas:",
+          "arabicPhrase": "بِكَمْ هٰذَا الْكِتَابُ؟ أُرِيدُ أَنْ أَشْتَرِيَهُ",
+          "transliteration": "Bikam hādzal-kitābu? Urīdu an asytariyahu",
+          "indonesianMeaning": "Berapa harga buku ini? Saya ingin membelinya",
+          "acceptableNormalized": ["بكم هذا الكتاب", "اريد ان اشتريه", "بكم هذا", "اشتريه"],
+          "grammarNote": "Latih intonasi tanya pada بِكَمْ هٰذَا الْكِتَابُ؟ dan akhiran manshub أَشْتَرِيَـهُ."
+        }
+      ]
+    },
+    {
+      "id": "u12-n7",
+      "unitId": "u12",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah & Unit 12 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الثَّانِيَةَ عَشْرَةَ",
+      "maharahLabel": "Ujian 4 Maharah",
+      "shortDescription": "Ujian akhir Unit 12 tanpa hint mencakup 4 maharah. Skor ≥80% membuka Unit 13.",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/5 · Istima'",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih harga yang disebutkan:",
+          "audioText": "ثَمَنُ الْقَمِيصِ خَمْسُونَ رِيَالًا",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Harga kemeja itu 50 riyal" },
+            { "id": "b", "label": "Harga kemeja itu 20 riyal" },
+            { "id": "c", "label": "Harga tas itu 100 riyal" },
+            { "id": "d", "label": "Harga buku itu 15 riyal" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ثَمَنُ الْقَمِيصِ (harga kemeja) + خَمْسُونَ رِيَالًا (50 riyal)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u12-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/5 · Kaidah",
+          "prompt": "Pilih kalimat dengan pola أُرِيدُ أَنْ dan harakat yang benar:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أُرِيدُ أَنْ أَشْتَرِيَ حَقِيبَةً" },
+            { "id": "b", "label": "Opsi B", "arabic": "أُرِيدُ أَنْ أَشْتَرِيُ حَقِيبَةٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أُرِيدُ فِي أَشْتَرِيَ حَقِيبَةٍ" },
+            { "id": "d", "label": "Opsi D", "arabic": "أُرِيدُ أَنْ أَشْتَرِيْ حَقِيبَةُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَشْتَرِيَ berfathah setelah أَنْ, dan حَقِيبَةً berfathah tanwin (maf'ul bih)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u12-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/5 · Kitabah Imla'",
+          "prompt": "Dengarkan audio harga lalu ketik tanpa petunjuk:",
+          "audioText": "خَمْسُونَ رِيَالًا",
+          "hideHints": true,
+          "expectedArabic": "خَمْسُونَ رِيَالًا",
+          "acceptableAnswers": ["خمسون ريالا", "خَمْسُونَ رِيَالًا", "خمسون ريال"],
+          "grammarNote": "خَمْسُونَ رِيَالًا = lima puluh riyal."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u12-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian 4/5 · Susun Kalimat",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Berapa harga tas ini?",
+          "hideHints": true,
+          "correctTokens": ["بِكَمْ", "هٰذِهِ", "الْحَقِيبَةُ؟"],
+          "distractorTokens": ["كَمْ", "هٰذَا", "مِائَةٌ"],
+          "grammarNote": "بِكَمْ + هٰذِهِ الْحَقِيبَةُ (mu'annats karena ة)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u12-n7-s5",
+          "prompt": "Ujian 5/5 · Kalam: Ucapkan kalimat belanja berikut dengan jelas:",
+          "arabicPhrase": "أُرِيدُ أَنْ أَشْتَرِيَ كِتَابًا بِعِشْرِينَ رِيَالًا",
+          "transliteration": "Urīdu an asytariya kitāban bi'isyrīna riyālan",
+          "indonesianMeaning": "Saya ingin membeli sebuah buku seharga dua puluh riyal",
+          "hideHints": true,
+          "acceptableNormalized": ["اريد ان اشتري", "كتابا بعشرين ريالا", "بعشرين ريالا"],
+          "grammarNote": "Skor ≥80% membuka Unit 13: Cuaca & Musim!"
+        }
+      ]
+    }
+  ]
+}

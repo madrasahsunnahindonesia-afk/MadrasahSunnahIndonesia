@@ -1,0 +1,708 @@
+{
+  "unitId": "u08",
+  "unitNumber": 8,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الطَّعَامُ وَالشَّرَابُ",
+  "indonesianTitle": "Makanan & Minuman",
+  "guidebook": {
+    "unitId": "u08",
+    "arabicTitle": "الطَّعَامُ وَالشَّرَابُ",
+    "indonesianTitle": "Panduan Unit 8 · Makanan & Minuman",
+    "overview": "Di Unit 8, Anda belajar kosakata makanan dan minuman harian, kata kerja mudhari' orang ketiga (هُوَ / هِيَ), penanda objek berfathah (Maf'ul Bih), serta kalimat sanggahan memakai لَا.",
+    "phrases": [
+      {
+        "arabic": "هُوَ يَأْكُلُ الْخُبْزَ",
+        "transliteration": "Huwa ya'kulul-khubza",
+        "indonesian": "Dia (lk) makan roti",
+        "usage": "Awalan يَـ untuk هُوَ; objek الْخُبْزَ berharakat fathah"
+      },
+      {
+        "arabic": "هِيَ تَشْرَبُ الشَّايَ",
+        "transliteration": "Hiya tasyrabusy-syāya",
+        "indonesian": "Dia (pr) minum teh",
+        "usage": "Awalan تَـ untuk هِيَ; objek الشَّايَ berharakat fathah"
+      },
+      {
+        "arabic": "أَشْرَبُ الْمَاءَ صَبَاحًا",
+        "transliteration": "Asyrabul-mā'a shabāḥan",
+        "indonesian": "Saya minum air di pagi hari",
+        "usage": "الْمَاءَ = air (objek berfathah)"
+      },
+      {
+        "arabic": "لَا أَشْرَبُ الْقَهْوَةَ",
+        "transliteration": "Lā asyrabul-qahwata",
+        "indonesian": "Saya tidak minum kopi",
+        "usage": "لَا di depan fi'il mudhari' bermakna 'tidak'"
+      },
+      {
+        "arabic": "هِيَ تَأْكُلُ التُّفَّاحَ وَالتَّمْرَ",
+        "transliteration": "Hiya ta'kulut-tuffāḥa wat-tamra",
+        "indonesian": "Dia (pr) makan apel dan kurma",
+        "usage": "التُّفَّاحَ = apel, التَّمْرَ = kurma"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Mudhari' (هُوَ، هِيَ), Maf'ul Bih (Fathah) & Nafi لَا",
+      "explanation": "Fi'il mudhari' orang ketiga laki-laki (هُوَ) diawali يَـ (يَأْكُلُ، يَشْرَبُ), sedangkan perempuan (هِيَ) diawali تَـ (تَأْكُلُ، تَشْرَبُ). Kata benda yang menjadi objek (maf'ul bih) selalu berharakat fathah di akhirnya (manshub). Untuk meniadakan ('tidak'), letakkan لَا tepat sebelum fi'il mudhari'.",
+      "colLeftHeader": "هُوَ (Dia lk · يَـ)",
+      "colRightHeader": "هِيَ (Dia pr · تَـ)",
+      "rows": [
+        {
+          "label": "Makan roti",
+          "masculine": "هُوَ يَأْكُلُ الْخُبْزَ",
+          "masculineMeaning": "dia (lk) makan roti",
+          "feminine": "هِيَ تَأْكُلُ الْخُبْزَ",
+          "feminineMeaning": "dia (pr) makan roti"
+        },
+        {
+          "label": "Minum teh",
+          "masculine": "هُوَ يَشْرَبُ الشَّايَ",
+          "masculineMeaning": "dia (lk) minum teh",
+          "feminine": "هِيَ تَشْرَبُ الشَّايَ",
+          "feminineMeaning": "dia (pr) minum teh"
+        },
+        {
+          "label": "Kalimat Nafi (لَا)",
+          "masculine": "لَا يَشْرَبُ الْقَهْوَةَ",
+          "masculineMeaning": "dia (lk) tidak minum kopi",
+          "feminine": "لَا تَشْرَبُ الْقَهْوَةَ",
+          "feminineMeaning": "dia (pr) tidak minum kopi"
+        }
+      ],
+      "memoryTip": "Cek akhiran objek! Subjek (fa'il) berakhir dammah (خَالِدٌ), objek (maf'ul bih) berakhir fathah (الْخُبْزَ / الْمَاءَ / الشَّايَ)."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 8",
+      "letters": ["الْخُبْزَ", "الْمَاءَ", "الشَّايَ", "التُّفَّاحَ"],
+      "joinExample": "يَأْكُلُ خَالِدٌ الْخُبْزَ (Maf'ul Bih berfathah)",
+      "note": "Ketik objek makanan/minuman berharakat fathah pada kalimat rumpang memakai Keyboard Arab Virtual."
+    },
+    "culturalNote": "Dalam tradisi Arab, menyuguhkan الشَّايَ بِالنَّعْنَاعِ (teh daun mint) dan التَّمْرَ (kurma) adalah simbol keramahan kepada tamu."
+  },
+  "nodes": [
+    {
+      "id": "u08-n1",
+      "unitId": "u08",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Meja Makan",
+      "arabicTitle": "الِاسْتِمَاعُ: عَلَى مَائِدَةِ الطَّعَامِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan sarapan Khaulah & Maryam mengenai roti, kurma, teh, dan kopi + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u08-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Sarapan Pagi & Teh Hangat Bersama",
+          "subtitle": "Perhatikan fi'il mudhari' هُوَ / هِيَ, harakat fathah pada objek, dan kata sanggahan لَا.",
+          "posterImage": "/images/unit8-taam.jpg",
+          "durationLabel": "0:46",
+          "dialogLines": [
+            {
+              "id": "u8d1",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "تَفَضَّلِي يَا مَرْيَمُ! هٰذَا خُبْزٌ طَازَجٌ وَتَمْرٌ.",
+              "transliteration": "Tafadhdhalī yā Maryamu! Hādzā khubzun thāzajun wa tamrun.",
+              "indonesian": "Silakan Maryam! Ini roti hangat dan kurma.",
+              "durationSec": 4
+            },
+            {
+              "id": "u8d2",
+              "speaker": "Maryam",
+              "speakerRole": "female",
+              "arabic": "شُكْرًا يَا خَوْلَةُ. هَلْ يَشْرَبُ خَالِدٌ الْقَهْوَةَ صَبَاحًا؟",
+              "transliteration": "Syukran yā Khaulatu. Hal yasyrabu Khālidun al-qahwata shabāḥan?",
+              "indonesian": "Terima kasih Khaulah. Apakah Khalid minum kopi di pagi hari?",
+              "durationSec": 5,
+              "highlightToken": "يَشْرَبُ"
+            },
+            {
+              "id": "u8d3",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "لَا، هُوَ لَا يَشْرَبُ الْقَهْوَةَ، هُوَ يَشْرَبُ الشَّايَ وَيَأْكُلُ الْخُبْزَ.",
+              "transliteration": "Lā, huwa lā yasyrabul-qahwata, huwa yasyrabusy-syāya wa ya'kulul-khubza.",
+              "indonesian": "Tidak, dia tidak minum kopi, dia minum teh dan makan roti.",
+              "durationSec": 6,
+              "highlightToken": "لَا يَشْرَبُ"
+            },
+            {
+              "id": "u8d4",
+              "speaker": "Maryam",
+              "speakerRole": "female",
+              "arabic": "جَمِيلٌ! وَأُمِّي تَأْكُلُ التُّفَّاحَ وَتَشْرَبُ الْمَاءَ كُلَّ صَبَاحٍ.",
+              "transliteration": "Jamīlun! Wa ummī ta'kulut-tuffāḥa wa tasyrabul-mā'a kulla shabāḥin.",
+              "indonesian": "Bagus! Dan ibuku makan apel serta minum air setiap pagi.",
+              "durationSec": 5,
+              "highlightToken": "تَأْكُلُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Minuman apakah yang TIDAK diminum Khalid menurut Khaulah?",
+          "arabicPrompt": "هُوَ لَا يَشْرَبُ الْقَهْوَةَ",
+          "audioText": "هُوَ لَا يَشْرَبُ الْقَهْوَةَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kopi", "arabic": "الْقَهْوَةَ" },
+            { "id": "b", "label": "Teh", "arabic": "الشَّايَ" },
+            { "id": "c", "label": "Air", "arabic": "الْمَاءَ" },
+            { "id": "d", "label": "Susu", "arabic": "الْحَلِيبَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا يَشْرَبُ الْقَهْوَةَ = dia (lk) tidak minum kopi; الْقَهْوَةَ berfathah sebagai objek.",
+          "weakWordRef": {
+            "id": "ww-u8-qahwah",
+            "unitId": "u08",
+            "arabic": "لَا يَشْرَبُ الْقَهْوَةَ",
+            "transliteration": "Lā yasyrabul-qahwata",
+            "meaning": "Dia (lk) tidak minum kopi",
+            "grammarNote": "لَا menafikan fi'il mudhari', dan الْقَهْوَةَ berfathah (maf'ul bih).",
+            "distractorMeanings": ["Dia minum teh hangat", "Dia makan roti", "Saya suka apel"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa yang dimakan oleh ibu Maryam setiap pagi?",
+          "audioText": "هِيَ تَأْكُلُ التُّفَّاحَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Apel", "arabic": "التُّفَّاحَ" },
+            { "id": "b", "label": "Roti", "arabic": "الْخُبْزَ" },
+            { "id": "c", "label": "Nasi", "arabic": "الْأُرْزَ" },
+            { "id": "d", "label": "Ikan", "arabic": "السَّمَكَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هِيَ تَأْكُلُ التُّفَّاحَ = dia (pr) makan apel."
+        }
+      ]
+    },
+    {
+      "id": "u08-n2",
+      "unitId": "u08",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "مُفْرَدَاتُ الطَّعَامِ وَالشَّرَابِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata makanan-minuman (1x / 0.75x) dan susun kalimat objek berfathah RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الْخُبْزُ وَالتَّمْرُ",
+          "audioText": "الْخُبْزُ وَالتَّمْرُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Roti dan kurma" },
+            { "id": "b", "label": "Teh dan kopi" },
+            { "id": "c", "label": "Air dan susu" },
+            { "id": "d", "label": "Apel dan jeruk" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْخُبْزُ = roti, التَّمْرُ = kurma.",
+          "weakWordRef": {
+            "id": "ww-u8-khubz",
+            "unitId": "u08",
+            "arabic": "الْخُبْزُ وَالتَّمْرُ",
+            "transliteration": "Al-khubzu wat-tamru",
+            "meaning": "Roti dan kurma",
+            "grammarNote": "Saat menjadi objek (maf'ul bih), harakat akhirnya menjadi fathah: الْخُبْزَ وَالتَّمْرَ.",
+            "distractorMeanings": ["Teh dan kopi", "Buku dan pena", "Dapur dan meja"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u08-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Dia (lk) makan roti.",
+          "audioText": "هُوَ يَأْكُلُ الْخُبْزَ",
+          "correctTokens": ["هُوَ", "يَأْكُلُ", "الْخُبْزَ"],
+          "distractorTokens": ["تَأْكُلُ", "هِيَ", "الشَّايَ"],
+          "grammarNote": "هُوَ berpasangan dengan awalan يَـ (يَأْكُلُ) dan objek berfathah الْخُبْزَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti kalimat berikut?",
+          "arabicPrompt": "هِيَ تَشْرَبُ الْمَاءَ",
+          "audioText": "هِيَ تَشْرَبُ الْمَاءَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Dia (pr) minum air" },
+            { "id": "b", "label": "Dia (lk) minum teh" },
+            { "id": "c", "label": "Saya tidak minum kopi" },
+            { "id": "d", "label": "Dia (pr) makan kurma" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هِيَ تَشْرَبُ (dia pr minum) + الْمَاءَ (air, maf'ul bih berfathah)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u08-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat nafi (negatif) berikut:",
+          "sourceSentence": "Saya tidak minum kopi.",
+          "audioText": "لَا أَشْرَبُ الْقَهْوَةَ",
+          "correctTokens": ["لَا", "أَشْرَبُ", "الْقَهْوَةَ"],
+          "distractorTokens": ["يَشْرَبُ", "الشَّايَ", "هَلْ"],
+          "grammarNote": "لَا + أَشْرَبُ (saya minum) + الْقَهْوَةَ (kopi, objek berfathah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih arti dari الشَّايُ وَالْحَلِيبُ:",
+          "arabicPrompt": "الشَّايُ وَالْحَلِيبُ",
+          "audioText": "الشَّايُ وَالْحَلِيبُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Teh dan susu" },
+            { "id": "b", "label": "Roti dan nasi" },
+            { "id": "c", "label": "Kurma dan apel" },
+            { "id": "d", "label": "Air dan kopi" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الشَّايُ = teh, الْحَلِيبُ = susu."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u08-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Dia (pr) tidak makan apel.",
+          "audioText": "هِيَ لَا تَأْكُلُ التُّفَّاحَ",
+          "correctTokens": ["هِيَ", "لَا", "تَأْكُلُ", "التُّفَّاحَ"],
+          "distractorTokens": ["هُوَ", "يَأْكُلُ", "الْخُبْزَ"],
+          "grammarNote": "هِيَ + لَا (tidak) + تَأْكُلُ (makan, pr) + التُّفَّاحَ (apel)."
+        }
+      ]
+    },
+    {
+      "id": "u08-n3",
+      "unitId": "u08",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: هُوَ وَهِيَ وَالْمَفْعُولُ بِهِ",
+      "maharahLabel": "Kaidah Mikro (Nahwu-Sharf)",
+      "shortDescription": "Bedah fi'il mudhari' هُوَ / هِيَ, harakat fathah maf'ul bih, dan penafian لَا.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u08-n3-s1",
+          "badge": "Kaidah Mikro #2 · Nahwu-Sharf",
+          "title": "Fi'il Mudhari' (هُوَ / هِيَ), Maf'ul Bih & لَا",
+          "arabicTitle": "يَأْكُلُ / تَأْكُلُ · الْمَفْعُولُ بِهِ · لَا",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u8g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِلْغَائِبِ (هُوَ) نَبْدَأُ بِـ (يَـ): هُوَ يَأْكُلُ الْخُبْزَ. وَلِـ (هِيَ) بِـ (تَـ): هِيَ تَأْكُلُ التُّفَّاحَ.",
+              "transliteration": "Lil-ghā'ibi (huwa) nabda'u bi (ya-): huwa ya'kulul-khubza. Wa li (hiya) bi (ta-): hiya ta'kulut-tuffāḥa.",
+              "indonesian": "Untuk 'dia lk' (هُوَ) diawali يَـ, dan untuk 'dia pr' (هِيَ) diawali تَـ.",
+              "durationSec": 5
+            },
+            {
+              "id": "u8g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "الْمَفْعُولُ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ: يَشْرَبُ الشَّايَ، لَا يَشْرَبُ الْقَهْوَةَ.",
+              "transliteration": "Al-maf'ūlu bihi manshūbun bil-fatḥati: yasyrabusy-syāya, lā yasyrabul-qahwata.",
+              "indonesian": "Objek (maf'ul bih) selalu berharakat fathah, dan لَا berarti 'tidak'.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 8",
+          "ruleSummary": "Gunakan يَـ untuk subjek laki-laki (هُوَ) dan تَـ untuk perempuan (هِيَ). Objek pekerjaan selalu manshub (berharakat fathah di akhir). Tambahkan لَا sebelum kata kerja untuk bentuk negatif.",
+          "colLeftHeader": "هُوَ (يَـ)",
+          "colRightHeader": "هِيَ (تَـ)",
+          "comparisons": [
+            {
+              "label": "Makan",
+              "masculine": "يَأْكُلُ الْخُبْزَ",
+              "masculineMeaning": "dia (lk) makan roti",
+              "feminine": "تَأْكُلُ الْخُبْزَ",
+              "feminineMeaning": "dia (pr) makan roti"
+            },
+            {
+              "label": "Minum",
+              "masculine": "يَشْرَبُ الْمَاءَ",
+              "masculineMeaning": "dia (lk) minum air",
+              "feminine": "تَشْرَبُ الْمَاءَ",
+              "feminineMeaning": "dia (pr) minum air"
+            },
+            {
+              "label": "Nafi (لَا)",
+              "masculine": "لَا يَشْرَبُ الْقَهْوَةَ",
+              "masculineMeaning": "dia (lk) tidak minum kopi",
+              "feminine": "لَا تَشْرَبُ الْقَهْوَةَ",
+              "feminineMeaning": "dia (pr) tidak minum kopi"
+            }
+          ],
+          "keyTakeaway": "Tanda objek (maf'ul bih) tunggal adalah fathah di huruf akhir: الشَّايَ، الْخُبْزَ، الْمَاءَ، الْقَهْوَةَ!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Harakat akhir kata الْخُبْز saat menjadi objek pada «يَأْكُلُ خَالِدٌ _____» adalah:",
+          "options": [
+            { "id": "a", "label": "Fathah (الْخُبْزَ)" },
+            { "id": "b", "label": "Dammah (الْخُبْزُ)" },
+            { "id": "c", "label": "Kasrah (الْخُبْزِ)" },
+            { "id": "d", "label": "Tanwin (الْخُبْزٌ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Maf'ul bih (objek) selalu manshub dengan tanda harakat fathah: الْخُبْزَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Kata kerja yang tepat untuk subjek هِيَ (Khaulah) pada «خَوْلَةُ _____ الشَّايَ» adalah:",
+          "options": [
+            { "id": "a", "label": "Dia (pr) minum", "arabic": "تَشْرَبُ" },
+            { "id": "b", "label": "Dia (lk) minum", "arabic": "يَشْرَبُ" },
+            { "id": "c", "label": "Saya minum", "arabic": "أَشْرَبُ" },
+            { "id": "d", "label": "Kamu (pr) minum", "arabic": "تَشْرَبِينَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Subjek orang ketiga perempuan (خَوْلَةُ / هِيَ) memakai awalan تَـ: تَشْرَبُ."
+        }
+      ]
+    },
+    {
+      "id": "u08-n4",
+      "unitId": "u08",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Nahwu-Sharf)",
+      "shortDescription": "Latih ketepatan هُوَ/هِيَ, maf'ul bih berfathah, dan kalimat nafi لَا.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Pilih kalimat yang 100% tepat harakat objeknya:",
+          "options": [
+            { "id": "a", "label": "Opsi 1", "arabic": "يَأْكُلُ أَحْمَدُ التَّمْرَ وَيَشْرَبُ الْحَلِيبَ" },
+            { "id": "b", "label": "Opsi 2", "arabic": "يَأْكُلُ أَحْمَدُ التَّمْرُ وَيَشْرَبُ الْحَلِيبِ" },
+            { "id": "c", "label": "Opsi 3", "arabic": "تَأْكُلُ أَحْمَدُ التَّمْرَ" },
+            { "id": "d", "label": "Opsi 4", "arabic": "يَأْكُلُ أَحْمَدَ التَّمْرُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَحْمَدُ (fa'il = dammah) + التَّمْرَ dan الْحَلِيبَ (maf'ul bih = fathah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Ubah «هِيَ تَشْرَبُ الْقَهْوَةَ» menjadi kalimat negatif ('Dia tidak minum kopi'):",
+          "options": [
+            { "id": "a", "label": "Pakai لَا", "arabic": "هِيَ لَا تَشْرَبُ الْقَهْوَةَ" },
+            { "id": "b", "label": "Pakai هَلْ", "arabic": "هِيَ هَلْ تَشْرَبُ الْقَهْوَةَ" },
+            { "id": "c", "label": "Salah dhamir", "arabic": "هِيَ لَا يَشْرَبُ الْقَهْوَةَ" },
+            { "id": "d", "label": "Salah posisi لَا", "arabic": "هِيَ تَشْرَبُ لَا الْقَهْوَةَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Huruf nafi لَا selalu diletakkan langsung di depan fi'il mudhari': لَا تَشْرَبُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Lengkapi: خَوْلَةُ _____ التُّفَّاحَ، وَخَالِدٌ _____ الْخُبْزَ.",
+          "options": [
+            { "id": "a", "label": "تَأْكُلُ ... يَأْكُلُ", "arabic": "تَأْكُلُ التُّفَّاحَ ... يَأْكُلُ الْخُبْزَ" },
+            { "id": "b", "label": "يَأْكُلُ ... تَأْكُلُ", "arabic": "يَأْكُلُ التُّفَّاحَ ... تَأْكُلُ الْخُبْزَ" },
+            { "id": "c", "label": "أَأْكُلُ ... يَأْكُلُ", "arabic": "آكُلُ التُّفَّاحَ ... يَأْكُلُ الْخُبْزَ" },
+            { "id": "d", "label": "تَأْكُلُ ... تَأْكُلُ", "arabic": "تَأْكُلُ التُّفَّاحَ ... تَأْكُلُ الْخُبْزَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "خَوْلَةُ (هِيَ) → تَأْكُلُ; خَالِدٌ (هُوَ) → يَأْكُلُ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u08-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Dia (lk) tidak minum kopi.",
+          "audioText": "هُوَ لَا يَشْرَبُ الْقَهْوَةَ",
+          "correctTokens": ["هُوَ", "لَا", "يَشْرَبُ", "الْقَهْوَةَ"],
+          "distractorTokens": ["هِيَ", "تَشْرَبُ", "الشَّايَ"],
+          "grammarNote": "هُوَ لَا يَشْرَبُ الْقَهْوَةَ (dia lk tidak minum kopi)."
+        }
+      ]
+    },
+    {
+      "id": "u08-n5",
+      "unitId": "u08",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · Objek Berfathah",
+      "arabicTitle": "الْكِتَابَةُ: إِكْمَالُ الْمَفْعُولِ بِهِ",
+      "maharahLabel": "Kitabah (Imla' Keyboard)",
+      "shortDescription": "Lengkapi 4 kalimat rumpang dengan mengetik objek berfathah memakai ArabicKeyboard.",
+      "xpReward": 40,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u08-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Lengkapi Objek · 1/4",
+          "prompt": "Lengkapi kalimat «هُوَ يَأْكُلُ _____» (roti itu) dengan mengetik objek berfathah:",
+          "audioText": "الْخُبْزَ",
+          "indonesianHint": "roti itu (الْخُبْزَ — harakat opsional)",
+          "expectedArabic": "الْخُبْزَ",
+          "acceptableAnswers": ["الخبز", "الْخُبْزَ"],
+          "grammarNote": "Objek (maf'ul bih) berfathah: هُوَ يَأْكُلُ الْخُبْزَ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u08-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Lengkapi Objek · 2/4",
+          "prompt": "Lengkapi kalimat «هِيَ تَشْرَبُ _____» (air itu) dengan ArabicKeyboard:",
+          "audioText": "الْمَاءَ",
+          "indonesianHint": "air itu (الْمَاءَ)",
+          "expectedArabic": "الْمَاءَ",
+          "acceptableAnswers": ["الماء", "الْمَاءَ"],
+          "grammarNote": "Objek berfathah: هِيَ تَشْرَبُ الْمَاءَ (hamzah berdiri di garis setelah alif)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u08-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Lengkapi Objek · 3/4",
+          "prompt": "Lengkapi kalimat «أَنَا أَشْرَبُ _____» (teh itu) dengan ArabicKeyboard:",
+          "audioText": "الشَّايَ",
+          "indonesianHint": "teh itu (الشَّايَ)",
+          "expectedArabic": "الشَّايَ",
+          "acceptableAnswers": ["الشاي", "الشَّايَ"],
+          "grammarNote": "Objek berfathah: أَنَا أَشْرَبُ الشَّايَ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u08-n5-s4",
+          "maharah": "kitabah",
+          "badge": "Lengkapi Objek · 4/4",
+          "prompt": "Lengkapi kalimat «لَا أَشْرَبُ _____» (kopi itu) dengan ArabicKeyboard:",
+          "audioText": "الْقَهْوَةَ",
+          "indonesianHint": "kopi itu (الْقَهْوَةَ)",
+          "expectedArabic": "الْقَهْوَةَ",
+          "acceptableAnswers": ["القهوة", "الْقَهْوَةَ", "القهوه"],
+          "grammarNote": "Objek mu'annats berfathah pada ة: لَا أَشْرَبُ الْقَهْوَةَ."
+        }
+      ]
+    },
+    {
+      "id": "u08-n6",
+      "unitId": "u08",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca cerita sarapan keluarga (klik tiap kata) + tantangan bicara Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u08-n6-s1",
+          "title": "Sarapan Pagi Keluarga",
+          "arabicTitle": "فُطُورُ الْأُسْرَةِ",
+          "posterImage": "/images/unit8-taam.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya (1x / 0.75x).",
+          "paragraphs": [
+            {
+              "id": "u8p1",
+              "speaker": "Narasi",
+              "fullArabic": "فِي الصَّبَاحِ، يَأْكُلُ أَبِي الْخُبْزَ وَيَشْرَبُ الشَّايَ، وَلَا يَشْرَبُ الْقَهْوَةَ.",
+              "fullIndonesian": "Di pagi hari, ayahku makan roti dan minum teh, dan tidak minum kopi.",
+              "words": [
+                { "arabic": "فِي", "transliteration": "Fī", "meaning": "Di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الصَّبَاحِ،", "transliteration": "ash-shabāḥi", "meaning": "pagi hari", "grammarTag": "Majrur" },
+                { "arabic": "يَأْكُلُ", "transliteration": "ya'kulu", "meaning": "makan (lk)", "grammarTag": "Mudhari' هُوَ" },
+                { "arabic": "أَبِي", "transliteration": "abī", "meaning": "ayahku", "grammarTag": "Fa'il" },
+                { "arabic": "الْخُبْزَ", "transliteration": "al-khubza", "meaning": "roti", "grammarTag": "Maf'ul Bih (Fathah)" },
+                { "arabic": "وَيَشْرَبُ", "transliteration": "wa yasyrabu", "meaning": "dan minum (lk)", "grammarTag": "Mudhari' هُوَ" },
+                { "arabic": "الشَّايَ،", "transliteration": "asy-syāya", "meaning": "teh", "grammarTag": "Maf'ul Bih (Fathah)" },
+                { "arabic": "وَلَا", "transliteration": "wa lā", "meaning": "dan tidak", "grammarTag": "Nafi" },
+                { "arabic": "يَشْرَبُ", "transliteration": "yasyrabu", "meaning": "minum", "grammarTag": "Mudhari'" },
+                { "arabic": "الْقَهْوَةَ.", "transliteration": "al-qahwata", "meaning": "kopi", "grammarTag": "Maf'ul Bih (Fathah)" }
+              ]
+            },
+            {
+              "id": "u8p2",
+              "speaker": "Narasi",
+              "fullArabic": "أَمَّا أُمِّي فَتَأْكُلُ التَّمْرَ وَالتُّفَّاحَ، وَتَشْرَبُ الْحَلِيبَ الدَّافِئَ.",
+              "fullIndonesian": "Adapun ibuku, beliau makan kurma dan apel, serta minum susu hangat.",
+              "words": [
+                { "arabic": "أَمَّا", "transliteration": "Ammā", "meaning": "Adapun", "grammarTag": "Perincian" },
+                { "arabic": "أُمِّي", "transliteration": "ummī", "meaning": "ibuku", "grammarTag": "Mubtada'" },
+                { "arabic": "فَتَأْكُلُ", "transliteration": "fata'kulu", "meaning": "maka beliau makan (pr)", "grammarTag": "Mudhari' هِيَ" },
+                { "arabic": "التَّمْرَ", "transliteration": "at-tamra", "meaning": "kurma", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "وَالتُّفَّاحَ،", "transliteration": "wat-tuffāḥa", "meaning": "dan apel", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "وَتَشْرَبُ", "transliteration": "wa tasyrabu", "meaning": "dan minum (pr)", "grammarTag": "Mudhari' هِيَ" },
+                { "arabic": "الْحَلِيبَ", "transliteration": "al-ḥalība", "meaning": "susu", "grammarTag": "Maf'ul Bih" },
+                { "arabic": "الدَّافِئَ.", "transliteration": "ad-dāfi'a", "meaning": "hangat", "grammarTag": "Sifat (Fathah)" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Minuman apakah yang diminum oleh ibu menurut cerita di atas?",
+            "options": [
+              { "id": "a", "label": "Susu hangat (الْحَلِيبَ الدَّافِئَ)" },
+              { "id": "b", "label": "Kopi hitam (الْقَهْوَةَ)" },
+              { "id": "c", "label": "Teh manis (الشَّايَ)" },
+              { "id": "d", "label": "Air dingin (الْمَاءَ)" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "وَتَشْرَبُ الْحَلِيبَ الدَّافِئَ artinya 'dan beliau minum susu hangat'."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u08-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat berikut dengan harakat fathah pada objek:",
+          "arabicPhrase": "أَشْرَبُ الشَّايَ، وَلَا أَشْرَبُ الْقَهْوَةَ",
+          "transliteration": "Asyrabusy-syāya, wa lā asyrabul-qahwata",
+          "indonesianMeaning": "Saya minum teh, dan saya tidak minum kopi",
+          "acceptableNormalized": ["اشرب الشاي", "لا اشرب القهوة", "الشاي", "القهوة"],
+          "grammarNote": "Latih melafalkan fathah akhir الشَّايَ dan الْقَهْوَةَ sebagai penanda objek."
+        }
+      ]
+    },
+    {
+      "id": "u08-n7",
+      "unitId": "u08",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 8 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الثَّامِنَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 9!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih maknanya:",
+          "audioText": "هِيَ تَأْكُلُ التُّفَّاحَ وَتَشْرَبُ الْمَاءَ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Dia (pr) makan apel dan minum air" },
+            { "id": "b", "label": "Dia (lk) makan roti dan minum kopi" },
+            { "id": "c", "label": "Saya tidak minum teh" },
+            { "id": "d", "label": "Keluarga itu makan kurma di rumah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هِيَ تَأْكُلُ التُّفَّاحَ وَتَشْرَبُ الْمَاءَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Maf'ul Bih & Nafi",
+          "prompt": "Pilih kalimat yang benar secara tata bahasa:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "خَالِدٌ لَا يَشْرَبُ الْقَهْوَةَ" },
+            { "id": "b", "label": "Opsi B", "arabic": "خَالِدٌ لَا تَشْرَبُ الْقَهْوَةُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "خَالِدٌ يَشْرَبُ لَا الْقَهْوَةِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "خَوْلَةُ لَا يَشْرَبُ الشَّايَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "خَالِدٌ (هُوَ) + لَا + يَشْرَبُ + الْقَهْوَةَ (objek berfathah)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u08-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian · Kitabah Objek (Tanpa Hint)",
+          "prompt": "Dengarkan audio dan ketik objek makanan tersebut dengan ArabicKeyboard:",
+          "audioText": "الْخُبْزَ",
+          "hideHints": true,
+          "expectedArabic": "الْخُبْزَ",
+          "acceptableAnswers": ["الخبز", "الْخُبْزَ"],
+          "grammarNote": "Penulisan berharakat penuh: الْخُبْزَ (roti sebagai objek)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u08-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat Bahasa Arab berikut tanpa petunjuk:",
+          "sourceSentence": "Dia (lk) makan kurma dan minum susu.",
+          "hideHints": true,
+          "correctTokens": ["هُوَ", "يَأْكُلُ", "التَّمْرَ", "وَيَشْرَبُ", "الْحَلِيبَ"],
+          "distractorTokens": ["تَأْكُلُ", "لَا", "الْقَهْوَةَ"],
+          "grammarNote": "هُوَ يَأْكُلُ التَّمْرَ وَيَشْرَبُ الْحَلِيبَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u08-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «مَرْيَمُ تَشْرَبُ الشَّايَ، وَلَا تَأْكُلُ الْخُبْزَ.» Manakah yang BENAR?",
+          "arabicPrompt": "مَرْيَمُ تَشْرَبُ الشَّايَ، وَلَا تَأْكُلُ الْخُبْزَ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Maryam minum teh, tetapi tidak makan roti" },
+            { "id": "b", "label": "Maryam makan roti dan minum kopi" },
+            { "id": "c", "label": "Maryam tidak minum teh" },
+            { "id": "d", "label": "Maryam makan apel di sekolah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَشْرَبُ الشَّايَ (minum teh) + وَلَا تَأْكُلُ الْخُبْزَ (dan tidak makan roti)."
+        }
+      ]
+    }
+  ]
+}

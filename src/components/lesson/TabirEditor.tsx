@@ -1,66 +1,143 @@
 "use client";
 
-import React, { useState } from "react";
-import { Sparkles, Loader2, CheckCircle2, Eye } from "lucide-react";
+import React, { useMemo, useState } from "react";
+import {
+  Sparkles,
+  Loader2,
+  CheckCircle2,
+  AlertCircle,
+  Eye,
+  Keyboard,
+  Lightbulb,
+} from "lucide-react";
+import { CefrLevel } from "@/types/curriculum";
+import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
+import { playArabicAudio, playTapSound } from "@/lib/audio";
 
-interface TabirReviewResult {
-  provider: string;
-  level: string;
+interface CheckTabirResult {
+  provider: "gemini-api" | "local-fallback";
+  passed: boolean;
+  score: number;
   wordCount: number;
-  overallScore: number;
-  dimensions: {
-    imla: string;
-    irab: string;
-    uslub: string;
-  };
-  suggestion: string;
+  sentenceCount: number;
+  matchedKeywords: string[];
+  imla: string;
+  nahwuSharf: string;
+  fushaSuggestion: string;
 }
 
 interface TabirEditorProps {
   topicArabic: string;
   prompt: string;
   guidelines: string[];
+  badge?: string;
   minWords?: number;
+  minSentences?: number;
+  promptHints?: Array<{
+    arabic: string;
+    meaning: string;
+  }>;
+  targetKeywords?: string[];
   sampleReference?: string;
-  level?: "B1" | "B2";
-  onReviewed?: (score: number) => void;
+  level?: CefrLevel;
+  audioMuted?: boolean;
+  onReviewed?: (score: number, passed: boolean) => void;
+}
+
+function countSentencesClient(raw: string): number {
+  const cleaned = raw.trim();
+  if (!cleaned) return 0;
+  const parts = cleaned
+    .split(/[.؟!\n]+/)
+    .map((s) => s.trim())
+    .filter((s) => /[\u0600-\u06FF]/.test(s));
+  if (parts.length > 0) return parts.length;
+  const commaParts = cleaned
+    .split(/[،,]+/)
+    .map((s) => s.trim())
+    .filter((s) => /[\u0600-\u06FF]/.test(s));
+  return commaParts.length;
 }
 
 export function TabirEditor({
   topicArabic,
   prompt,
   guidelines,
+  badge,
   minWords = 8,
+  minSentences = 3,
+  promptHints,
+  targetKeywords,
   sampleReference,
-  level = "B1",
+  level = "A1",
+  audioMuted = false,
   onReviewed,
 }: TabirEditorProps) {
   const [text, setText] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [result, setResult] = useState<TabirReviewResult | null>(null);
+  const [result, setResult] = useState<CheckTabirResult | null>(null);
   const [showSample, setShowSample] = useState(false);
+  const [showKeyboard, setShowKeyboard] = useState(false);
 
-  const wordCount = text.trim() ? text.trim().split(/\s+/).length : 0;
+  const { wordCount, sentenceCount } = useMemo(() => {
+    const trimmed = text.trim();
+    if (!trimmed) return { wordCount: 0, sentenceCount: 0 };
+    const arabicWords = trimmed
+      .split(/\s+/)
+      .filter((w) => /[\u0600-\u06FF]/.test(w));
+    return {
+      wordCount: arabicWords.length,
+      sentenceCount: countSentencesClient(trimmed),
+    };
+  }, [text]);
+
+  const handleTextChange = (next: string) => {
+    setText(next);
+    if (!next.trim()) {
+      setResult(null);
+      onReviewed?.(0, false);
+    }
+  };
+
+  const handleInsertHint = (arabicPhrase: string) => {
+    playTapSound(audioMuted);
+    playArabicAudio({ text: arabicPhrase, muted: audioMuted });
+    setText((prev) => {
+      const trimmed = prev.trim();
+      if (!trimmed) return arabicPhrase;
+      const needsSeparator = !/[.؟!\n،\s]$/.test(prev);
+      return needsSeparator ? `${prev} ${arabicPhrase}` : `${prev}${arabicPhrase}`;
+    });
+  };
 
   const handleSubmitReview = async () => {
     setError(null);
     setLoading(true);
     try {
-      const res = await fetch("/api/kitabah/review", {
+      const res = await fetch("/api/check-tabir", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text, level, topic: topicArabic }),
+        body: JSON.stringify({
+          text,
+          prompt,
+          topicArabic,
+          targetKeywords,
+          minWords,
+          minSentences,
+          level,
+        }),
       });
       const data = await res.json();
       if (!res.ok) {
-        setError(data.error ?? "Gagal memproses koreksi.");
+        setError(data.error ?? "Gagal memproses koreksi tulisan.");
       } else {
-        setResult(data as TabirReviewResult);
-        onReviewed?.(data.overallScore);
+        const typed = data as CheckTabirResult;
+        setResult(typed);
+        onReviewed?.(typed.score, typed.passed);
       }
     } catch {
-      setError("Koneksi ke API koreksi gagal. Silakan coba lagi.");
+      setError("Koneksi ke API koreksi (/api/check-tabir) gagal. Silakan coba lagi.");
     } finally {
       setLoading(false);
     }
@@ -68,13 +145,14 @@ export function TabirEditor({
 
   return (
     <div className="space-y-4">
-      <div className="editorial-card p-5">
+      <div className="editorial-card p-5 space-y-4">
+        {/* Header */}
         <div className="flex flex-wrap items-start justify-between gap-2">
-          <div>
+          <div className="max-w-xl">
             <span className="px-2.5 py-0.5 rounded-full bg-[#f9efe6] border border-[#dfbfa6] text-[11px] font-bold text-[#9a4e1c]">
-              Kitabah Level {level} · Ta&apos;bir &amp; API Hook AI
+              {badge ?? `Kitabah Level ${level} · Editor Ta'bir & Korektor AI`}
             </span>
-            <h3 className="text-base sm:text-lg font-bold text-[#1f2421] mt-2">
+            <h3 className="text-base sm:text-lg font-bold text-[#1f2421] mt-2 leading-snug">
               {prompt}
             </h3>
           </div>
@@ -86,7 +164,8 @@ export function TabirEditor({
           </p>
         </div>
 
-        <ul className="mt-3 space-y-1.5 text-xs text-[#5c6660]">
+        {/* Guidelines */}
+        <ul className="space-y-1.5 text-xs text-[#5c6660]">
           {guidelines.map((g) => (
             <li key={g} className="flex items-start gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#1b4332] mt-1.5 shrink-0" />
@@ -95,55 +174,122 @@ export function TabirEditor({
           ))}
         </ul>
 
-        <div className="mt-4">
+        {/* Optional Clickable Prompt Hints */}
+        {promptHints && promptHints.length > 0 && (
+          <div className="p-3.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] space-y-2">
+            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#5c6660]">
+              <Lightbulb className="w-3.5 h-3.5 text-[#9a4e1c]" />
+              <span>Kata Bantu Opsional (Klik untuk sisipkan ke editor)</span>
+            </div>
+            <div className="flex flex-wrap gap-2" dir="rtl">
+              {promptHints.map((hint) => (
+                <button
+                  key={hint.arabic}
+                  type="button"
+                  onClick={() => handleInsertHint(hint.arabic)}
+                  className="px-3 py-1.5 rounded-xl bg-[#ffffff] border border-[#d6ccb8] hover:border-[#1b4332] hover:bg-[#eaf3ee] transition-colors cursor-pointer text-right"
+                >
+                  <span className="font-arabic-compact text-base font-bold text-[#1b4332] block">
+                    {hint.arabic}
+                  </span>
+                  <span
+                    dir="ltr"
+                    className="text-[10px] font-medium text-[#5c6660] block"
+                  >
+                    {hint.meaning}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* RTL Noto Naskh Arabic Textarea */}
+        <div>
           <textarea
             id="tabir-paragraph-editor"
             dir="rtl"
             rows={5}
             value={text}
-            onChange={(e) => setText(e.target.value)}
-            placeholder="اُكْتُبْ فِقْرَةً قَصِيرَةً بِاللُّغَةِ الْعَرَبِيَّةِ الْفُصْحَى هُنَا..."
-            className="w-full font-arabic text-xl text-[#1f2421] bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] focus:border-[#1b4332] focus:outline-none rounded-xl p-4 text-right leading-loose"
+            onChange={(e) => handleTextChange(e.target.value)}
+            placeholder="اُكْتُبْ ثَلَاثَ جُمَلٍ قَصِيرَةٍ بِاللُّغَةِ الْعَرَبِيَّةِ الْفُصْحَى هُنَا..."
+            className="w-full font-arabic text-xl sm:text-2xl text-[#1f2421] bg-[#fcfaf5] border-[1.5px] border-[#d6ccb8] focus:border-[#1b4332] focus:outline-none rounded-xl p-4 text-right leading-[2.2]"
           />
-          <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs">
-            <span className="text-[#5c6660]">
-              Jumlah kata:{" "}
-              <strong
-                className={
-                  wordCount >= minWords ? "text-[#1b4332]" : "text-[#9a4e1c]"
-                }
+
+          {/* Live Counters & Action Controls */}
+          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="px-2.5 py-1 rounded-lg bg-[#f6f1e6] border border-[#d6ccb8] text-[#5c6660]">
+                Kata Arab:{" "}
+                <strong
+                  className={
+                    wordCount >= minWords ? "text-[#1b4332]" : "text-[#9a4e1c]"
+                  }
+                >
+                  {wordCount}
+                </strong>
+                /{minWords}
+              </span>
+              <span className="px-2.5 py-1 rounded-lg bg-[#f6f1e6] border border-[#d6ccb8] text-[#5c6660]">
+                Kalimat:{" "}
+                <strong
+                  className={
+                    sentenceCount >= minSentences
+                      ? "text-[#1b4332]"
+                      : "text-[#9a4e1c]"
+                  }
+                >
+                  {sentenceCount}
+                </strong>
+                /{minSentences}
+              </span>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                id="tabir-toggle-keyboard-btn"
+                type="button"
+                onClick={() => setShowKeyboard((v) => !v)}
+                className={`px-3 py-2 rounded-xl border-[1.5px] text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer transition-colors ${
+                  showKeyboard
+                    ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
+                    : "bg-[#ffffff] border-[#d6ccb8] text-[#1f2421] hover:border-[#1b4332]"
+                }`}
               >
-                {wordCount}
-              </strong>{" "}
-              / target minimal {minWords} kata
-            </span>
-            <div className="flex items-center gap-2">
+                <Keyboard className="w-3.5 h-3.5" />
+                <span>
+                  {showKeyboard ? "Tutup Keyboard Arab" : "Keyboard Arab"}
+                </span>
+              </button>
+
               {sampleReference && (
                 <button
+                  id="tabir-toggle-sample-btn"
                   type="button"
                   onClick={() => setShowSample((v) => !v)}
-                  className="text-xs font-semibold text-[#1b4332] inline-flex items-center gap-1 hover:underline cursor-pointer"
+                  className="px-3 py-2 rounded-xl border border-[#d6ccb8] bg-[#ffffff] text-xs font-semibold text-[#1b4332] inline-flex items-center gap-1 hover:border-[#1b4332] cursor-pointer"
                 >
                   <Eye className="w-3.5 h-3.5" />
-                  <span>{showSample ? "Tutup Contoh" : "Lihat Contoh Fusha"}</span>
+                  <span>{showSample ? "Tutup Contoh" : "Contoh Fusha"}</span>
                 </button>
               )}
+
               <button
                 id="tabir-review-submit-btn"
                 type="button"
-                disabled={loading || wordCount === 0}
+                disabled={loading || text.trim().length === 0}
                 onClick={handleSubmitReview}
                 className="btn-primary px-4 py-2 text-xs inline-flex items-center gap-1.5"
               >
                 {loading ? (
                   <>
                     <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                    <span>Menganalisis...</span>
+                    <span>Mengoreksi...</span>
                   </>
                 ) : (
                   <>
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>Koreksi Imla&apos;, I&apos;rab &amp; Uslub</span>
+                    <span>Periksa Tulisan (Korektor AI)</span>
                   </>
                 )}
               </button>
@@ -151,15 +297,30 @@ export function TabirEditor({
           </div>
         </div>
 
+        {/* Toggleable On-Screen Arabic Keyboard */}
+        {showKeyboard && (
+          <div className="animate-editorial-enter pt-1">
+            <ArabicKeyboard
+              value={text}
+              onChange={handleTextChange}
+              hideInput
+              showPunctuation
+              audioMuted={audioMuted}
+            />
+          </div>
+        )}
+
+        {/* Expandable Sample Reference */}
         {showSample && sampleReference && (
-          <div className="mt-3 p-3.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8]">
+          <div className="p-3.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8]">
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#5c6660] mb-1">
               Contoh Referensi Fusha (Klik untuk salin ke editor)
             </p>
             <button
+              id="tabir-copy-sample-btn"
               type="button"
-              onClick={() => setText(sampleReference)}
-              className="w-full text-right font-arabic text-lg text-[#1b4332] hover:underline cursor-pointer"
+              onClick={() => handleTextChange(sampleReference)}
+              className="w-full text-right font-arabic text-lg sm:text-xl text-[#1b4332] hover:underline cursor-pointer leading-loose"
               dir="rtl"
             >
               {sampleReference}
@@ -168,54 +329,83 @@ export function TabirEditor({
         )}
 
         {error && (
-          <p className="mt-3 text-xs font-semibold text-[#b42318]">{error}</p>
+          <p className="text-xs font-semibold text-[#b42318]">{error}</p>
         )}
       </div>
 
-      {/* Structured AI Hook Feedback Card */}
+      {/* 3-Block Structured AI Feedback Card */}
       {result && (
-        <div className="editorial-card p-5 bg-[#eaf3ee] border-[#1b4332] space-y-3 animate-editorial-enter">
-          <div className="flex items-center justify-between gap-2">
+        <div
+          id="tabir-feedback-card"
+          className={`editorial-card p-5 space-y-3.5 animate-editorial-enter ${
+            result.passed
+              ? "bg-[#eaf3ee] border-[#1b4332]"
+              : "bg-[#f9efe6] border-[#9a4e1c]"
+          }`}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2 text-sm font-bold text-[#122e22]">
-              <CheckCircle2 className="w-5 h-5 text-[#1b4332]" />
-              <span>Laporan Koreksi Ta&apos;bir ({result.wordCount} kata)</span>
+              {result.passed ? (
+                <CheckCircle2 className="w-5 h-5 text-[#1b4332] shrink-0" />
+              ) : (
+                <AlertCircle className="w-5 h-5 text-[#9a4e1c] shrink-0" />
+              )}
+              <span>
+                {result.passed
+                  ? `Layak Lanjut! (${result.sentenceCount} kalimat · ${result.wordCount} kata Arab)`
+                  : `Perlu Dilengkapi (${result.sentenceCount} kalimat · ${result.wordCount} kata Arab)`}
+              </span>
             </div>
-            <span className="px-3 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold">
-              Skor {result.overallScore}/100
-            </span>
+            <div className="flex items-center gap-2">
+              <span className="px-2.5 py-1 rounded-full bg-[#ffffff] border border-[#d6ccb8] text-[11px] font-semibold text-[#5c6660]">
+                {result.provider === "gemini-api"
+                  ? "Gemini AI"
+                  : "Evaluator Lokal"}
+              </span>
+              <span
+                className={`px-3 py-1 rounded-full text-xs font-bold text-[#fcfaf5] ${
+                  result.passed ? "bg-[#1b4332]" : "bg-[#9a4e1c]"
+                }`}
+              >
+                Skor {result.score}/100 {result.passed ? "· Lulus" : "· Min 70"}
+              </span>
+            </div>
           </div>
 
           <div className="grid sm:grid-cols-3 gap-2.5">
-            <div className="p-3 rounded-xl bg-[#ffffff] border border-[#a8c9b8]">
-              <p className="text-[11px] font-bold uppercase text-[#1b4332]">
-                1. Imla&apos; (Ejaan)
+            <div className="p-3.5 rounded-xl bg-[#ffffff] border border-[#d6ccb8]">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-[#1b4332]">
+                1. Ejaan (Imla&apos;)
               </p>
-              <p className="text-xs text-[#1f2421] mt-1 leading-relaxed">
-                {result.dimensions.imla}
-              </p>
-            </div>
-            <div className="p-3 rounded-xl bg-[#ffffff] border border-[#a8c9b8]">
-              <p className="text-[11px] font-bold uppercase text-[#1b4332]">
-                2. I&apos;rab (Sintaksis)
-              </p>
-              <p className="text-xs text-[#1f2421] mt-1 leading-relaxed">
-                {result.dimensions.irab}
+              <p className="text-xs text-[#1f2421] mt-1.5 leading-relaxed">
+                {result.imla}
               </p>
             </div>
-            <div className="p-3 rounded-xl bg-[#ffffff] border border-[#a8c9b8]">
-              <p className="text-[11px] font-bold uppercase text-[#1b4332]">
-                3. Uslub Fusha
+            <div className="p-3.5 rounded-xl bg-[#ffffff] border border-[#d6ccb8]">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-[#1b4332]">
+                2. Tata Bahasa (Nahwu-Sharf)
               </p>
-              <p className="text-xs text-[#1f2421] mt-1 leading-relaxed">
-                {result.dimensions.uslub}
+              <p className="text-xs text-[#1f2421] mt-1.5 leading-relaxed">
+                {result.nahwuSharf}
+              </p>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#ffffff] border border-[#d6ccb8]">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-[#9a4e1c]">
+                3. Saran Kalimat Fusha Natural
+              </p>
+              <p className="text-xs text-[#1f2421] mt-1.5 leading-relaxed">
+                {result.fushaSuggestion}
               </p>
             </div>
           </div>
 
-          <p className="text-[11px] text-[#5c6660]">
-            Endpoint: <code className="font-mono">POST /api/kitabah/review</code>{" "}
-            ({result.provider}) — {result.suggestion}
-          </p>
+          {!result.passed && (
+            <p className="text-xs font-medium text-[#9a4e1c]">
+              Tambahkan beberapa kalimat/kata Arab lagi lalu klik{" "}
+              <strong>Periksa Tulisan</strong> hingga skor mencapai ≥70 agar
+              tombol PERIKSA aktif.
+            </p>
+          )}
         </div>
       )}
     </div>
