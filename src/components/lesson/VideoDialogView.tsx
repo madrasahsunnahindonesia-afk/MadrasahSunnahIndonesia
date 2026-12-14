@@ -223,7 +223,7 @@ export function VideoDialogView({
                 }`}
               >
                 <Turtle className="w-4 h-4" />
-                <span>{slowMode ? "0.6x Lambat" : "1.0x Normal"}</span>
+                <span>{slowMode ? "Lambat (0.75x)" : "Normal (1x)"}</span>
               </button>
             </div>
 

@@ -142,10 +142,12 @@ export function GuidebookModal({ guidebook, onClose }: GuidebookModalProps) {
                       Makna
                     </th>
                     <th className="text-right py-2.5 px-3 text-xs font-bold text-[#1b4332]">
-                      Laki-laki (Mudzakkar · ـكَ)
+                      {guidebook.grammarSpotlight.colLeftHeader ??
+                        "Laki-laki (Mudzakkar · ـكَ)"}
                     </th>
                     <th className="text-right py-2.5 px-3 text-xs font-bold text-[#9a4e1c]">
-                      Perempuan (Mu&apos;annats · ـكِ)
+                      {guidebook.grammarSpotlight.colRightHeader ??
+                        "Perempuan (Mu'annats · ـكِ)"}
                     </th>
                   </tr>
                 </thead>
@@ -200,7 +202,7 @@ export function GuidebookModal({ guidebook, onClose }: GuidebookModalProps) {
                 {guidebook.kitabahFocus.letters.map((ch) => (
                   <span
                     key={ch}
-                    className="w-10 h-10 rounded-xl bg-[#ffffff] border border-[#d6ccb8] font-arabic-compact text-2xl font-bold text-[#1f2421] flex items-center justify-center"
+                    className="min-w-[40px] h-10 px-2.5 rounded-xl bg-[#ffffff] border border-[#d6ccb8] font-arabic-compact text-xl sm:text-2xl font-bold text-[#1f2421] flex items-center justify-center"
                   >
                     {ch}
                   </span>

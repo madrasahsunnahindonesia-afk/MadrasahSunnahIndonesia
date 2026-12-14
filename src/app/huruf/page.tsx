@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useMemo, useState } from "react";
 import {
   PenTool,
   Keyboard,
@@ -10,33 +10,44 @@ import {
   XCircle,
 } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
-import { ARABIC_LETTERS } from "@/data/letters";
+import { ARABIC_LETTERS, LETTER_GROUPS } from "@/data/letters";
+import { LetterGroupId } from "@/types/curriculum";
 import { LetterTracingCanvas } from "@/components/lesson/LetterTracingCanvas";
-import { ArabicVirtualKeyboard } from "@/components/lesson/ArabicVirtualKeyboard";
+import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { TabirEditor } from "@/components/lesson/TabirEditor";
 import { useProgress } from "@/context/ProgressContext";
 import {
+  hasArabicHarakat,
   normalizeArabic,
   playArabicAudio,
   playCorrectSound,
   playWrongSound,
 } from "@/lib/audio";
 
-const A2_DICTATION_PROMPTS = [
+const IMLA_DICTATION_PROMPTS = [
   {
-    id: "imla-1",
+    id: "imla-u7-1",
+    label: "Unit 7 · أَذْهَبُ",
+    arabic: "أَذْهَبُ",
+    meaning: "Saya pergi (Fi'il Mudhari')",
+  },
+  {
+    id: "imla-u7-2",
+    label: "Unit 7 · أَقْرَأُ",
+    arabic: "أَقْرَأُ",
+    meaning: "Saya membaca (Fi'il Mudhari')",
+  },
+  {
+    id: "imla-u7-3",
+    label: "Unit 7 · أَكْتُبُ",
+    arabic: "أَكْتُبُ",
+    meaning: "Saya menulis (Fi'il Mudhari')",
+  },
+  {
+    id: "imla-a2-1",
+    label: "Salam · السَّلَامُ عَلَيْكُمْ",
     arabic: "السَّلَامُ عَلَيْكُمْ",
     meaning: "Semoga keselamatan atas kalian",
-  },
-  {
-    id: "imla-2",
-    arabic: "صَبَاحُ الْخَيْرِ",
-    meaning: "Selamat pagi",
-  },
-  {
-    id: "imla-3",
-    arabic: "اِسْمِي خَالِدٌ",
-    meaning: "Nama saya Khalid",
   },
 ];
 
@@ -45,20 +56,41 @@ type KitabahTab = "a1" | "a2" | "b1b2";
 export default function HurufPage() {
   const { progress } = useProgress();
   const [activeTab, setActiveTab] = useState<KitabahTab>("a1");
+  const [activeGroup, setActiveGroup] = useState<LetterGroupId | "all">("all");
   const [selectedLetterId, setSelectedLetterId] = useState(
     ARABIC_LETTERS[0].id
   );
 
-  // A2 Dictation state
+  // Imla' Dictation state
   const [dictIdx, setDictIdx] = useState(0);
   const [dictInput, setDictInput] = useState("");
   const [dictStatus, setDictStatus] = useState<"idle" | "correct" | "wrong">(
     "idle"
   );
+  const [dictNote, setDictNote] = useState("");
+
+  const filteredLetters = useMemo(() => {
+    if (activeGroup === "all") return ARABIC_LETTERS;
+    return ARABIC_LETTERS.filter((l) => l.groupId === activeGroup);
+  }, [activeGroup]);
 
   const selectedLetter =
-    ARABIC_LETTERS.find((l) => l.id === selectedLetterId) ?? ARABIC_LETTERS[0];
-  const currentDict = A2_DICTATION_PROMPTS[dictIdx];
+    filteredLetters.find((l) => l.id === selectedLetterId) ??
+    filteredLetters[0] ??
+    ARABIC_LETTERS[0];
+
+  const currentDict = IMLA_DICTATION_PROMPTS[dictIdx];
+
+  const handleGroupChange = (groupId: LetterGroupId | "all") => {
+    setActiveGroup(groupId);
+    const nextList =
+      groupId === "all"
+        ? ARABIC_LETTERS
+        : ARABIC_LETTERS.filter((l) => l.groupId === groupId);
+    if (nextList.length > 0 && !nextList.some((l) => l.id === selectedLetterId)) {
+      setSelectedLetterId(nextList[0].id);
+    }
+  };
 
   const handleCheckDictation = () => {
     const ok =
@@ -66,8 +98,14 @@ export default function HurufPage() {
     setDictStatus(ok ? "correct" : "wrong");
     if (ok) {
       playCorrectSound(progress.audioMuted);
+      setDictNote(
+        hasArabicHarakat(dictInput)
+          ? `Mumtaz! Ejaan dan harakat tepat: ${currentDict.arabic}`
+          : `Mumtaz! Ejaan huruf sudah tepat (toleran harakat). Penulisan berharakat lengkap: ${currentDict.arabic}`
+      );
     } else {
       playWrongSound(progress.audioMuted);
+      setDictNote(`Belum tepat. Ejaan berharakat yang benar: ${currentDict.arabic}`);
     }
   };
 
@@ -78,14 +116,15 @@ export default function HurufPage() {
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-              Maharah Kitabah · A1 hingga B2
+              Maharah Kitabah · 28 Hijaiyah + ة + Angka ١–١٠
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
               Studio Huruf &amp; Khat
             </h1>
             <p className="text-sm text-[#5c6660] mt-1">
-              Latihan menulis berjenjang: Tracing &amp; 4 Posisi (A1), Keyboard
-              Arab Imla&apos; (A2), hingga Editor Paragraf Ta&apos;bir (B1–B2).
+              Lengkap seluruh kelompok huruf Unit 1–5 (28 huruf hijaiyah + ة),
+              angka Arab ١–١٠ (Unit 6), Keyboard Arab Imla&apos; (Unit 7 / A2),
+              dan Editor Ta&apos;bir (B1–B2).
             </p>
           </div>
           <p
@@ -101,14 +140,14 @@ export default function HurufPage() {
           {[
             {
               id: "a1" as const,
-              label: "Level A1 · Tracing & 4 Posisi",
-              sub: "Kanvas huruf ا ب ت ث س ص+",
+              label: "Unit 1–6 · Tracing & 4 Posisi",
+              sub: "28 Hijaiyah + ة & Angka ١–١٠",
               icon: PenTool,
             },
             {
               id: "a2" as const,
-              label: "Level A2 · Keyboard Arab",
-              sub: "Imla' (dikte) & ketik kalimat",
+              label: "Unit 7 & A2 · Keyboard Arab",
+              sub: "Imla' fi'il mudhari' & kalimat",
               icon: Keyboard,
             },
             {
@@ -156,40 +195,68 @@ export default function HurufPage() {
           })}
         </div>
 
-        {/* TAB 1: LEVEL A1 TRACING & 4 POSITIONS */}
+        {/* TAB 1: FULL HIJAIYAH (UNIT 1–5) + NUMERALS ١–١٠ (UNIT 6) WITH GROUP FILTER */}
         {activeTab === "a1" && (
-          <div className="grid lg:grid-cols-[290px_1fr] gap-6 items-start animate-editorial-enter">
-            {/* Letter Picker Grid */}
-            <div className="editorial-card p-4 space-y-3">
-              <div className="flex items-center justify-between">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#5c6660]">
-                  Pilih Huruf Hijaiyah
-                </p>
-                <span className="text-[11px] font-semibold text-[#9a4e1c]">
-                  U1 = Fokus Unit 1
-                </span>
-              </div>
-              <div className="grid grid-cols-4 gap-2" dir="rtl">
-                {ARABIC_LETTERS.map((letter) => {
-                  const isSel = letter.id === selectedLetter.id;
-                  return (
-                    <button
-                      key={letter.id}
-                      type="button"
-                      onClick={() => {
-                        setSelectedLetterId(letter.id);
-                        playArabicAudio({
-                          text: letter.exampleWord.arabic,
-                          muted: progress.audioMuted,
-                        });
-                      }}
-                      className={`relative p-2 rounded-xl border-[1.5px] text-center transition-colors cursor-pointer ${
-                        isSel
-                          ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
-                          : "bg-[#fcfaf5] border-[#d6ccb8] text-[#1f2421] hover:border-[#1b4332]"
-                      }`}
-                    >
-                      {letter.unitIntroduced === 1 && (
+          <div className="space-y-4 animate-editorial-enter">
+            {/* Group Filter Bar */}
+            <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+              {LETTER_GROUPS.map((grp) => {
+                const active = activeGroup === grp.id;
+                return (
+                  <button
+                    key={grp.id}
+                    id={`letter-group-${grp.id}`}
+                    type="button"
+                    onClick={() => handleGroupChange(grp.id)}
+                    className={`px-3 py-2 rounded-xl border-[1.5px] text-xs font-bold whitespace-nowrap transition-colors cursor-pointer ${
+                      active
+                        ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
+                        : "bg-[#ffffff] border-[#d6ccb8] text-[#5c6660] hover:border-[#1b4332] hover:text-[#1f2421]"
+                    }`}
+                  >
+                    {grp.label}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="grid lg:grid-cols-[320px_1fr] gap-6 items-start">
+              {/* Letter / Numeral Picker Grid */}
+              <div className="editorial-card p-4 space-y-3">
+                <div className="flex items-center justify-between">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#5c6660]">
+                    {activeGroup === "u6"
+                      ? "Angka Arab ١–١٠"
+                      : `Daftar Huruf (${filteredLetters.length})`}
+                  </p>
+                  <span className="text-[11px] font-semibold text-[#9a4e1c]">
+                    Klik untuk berlatih
+                  </span>
+                </div>
+                <div
+                  className="grid grid-cols-4 sm:grid-cols-5 lg:grid-cols-4 gap-2 max-h-[380px] overflow-y-auto pr-1"
+                  dir="rtl"
+                >
+                  {filteredLetters.map((letter) => {
+                    const isSel = letter.id === selectedLetter.id;
+                    return (
+                      <button
+                        key={letter.id}
+                        id={`pick-letter-${letter.id}`}
+                        type="button"
+                        onClick={() => {
+                          setSelectedLetterId(letter.id);
+                          playArabicAudio({
+                            text: letter.exampleWord.arabic,
+                            muted: progress.audioMuted,
+                          });
+                        }}
+                        className={`relative p-2 rounded-xl border-[1.5px] text-center transition-colors cursor-pointer ${
+                          isSel
+                            ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
+                            : "bg-[#fcfaf5] border-[#d6ccb8] text-[#1f2421] hover:border-[#1b4332]"
+                        }`}
+                      >
                         <span
                           className={`absolute top-1 left-1 text-[9px] font-bold px-1 rounded ${
                             isSel
@@ -197,58 +264,67 @@ export default function HurufPage() {
                               : "bg-[#f9efe6] text-[#9a4e1c]"
                           }`}
                         >
-                          U1
+                          U{letter.unitIntroduced}
                         </span>
-                      )}
-                      <span className="font-arabic-compact text-2xl font-bold block">
-                        {letter.arabic}
-                      </span>
-                      <span
-                        className={`text-[10px] font-medium block ${
-                          isSel ? "text-[#f6f1e6]" : "text-[#5c6660]"
-                        }`}
-                      >
-                        {letter.name}
-                      </span>
-                    </button>
-                  );
-                })}
+                        <span className="font-arabic-compact text-2xl font-bold block mt-1">
+                          {letter.arabic}
+                        </span>
+                        <span
+                          dir="ltr"
+                          className={`text-[10px] font-medium block truncate ${
+                            isSel ? "text-[#f6f1e6]" : "text-[#5c6660]"
+                          }`}
+                        >
+                          {letter.isNumeral
+                            ? String(letter.numeralValue)
+                            : letter.name}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <div className="p-3 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-xs space-y-1">
+                  <p className="font-bold text-[#1f2421]">
+                    {selectedLetter.isNumeral
+                      ? `Bilangan Arab · ${selectedLetter.name}`
+                      : `Makhraj (${selectedLetter.name})`}
+                  </p>
+                  <p className="text-[#5c6660] leading-relaxed">
+                    {selectedLetter.makhraj}
+                  </p>
+                  {!selectedLetter.isNumeral && (
+                    <p className="text-[11px] font-semibold text-[#1b4332] pt-1">
+                      {selectedLetter.connectsAfter
+                        ? "✓ Dapat menyambung ke huruf setelahnya (kiri)."
+                        : "• Non-sambung ke kiri (hanya menyambung dari kanan)."}
+                    </p>
+                  )}
+                </div>
               </div>
 
-              <div className="p-3 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-xs space-y-1">
-                <p className="font-bold text-[#1f2421]">
-                  Makhraj ({selectedLetter.name})
-                </p>
-                <p className="text-[#5c6660] leading-relaxed">
-                  {selectedLetter.makhraj}
-                </p>
-                <p className="text-[11px] font-semibold text-[#1b4332] pt-1">
-                  {selectedLetter.connectsAfter
-                    ? "✓ Dapat menyambung dengan huruf setelahnya (ke kiri)."
-                    : "• Huruf non-sambung ke kiri (hanya menyambung dari kanan)."}
-                </p>
-              </div>
+              {/* Live Tracing Canvas */}
+              <LetterTracingCanvas
+                arabicChar={selectedLetter.arabic}
+                name={`${selectedLetter.name} (${selectedLetter.transliteration})`}
+                soundHint={selectedLetter.makhraj}
+                strokeGuide={selectedLetter.strokeGuide}
+                isNumeral={selectedLetter.isNumeral}
+                numeralValue={selectedLetter.numeralValue}
+                forms={selectedLetter.forms}
+                exampleWord={selectedLetter.exampleWord}
+                audioMuted={progress.audioMuted}
+              />
             </div>
-
-            {/* Live Tracing Canvas */}
-            <LetterTracingCanvas
-              arabicChar={selectedLetter.arabic}
-              name={`${selectedLetter.name} (${selectedLetter.transliteration})`}
-              soundHint={selectedLetter.makhraj}
-              strokeGuide={selectedLetter.strokeGuide}
-              forms={selectedLetter.forms}
-              exampleWord={selectedLetter.exampleWord}
-              audioMuted={progress.audioMuted}
-            />
           </div>
         )}
 
-        {/* TAB 2: LEVEL A2 VIRTUAL ARABIC KEYBOARD */}
+        {/* TAB 2: UNIT 7 & LEVEL A2 VIRTUAL ARABIC KEYBOARD */}
         {activeTab === "a2" && (
           <div className="space-y-4 animate-editorial-enter">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex items-center gap-2">
-                {A2_DICTATION_PROMPTS.map((item, i) => (
+              <div className="flex flex-wrap items-center gap-2">
+                {IMLA_DICTATION_PROMPTS.map((item, i) => (
                   <button
                     key={item.id}
                     type="button"
@@ -256,14 +332,15 @@ export default function HurufPage() {
                       setDictIdx(i);
                       setDictInput("");
                       setDictStatus("idle");
+                      setDictNote("");
                     }}
                     className={`px-3 py-1.5 rounded-xl border text-xs font-bold cursor-pointer ${
                       i === dictIdx
                         ? "bg-[#1b4332] text-[#fcfaf5] border-[#122e22]"
-                        : "bg-[#ffffff] text-[#5c6660] border-[#d6ccb8]"
+                        : "bg-[#ffffff] text-[#5c6660] border-[#d6ccb8] hover:border-[#1b4332]"
                     }`}
                   >
-                    Imla&apos; #{i + 1}
+                    {item.label}
                   </button>
                 ))}
               </div>
@@ -278,15 +355,16 @@ export default function HurufPage() {
                 className="text-xs font-semibold text-[#1b4332] inline-flex items-center gap-1 cursor-pointer hover:underline"
               >
                 <Volume2 className="w-3.5 h-3.5" />
-                <span>Dengar target: &ldquo;{currentDict.meaning}&rdquo;</span>
+                <span>Target: &ldquo;{currentDict.meaning}&rdquo;</span>
               </button>
             </div>
 
-            <ArabicVirtualKeyboard
+            <ArabicKeyboard
               value={dictInput}
               onChange={(val) => {
                 setDictInput(val);
                 setDictStatus("idle");
+                setDictNote("");
               }}
               audioText={currentDict.arabic}
               indonesianHint={currentDict.meaning}
@@ -297,27 +375,14 @@ export default function HurufPage() {
               <div>
                 {dictStatus === "correct" && (
                   <p className="inline-flex items-center gap-1.5 text-sm font-bold text-[#1b4332]">
-                    <CheckCircle2 className="w-5 h-5" />
-                    <span>
-                      Mumtaz! Ejaan sesuai:{" "}
-                      <span className="font-arabic-compact text-lg" dir="rtl">
-                        {currentDict.arabic}
-                      </span>
-                    </span>
+                    <CheckCircle2 className="w-5 h-5 shrink-0" />
+                    <span>{dictNote}</span>
                   </p>
                 )}
                 {dictStatus === "wrong" && (
                   <p className="inline-flex items-center gap-1.5 text-sm font-bold text-[#b42318]">
-                    <XCircle className="w-5 h-5" />
-                    <span>
-                      Belum tepat. Contoh baku:{" "}
-                      <span
-                        className="font-arabic-compact text-lg text-[#1b4332]"
-                        dir="rtl"
-                      >
-                        {currentDict.arabic}
-                      </span>
-                    </span>
+                    <XCircle className="w-5 h-5 shrink-0" />
+                    <span>{dictNote}</span>
                   </p>
                 )}
               </div>
@@ -340,14 +405,14 @@ export default function HurufPage() {
             <TabirEditor
               level="B1"
               topicArabic="التَّعَارُفُ وَالْحَيَاةُ الْجَامِعِيَّةُ"
-              prompt="Tulis paragraf pendek (2–4 kalimat) memperkenalkan diri, asal negara, dan tujuan Anda belajar Bahasa Arab:"
+              prompt="Tulis paragraf pendek (2–4 kalimat) memperkenalkan diri, asal negara, dan aktivitas harian Anda:"
               guidelines={[
                 "Gunakan minimal 8 kata Bahasa Arab Fusha yang jelas.",
-                "Sertakan ungkapan salam pembuka dan kata sambung (وَ / أَيْضًا).",
+                "Sertakan ungkapan salam pembuka dan kata sambung (وَ / ثُمَّ / أَيْضًا).",
                 "Klik tombol Koreksi untuk menguji endpoint API /api/kitabah/review (Imla', I'rab, Uslub).",
               ]}
               minWords={8}
-              sampleReference="السَّلَامُ عَلَيْكُمْ، اِسْمِي خَالِدٌ وَأَنَا مِنْ إِنْدُونِيسِيَا. أَنَا طَالِبٌ فِي الْجَامِعَةِ وَأُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ أَيْضًا."
+              sampleReference="السَّلَامُ عَلَيْكُمْ، اِسْمِي خَالِدٌ وَأَنَا إِنْدُونِيسِيٌّ. أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا، ثُمَّ أَقْرَأُ الْكِتَابَ مَسَاءً أَيْضًا."
             />
           </div>
         )}

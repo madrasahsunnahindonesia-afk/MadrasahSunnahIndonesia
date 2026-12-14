@@ -1,0 +1,764 @@
+{
+  "unitId": "u05",
+  "unitNumber": 5,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْمَدْرَسَةُ وَالْفَصْلُ",
+  "indonesianTitle": "Sekolah & Kelas",
+  "guidebook": {
+    "unitId": "u05",
+    "arabicTitle": "الْمَدْرَسَةُ وَالْفَصْلُ",
+    "indonesianTitle": "Panduan Unit 5 · Sekolah & Kelas",
+    "overview": "Unit 5 membahas suasana sekolah dan kelas, memperkenalkan kata tunjuk jauh ذٰلِكَ (itu untuk laki-laki) vs تِلْكَ (itu untuk perempuan), pola kalimat Mubtada'–Khabar, serta perbedaan penting huruf ة (Ta' Marbuthah) dan ه (Ha').",
+    "phrases": [
+      {
+        "arabic": "ذٰلِكَ فَصْلٌ نَظِيفٌ",
+        "transliteration": "Dzālika fashlun nazhīfun",
+        "indonesian": "Itu kelas yang bersih",
+        "usage": "ذٰلِكَ = kata tunjuk jauh untuk mudzakkar"
+      },
+      {
+        "arabic": "تِلْكَ مَدْرَسَةٌ كَبِيرَةٌ",
+        "transliteration": "Tilka madrasatun kabīratun",
+        "indonesian": "Itu sekolah yang besar",
+        "usage": "تِلْكَ = kata tunjuk jauh untuk mu'annats"
+      },
+      {
+        "arabic": "الْفَصْلُ جَمِيلٌ",
+        "transliteration": "Al-fashlu jamīlun",
+        "indonesian": "Kelas itu indah",
+        "usage": "Mubtada' (Ma'rifah) + Khabar (Nakirah), keduanya mudzakkar"
+      },
+      {
+        "arabic": "السَّبُّورَةُ كَبِيرَةٌ",
+        "transliteration": "As-sabbūratu kabīratun",
+        "indonesian": "Papan tulis itu besar",
+        "usage": "Mubtada' & Khabar keduanya mu'annats (berakhiran ة)"
+      },
+      {
+        "arabic": "الْأُسْتَاذُ فِي الْفَصْلِ",
+        "transliteration": "Al-ustādzu fil-fashli",
+        "indonesian": "Guru (lk) itu berada di dalam kelas",
+        "usage": "Khabar berupa frasa tempat (فِي الْفَصْلِ)"
+      },
+      {
+        "arabic": "الْقَلَمُ جَدِيدٌ وَالْمِسْطَرَةُ طَوِيلَةٌ",
+        "transliteration": "Al-qalamu jadīdun wal-mistharatu thawīlatun",
+        "indonesian": "Pena itu baru dan penggaris itu panjang",
+        "usage": "Kesesuaian gender antara subjek & predikat"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Isyarah Jauh (ذٰلِكَ / تِلْكَ) & Mubtada'–Khabar",
+      "explanation": "Untuk menunjuk benda/orang yang jauh ('itu'), gunakan ذٰلِكَ bagi mudzakkar dan تِلْكَ bagi mu'annats. Dalam kalimat nominal (Jumlah Ismiyah), Mubtada' (subjek) biasanya Ma'rifah (الْـ) dan Khabar (predikat) berbentuk Nakirah (tanwin) yang selalu selaras gendernya.",
+      "colLeftHeader": "Mudzakkar (ذٰلِكَ)",
+      "colRightHeader": "Mu'annats (تِلْكَ)",
+      "rows": [
+        {
+          "label": "Kata Tunjuk Jauh",
+          "masculine": "ذٰلِكَ الْفَصْلُ",
+          "masculineMeaning": "kelas itu (jauh)",
+          "feminine": "تِلْكَ الْمَدْرَسَةُ",
+          "feminineMeaning": "sekolah itu (jauh)"
+        },
+        {
+          "label": "Mubtada'–Khabar",
+          "masculine": "الْقَلَمُ جَدِيدٌ",
+          "masculineMeaning": "pena itu baru",
+          "feminine": "السَّبُّورَةُ جَدِيدَةٌ",
+          "feminineMeaning": "papan tulis itu baru"
+        },
+        {
+          "label": "Pengajar",
+          "masculine": "ذٰلِكَ أُسْتَاذٌ",
+          "masculineMeaning": "itu seorang ustadz",
+          "feminine": "تِلْكَ أُسْتَاذَةٌ",
+          "feminineMeaning": "itu seorang ustadzah"
+        }
+      ],
+      "memoryTip": "Bedakan ة (bertitik 2) vs ه (tanpa titik): ة adalah penanda kata benda perempuan (مَدْرَسَةٌ = sekolah), sedangkan ه di akhir sering menjadi huruf asli (وَجْهٌ = wajah) atau kata ganti 'miliknya' (اِسْمُهُ = namanya lk)."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 5",
+      "letters": ["ه", "و", "ي", "ة"],
+      "joinExample": "مَدْرَسَةٌ (ة bertitik 2) vs اِسْمُهُ (ـه tanpa titik)",
+      "note": "Ta' Marbuthah (ة / ـة) hanya pernah muncul di akhir kata benda mu'annats."
+    },
+    "culturalNote": "Kata السَّبُّورَةُ (papan tulis) memakai Alif-Lam Syamsiyyah: huruf Lam tidak dilafalkan, melainkan melebur menjadi tasydid pada Sin (as-sabbūratu)."
+  },
+  "nodes": [
+    {
+      "id": "u05-n1",
+      "unitId": "u05",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Ruang Kelas",
+      "arabicTitle": "الِاسْتِمَاعُ: فِي الْمَدْرَسَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan tentang sekolah dan benda kelas + 2 soal pemanasan Istima'.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u05-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Hari Pertama di Ruang Kelas Madrasah",
+          "subtitle": "Perhatikan penggunaan kata tunjuk jauh ذٰلِكَ / تِلْكَ dan kalimat Mubtada'–Khabar.",
+          "posterImage": "/images/unit5-madrasah.jpg",
+          "durationLabel": "0:46",
+          "dialogLines": [
+            {
+              "id": "u5d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "اُنْظُرْ يَا أَحْمَدُ! تِلْكَ مَدْرَسَتُنَا الْجَدِيدَةُ.",
+              "transliteration": "Unzhur yā Aḥmadu! Tilka madrasatunal-jadīdatu.",
+              "indonesian": "Lihat Ahmad! Itu adalah sekolah baru kita.",
+              "durationSec": 4,
+              "highlightToken": "تِلْكَ"
+            },
+            {
+              "id": "u5d2",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "الْمَدْرَسَةُ كَبِيرَةٌ وَجَمِيلَةٌ! وَمَا ذٰلِكَ؟",
+              "transliteration": "Al-madrasatu kabīratun wa jamīlatun! Wa mā dzālika?",
+              "indonesian": "Sekolah itu besar dan indah! Dan apa itu (jauh)?",
+              "durationSec": 5,
+              "highlightToken": "ذٰلِكَ"
+            },
+            {
+              "id": "u5d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "ذٰلِكَ الْفَصْلُ، وَتِلْكَ السَّبُّورَةُ الْخَضْرَاءُ.",
+              "transliteration": "Dzālikal-fashlu, wa tilkas-sabbūratul-khadhrā'u.",
+              "indonesian": "Itu ruang kelasnya, dan itu papan tulis hijaunya.",
+              "durationSec": 5
+            },
+            {
+              "id": "u5d4",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "الْفَصْلُ نَظِيفٌ، وَالْأُسْتَاذُ فِي الْفَصْلِ الْآنَ.",
+              "transliteration": "Al-fashlu nazhīfun, wal-ustādzu fil-fashlil-āna.",
+              "indonesian": "Kelas itu bersih, dan ustadz sudah di dalam kelas sekarang.",
+              "durationSec": 5
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Kata tunjuk jauh mana yang dipakai untuk السَّبُّورَةُ (papan tulis)?",
+          "arabicPrompt": "تِلْكَ السَّبُّورَةُ",
+          "audioText": "تِلْكَ السَّبُّورَةُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Itu (mu'annats)", "arabic": "تِلْكَ" },
+            { "id": "b", "label": "Itu (mudzakkar)", "arabic": "ذٰلِكَ" },
+            { "id": "c", "label": "Ini (mudzakkar)", "arabic": "هٰذَا" },
+            { "id": "d", "label": "Di mana", "arabic": "أَيْنَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "السَّبُّورَةُ berakhiran ة (mu'annats), sehingga kata tunjuk jauhnya adalah تِلْكَ.",
+          "weakWordRef": {
+            "id": "ww-u5-tilka",
+            "unitId": "u05",
+            "arabic": "تِلْكَ السَّبُّورَةُ",
+            "transliteration": "Tilkas-sabbūratu",
+            "meaning": "Papan tulis itu (jauh)",
+            "grammarNote": "تِلْكَ adalah kata tunjuk jauh khusus untuk mu'annats (berakhiran ة).",
+            "distractorMeanings": ["Kelas itu (jauh)", "Pena ini", "Guru di kelas"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Di manakah Ustadz berada menurut dialog tersebut?",
+          "audioText": "الْأُسْتَاذُ فِي الْفَصْلِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Di dalam kelas (فِي الْفَصْلِ)" },
+            { "id": "b", "label": "Di depan rumah (أَمَامَ الْبَيْتِ)" },
+            { "id": "c", "label": "Di dapur (فِي الْمَطْبَخِ)" },
+            { "id": "d", "label": "Di Kairo (فِي الْقَاهِرَةِ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْأُسْتَاذُ فِي الْفَصْلِ berarti 'Ustadz berada di dalam kelas'."
+        }
+      ]
+    },
+    {
+      "id": "u05-n2",
+      "unitId": "u05",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kuasai kosakata sekolah & kelas, lalu susun kalimat Mubtada'–Khabar RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الْمَدْرَسَةُ",
+          "audioText": "الْمَدْرَسَةُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sekolah" },
+            { "id": "b", "label": "Papan tulis" },
+            { "id": "c", "label": "Kamar tidur" },
+            { "id": "d", "label": "Negara" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمَدْرَسَةُ berarti sekolah (berakhiran ة = mu'annats)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u05-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat Mubtada'–Khabar berikut:",
+          "sourceSentence": "Papan tulis itu besar.",
+          "audioText": "السَّبُّورَةُ كَبِيرَةٌ",
+          "correctTokens": ["السَّبُّورَةُ", "كَبِيرَةٌ"],
+          "distractorTokens": ["كَبِيرٌ", "الْفَصْلُ", "ذٰلِكَ"],
+          "grammarNote": "Karena السَّبُّورَةُ mu'annats, khabar-nya juga wajib mu'annats: كَبِيرَةٌ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa makna kata berikut?",
+          "arabicPrompt": "الْقَلَمُ وَالدَّفْتَرُ",
+          "audioText": "الْقَلَمُ وَالدَّفْتَرُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pena dan buku catatan" },
+            { "id": "b", "label": "Meja dan kursi" },
+            { "id": "c", "label": "Guru dan murid" },
+            { "id": "d", "label": "Pintu dan jendela" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْقَلَمُ = pena, الدَّفْتَرُ = buku tulis/catatan.",
+          "weakWordRef": {
+            "id": "ww-u5-daftar",
+            "unitId": "u05",
+            "arabic": "الدَّفْتَرُ",
+            "transliteration": "Ad-daftaru",
+            "meaning": "Buku catatan / buku tulis",
+            "grammarNote": "الدَّفْتَرُ adalah kata mudzakkar (tanpa ة), memakai ذٰلِكَ dan هٰذَا.",
+            "distractorMeanings": ["Papan tulis", "Sekolah", "Ruang kelas"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u05-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat dengan kata tunjuk jauh:",
+          "sourceSentence": "Itu ruang kelas yang bersih (jauh).",
+          "audioText": "ذٰلِكَ فَصْلٌ نَظِيفٌ",
+          "correctTokens": ["ذٰلِكَ", "فَصْلٌ", "نَظِيفٌ"],
+          "distractorTokens": ["تِلْكَ", "نَظِيفَةٌ", "مَدْرَسَةٌ"],
+          "grammarNote": "ذٰلِكَ + فَصْلٌ + نَظِيفٌ semuanya mudzakkar."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih arti frasa berikut:",
+          "arabicPrompt": "الطَّالِبُ مُجْتَهِدٌ",
+          "audioText": "الطَّالِبُ مُجْتَهِدٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pelajar (lk) itu rajin" },
+            { "id": "b", "label": "Sekolah itu jauh" },
+            { "id": "c", "label": "Pena itu di atas buku" },
+            { "id": "d", "label": "Guru itu sedang menulis" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُجْتَهِدٌ (lk) / مُجْتَهِدَةٌ (pr) berarti rajin dan bersungguh-sungguh."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u05-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Itu adalah sebuah sekolah yang besar.",
+          "audioText": "تِلْكَ مَدْرَسَةٌ كَبِيرَةٌ",
+          "correctTokens": ["تِلْكَ", "مَدْرَسَةٌ", "كَبِيرَةٌ"],
+          "distractorTokens": ["ذٰلِكَ", "كَبِيرٌ", "فَصْلٌ"],
+          "grammarNote": "تِلْكَ (itu, jauh pr) + مَدْرَسَةٌ (sekolah) + كَبِيرَةٌ (besar, pr)."
+        }
+      ]
+    },
+    {
+      "id": "u05-n3",
+      "unitId": "u05",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: ذٰلِكَ وَتِلْكَ وَالْمُبْتَدَأُ وَالْخَبَرُ",
+      "maharahLabel": "Kaidah Mikro (Nahwu)",
+      "shortDescription": "Bedah isyarah jauh (ذٰلِكَ/تِلْكَ) dan kesesuaian Mubtada'–Khabar.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u05-n3-s1",
+          "badge": "Kaidah Mikro #2 · Nahwu",
+          "title": "Isyarah Jauh (ذٰلِكَ / تِلْكَ) & Mubtada'–Khabar",
+          "arabicTitle": "ذٰلِكَ / تِلْكَ · الْمُبْتَدَأُ وَالْخَبَرُ",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u5g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِلْبَعِيدِ: ذٰلِكَ لِلْمُذَكَّرِ، وَتِلْكَ لِلْمُؤَنَّثِ.",
+              "transliteration": "Lil-ba'īdi: dzālika lil-mudzakkari, wa tilka lil-mu'annatsi.",
+              "indonesian": "Untuk jarak jauh: ذٰلِكَ bagi mudzakkar dan تِلْكَ bagi mu'annats.",
+              "durationSec": 4
+            },
+            {
+              "id": "u5g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "الْمُبْتَدَأُ مَعْرِفَةٌ وَالْخَبَرُ نَكِرَةٌ: الْفَصْلُ نَظِيفٌ، وَالْمَدْرَسَةُ نَظِيفَةٌ.",
+              "transliteration": "Al-mubtada'u ma'rifatun wal-khabaru nakiratun.",
+              "indonesian": "Mubtada' berbentuk Ma'rifah dan Khabar berbentuk Nakirah serta selaras gender.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 5",
+          "ruleSummary": "Mubtada' adalah subjek kalimat nominal (biasanya ber-الْـ dan berharakat dammah) sedangkan Khabar adalah predikatnya (bertanwin dammah dan mengikuti gender Mubtada').",
+          "colLeftHeader": "Mudzakkar (ذٰلِكَ)",
+          "colRightHeader": "Mu'annats (تِلْكَ)",
+          "comparisons": [
+            {
+              "label": "Isyarah Jauh",
+              "masculine": "ذٰلِكَ الْقَلَمُ",
+              "masculineMeaning": "pena itu (jauh)",
+              "feminine": "تِلْكَ السَّبُّورَةُ",
+              "feminineMeaning": "papan tulis itu (jauh)"
+            },
+            {
+              "label": "Mubtada'–Khabar",
+              "masculine": "الْفَصْلُ كَبِيرٌ",
+              "masculineMeaning": "kelas itu besar",
+              "feminine": "الْمَدْرَسَةُ كَبِيرَةٌ",
+              "feminineMeaning": "sekolah itu besar"
+            }
+          ],
+          "keyTakeaway": "Cek selalu 2 hal pada Mubtada'–Khabar: (1) Mubtada' ber-الْـ, Khabar bertanwin; (2) Jika Mubtada' ber-ة, Khabar ikut ber-ة!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Lengkapi Khabar yang tepat untuk Mubtada' mu'annats: الطَّالِبَةُ _____.",
+          "options": [
+            { "id": "a", "label": "Rajin (pr)", "arabic": "مُجْتَهِدَةٌ" },
+            { "id": "b", "label": "Rajin (lk)", "arabic": "مُجْتَهِدٌ" },
+            { "id": "c", "label": "Pakai الْـ", "arabic": "الْمُجْتَهِدَةُ" },
+            { "id": "d", "label": "Kasrah", "arabic": "مُجْتَهِدَةٍ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الطَّالِبَةُ (mu'annats) berpasangan dengan khabar nakirah mu'annats: مُجْتَهِدَةٌ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Manakah kata tunjuk jauh yang tepat untuk الدَّفْتَرُ (buku catatan)?",
+          "options": [
+            { "id": "a", "label": "Itu (mudzakkar)", "arabic": "ذٰلِكَ" },
+            { "id": "b", "label": "Itu (mu'annats)", "arabic": "تِلْكَ" },
+            { "id": "c", "label": "Ini (mu'annats)", "arabic": "هٰذِهِ" },
+            { "id": "d", "label": "Apakah", "arabic": "هَلْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الدَّفْتَرُ tidak berakhiran ة (mudzakkar), jadi kata tunjuk jauhnya adalah ذٰلِكَ."
+        }
+      ]
+    },
+    {
+      "id": "u05-n4",
+      "unitId": "u05",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Nahwu)",
+      "shortDescription": "Terapkan ذٰلِكَ / تِلْكَ dan struktur Mubtada'–Khabar dalam 4 soal.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Pilih kalimat Mubtada'–Khabar yang 100% tepat:",
+          "options": [
+            { "id": "a", "label": "Opsi 1", "arabic": "الْمَدْرَسَةُ نَظِيفَةٌ" },
+            { "id": "b", "label": "Opsi 2", "arabic": "الْمَدْرَسَةُ نَظِيفٌ" },
+            { "id": "c", "label": "Opsi 3", "arabic": "الْمَدْرَسَةٌ نَظِيفَةٌ" },
+            { "id": "d", "label": "Opsi 4", "arabic": "مَدْرَسَةٌ النَّظِيفَةُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمَدْرَسَةُ (Mubtada' Ma'rifah pr) + نَظِيفَةٌ (Khabar Nakirah pr)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Lengkapi: _____ أُسْتَاذٌ، وَ _____ أُسْتَاذَةٌ (untuk jarak jauh).",
+          "options": [
+            { "id": "a", "label": "ذٰلِكَ ... تِلْكَ", "arabic": "ذٰلِكَ أُسْتَاذٌ، وَتِلْكَ أُسْتَاذَةٌ" },
+            { "id": "b", "label": "تِلْكَ ... ذٰلِكَ", "arabic": "تِلْكَ أُسْتَاذٌ، وَذٰلِكَ أُسْتَاذَةٌ" },
+            { "id": "c", "label": "ذٰلِكَ ... ذٰلِكَ", "arabic": "ذٰلِكَ أُسْتَاذٌ، وَذٰلِكَ أُسْتَاذَةٌ" },
+            { "id": "d", "label": "تِلْكَ ... تِلْكَ", "arabic": "تِلْكَ أُسْتَاذٌ، وَتِلْكَ أُسْتَاذَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ذٰلِكَ untuk أُسْتَاذٌ (lk) dan تِلْكَ untuk أُسْتَاذَةٌ (pr)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Pada kalimat «الْقَلَمُ جَدِيدٌ», kata manakah yang berperan sebagai KHABAR (predikat)?",
+          "options": [
+            { "id": "a", "label": "جَدِيدٌ (baru)" },
+            { "id": "b", "label": "الْقَلَمُ (pena itu)" },
+            { "id": "c", "label": "Keduanya adalah Khabar" },
+            { "id": "d", "label": "Tidak ada Khabar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْقَلَمُ adalah Mubtada' (pokok kalimat) dan جَدِيدٌ adalah Khabar (penjelas/predikat)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u05-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Pena itu baru.",
+          "audioText": "الْقَلَمُ جَدِيدٌ",
+          "correctTokens": ["الْقَلَمُ", "جَدِيدٌ"],
+          "distractorTokens": ["جَدِيدَةٌ", "قَلَمٌ", "تِلْكَ"],
+          "grammarNote": "الْقَلَمُ (Mubtada' Ma'rifah lk) + جَدِيدٌ (Khabar Nakirah lk)."
+        }
+      ]
+    },
+    {
+      "id": "u05-n5",
+      "unitId": "u05",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · هـ و ي ة",
+      "arabicTitle": "مَهَارَةُ الْكِتَابَةِ: هـ و ي ة",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Tracing 4 huruf penutup Hijaiyah (هـ و ي ة) + latihan membedakan ة vs ه.",
+      "xpReward": 35,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "letter_tracing",
+          "id": "u05-n5-s1",
+          "letterId": "ha-simpul",
+          "prompt": "Tebalkan huruf Ha' (ه) — lingkaran simpul TANPA titik:",
+          "arabicChar": "ه",
+          "name": "Ha' (هَاء)",
+          "soundHint": "Bunyi 'h' ringan dari pangkal tenggorokan",
+          "strokeGuide": "Buat lingkaran simpul lembut duduk di garis dasar — ingat, TANPA titik di atasnya.",
+          "forms": { "isolated": "ه", "initial": "هـ", "medial": "ـهـ", "final": "ـه" },
+          "exampleWord": { "arabic": "اِسْمُهُ", "transliteration": "ismuhu", "meaning": "namanya (lk)" },
+          "grammarNote": "Di akhir kata (ـه / ه) tanpa titik, Ha' selalu dibaca 'h' baik saat berhenti maupun lanjut."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u05-n5-s2",
+          "letterId": "waw",
+          "prompt": "Tebalkan huruf Waw (و) — kepala bulat lalu ekor meluncur ke kiri bawah:",
+          "arabicChar": "و",
+          "name": "Waw (وَاو)",
+          "soundHint": "Bunyi 'w' / vokal panjang ū",
+          "strokeGuide": "Buat lingkaran kecil di atas garis lalu lengkung ekor turun ke bawah garis. Tidak menyambung ke kiri.",
+          "forms": { "isolated": "و", "initial": "و", "medial": "ـو", "final": "ـو" },
+          "exampleWord": { "arabic": "سَبُّورَةٌ", "transliteration": "sabbūratun", "meaning": "papan tulis" },
+          "grammarNote": "Waw (و) adalah huruf terakhir dari 6 huruf non-sambung ke kiri (ا د ذ ر ز و)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u05-n5-s3",
+          "letterId": "ya",
+          "prompt": "Tebalkan huruf Ya' (ي) dengan 2 titik sejajar di bawah:",
+          "arabicChar": "ي",
+          "name": "Ya' (يَاء)",
+          "soundHint": "Bunyi 'y' / vokal panjang ī",
+          "strokeGuide": "Kepala melengkung balik lalu mangkuk lebar turun di bawah garis, lengkapi 2 titik di bawah.",
+          "forms": { "isolated": "ي", "initial": "يـ", "medial": "ـيـ", "final": "ـي" },
+          "exampleWord": { "arabic": "كَبِيرٌ", "transliteration": "kabīrun", "meaning": "besar" },
+          "grammarNote": "Di awal/tengah kata (يـ / ـيـ), Ya' memendek menjadi satu gigi dengan 2 titik di bawah."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u05-n5-s4",
+          "letterId": "ta-marbuthah",
+          "prompt": "Tebalkan Ta' Marbuthah (ة) — WAJIB 2 titik di atas sebagai tanda mu'annats:",
+          "arabicChar": "ة",
+          "name": "Ta' Marbuthah (تَاء مَرْبُوطَة)",
+          "soundHint": "Bunyi 't' saat berharakat (madrasatun), 'h' saat waqaf (madrasah)",
+          "strokeGuide": "Bentuk oval seperti Ha', lalu WAJIB bubuhkan 2 titik sejajar di atasnya.",
+          "forms": { "isolated": "ة", "initial": "—", "medial": "—", "final": "ـة" },
+          "exampleWord": { "arabic": "مَدْرَسَةٌ", "transliteration": "madrasatun", "meaning": "sekolah" },
+          "grammarNote": "Ta' Marbuthah hanya muncul di akhir kata benda mu'annats. Jangan pernah lupa 2 titik di atasnya!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n5-s5",
+          "maharah": "kitabah",
+          "badge": "Bedakan ة vs ه · 1/2",
+          "prompt": "Manakah ejaan yang BENAR untuk kata 'sekolah' (berakhiran Ta' Marbuthah)?",
+          "options": [
+            { "id": "a", "label": "Dengan 2 titik (ة)", "arabic": "مَدْرَسَةٌ" },
+            { "id": "b", "label": "Tanpa titik (ه)", "arabic": "مَدْرَسَهٌ" },
+            { "id": "c", "label": "Dengan ت panjang", "arabic": "مَدْرَسَتٌ" },
+            { "id": "d", "label": "Tanpa huruf akhir", "arabic": "مَدْرَسٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kata benda mu'annats مَدْرَسَةٌ wajib ditutup ة bertitik dua, bukan ه tanpa titik!",
+          "weakWordRef": {
+            "id": "ww-u5-ta-marbuthah",
+            "unitId": "u05",
+            "arabic": "مَدْرَسَةٌ vs اِسْمُهُ",
+            "transliteration": "Madrasatun vs Ismuhu",
+            "meaning": "Perbedaan ة (mu'annats) vs ه (Ha' / dhamir)",
+            "grammarNote": "ة bertitik 2 dibaca 't' saat berharakat (مَدْرَسَةٌ), sedangkan ه tanpa titik selalu dibaca 'h' (اِسْمُهُ).",
+            "distractorMeanings": ["Perbedaan Alif dan Lam", "Kata tunjuk dekat", "Angka Arab"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n5-s6",
+          "maharah": "kitabah",
+          "badge": "Bedakan ة vs ه · 2/2",
+          "prompt": "Pada kata «اِسْمُهُ» (namanya laki-laki), huruf terakhir yang benar adalah:",
+          "options": [
+            { "id": "a", "label": "Ha' tanpa titik (ـه)", "arabic": "اِسْمُهُ" },
+            { "id": "b", "label": "Ta' Marbuthah bertitik 2 (ـة)", "arabic": "اِسْمُةُ" },
+            { "id": "c", "label": "Ta' terbuka (ـت)", "arabic": "اِسْمُتُ" },
+            { "id": "d", "label": "Waw (ـو)", "arabic": "اِسْمُو" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Akhiran 'miliknya (lk)' adalah dhamir Ha' (ـهُ) tanpa titik — jangan diberi titik dua!"
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u05-n5-s7",
+          "prompt": "Kuis Sambung Huruf: Gabungkan huruf-huruf ini menjadi kata 'sekolah':",
+          "isolatedLetters": ["م", "د", "ر", "س", "ة"],
+          "targetWord": "مَدْرَسَةٌ",
+          "meaning": "sekolah",
+          "options": [
+            { "id": "a", "arabic": "مَدْرَسَةٌ", "isCorrect": true },
+            { "id": "b", "arabic": "مَدْرَسَهٌ", "isCorrect": false },
+            { "id": "c", "arabic": "مـدـرـسـة", "isCorrect": false },
+            { "id": "d", "arabic": "مَدْرَصَةٌ", "isCorrect": false }
+          ],
+          "grammarNote": "مـ + ـد (putus setelah د), lalu ر (putus setelah ر), lalu سـ + ـة = مَدْرَسَةٌ."
+        }
+      ]
+    },
+    {
+      "id": "u05-n6",
+      "unitId": "u05",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca cerita ruang kelas madrasah (klik tiap kata) + latihan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u05-n6-s1",
+          "title": "Di Ruang Kelas Kami",
+          "arabicTitle": "فِي فَصْلِنَا",
+          "posterImage": "/images/unit5-madrasah.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, transliterasi, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u5p1",
+              "speaker": "Narasi",
+              "fullArabic": "تِلْكَ مَدْرَسَةٌ كَبِيرَةٌ. الْفَصْلُ نَظِيفٌ، وَالسَّبُّورَةُ كَبِيرَةٌ.",
+              "fullIndonesian": "Itu sekolah yang besar. Kelas itu bersih, dan papan tulis itu besar.",
+              "words": [
+                { "arabic": "تِلْكَ", "transliteration": "Tilka", "meaning": "Itu (jauh, pr)", "grammarTag": "Isyarah Jauh" },
+                { "arabic": "مَدْرَسَةٌ", "transliteration": "madrasatun", "meaning": "sekolah", "grammarTag": "Mu'annats (ة)" },
+                { "arabic": "كَبِيرَةٌ.", "transliteration": "kabīratun", "meaning": "besar (pr)", "grammarTag": "Sifat Mu'annats" },
+                { "arabic": "الْفَصْلُ", "transliteration": "Al-fashlu", "meaning": "Kelas itu", "grammarTag": "Mubtada'" },
+                { "arabic": "نَظِيفٌ،", "transliteration": "nazhīfun", "meaning": "bersih", "grammarTag": "Khabar" },
+                { "arabic": "وَالسَّبُّورَةُ", "transliteration": "was-sabbūratu", "meaning": "dan papan tulis itu", "grammarTag": "Mubtada' Mu'annats" },
+                { "arabic": "كَبِيرَةٌ.", "transliteration": "kabīratun", "meaning": "besar (pr)", "grammarTag": "Khabar Mu'annats" }
+              ]
+            },
+            {
+              "id": "u5p2",
+              "speaker": "Narasi",
+              "fullArabic": "ذٰلِكَ الْأُسْتَاذُ مُجْتَهِدٌ، وَالْقَلَمُ وَالدَّفْتَرُ عَلَى الْمَكْتَبِ.",
+              "fullIndonesian": "Ustadz itu rajin, dan pena serta buku catatan berada di atas meja.",
+              "words": [
+                { "arabic": "ذٰلِكَ", "transliteration": "Dzālika", "meaning": "Itu (jauh, lk)", "grammarTag": "Isyarah Jauh" },
+                { "arabic": "الْأُسْتَاذُ", "transliteration": "al-ustādzu", "meaning": "ustadz", "grammarTag": "Mudzakkar" },
+                { "arabic": "مُجْتَهِدٌ،", "transliteration": "mujtahidun", "meaning": "rajin", "grammarTag": "Khabar" },
+                { "arabic": "وَالْقَلَمُ", "transliteration": "wal-qalamu", "meaning": "dan pena itu", "grammarTag": "Ma'rifah" },
+                { "arabic": "وَالدَّفْتَرُ", "transliteration": "wad-daftaru", "meaning": "dan buku catatan itu", "grammarTag": "Ma'rifah" },
+                { "arabic": "عَلَى", "transliteration": "'alā", "meaning": "di atas", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمَكْتَبِ.", "transliteration": "al-maktabi", "meaning": "meja itu", "grammarTag": "Majrur (Kasrah)" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa saja benda yang terletak di atas meja menurut bacaan?",
+            "options": [
+              { "id": "a", "label": "Pena dan buku catatan (الْقَلَمُ وَالدَّفْتَرُ)" },
+              { "id": "b", "label": "Papan tulis dan tas" },
+              { "id": "c", "label": "Tempat tidur dan bantal" },
+              { "id": "d", "label": "Foto keluarga" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "وَالْقَلَمُ وَالدَّفْتَرُ عَلَى الْمَكْتَبِ = pena dan buku catatan berada di atas meja."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u05-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat Mubtada'–Khabar berikut:",
+          "arabicPhrase": "ذٰلِكَ الْفَصْلُ نَظِيفٌ، وَتِلْكَ السَّبُّورَةُ كَبِيرَةٌ",
+          "transliteration": "Dzālikal-fashlu nazhīfun, wa tilkas-sabbūratu kabīratun",
+          "indonesianMeaning": "Kelas itu bersih, dan papan tulis itu besar",
+          "acceptableNormalized": ["ذلك الفصل نظيف", "تلك السبورة كبيرة", "الفصل نظيف"],
+          "grammarNote": "Perhatikan tasydid pada السَّبُّورَةُ (as-sabbūratu) dan bunyi 't' akhir saat berharakat."
+        }
+      ]
+    },
+    {
+      "id": "u05-n7",
+      "unitId": "u05",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 5 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الْخَامِسَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 6!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih artinya:",
+          "audioText": "تِلْكَ مَدْرَسَةٌ كَبِيرَةٌ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Itu adalah sekolah yang besar" },
+            { "id": "b", "label": "Ini adalah kelas yang kecil" },
+            { "id": "c", "label": "Pena itu berada di atas meja" },
+            { "id": "d", "label": "Ustadz berada di rumah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تِلْكَ مَدْرَسَةٌ كَبِيرَةٌ = itu adalah sekolah yang besar."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Mubtada'–Khabar",
+          "prompt": "Pilih kalimat yang benar secara gender dan struktur Mubtada'–Khabar:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "السَّبُّورَةُ كَبِيرَةٌ وَالْقَلَمُ جَدِيدٌ" },
+            { "id": "b", "label": "Opsi B", "arabic": "السَّبُّورَةُ كَبِيرٌ وَالْقَلَمُ جَدِيدَةٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "ذٰلِكَ السَّبُّورَةُ كَبِيرَةٌ" },
+            { "id": "d", "label": "Opsi D", "arabic": "تِلْكَ الْقَلَمُ جَدِيدٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "السَّبُّورَةُ كَبِيرَةٌ (pr–pr) dan الْقَلَمُ جَدِيدٌ (lk–lk)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian · Kitabah (ة vs ه)",
+          "prompt": "Manakah pasangan ejaan ة dan ه yang BENAR?",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَدْرَسَةٌ (sekolah) · اِسْمُهُ (namanya)" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَدْرَسَهٌ (sekolah) · اِسْمُةُ (namanya)" },
+            { "id": "c", "label": "Opsi C", "arabic": "مَدْرَسَهٌ (sekolah) · اِسْمُهُ (namanya)" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَدْرَسَةٌ (sekolah) · اِسْمُةُ (namanya)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَدْرَسَةٌ memakai Ta' Marbuthah (ة), sedangkan اِسْمُهُ memakai Ha' dhamir (ـه)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u05-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Pelajar (lk) itu rajin.",
+          "hideHints": true,
+          "correctTokens": ["الطَّالِبُ", "مُجْتَهِدٌ"],
+          "distractorTokens": ["مُجْتَهِدَةٌ", "طَالِبٌ", "تِلْكَ"],
+          "grammarNote": "الطَّالِبُ مُجْتَهِدٌ (Mubtada' Ma'rifah + Khabar Nakirah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u05-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «ذٰلِكَ أُسْتَاذٌ فِي الْفَصْلِ.» Apa maknanya?",
+          "arabicPrompt": "ذٰلِكَ أُسْتَاذٌ فِي الْفَصْلِ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Itu seorang guru laki-laki di dalam kelas" },
+            { "id": "b", "label": "Itu seorang guru perempuan di rumah" },
+            { "id": "c", "label": "Ini sebuah papan tulis di kelas" },
+            { "id": "d", "label": "Buku catatan itu di atas meja" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "ذٰلِكَ (itu lk) + أُسْتَاذٌ (guru lk) + فِي الْفَصْلِ (di dalam kelas)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "unitId": "u07",
+  "unitNumber": 7,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْحَيَاةُ الْيَوْمِيَّةُ",
+  "indonesianTitle": "Aktivitas Harian",
+  "guidebook": {
+    "unitId": "u07",
+    "arabicTitle": "الْحَيَاةُ الْيَوْمِيَّةُ",
+    "indonesianTitle": "Panduan Unit 7 · Aktivitas Harian",
+    "overview": "Unit 7 memperkenalkan kata kerja aktif (Fi'il Mudhari') untuk kegiatan sehari-hari sesuai pelakunya (أَنَا، أَنْتَ، أَنْتِ), keterangan waktu (صَبَاحًا، مَسَاءً), serta transisi Kitabah ke imla' mengetik kata kerja memakai Keyboard Arab Virtual.",
+    "phrases": [
+      {
+        "arabic": "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا",
+        "transliteration": "Adzhabu ilal-madrasati shabāḥan",
+        "indonesian": "Saya pergi ke sekolah di pagi hari",
+        "usage": "Awalan أَـ pada أَذْهَبُ = saya (أَنَا)"
+      },
+      {
+        "arabic": "أَقْرَأُ الْكِتَابَ مَسَاءً",
+        "transliteration": "Aqra'ul-kitāba masā'an",
+        "indonesian": "Saya membaca buku di sore/malam hari",
+        "usage": "أَقْرَأُ = saya membaca; مَسَاءً = sore/malam"
+      },
+      {
+        "arabic": "أَكْتُبُ الدَّرْسَ فِي الدَّفْتَرِ",
+        "transliteration": "Aktubud-darsa fid-daftari",
+        "indonesian": "Saya menulis pelajaran di buku catatan",
+        "usage": "أَكْتُبُ = saya menulis"
+      },
+      {
+        "arabic": "مَاذَا تَفْعَلُ صَبَاحًا؟",
+        "transliteration": "Mādzā taf'alu shabāḥan?",
+        "indonesian": "Apa yang kamu (lk) lakukan di pagi hari?",
+        "usage": "Awalan تَـ untuk kamu laki-laki (أَنْتَ)"
+      },
+      {
+        "arabic": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+        "transliteration": "Mādzā taf'alīna masā'an?",
+        "indonesian": "Apa yang kamu (pr) lakukan di sore/malam hari?",
+        "usage": "Awalan تَـ + akhiran ـِينَ untuk kamu perempuan (أَنْتِ)"
+      },
+      {
+        "arabic": "أَرْجِعُ إِلَى الْبَيْتِ ظُهْرًا",
+        "transliteration": "Arji'u ilal-baiti zhuhran",
+        "indonesian": "Saya pulang ke rumah di siang hari",
+        "usage": "ظُهْرًا = siang / waktu zuhur"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Fi'il Mudhari' (أَنَا · أَنْتَ · أَنْتِ) & Keterangan Waktu",
+      "explanation": "Fi'il Mudhari' (kata kerja sekarang/rutin) berubah awalan dan akhirannya mengikuti pelaku: أَنَا diawali أَـ (أَذْهَبُ), أَنْتَ diawali تَـ (تَذْهَبُ), dan أَنْتِ diawali تَـ serta diakhiri ـِينَ (تَذْهَبِينَ). Keterangan waktu rutin seperti صَبَاحًا (pagi hari) dan مَسَاءً (sore/malam hari) berakhiran tanwin fathah (manshub).",
+      "colLeftHeader": "أَنَا (Saya) / أَنْتَ (Kamu lk)",
+      "colRightHeader": "أَنْتِ (Kamu pr · تَـ ... ـِينَ)",
+      "rows": [
+        {
+          "label": "Pergi",
+          "masculine": "أَذْهَبُ / تَذْهَبُ",
+          "masculineMeaning": "saya pergi / kamu (lk) pergi",
+          "feminine": "تَذْهَبِينَ",
+          "feminineMeaning": "kamu (pr) pergi"
+        },
+        {
+          "label": "Membaca",
+          "masculine": "أَقْرَأُ / تَقْرَأُ",
+          "masculineMeaning": "saya baca / kamu (lk) baca",
+          "feminine": "تَقْرَئِينَ",
+          "feminineMeaning": "kamu (pr) membaca"
+        },
+        {
+          "label": "Menulis",
+          "masculine": "أَكْتُبُ / تَكْتُبُ",
+          "masculineMeaning": "saya tulis / kamu (lk) tulis",
+          "feminine": "تَكْتُبِينَ",
+          "feminineMeaning": "kamu (pr) menulis"
+        }
+      ],
+      "memoryTip": "Hafalkan kunci 3 pola: أَنَا = أَـ (Alif), أَنْتَ = تَـ (Ta'), أَنْتِ = تَـ ... ـِينَ (Ta' + īna). Contoh: أَذْهَبُ — تَذْهَبُ — تَذْهَبِينَ!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 7 (Keyboard Arab Virtual)",
+      "letters": ["أَذْهَبُ", "أَقْرَأُ", "أَكْتُبُ", "أَدْرُسُ"],
+      "joinExample": "Imla' Ketik: أَذْهَبُ · أَقْرَأُ · أَكْتُبُ",
+      "note": "Mulai Unit 7, Anda berlatih imla' mengetik fi'il mudhari' pendek langsung menggunakan Keyboard Arab on-screen!"
+    },
+    "culturalNote": "Objek (maf'ul bih) yang terkena pekerjaan fi'il mudhari' berharakat fathah di akhirnya: أَقْرَأُ الْكِتَابَ (saya membaca buku itu)."
+  },
+  "nodes": [
+    {
+      "id": "u07-n1",
+      "unitId": "u07",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Rutinitas Harian",
+      "arabicTitle": "الِاسْتِمَاعُ: حَيَاتِي الْيَوْمِيَّةُ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak percakapan Khalid & Khaulah tentang aktivitas pagi dan sore + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u07-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Rutinitas Pagi hingga Sore di Kampus",
+          "subtitle": "Perhatikan perubahan awalan Fi'il Mudhari' untuk أَنَا, أَنْتَ, dan أَنْتِ.",
+          "posterImage": "/images/unit7-yawmiyyah.jpg",
+          "durationLabel": "0:48",
+          "dialogLines": [
+            {
+              "id": "u7d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "مَاذَا تَفْعَلِينَ صَبَاحًا يَا خَوْلَةُ؟",
+              "transliteration": "Mādzā taf'alīna shabāḥan yā Khaulatu?",
+              "indonesian": "Apa yang kamu lakukan di pagi hari, wahai Khaulah?",
+              "durationSec": 4,
+              "highlightToken": "تَفْعَلِينَ"
+            },
+            {
+              "id": "u7d2",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا، وَأَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+              "transliteration": "Adzhabu ilal-madrasati shabāḥan, wa adrusul-lughatal-'arabiyyata.",
+              "indonesian": "Saya pergi ke sekolah di pagi hari, dan saya belajar Bahasa Arab.",
+              "durationSec": 5,
+              "highlightToken": "أَذْهَبُ"
+            },
+            {
+              "id": "u7d3",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "وَمَاذَا تَفْعَلُ مَسَاءً يَا خَالِدُ؟",
+              "transliteration": "Wa mādzā taf'alu masā'an yā Khālidu?",
+              "indonesian": "Dan apa yang kamu lakukan di sore/malam hari, wahai Khalid?",
+              "durationSec": 4,
+              "highlightToken": "تَفْعَلُ"
+            },
+            {
+              "id": "u7d4",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "أَقْرَأُ الْكِتَابَ وَأَكْتُبُ الدَّرْسَ مَسَاءً فِي غُرْفَتِي.",
+              "transliteration": "Aqra'ul-kitāba wa aktubud-darsa masā'an fī ghurfatī.",
+              "indonesian": "Saya membaca buku dan menulis pelajaran di malam hari di kamarku.",
+              "durationSec": 5,
+              "highlightToken": "أَقْرَأُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Kapan Khaulah pergi ke sekolah menurut dialog tadi?",
+          "arabicPrompt": "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا",
+          "audioText": "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Di pagi hari (صَبَاحًا)" },
+            { "id": "b", "label": "Di malam hari (مَسَاءً)" },
+            { "id": "c", "label": "Di siang hari (ظُهْرًا)" },
+            { "id": "d", "label": "Pada pukul satu" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صَبَاحًا berarti 'di pagi hari', sedangkan مَسَاءً berarti 'di sore/malam hari'.",
+          "weakWordRef": {
+            "id": "ww-u7-adzhabu",
+            "unitId": "u07",
+            "arabic": "أَذْهَبُ صَبَاحًا",
+            "transliteration": "Adzhabu shabāḥan",
+            "meaning": "Saya pergi di pagi hari",
+            "grammarNote": "أَذْهَبُ = saya pergi (awalan أَـ untuk أَنَا); صَبَاحًا = pagi hari.",
+            "distractorMeanings": ["Saya membaca di malam hari", "Kamu pergi ke rumah", "Saya menulis pelajaran"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa yang dilakukan Khalid di malam hari (مَسَاءً)?",
+          "audioText": "أَقْرَأُ الْكِتَابَ وَأَكْتُبُ الدَّرْسَ مَسَاءً",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Membaca buku dan menulis pelajaran" },
+            { "id": "b", "label": "Pergi ke sekolah pagi-pagi" },
+            { "id": "c", "label": "Melihat album foto keluarga" },
+            { "id": "d", "label": "Berangkat ke Kairo" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَقْرَأُ = saya membaca, أَكْتُبُ = saya menulis."
+        }
+      ]
+    },
+    {
+      "id": "u07-n2",
+      "unitId": "u07",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْأَفْعَالُ الْيَوْمِيَّةُ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kuasai kata kerja harian (أَذْهَبُ، أَقْرَأُ، أَكْتُبُ، أَدْرُسُ) dan susun kalimat RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "أَقْرَأُ",
+          "audioText": "أَقْرَأُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya membaca" },
+            { "id": "b", "label": "Saya pergi" },
+            { "id": "c", "label": "Saya pulang" },
+            { "id": "d", "label": "Saya tinggal" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَقْرَأُ berarti 'saya membaca', dari akar kata ق-ر-أ.",
+          "weakWordRef": {
+            "id": "ww-u7-aqrau",
+            "unitId": "u07",
+            "arabic": "أَقْرَأُ",
+            "transliteration": "Aqra'u",
+            "meaning": "Saya membaca",
+            "grammarNote": "Fi'il mudhari' untuk أَنَا selalu diawali أَـ: أَقْرَأُ (saya membaca).",
+            "distractorMeanings": ["Saya pergi", "Saya menulis", "Saya pulang"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u07-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat aktivitas berikut dari kanan ke kiri:",
+          "sourceSentence": "Saya pergi ke sekolah di pagi hari.",
+          "audioText": "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا",
+          "correctTokens": ["أَذْهَبُ", "إِلَى", "الْمَدْرَسَةِ", "صَبَاحًا"],
+          "distractorTokens": ["تَذْهَبُ", "مَسَاءً", "مِنْ"],
+          "grammarNote": "أَذْهَبُ (saya pergi) + إِلَى (ke) + الْمَدْرَسَةِ (kasrah) + صَبَاحًا (pagi hari)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa makna kata kerja berikut?",
+          "arabicPrompt": "أَكْتُبُ الدَّرْسَ",
+          "audioText": "أَكْتُبُ الدَّرْسَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya menulis pelajaran" },
+            { "id": "b", "label": "Saya membaca buku" },
+            { "id": "c", "label": "Saya pergi ke kelas" },
+            { "id": "d", "label": "Saya pulang ke rumah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَكْتُبُ = saya menulis, الدَّرْسَ = pelajaran (objek berfathah)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u07-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Saya membaca buku di malam hari.",
+          "audioText": "أَقْرَأُ الْكِتَابَ مَسَاءً",
+          "correctTokens": ["أَقْرَأُ", "الْكِتَابَ", "مَسَاءً"],
+          "distractorTokens": ["أَكْتُبُ", "صَبَاحًا", "تَقْرَأُ"],
+          "grammarNote": "الْكِتَابَ berfathah karena menjadi objek bacaan, dan مَسَاءً = sore/malam hari."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih arti dari أَرْجِعُ إِلَى الْبَيْتِ:",
+          "arabicPrompt": "أَرْجِعُ إِلَى الْبَيْتِ",
+          "audioText": "أَرْجِعُ إِلَى الْبَيْتِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya pulang ke rumah" },
+            { "id": "b", "label": "Saya belajar di kelas" },
+            { "id": "c", "label": "Saya pergi ke masjid" },
+            { "id": "d", "label": "Saya membaca di kamar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَرْجِعُ (saya pulang/kembali) + إِلَى (ke) + الْبَيْتِ (rumah)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u07-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun pertanyaan berikut untuk teman PEREMPUAN:",
+          "sourceSentence": "Apa yang kamu (pr) baca di malam hari?",
+          "audioText": "مَاذَا تَقْرَئِينَ مَسَاءً؟",
+          "correctTokens": ["مَاذَا", "تَقْرَئِينَ", "مَسَاءً؟"],
+          "distractorTokens": ["تَقْرَأُ", "صَبَاحًا؟", "أَقْرَأُ"],
+          "grammarNote": "Untuk lawan bicara perempuan (أَنْتِ), fi'il mudhari' memakai pola تَـ ... ـِينَ: تَقْرَئِينَ."
+        }
+      ]
+    },
+    {
+      "id": "u07-n3",
+      "unitId": "u07",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْفِعْلُ الْمُضَارِعُ",
+      "maharahLabel": "Kaidah Mikro (Sharf)",
+      "shortDescription": "Bedah konjugasi Fi'il Mudhari' (أَنَا، أَنْتَ، أَنْتِ) serta keterangan صَبَاحًا dan مَسَاءً.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u07-n3-s1",
+          "badge": "Kaidah Mikro #2 · Sharf",
+          "title": "Konjugasi Fi'il Mudhari' (أَنَا · أَنْتَ · أَنْتِ)",
+          "arabicTitle": "أَذْهَبُ · تَذْهَبُ · تَذْهَبِينَ",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u7g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِلْمُتَكَلِّمِ (أَنَا) نَبْدَأُ بِالْهَمْزَةِ: أَذْهَبُ، أَقْرَأُ، أَكْتُبُ.",
+              "transliteration": "Lil-mutakallimi (anā) nabda'u bil-hamzati: adzhabu, aqra'u, aktubu.",
+              "indonesian": "Untuk 'saya' (أَنَا) kita awali dengan hamzah أَـ: أَذْهَبُ، أَقْرَأُ، أَكْتُبُ.",
+              "durationSec": 5
+            },
+            {
+              "id": "u7g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِـ (أَنْتَ) نَبْدَأُ بِـ (تَـ): تَذْهَبُ. وَلِـ (أَنْتِ) نَزِيدُ (ـِينَ): تَذْهَبِينَ.",
+              "transliteration": "Li (anta) nabda'u bi (ta-): tadzhabu. Wa li (anti) nazīdu (-īna): tadzhabīna.",
+              "indonesian": "Untuk 'kamu lk' diawali تَـ (تَذْهَبُ), dan untuk 'kamu pr' ditambah ـِينَ (تَذْهَبِينَ).",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 7",
+          "ruleSummary": "Cukup ganti huruf awalan mudhari' sesuai subjeknya: أَـ (saya), تَـ (kamu lk), تَـ...ـِينَ (kamu pr). Keterangan waktu rutin memakai tanwin fathah: صَبَاحًا، ظُهْرًا، مَسَاءً.",
+          "colLeftHeader": "أَنَا / أَنْتَ",
+          "colRightHeader": "أَنْتِ (تَـ ... ـِينَ)",
+          "comparisons": [
+            {
+              "label": "Pergi",
+              "masculine": "أَذْهَبُ / تَذْهَبُ",
+              "masculineMeaning": "saya / kamu (lk) pergi",
+              "feminine": "تَذْهَبِينَ",
+              "feminineMeaning": "kamu (pr) pergi"
+            },
+            {
+              "label": "Menulis",
+              "masculine": "أَكْتُبُ / تَكْتُبُ",
+              "masculineMeaning": "saya / kamu (lk) tulis",
+              "feminine": "تَكْتُبِينَ",
+              "feminineMeaning": "kamu (pr) menulis"
+            },
+            {
+              "label": "Belajar",
+              "masculine": "أَدْرُسُ / تَدْرُسُ",
+              "masculineMeaning": "saya / kamu (lk) belajar",
+              "feminine": "تَدْرُسِينَ",
+              "feminineMeaning": "kamu (pr) belajar"
+            }
+          ],
+          "keyTakeaway": "Huruf أَـ di awal Fi'il Mudhari' SELALU bermakna 'saya', baik diucapkan oleh laki-laki maupun perempuan!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Bentuk Fi'il Mudhari' dari 'menulis' untuk kamu PEREMPUAN (أَنْتِ) adalah:",
+          "options": [
+            { "id": "a", "label": "Kamu (pr) menulis", "arabic": "تَكْتُبِينَ" },
+            { "id": "b", "label": "Kamu (lk) menulis", "arabic": "تَكْتُبُ" },
+            { "id": "c", "label": "Saya menulis", "arabic": "أَكْتُبُ" },
+            { "id": "d", "label": "Dia menulis", "arabic": "يَكْتُبُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Pola أَنْتِ selalu memakai awalan تَـ dan akhiran ـِينَ: تَكْتُبِينَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Apa arti keterangan waktu صَبَاحًا dan مَسَاءً?",
+          "options": [
+            { "id": "a", "label": "Di pagi hari dan di sore/malam hari" },
+            { "id": "b", "label": "Di depan dan di belakang" },
+            { "id": "c", "label": "Dari dan di dalam" },
+            { "id": "d", "label": "Kemarin dan besok" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صَبَاحًا = pagi hari, مَسَاءً = sore/malam hari."
+        }
+      ]
+    },
+    {
+      "id": "u07-n4",
+      "unitId": "u07",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Fi'il Mudhari')",
+      "shortDescription": "Latih ketepatan konjugasi أَنَا / أَنْتَ / أَنْتِ dalam 4 konteks nyata.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Lengkapi pertanyaan kepada Khalid (laki-laki): «مَتَى _____ إِلَى الْمَدْرَسَةِ يَا خَالِدُ؟»",
+          "options": [
+            { "id": "a", "label": "kamu (lk) pergi", "arabic": "تَذْهَبُ" },
+            { "id": "b", "label": "kamu (pr) pergi", "arabic": "تَذْهَبِينَ" },
+            { "id": "c", "label": "saya pergi", "arabic": "أَذْهَبُ" },
+            { "id": "d", "label": "saya baca", "arabic": "أَقْرَأُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Karena menyapa Khalid (أَنْتَ), gunakan تَذْهَبُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Lengkapi pertanyaan kepada Khaulah (perempuan): «هَلْ _____ اللُّغَةَ الْعَرَبِيَّةَ مَسَاءً يَا خَوْلَةُ؟»",
+          "options": [
+            { "id": "a", "label": "kamu (pr) belajar", "arabic": "تَدْرُسِينَ" },
+            { "id": "b", "label": "kamu (lk) belajar", "arabic": "تَدْرُسُ" },
+            { "id": "c", "label": "saya belajar", "arabic": "أَدْرُسُ" },
+            { "id": "d", "label": "di pagi hari", "arabic": "صَبَاحًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Menyapa Khaulah (أَنْتِ) memakai pola تَـ ... ـِينَ → تَدْرُسِينَ.",
+          "weakWordRef": {
+            "id": "ww-u7-tadrusina",
+            "unitId": "u07",
+            "arabic": "تَدْرُسِينَ",
+            "transliteration": "Tadrusīna",
+            "meaning": "Kamu (perempuan) belajar",
+            "grammarNote": "Akhiran ـِينَ menandakan kata kerja mudhari' untuk kamu perempuan (أَنْتِ).",
+            "distractorMeanings": ["Kamu (laki-laki) belajar", "Saya belajar", "Saya menulis"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Khaulah menjawab tentang dirinya sendiri ('Saya membaca buku'). Kata kerja yang ia pakai adalah:",
+          "options": [
+            { "id": "a", "label": "Saya membaca", "arabic": "أَقْرَأُ" },
+            { "id": "b", "label": "Kamu (pr) membaca", "arabic": "تَقْرَئِينَ" },
+            { "id": "c", "label": "Kamu (lk) membaca", "arabic": "تَقْرَأُ" },
+            { "id": "d", "label": "Menulis", "arabic": "أَكْتُبُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Untuk 'saya' (أَنَا), baik laki-laki maupun perempuan memakai awalan أَـ (أَقْرَأُ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u07-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Saya belajar Bahasa Arab di pagi hari.",
+          "audioText": "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ صَبَاحًا",
+          "correctTokens": ["أَدْرُسُ", "اللُّغَةَ", "الْعَرَبِيَّةَ", "صَبَاحًا"],
+          "distractorTokens": ["تَدْرُسُ", "مَسَاءً", "تَدْرُسِينَ"],
+          "grammarNote": "أَدْرُسُ (saya belajar) + اللُّغَةَ الْعَرَبِيَّةَ (Bahasa Arab) + صَبَاحًا (pagi hari)."
+        }
+      ]
+    },
+    {
+      "id": "u07-n5",
+      "unitId": "u07",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · Imla' Fi'il",
+      "arabicTitle": "الْإِمْلَاءُ: أَذْهَبُ · أَقْرَأُ · أَكْتُبُ",
+      "maharahLabel": "Kitabah (Imla' Keyboard)",
+      "shortDescription": "Ketik fi'il mudhari' pendek (أَذْهَبُ، أَقْرَأُ، أَكْتُبُ، أَدْرُسُ) memakai Keyboard Arab Virtual.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u07-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Imla' Keyboard · 1/4",
+          "prompt": "Dengarkan audio lalu ketik kata kerja 'saya pergi' dengan Keyboard Arab Virtual:",
+          "audioText": "أَذْهَبُ",
+          "indonesianHint": "Saya pergi (harakat opsional — sistem toleran harakat)",
+          "expectedArabic": "أَذْهَبُ",
+          "acceptableAnswers": ["اذهب", "أذهب", "أَذْهَبُ"],
+          "grammarNote": "Ejaan berharakat penuh: أَذْهَبُ (أَ + ذْ + هَ + بُ). Perhatikan huruf ذ (bertitik) dan ه (simpul)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u07-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Imla' Keyboard · 2/4",
+          "prompt": "Dengarkan audio lalu ketik kata kerja 'saya membaca':",
+          "audioText": "أَقْرَأُ",
+          "indonesianHint": "Saya membaca (harakat opsional)",
+          "expectedArabic": "أَقْرَأُ",
+          "acceptableAnswers": ["اقرا", "أقرأ", "أَقْرَأُ", "اقرأ"],
+          "grammarNote": "Ejaan berharakat penuh: أَقْرَأُ (أَ + قْ + رَ + أُ). Di akhir kata, hamzah duduk di atas alif (أ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u07-n5-s3",
+          "maharah": "kitabah",
+          "badge": "Imla' Keyboard · 3/4",
+          "prompt": "Dengarkan audio lalu ketik kata kerja 'saya menulis':",
+          "audioText": "أَكْتُبُ",
+          "indonesianHint": "Saya menulis (harakat opsional)",
+          "expectedArabic": "أَكْتُبُ",
+          "acceptableAnswers": ["اكتب", "أكتب", "أَكْتُبُ"],
+          "grammarNote": "Ejaan berharakat penuh: أَكْتُبُ (أَ + كْ + تُ + بُ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u07-n5-s4",
+          "maharah": "kitabah",
+          "badge": "Imla' Keyboard · 4/4",
+          "prompt": "Dengarkan audio lalu ketik kata kerja 'saya belajar':",
+          "audioText": "أَدْرُسُ",
+          "indonesianHint": "Saya belajar (harakat opsional)",
+          "expectedArabic": "أَدْرُسُ",
+          "acceptableAnswers": ["ادرس", "أدرس", "أَدْرُسُ"],
+          "grammarNote": "Ejaan berharakat penuh: أَدْرُسُ (أَ + دْ + رُ + سُ). Huruf أ، د، ر semuanya terpisah ke kiri!"
+        }
+      ]
+    },
+    {
+      "id": "u07-n6",
+      "unitId": "u07",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca cerita seharian bersama Khalid (klik tiap kata) + tantangan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u07-n6-s1",
+          "title": "Seharian Bersama Khalid",
+          "arabicTitle": "يَوْمِيَّاتُ خَالِدٍ",
+          "posterImage": "/images/unit7-yawmiyyah.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, transliterasi, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u7p1",
+              "speaker": "Khālid",
+              "fullArabic": "أَنَا أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا.",
+              "fullIndonesian": "Saya pergi ke sekolah pada pukul tujuh pagi.",
+              "words": [
+                { "arabic": "أَنَا", "transliteration": "Anā", "meaning": "Saya", "grammarTag": "Dhamir" },
+                { "arabic": "أَذْهَبُ", "transliteration": "adzhabu", "meaning": "pergi", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "ke", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمَدْرَسَةِ", "transliteration": "al-madrasati", "meaning": "sekolah", "grammarTag": "Majrur" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "pada", "grammarTag": "Huruf Jarr" },
+                { "arabic": "السَّاعَةِ", "transliteration": "as-sā'ati", "meaning": "pukul", "grammarTag": "Majrur" },
+                { "arabic": "السَّابِعَةِ", "transliteration": "as-sābi'ati", "meaning": "tujuh (07:00)", "grammarTag": "Majrur" },
+                { "arabic": "صَبَاحًا.", "transliteration": "shabāḥan", "meaning": "pagi hari", "grammarTag": "Zharaf Zaman" }
+              ]
+            },
+            {
+              "id": "u7p2",
+              "speaker": "Khālid",
+              "fullArabic": "أَدْرُسُ فِي الْفَصْلِ، ثُمَّ أَرْجِعُ إِلَى الْبَيْتِ ظُهْرًا. وَفِي الْمَسَاءِ أَقْرَأُ الْكِتَابَ وَأَكْتُبُ الدَّرْسَ.",
+              "fullIndonesian": "Saya belajar di kelas, kemudian pulang ke rumah siang hari. Di malam hari saya membaca buku dan menulis pelajaran.",
+              "words": [
+                { "arabic": "أَدْرُسُ", "transliteration": "Adrusu", "meaning": "Saya belajar", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di dalam", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْفَصْلِ،", "transliteration": "al-fashli", "meaning": "kelas", "grammarTag": "Majrur" },
+                { "arabic": "ثُمَّ", "transliteration": "tsumma", "meaning": "kemudian", "grammarTag": "Huruf Athaf" },
+                { "arabic": "أَرْجِعُ", "transliteration": "arji'u", "meaning": "saya pulang", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "إِلَى", "transliteration": "ilā", "meaning": "ke", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْبَيْتِ", "transliteration": "al-baiti", "meaning": "rumah", "grammarTag": "Majrur" },
+                { "arabic": "ظُهْرًا.", "transliteration": "zhuhran", "meaning": "siang hari", "grammarTag": "Zharaf Zaman" },
+                { "arabic": "وَفِي", "transliteration": "wa fī", "meaning": "dan pada", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمَسَاءِ", "transliteration": "al-masā'i", "meaning": "sore/malam", "grammarTag": "Majrur" },
+                { "arabic": "أَقْرَأُ", "transliteration": "aqra'u", "meaning": "saya membaca", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الْكِتَابَ", "transliteration": "al-kitāba", "meaning": "buku itu", "grammarTag": "Objek (Fathah)" },
+                { "arabic": "وَأَكْتُبُ", "transliteration": "wa aktubu", "meaning": "dan saya menulis", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الدَّرْسَ.", "transliteration": "ad-darsa", "meaning": "pelajaran itu", "grammarTag": "Objek (Fathah)" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Kapan Khalid pulang ke rumah menurut bacaan di atas?",
+            "options": [
+              { "id": "a", "label": "Siang hari (ظُهْرًا)" },
+              { "id": "b", "label": "Pagi hari (صَبَاحًا)" },
+              { "id": "c", "label": "Malam hari (مَسَاءً)" },
+              { "id": "d", "label": "Pukul tujuh pagi" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "ثُمَّ أَرْجِعُ إِلَى الْبَيْتِ ظُهْرًا = kemudian saya pulang ke rumah pada siang hari."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u07-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat aktivitas harian berikut:",
+          "arabicPhrase": "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا، وَأَقْرَأُ الْكِتَابَ مَسَاءً",
+          "transliteration": "Adzhabu ilal-madrasati shabāḥan, wa aqra'ul-kitāba masā'an",
+          "indonesianMeaning": "Saya pergi ke sekolah pagi hari, dan membaca buku malam hari",
+          "acceptableNormalized": ["اذهب الى المدرسة صباحا", "اقرا الكتاب مساء", "اذهب الى المدرسة", "اقرا الكتاب"],
+          "grammarNote": "Perhatikan harakat fathah pada objek الْكِتَابَ dan tanwin fathah pada صَبَاحًا / مَسَاءً."
+        }
+      ]
+    },
+    {
+      "id": "u07-n7",
+      "unitId": "u07",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 7 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ السَّابِعَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Buka Checkpoint 1",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Checkpoint 1!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih maknanya:",
+          "audioText": "أَقْرَأُ الْكِتَابَ مَسَاءً",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Saya membaca buku di malam hari" },
+            { "id": "b", "label": "Saya pergi ke sekolah di pagi hari" },
+            { "id": "c", "label": "Saya pulang ke rumah di siang hari" },
+            { "id": "d", "label": "Kamu menulis di papan tulis" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَقْرَأُ (saya membaca) + الْكِتَابَ (buku) + مَسَاءً (sore/malam)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Fi'il Mudhari'",
+          "prompt": "Pilih kalimat yang benar saat bertanya kepada Khaulah (perempuan):",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَتَى تَذْهَبِينَ إِلَى الْمَدْرَسَةِ يَا خَوْلَةُ؟" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ يَا خَوْلَةُ؟" },
+            { "id": "c", "label": "Opsi C", "arabic": "مَتَى أَذْهَبُ إِلَى الْمَدْرَسَةِ يَا خَوْلَةُ؟" },
+            { "id": "d", "label": "Opsi D", "arabic": "كَمْ تَذْهَبِينَ إِلَى الْمَدْرَسَةِ؟" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Untuk Khaulah (أَنْتِ), fi'il mudhari' memakai pola تَذْهَبِينَ."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u07-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian · Kitabah Imla' (Tanpa Hint)",
+          "prompt": "Dengarkan audio lalu ketik fi'il mudhari' tersebut dengan Keyboard Arab Virtual:",
+          "audioText": "أَذْهَبُ",
+          "hideHints": true,
+          "expectedArabic": "أَذْهَبُ",
+          "acceptableAnswers": ["اذهب", "أذهب", "أَذْهَبُ"],
+          "grammarNote": "Penulisan berharakat lengkap: أَذْهَبُ (saya pergi)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u07-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Saya menulis pelajaran di pagi hari.",
+          "hideHints": true,
+          "correctTokens": ["أَكْتُبُ", "الدَّرْسَ", "صَبَاحًا"],
+          "distractorTokens": ["تَكْتُبُ", "مَسَاءً", "أَقْرَأُ"],
+          "grammarNote": "أَكْتُبُ الدَّرْسَ صَبَاحًا (saya menulis pelajaran di pagi hari)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u07-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «أَرْجِعُ إِلَى الْبَيْتِ ظُهْرًا وَأَدْرُسُ مَسَاءً.» Pernyataan yang BENAR adalah:",
+          "arabicPrompt": "أَرْجِعُ إِلَى الْبَيْتِ ظُهْرًا وَأَدْرُسُ مَسَاءً.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Pembicara pulang ke rumah siang hari dan belajar malam hari" },
+            { "id": "b", "label": "Pembicara pergi ke sekolah malam hari" },
+            { "id": "c", "label": "Pembicara belajar hanya di pagi hari" },
+            { "id": "d", "label": "Pembicara tinggal di sekolah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَرْجِعُ = saya pulang, ظُهْرًا = siang, أَدْرُسُ = saya belajar, مَسَاءً = sore/malam."
+        }
+      ]
+    }
+  ]
+}

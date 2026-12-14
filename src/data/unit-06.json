@@ -1,0 +1,832 @@
+{
+  "unitId": "u06",
+  "unitNumber": 6,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْأَعْدَادُ وَالْوَقْتُ",
+  "indonesianTitle": "Angka 1–10 & Jam",
+  "guidebook": {
+    "unitId": "u06",
+    "arabicTitle": "الْأَعْدَادُ وَالْوَقْتُ",
+    "indonesianTitle": "Panduan Unit 6 · Angka 1–10 & Jam",
+    "overview": "Unit 6 membekali Anda penguasaan angka Arab ١–١٠, penyebutan jam dengan bilangan bertingkat (السَّاعَةُ الْوَاحِدَةُ dst.), serta penggunaan kata tanya كَمْ (berapa) dan مَتَى (kapan).",
+    "phrases": [
+      {
+        "arabic": "١ وَاحِدٌ · ٢ اِثْنَانِ · ٣ ثَلَاثَةٌ · ٤ أَرْبَعَةٌ · ٥ خَمْسَةٌ",
+        "transliteration": "Wāḥidun · Itsnāni · Tsalātsatun · Arba'atun · Khamsatun",
+        "indonesian": "Angka 1, 2, 3, 4, 5",
+        "usage": "Bilangan dasar 1–5"
+      },
+      {
+        "arabic": "٦ سِتَّةٌ · ٧ سَبْعَةٌ · ٨ ثَمَانِيَةٌ · ٩ تِسْعَةٌ · ١٠ عَشَرَةٌ",
+        "transliteration": "Sittatun · Sab'atun · Tsamāniyatun · Tis'atun · 'Asyaratun",
+        "indonesian": "Angka 6, 7, 8, 9, 10",
+        "usage": "Bilangan dasar 6–10"
+      },
+      {
+        "arabic": "كَمِ السَّاعَةُ الْآنَ؟",
+        "transliteration": "Kamis-sā'atul-āna?",
+        "indonesian": "Pukul berapa sekarang?",
+        "usage": "كَمْ = berapa; السَّاعَةُ = jam/pukul"
+      },
+      {
+        "arabic": "السَّاعَةُ الْوَاحِدَةُ",
+        "transliteration": "As-sā'atul-wāḥidatu",
+        "indonesian": "Pukul satu (01:00)",
+        "usage": "Menggunakan bilangan bertingkat mu'annats"
+      },
+      {
+        "arabic": "السَّاعَةُ السَّابِعَةُ صَبَاحًا",
+        "transliteration": "As-sā'atus-sābi'atu shabāḥan",
+        "indonesian": "Pukul tujuh pagi (07:00)",
+        "usage": "صَبَاحًا = pagi hari"
+      },
+      {
+        "arabic": "مَتَى يَبْدَأُ الدَّرْسُ؟",
+        "transliteration": "Matā yabda'ud-darsu?",
+        "indonesian": "Kapan pelajaran dimulai?",
+        "usage": "مَتَى = kapan (menanyakan waktu)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Penyebutan Jam & Kata Tanya كَمْ / مَتَى",
+      "explanation": "Karena kata السَّاعَةُ (jam) bersifat mu'annats (berakhiran ة), maka penyebutan pukul memakai bilangan bertingkat mu'annats berpola الْفَاعِلَةُ (الْوَاحِدَةُ، الثَّانِيَةُ، الثَّالِثَةُ، الرَّابِعَةُ، الْخَامِسَةُ، السَّادِسَةُ، السَّابِعَةُ، الثَّامِنَةُ...). Gunakan كَمْ untuk menanyakan jumlah/jam dan مَتَى untuk menanyakan kapan suatu acara berlangsung.",
+      "colLeftHeader": "Bilangan Dasar",
+      "colRightHeader": "Penyebutan Jam (السَّاعَةُ...)",
+      "rows": [
+        {
+          "label": "1 (١)",
+          "masculine": "وَاحِدٌ",
+          "masculineMeaning": "satu",
+          "feminine": "السَّاعَةُ الْوَاحِدَةُ",
+          "feminineMeaning": "pukul satu"
+        },
+        {
+          "label": "3 (٣)",
+          "masculine": "ثَلَاثَةٌ",
+          "masculineMeaning": "tiga",
+          "feminine": "السَّاعَةُ الثَّالِثَةُ",
+          "feminineMeaning": "pukul tiga"
+        },
+        {
+          "label": "7 (٧)",
+          "masculine": "سَبْعَةٌ",
+          "masculineMeaning": "tujuh",
+          "feminine": "السَّاعَةُ السَّابِعَةُ",
+          "feminineMeaning": "pukul tujuh"
+        },
+        {
+          "label": "8 (٨)",
+          "masculine": "ثَمَانِيَةٌ",
+          "masculineMeaning": "delapan",
+          "feminine": "السَّاعَةُ الثَّامِنَةُ",
+          "feminineMeaning": "pukul delapan"
+        }
+      ],
+      "memoryTip": "Bedakan كَمْ (berapa: كَمِ السَّاعَةُ؟) dengan مَتَى (kapan: مَتَى الدَّرْسُ؟). Untuk menyebutkan jam kegiatan, tambahkan فِي: فِي السَّاعَةِ السَّابِعَةِ (pada pukul tujuh)."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 6",
+      "letters": ["١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩", "١٠"],
+      "joinExample": "السَّاعَةُ الْوَاحِدَةُ (Pukul 01:00)",
+      "note": "Meskipun huruf Arab ditulis kanan-ke-kiri, angka majemuk seperti ١٠ (10) ditulis kiri-ke-kanan: ١ diikuti ٠."
+    },
+    "culturalNote": "Ingat cara cepat membedakan angka ٧ (tujuh, terbuka ke atas seperti huruf V) dan ٨ (delapan, terbuka ke bawah seperti puncak gunung)."
+  },
+  "nodes": [
+    {
+      "id": "u06-n1",
+      "unitId": "u06",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Cek Jadwal Jam",
+      "arabicTitle": "الِاسْتِمَاعُ: كَمِ السَّاعَةُ الْآنَ؟",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak dialog menanyakan pukul berapa dan jadwal pelajaran + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u06-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Mengecek Jam Sebelum Masuk Kelas",
+          "subtitle": "Perhatikan penggunaan كَمْ (berapa), مَتَى (kapan), dan penyebutan jam dalam Fusha.",
+          "posterImage": "/images/unit6-waqt.jpg",
+          "durationLabel": "0:44",
+          "dialogLines": [
+            {
+              "id": "u6d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "صَبَاحُ الْخَيْرِ يَا أَحْمَدُ! كَمِ السَّاعَةُ الْآنَ؟",
+              "transliteration": "Shabāḥul-khair yā Aḥmadu! Kamis-sā'atul-āna?",
+              "indonesian": "Selamat pagi Ahmad! Pukul berapa sekarang?",
+              "durationSec": 4,
+              "highlightToken": "كَمِ السَّاعَةُ"
+            },
+            {
+              "id": "u6d2",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "السَّاعَةُ الْآنَ السَّابِعَةُ صَبَاحًا.",
+              "transliteration": "As-sā'atul-ānas-sābi'atu shabāḥan.",
+              "indonesian": "Sekarang pukul tujuh pagi.",
+              "durationSec": 4,
+              "highlightToken": "السَّابِعَةُ"
+            },
+            {
+              "id": "u6d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "مَتَى يَبْدَأُ دَرْسُ اللُّغَةِ الْعَرَبِيَّةِ؟",
+              "transliteration": "Matā yabda'u darsul-lughatil-'arabiyyati?",
+              "indonesian": "Kapan pelajaran Bahasa Arab dimulai?",
+              "durationSec": 5,
+              "highlightToken": "مَتَى"
+            },
+            {
+              "id": "u6d4",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "يَبْدَأُ الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ. عِنْدَنَا ثَلَاثَةُ كُتُبٍ الْيَوْمَ.",
+              "transliteration": "Yabda'ud-darsu fis-sā'atits-tsāminati. 'Indanā tsalātsatu kutubinil-yauma.",
+              "indonesian": "Pelajaran dimulai pada pukul delapan. Kita punya tiga buku hari ini.",
+              "durationSec": 6
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Pukul berapakah pelajaran Bahasa Arab dimulai menurut Ahmad?",
+          "arabicPrompt": "فِي السَّاعَةِ الثَّامِنَةِ",
+          "audioText": "فِي السَّاعَةِ الثَّامِنَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Pukul 08:00 (الثَّامِنَةِ)" },
+            { "id": "b", "label": "Pukul 07:00 (السَّابِعَةِ)" },
+            { "id": "c", "label": "Pukul 03:00 (الثَّالِثَةِ)" },
+            { "id": "d", "label": "Pukul 01:00 (الْوَاحِدَةِ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الثَّامِنَةُ berarti kedelapan (pukul 08:00), sedangkan السَّابِعَةُ pukul 07:00.",
+          "weakWordRef": {
+            "id": "ww-u6-tsaminah",
+            "unitId": "u06",
+            "arabic": "السَّاعَةُ الثَّامِنَةُ",
+            "transliteration": "As-sā'atuts-tsāminatu",
+            "meaning": "Pukul delapan (08:00)",
+            "grammarNote": "Dari bilangan ثَمَانِيَةٌ (8) dibentuk menjadi bilangan bertingkat الثَّامِنَةُ.",
+            "distractorMeanings": ["Pukul tujuh (07:00)", "Pukul tiga (03:00)", "Pukul sepuluh (10:00)"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Kata tanya mana yang berarti 'Kapan'?",
+          "audioText": "مَتَى يَبْدَأُ الدَّرْسُ؟",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kapan", "arabic": "مَتَى" },
+            { "id": "b", "label": "Berapa", "arabic": "كَمْ" },
+            { "id": "c", "label": "Siapa", "arabic": "مَنْ" },
+            { "id": "d", "label": "Di mana", "arabic": "أَيْنَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَتَى menanyakan waktu ('kapan'), sedangkan كَمْ menanyakan jumlah atau jam ('berapa')."
+        }
+      ]
+    },
+    {
+      "id": "u06-n2",
+      "unitId": "u06",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْأَعْدَادُ وَالسَّاعَةُ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih angka 1–10 dan ungkapan jam (audio 1x & 0.75x) lalu susun kalimat RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Angka · 1/6",
+          "prompt": "Dengarkan audio lalu pilih angka yang sesuai:",
+          "arabicPrompt": "خَمْسَةٌ",
+          "audioText": "خَمْسَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "5 (٥)" },
+            { "id": "b", "label": "4 (٤)" },
+            { "id": "c", "label": "6 (٦)" },
+            { "id": "d", "label": "9 (٩)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "خَمْسَةٌ adalah angka 5 (٥)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u06-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun pertanyaan berikut dari kanan ke kiri:",
+          "sourceSentence": "Pukul berapa sekarang?",
+          "audioText": "كَمِ السَّاعَةُ الْآنَ؟",
+          "correctTokens": ["كَمِ", "السَّاعَةُ", "الْآنَ؟"],
+          "distractorTokens": ["مَتَى", "صَبَاحًا", "ثَلَاثَةٌ"],
+          "grammarNote": "كَمِ السَّاعَةُ الْآنَ؟ — mim pada كَمْ dikasrahkan saat bertemu ال agar lancar dibaca."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Angka · 3/6",
+          "prompt": "Pilih angka Arab yang cocok untuk audio berikut:",
+          "arabicPrompt": "سَبْعَةٌ · ثَمَانِيَةٌ",
+          "audioText": "سَبْعَةٌ، ثَمَانِيَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "7 dan 8 (٧ · ٨)" },
+            { "id": "b", "label": "6 dan 9 (٦ · ٩)" },
+            { "id": "c", "label": "3 dan 4 (٣ · ٤)" },
+            { "id": "d", "label": "2 dan 10 (٢ · ١٠)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَبْعَةٌ = ٧ (7), dan ثَمَانِيَةٌ = ٨ (8).",
+          "weakWordRef": {
+            "id": "ww-u6-sabah-tsamaniyah",
+            "unitId": "u06",
+            "arabic": "٧ سَبْعَةٌ · ٨ ثَمَانِيَةٌ",
+            "transliteration": "Sab'atun (7) · Tsamāniyatun (8)",
+            "meaning": "Angka 7 dan 8",
+            "grammarNote": "٧ terbuka ke atas (tujuh), ٨ terbuka ke bawah (delapan).",
+            "distractorMeanings": ["Angka 5 dan 6", "Angka 3 dan 4", "Angka 9 dan 10"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u06-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun ungkapan jam berikut dalam Bahasa Arab:",
+          "sourceSentence": "Sekarang pukul tujuh pagi.",
+          "audioText": "السَّاعَةُ الْآنَ السَّابِعَةُ صَبَاحًا",
+          "correctTokens": ["السَّاعَةُ", "الْآنَ", "السَّابِعَةُ", "صَبَاحًا"],
+          "distractorTokens": ["الثَّامِنَةُ", "مَسَاءً", "كَمِ"],
+          "grammarNote": "السَّاعَةُ الْآنَ + السَّابِعَةُ (pukul 7) + صَبَاحًا (pagi)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Angka · 5/6",
+          "prompt": "Apa arti dari عَشَرَةٌ (١٠)?",
+          "arabicPrompt": "عَشَرَةٌ",
+          "audioText": "عَشَرَةٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sepuluh (10)" },
+            { "id": "b", "label": "Sembilan (9)" },
+            { "id": "c", "label": "Enam (6)" },
+            { "id": "d", "label": "Satu (1)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "عَشَرَةٌ (١٠) = sepuluh, تِسْعَةٌ (٩) = sembilan."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u06-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun pertanyaan jadwal berikut:",
+          "sourceSentence": "Kapan pelajaran dimulai?",
+          "audioText": "مَتَى يَبْدَأُ الدَّرْسُ؟",
+          "correctTokens": ["مَتَى", "يَبْدَأُ", "الدَّرْسُ؟"],
+          "distractorTokens": ["كَمْ", "السَّاعَةُ", "الْبَيْتُ"],
+          "grammarNote": "مَتَى (kapan) + يَبْدَأُ (dimulai) + الدَّرْسُ (pelajaran itu)."
+        }
+      ]
+    },
+    {
+      "id": "u06-n3",
+      "unitId": "u06",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْأَعْدَادُ وَكَمْ وَمَتَى",
+      "maharahLabel": "Kaidah Mikro (Nahwu)",
+      "shortDescription": "Bedah bilangan 1–10, format penyebutan jam, serta perbedaan كَمْ vs مَتَى.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u06-n3-s1",
+          "badge": "Kaidah Mikro #2 · Nahwu",
+          "title": "Bilangan 1–10, Format Jam & كَمْ / مَتَى",
+          "arabicTitle": "كَمِ السَّاعَةُ؟ · مَتَى الدَّرْسُ؟",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u6g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِلْوَقْتِ نَقُولُ: السَّاعَةُ الْوَاحِدَةُ، الثَّانِيَةُ، الثَّالِثَةُ، الرَّابِعَةُ.",
+              "transliteration": "Lil-waqti naqūlu: as-sā'atul-wāḥidatu, ats-tsāniyatu, ats-tsālitsatu, ar-rābi'atu.",
+              "indonesian": "Untuk waktu kita sebutkan: pukul satu, kedua, ketiga, keempat (mu'annats).",
+              "durationSec": 5
+            },
+            {
+              "id": "u6g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "نَسْأَلُ عَنِ الْعَدَدِ بِـ (كَمْ)، وَعَنِ الزَّمَانِ بِـ (مَتَى).",
+              "transliteration": "Nas'alu 'anil-'adadi bi (kam), wa 'aniz-zamāni bi (matā).",
+              "indonesian": "Kita bertanya jumlah/jam dengan كَمْ, dan menanyakan waktu acara dengan مَتَى.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 6",
+          "ruleSummary": "Gunakan bilangan bertingkat mu'annats (الْوَاحِدَةُ s.d. الْعَاشِرَةُ) setelah السَّاعَةُ. Gunakan كَمْ untuk 'berapa' dan مَتَى untuk 'kapan'.",
+          "colLeftHeader": "Bilangan Dasar (١–١٠)",
+          "colRightHeader": "Format Jam (السَّاعَةُ)",
+          "comparisons": [
+            {
+              "label": "1 / Pukul 1",
+              "masculine": "١ وَاحِدٌ",
+              "masculineMeaning": "satu",
+              "feminine": "السَّاعَةُ الْوَاحِدَةُ",
+              "feminineMeaning": "pukul 01:00"
+            },
+            {
+              "label": "3 / Pukul 3",
+              "masculine": "٣ ثَلَاثَةٌ",
+              "masculineMeaning": "tiga",
+              "feminine": "السَّاعَةُ الثَّالِثَةُ",
+              "feminineMeaning": "pukul 03:00"
+            },
+            {
+              "label": "7 / Pukul 7",
+              "masculine": "٧ سَبْعَةٌ",
+              "masculineMeaning": "tujuh",
+              "feminine": "السَّاعَةُ السَّابِعَةُ",
+              "feminineMeaning": "pukul 07:00"
+            }
+          ],
+          "keyTakeaway": "كَمِ السَّاعَةُ الْآنَ؟ menanyakan jam saat ini; مَتَى يَبْدَأُ الدَّرْسُ؟ menanyakan kapan suatu kegiatan dimulai."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Bagaimana cara menyebutkan 'Pukul tiga (03:00)' yang benar?",
+          "options": [
+            { "id": "a", "label": "Bilangan bertingkat mu'annats", "arabic": "السَّاعَةُ الثَّالِثَةُ" },
+            { "id": "b", "label": "Bilangan dasar", "arabic": "السَّاعَةُ ثَلَاثَةٌ" },
+            { "id": "c", "label": "Mudzakkar", "arabic": "السَّاعَةُ الثَّالِثُ" },
+            { "id": "d", "label": "Tanpa الْـ", "arabic": "سَاعَةٌ ثَلَاثٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Jam selalu memakai pola bertingkat mu'annats ber-الْـ: السَّاعَةُ الثَّالِثَةُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Kata tanya yang tepat untuk melengkapi «_____ كِتَابًا عَلَى الْمَكْتَبِ؟» (Berapa buku di atas meja?):",
+          "options": [
+            { "id": "a", "label": "Berapa", "arabic": "كَمْ" },
+            { "id": "b", "label": "Kapan", "arabic": "مَتَى" },
+            { "id": "c", "label": "Siapa", "arabic": "مَنْ" },
+            { "id": "d", "label": "Bagaimana", "arabic": "كَيْفَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كَمْ (berapa) diikuti kata benda tunggal bertanwin fathah: كَمْ كِتَابًا؟."
+        }
+      ]
+    },
+    {
+      "id": "u06-n4",
+      "unitId": "u06",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Bilangan & Waktu)",
+      "shortDescription": "Latih ketepatan angka ١–١٠, jam, dan كَمْ / مَتَى dalam 4 soal.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Urutkan angka Arab ٦ ، ٧ ، ٨ ، ٩ ke angka Latin:",
+          "options": [
+            { "id": "a", "label": "6, 7, 8, 9" },
+            { "id": "b", "label": "2, 7, 8, 9" },
+            { "id": "c", "label": "6, 8, 7, 9" },
+            { "id": "d", "label": "4, 7, 8, 5" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "٦ = 6, ٧ = 7 (buka atas), ٨ = 8 (buka bawah), ٩ = 9."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Pilih pasangan tanya-jawab yang tepat untuk waktu dimulainya kelas:",
+          "options": [
+            { "id": "a", "label": "Opsi 1", "arabic": "مَتَى الدَّرْسُ؟ فِي السَّاعَةِ التَّاسِعَةِ" },
+            { "id": "b", "label": "Opsi 2", "arabic": "مَنْ الدَّرْسُ؟ فِي السَّاعَةِ التَّاسِعَةِ" },
+            { "id": "c", "label": "Opsi 3", "arabic": "مَتَى الدَّرْسُ؟ نَعَمْ أَنَا إِنْدُونِيسِيٌّ" },
+            { "id": "d", "label": "Opsi 4", "arabic": "كَمْ الدَّرْسُ؟ فِي الْمَطْبَخِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَتَى menanyakan waktu ('kapan'), dijawab dengan فِي السَّاعَةِ التَّاسِعَةِ (pada pukul sembilan)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Setelah huruf jarr فِي pada «فِي السَّاعَةِ _____», harakat akhirnya adalah kasrah. Pilih yang tepat:",
+          "options": [
+            { "id": "a", "label": "Pukul 05:00 (kasrah)", "arabic": "الْخَامِسَةِ" },
+            { "id": "b", "label": "Dammah", "arabic": "الْخَامِسَةُ" },
+            { "id": "c", "label": "Fathah", "arabic": "الْخَامِسَةَ" },
+            { "id": "d", "label": "Bilangan dasar", "arabic": "خَمْسَةٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Karena السَّاعَةِ berharakat kasrah (setelah فِي), sifat jamnya ikut kasrah: فِي السَّاعَةِ الْخَامِسَةِ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u06-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Pelajaran itu pada pukul delapan.",
+          "audioText": "الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ",
+          "correctTokens": ["الدَّرْسُ", "فِي", "السَّاعَةِ", "الثَّامِنَةِ"],
+          "distractorTokens": ["الثَّامِنَةُ", "كَمْ", "مَتَى"],
+          "grammarNote": "فِي السَّاعَةِ الثَّامِنَةِ memakai kasrah pada kedua kata setelah فِي."
+        }
+      ]
+    },
+    {
+      "id": "u06-n5",
+      "unitId": "u06",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · Angka ١–١٠",
+      "arabicTitle": "مَهَارَةُ الْكِتَابَةِ: ١–١٠ وَالسَّاعَةُ",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Tracing angka Arab ١–١٠ pada papan kanvas + salin frasa jam berharakat.",
+      "xpReward": 35,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s1",
+          "letterId": "num-1",
+          "prompt": "Tebalkan angka Arab ١ (1 — وَاحِدٌ):",
+          "arabicChar": "١",
+          "name": "Angka ١ (Satu · وَاحِدٌ)",
+          "soundHint": "wāḥidun (1)",
+          "strokeGuide": "Tarik satu garis lurus vertikal dari atas ke garis dasar.",
+          "isNumeral": true,
+          "numeralValue": 1,
+          "forms": { "isolated": "١", "initial": "١", "medial": "١", "final": "١" },
+          "exampleWord": { "arabic": "وَاحِدٌ", "transliteration": "wāḥidun", "meaning": "satu (1)" },
+          "grammarNote": "Angka ١ berbentuk garis lurus tunggal; dalam penyebutan jam menjadi السَّاعَةُ الْوَاحِدَةُ."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s2",
+          "letterId": "num-2",
+          "prompt": "Tebalkan angka Arab ٢ (2 — اِثْنَانِ):",
+          "arabicChar": "٢",
+          "name": "Angka ٢ (Dua · اِثْنَانِ)",
+          "soundHint": "itsnāni (2)",
+          "strokeGuide": "Buat lengkung pendek mengarah ke kanan di atas lalu garis lurus turun.",
+          "isNumeral": true,
+          "numeralValue": 2,
+          "forms": { "isolated": "٢", "initial": "٢", "medial": "٢", "final": "٢" },
+          "exampleWord": { "arabic": "اِثْنَانِ", "transliteration": "itsnāni", "meaning": "dua (2)" },
+          "grammarNote": "Perhatikan arah lengkung ٢ ke KANAN (berbeda dengan ٦ yang mengarah ke KIRI)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s3",
+          "letterId": "num-3",
+          "prompt": "Tebalkan angka Arab ٣ (3 — ثَلَاثَةٌ):",
+          "arabicChar": "٣",
+          "name": "Angka ٣ (Tiga · ثَلَاثَةٌ)",
+          "soundHint": "tsalātsatun (3)",
+          "strokeGuide": "Buat dua lengkung gigi kecil di atas diikuti garis tegak ke bawah.",
+          "isNumeral": true,
+          "numeralValue": 3,
+          "forms": { "isolated": "٣", "initial": "٣", "medial": "٣", "final": "٣" },
+          "exampleWord": { "arabic": "ثَلَاثَةٌ", "transliteration": "tsalātsatun", "meaning": "tiga (3)" },
+          "grammarNote": "Angka ٣ memiliki dua gigi kecil di puncak sebelum tiang vertikal turun."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s4",
+          "letterId": "num-4",
+          "prompt": "Tebalkan angka Arab ٤ (4 — أَرْبَعَةٌ):",
+          "arabicChar": "٤",
+          "name": "Angka ٤ (Empat · أَرْبَعَةٌ)",
+          "soundHint": "arba'atun (4)",
+          "strokeGuide": "Dua lengkung terbuka menghadap ke kanan bertumpuk (seperti angka 3 Latin terbalik).",
+          "isNumeral": true,
+          "numeralValue": 4,
+          "forms": { "isolated": "٤", "initial": "٤", "medial": "٤", "final": "٤" },
+          "exampleWord": { "arabic": "أَرْبَعَةٌ", "transliteration": "arba'atun", "meaning": "empat (4)" },
+          "grammarNote": "Angka ٤ adalah empat; dalam penyebutan jam menjadi السَّاعَةُ الرَّابِعَةُ."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s5",
+          "letterId": "num-5",
+          "prompt": "Tebalkan angka Arab ٥ (5 — خَمْسَةٌ):",
+          "arabicChar": "٥",
+          "name": "Angka ٥ (Lima · خَمْسَةٌ)",
+          "soundHint": "khamsatun (5)",
+          "strokeGuide": "Buat lingkaran oval tertutup rapi di atas garis dasar.",
+          "isNumeral": true,
+          "numeralValue": 5,
+          "forms": { "isolated": "٥", "initial": "٥", "medial": "٥", "final": "٥" },
+          "exampleWord": { "arabic": "خَمْسَةٌ", "transliteration": "khamsatun", "meaning": "lima (5)" },
+          "grammarNote": "Jangan tertukar dengan nol Latin! Dalam angka Arab, ٥ = lima sedangkan nol adalah titik kecil ٠."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s6",
+          "letterId": "num-6",
+          "prompt": "Tebalkan angka Arab ٦ (6 — سِتَّةٌ):",
+          "arabicChar": "٦",
+          "name": "Angka ٦ (Enam · سِتَّةٌ)",
+          "soundHint": "sittatun (6)",
+          "strokeGuide": "Tarik atap datar mengarah ke kiri lalu turun lurus vertikal ke garis dasar.",
+          "isNumeral": true,
+          "numeralValue": 6,
+          "forms": { "isolated": "٦", "initial": "٦", "medial": "٦", "final": "٦" },
+          "exampleWord": { "arabic": "سِتَّةٌ", "transliteration": "sittatun", "meaning": "enam (6)" },
+          "grammarNote": "Angka ٦ menghadap ke kiri (kebalikan angka ٢ yang menghadap ke kanan)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s7",
+          "letterId": "num-7",
+          "prompt": "Tebalkan angka Arab ٧ (7 — سَبْعَةٌ):",
+          "arabicChar": "٧",
+          "name": "Angka ٧ (Tujuh · سَبْعَةٌ)",
+          "soundHint": "sab'atun (7)",
+          "strokeGuide": "Tarik garis miring turun ke tengah lalu naik kembali ke kanan membentuk V.",
+          "isNumeral": true,
+          "numeralValue": 7,
+          "forms": { "isolated": "٧", "initial": "٧", "medial": "٧", "final": "٧" },
+          "exampleWord": { "arabic": "سَبْعَةٌ", "transliteration": "sab'atun", "meaning": "tujuh (7)" },
+          "grammarNote": "Ingat cepat: ٧ terbuka ke atas (seperti tangan menengadah)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s8",
+          "letterId": "num-8",
+          "prompt": "Tebalkan angka Arab ٨ (8 — ثَمَانِيَةٌ):",
+          "arabicChar": "٨",
+          "name": "Angka ٨ (Delapan · ثَمَانِيَةٌ)",
+          "soundHint": "tsamāniyatun (8)",
+          "strokeGuide": "Tarik garis miring naik ke puncak tengah lalu turun membentuk atap segitiga terbuka bawah.",
+          "isNumeral": true,
+          "numeralValue": 8,
+          "forms": { "isolated": "٨", "initial": "٨", "medial": "٨", "final": "٨" },
+          "exampleWord": { "arabic": "ثَمَانِيَةٌ", "transliteration": "tsamāniyatun", "meaning": "delapan (8)" },
+          "grammarNote": "Angka ٨ adalah kebalikan arah dari ٧."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s9",
+          "letterId": "num-9",
+          "prompt": "Tebalkan angka Arab ٩ (9 — تِسْعَةٌ):",
+          "arabicChar": "٩",
+          "name": "Angka ٩ (Sembilan · تِسْعَةٌ)",
+          "soundHint": "tis'atun (9)",
+          "strokeGuide": "Buat kepala bulat kecil di atas lalu tangkai lurus turun ke garis dasar.",
+          "isNumeral": true,
+          "numeralValue": 9,
+          "forms": { "isolated": "٩", "initial": "٩", "medial": "٩", "final": "٩" },
+          "exampleWord": { "arabic": "تِسْعَةٌ", "transliteration": "tis'atun", "meaning": "sembilan (9)" },
+          "grammarNote": "Bentuk angka Arab ٩ hampir identik dengan angka 9 Latin."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u06-n5-s10",
+          "letterId": "num-10",
+          "prompt": "Tebalkan angka Arab ١٠ (10 — عَشَرَةٌ):",
+          "arabicChar": "١٠",
+          "name": "Angka ١٠ (Sepuluh · عَشَرَةٌ)",
+          "soundHint": "'asyaratun (10)",
+          "strokeGuide": "Tulis angka ١ di sebelah kiri diikuti titik nol ٠ di sebelah kanannya.",
+          "isNumeral": true,
+          "numeralValue": 10,
+          "forms": { "isolated": "١٠", "initial": "١٠", "medial": "١٠", "final": "١٠" },
+          "exampleWord": { "arabic": "عَشَرَةٌ", "transliteration": "'asyaratun", "meaning": "sepuluh (10)" },
+          "grammarNote": "Angka Arab majemuk dibaca dan ditulis kiri-ke-kanan: ١٠ = sepuluh."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u06-n5-s11",
+          "maharah": "kitabah",
+          "badge": "Salin Frasa Jam · Keyboard Arab",
+          "prompt": "Salin frasa jam «السَّاعَةُ الْوَاحِدَةُ» (Pukul satu) menggunakan keyboard Arab virtual:",
+          "audioText": "السَّاعَةُ الْوَاحِدَةُ",
+          "indonesianHint": "Pukul satu — salin: السَّاعَةُ الْوَاحِدَةُ (harakat opsional)",
+          "expectedArabic": "السَّاعَةُ الْوَاحِدَةُ",
+          "grammarNote": "Ejaan berharakat penuh: السَّاعَةُ الْوَاحِدَةُ (keduanya berakhiran Ta' Marbuthah ة)."
+        }
+      ]
+    },
+    {
+      "id": "u06-n6",
+      "unitId": "u06",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca jadwal pelajaran hari ini (klik tiap kata) + latihan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u06-n6-s1",
+          "title": "Jadwal Pelajaran Hari Ini",
+          "arabicTitle": "جَدْوَلُ الدُّرُوسِ",
+          "posterImage": "/images/unit6-waqt.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, transliterasi, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u6p1",
+              "speaker": "Khaulah",
+              "fullArabic": "السَّاعَةُ الْآنَ السَّابِعَةُ صَبَاحًا. عِنْدِي أَرْبَعَةُ دُرُوسٍ الْيَوْمَ.",
+              "fullIndonesian": "Sekarang pukul tujuh pagi. Saya punya empat pelajaran hari ini.",
+              "words": [
+                { "arabic": "السَّاعَةُ", "transliteration": "As-sā'atu", "meaning": "Jam / pukul", "grammarTag": "Mu'annats" },
+                { "arabic": "الْآنَ", "transliteration": "al-āna", "meaning": "sekarang", "grammarTag": "Keterangan Waktu" },
+                { "arabic": "السَّابِعَةُ", "transliteration": "as-sābi'atu", "meaning": "ketujuh (07:00)", "grammarTag": "Bilangan Bertingkat" },
+                { "arabic": "صَبَاحًا.", "transliteration": "shabāḥan", "meaning": "pagi", "grammarTag": "Zharaf Zaman" },
+                { "arabic": "عِنْدِي", "transliteration": "'indī", "meaning": "saya punya", "grammarTag": "Kepemilikan" },
+                { "arabic": "أَرْبَعَةُ", "transliteration": "arba'atu", "meaning": "empat (٤)", "grammarTag": "Bilangan" },
+                { "arabic": "دُرُوسٍ", "transliteration": "durūsin", "meaning": "pelajaran-pelajaran", "grammarTag": "Jamak" },
+                { "arabic": "الْيَوْمَ.", "transliteration": "al-yauma", "meaning": "hari ini", "grammarTag": "Zharaf Zaman" }
+              ]
+            },
+            {
+              "id": "u6p2",
+              "speaker": "Khaulah",
+              "fullArabic": "يَبْدَأُ الدَّرْسُ الْأَوَّلُ فِي السَّاعَةِ الثَّامِنَةِ، وَيَنْتَهِي فِي السَّاعَةِ الْعَاشِرَةِ.",
+              "fullIndonesian": "Pelajaran pertama dimulai pukul delapan, dan berakhir pada pukul sepuluh.",
+              "words": [
+                { "arabic": "يَبْدَأُ", "transliteration": "Yabda'u", "meaning": "dimulai", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "الدَّرْسُ", "transliteration": "ad-darsu", "meaning": "pelajaran", "grammarTag": "Fa'il" },
+                { "arabic": "الْأَوَّلُ", "transliteration": "al-awwalu", "meaning": "pertama", "grammarTag": "Bilangan Bertingkat" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "pada", "grammarTag": "Huruf Jarr" },
+                { "arabic": "السَّاعَةِ", "transliteration": "as-sā'ati", "meaning": "pukul", "grammarTag": "Majrur" },
+                { "arabic": "الثَّامِنَةِ،", "transliteration": "ats-tsāminati", "meaning": "delapan (08:00)", "grammarTag": "Majrur" },
+                { "arabic": "وَيَنْتَهِي", "transliteration": "wa yantahī", "meaning": "dan berakhir", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "pada", "grammarTag": "Huruf Jarr" },
+                { "arabic": "السَّاعَةِ", "transliteration": "as-sā'ati", "meaning": "pukul", "grammarTag": "Majrur" },
+                { "arabic": "الْعَاشِرَةِ.", "transliteration": "al-'āsyirati", "meaning": "sepuluh (10:00)", "grammarTag": "Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Pukul berapakah pelajaran pertama Khaulah berakhir?",
+            "options": [
+              { "id": "a", "label": "Pukul 10:00 (السَّاعَةِ الْعَاشِرَةِ)" },
+              { "id": "b", "label": "Pukul 08:00 (السَّاعَةِ الثَّامِنَةِ)" },
+              { "id": "c", "label": "Pukul 07:00 (السَّاعَةِ السَّابِعَةِ)" },
+              { "id": "d", "label": "Pukul 04:00 (السَّاعَةِ الرَّابِعَةِ)" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "وَيَنْتَهِي فِي السَّاعَةِ الْعَاشِرَةِ artinya 'dan berakhir pada pukul sepuluh'."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u06-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat penyebutan waktu berikut:",
+          "arabicPhrase": "السَّاعَةُ الْآنَ السَّابِعَةُ صَبَاحًا",
+          "transliteration": "As-sā'atul-ānas-sābi'atu shabāḥan",
+          "indonesianMeaning": "Sekarang pukul tujuh pagi",
+          "acceptableNormalized": ["الساعة الان السابعة صباحا", "السابعة صباحا", "الساعة السابعة"],
+          "grammarNote": "Perhatikan huruf 'ع' pada السَّاعَةُ dan السَّابِعَةُ agar jelas dan tidak tertukar dengan hamzah."
+        }
+      ]
+    },
+    {
+      "id": "u06-n7",
+      "unitId": "u06",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 6 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ السَّادِسَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 7!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih jam yang disebutkan:",
+          "audioText": "السَّاعَةُ الثَّالِثَةُ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Pukul 03:00" },
+            { "id": "b", "label": "Pukul 07:00" },
+            { "id": "c", "label": "Pukul 08:00" },
+            { "id": "d", "label": "Pukul 01:00" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "السَّاعَةُ الثَّالِثَةُ berarti pukul tiga (03:00)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Angka Arab",
+          "prompt": "Manakah urutan angka Arab yang mewakili 5, 7, 8, 10?",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "٥ · ٧ · ٨ · ١٠" },
+            { "id": "b", "label": "٥ · ٨ · ٧ · ١٠" },
+            { "id": "c", "label": "٤ · ٧ · ٨ · ١٠" },
+            { "id": "d", "label": "٥ · ٦ · ٩ · ١٠" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "٥ = 5, ٧ = 7, ٨ = 8, ١٠ = 10."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u06-n7-s3",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun pertanyaan berikut tanpa petunjuk:",
+          "sourceSentence": "Pukul berapa sekarang?",
+          "hideHints": true,
+          "correctTokens": ["كَمِ", "السَّاعَةُ", "الْآنَ؟"],
+          "distractorTokens": ["مَتَى", "صَبَاحًا", "الدَّرْسُ"],
+          "grammarNote": "كَمِ السَّاعَةُ الْآنَ؟ adalah ungkapan baku menanyakan jam saat ini."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u06-n7-s4",
+          "maharah": "kaidah",
+          "badge": "Ujian · كَمْ vs مَتَى",
+          "prompt": "Pilih pertanyaan yang tepat untuk 'Kapan pelajaran dimulai?'",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَتَى يَبْدَأُ الدَّرْسُ؟" },
+            { "id": "b", "label": "Opsi B", "arabic": "كَمْ يَبْدَأُ الدَّرْسُ؟" },
+            { "id": "c", "label": "Opsi C", "arabic": "مَنْ يَبْدَأُ الدَّرْسُ؟" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَيْنَ السَّاعَةُ الثَّامِنَةُ؟" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَتَى berarti 'kapan', digunakan untuk menanyakan waktu terjadinya suatu aktivitas."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u06-n7-s5",
+          "maharah": "kitabah",
+          "badge": "Ujian · Kitabah Jam (Tanpa Hint)",
+          "prompt": "Dengarkan audio dan ketik kata 'jam' (السَّاعَةُ) dengan keyboard Arab virtual:",
+          "audioText": "السَّاعَةُ",
+          "hideHints": true,
+          "expectedArabic": "السَّاعَةُ",
+          "grammarNote": "Penulisan berharakat penuh: السَّاعَةُ (jam / pukul)."
+        }
+      ]
+    }
+  ]
+}

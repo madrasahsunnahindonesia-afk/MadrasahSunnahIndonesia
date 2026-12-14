@@ -207,28 +207,31 @@ export function VoiceShadowingView({
         >
           {step.arabicPhrase}
         </p>
-        <div className="space-y-0.5">
-          <p className="text-sm font-semibold text-[#9a4e1c]">
-            {step.transliteration}
-          </p>
-          <p className="text-sm text-[#5c6660]">{step.indonesianMeaning}</p>
-        </div>
+        {!step.hideHints && (
+          <div className="space-y-0.5">
+            <p className="text-sm font-semibold text-[#9a4e1c]">
+              {step.transliteration}
+            </p>
+            <p className="text-sm text-[#5c6660]">{step.indonesianMeaning}</p>
+          </div>
+        )}
 
         {/* Listen Controls */}
-        <div className="flex items-center justify-center gap-2.5 pt-2">
+        <div className="flex flex-wrap items-center justify-center gap-2.5 pt-2">
           <button
             type="button"
             onClick={() =>
               playArabicAudio({
                 text: step.arabicPhrase,
                 audioUrl: step.audioUrl,
+                slow: false,
                 muted: audioMuted,
               })
             }
             className="btn-secondary px-4 py-2 text-xs sm:text-sm inline-flex items-center gap-2"
           >
             <Volume2 className="w-4 h-4 text-[#1b4332]" />
-            <span>Dengarkan Contoh</span>
+            <span>Normal (1x)</span>
           </button>
           <button
             type="button"
@@ -240,10 +243,11 @@ export function VoiceShadowingView({
                 muted: audioMuted,
               })
             }
-            className="btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5"
+            className="btn-secondary px-3.5 py-2 text-xs sm:text-sm inline-flex items-center gap-1.5"
+            title="Putar lambat 0.75x (mode kura-kura)"
           >
             <Turtle className="w-4 h-4 text-[#1b4332]" />
-            <span>Lambat</span>
+            <span>Lambat (0.75x)</span>
           </button>
         </div>
       </div>

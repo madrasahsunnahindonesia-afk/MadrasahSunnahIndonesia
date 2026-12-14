@@ -1,0 +1,796 @@
+{
+  "unitId": "u03",
+  "unitNumber": 3,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْأُسْرَةُ",
+  "indonesianTitle": "Keluarga",
+  "guidebook": {
+    "unitId": "u03",
+    "arabicTitle": "الْأُسْرَةُ",
+    "indonesianTitle": "Panduan Unit 3 · Keluarga (الْأُسْرَةُ)",
+    "overview": "Pada Unit 3, Anda belajar memperkenalkan anggota keluarga inti menggunakan kata tunjuk dekat هٰذَا (laki-laki) vs هٰذِهِ (perempuan) serta bentuk kepemilikan 'milikku' (ـِي) seperti أَبِي dan أُمِّي.",
+    "phrases": [
+      {
+        "arabic": "هٰذِهِ صُورَةُ أُسْرَتِي",
+        "transliteration": "Hādzihi shūratu usratī",
+        "indonesian": "Ini adalah foto keluargaku",
+        "usage": "صُورَةٌ mu'annats (ber-ة), memakai هٰذِهِ"
+      },
+      {
+        "arabic": "هٰذَا أَبِي",
+        "transliteration": "Hādzā abī",
+        "indonesian": "Ini adalah ayahku",
+        "usage": "أَبٌ (ayah) mudzakkar, memakai هٰذَا"
+      },
+      {
+        "arabic": "هٰذِهِ أُمِّي",
+        "transliteration": "Hādzihi ummī",
+        "indonesian": "Ini adalah ibuku",
+        "usage": "أُمٌّ (ibu) mu'annats, memakai هٰذِهِ"
+      },
+      {
+        "arabic": "هٰذَا أَخِي الصَّغِيرُ",
+        "transliteration": "Hādzā akhīsh-shaghīru",
+        "indonesian": "Ini adik laki-lakiku",
+        "usage": "أَخِي = saudara laki-lakiku"
+      },
+      {
+        "arabic": "هٰذِهِ أُخْتِي الْكَبِيرَةُ",
+        "transliteration": "Hādzihi ukhtīl-kabīratu",
+        "indonesian": "Ini kakak perempuanku",
+        "usage": "أُخْتِي = saudara perempuanku"
+      },
+      {
+        "arabic": "هٰذَا جَدِّي وَهٰذِهِ جَدَّتِي",
+        "transliteration": "Hādzā jaddī wa hādzihi jaddatī",
+        "indonesian": "Ini kakekku dan ini nenekku",
+        "usage": "Memasangkan هٰذَا dan هٰذِهِ dalam satu kalimat"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Isim Isyarah Dekat (هٰذَا / هٰذِهِ) & Idhofah Milik (ـِي)",
+      "explanation": "Kata tunjuk dekat 'ini' berbeda sesuai jenis gendernya: هٰذَا untuk mudzakkar (laki-laki) dan هٰذِهِ untuk mu'annats (perempuan). Untuk menyatakan kepemilikan 'milikku', tambahkan ya' mutakallim (ـِي) di akhir kata benda (tanwin dihapus dan huruf sebelum ya' dikasrahkan).",
+      "colLeftHeader": "Mudzakkar (هٰذَا)",
+      "colRightHeader": "Mu'annats (هٰذِهِ)",
+      "rows": [
+        {
+          "label": "Orang Tua",
+          "masculine": "هٰذَا أَبِي",
+          "masculineMeaning": "ini ayahku",
+          "feminine": "هٰذِهِ أُمِّي",
+          "feminineMeaning": "ini ibuku"
+        },
+        {
+          "label": "Saudara Kandung",
+          "masculine": "هٰذَا أَخِي",
+          "masculineMeaning": "ini saudaraku (lk)",
+          "feminine": "هٰذِهِ أُخْتِي",
+          "feminineMeaning": "ini saudariku (pr)"
+        },
+        {
+          "label": "Kakek & Nenek",
+          "masculine": "هٰذَا جَدِّي",
+          "masculineMeaning": "ini kakekku",
+          "feminine": "هٰذِهِ جَدَّتِي",
+          "feminineMeaning": "ini nenekku"
+        }
+      ],
+      "memoryTip": "Ketika kata berakhiran Ta' Marbuthah (أُسْرَةٌ / جَدَّةٌ) disambung dengan ـِي, huruf ة terbuka menjadi ت biasa: أُسْرَتِي (keluargaku), جَدَّتِي (nenekku)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 3",
+      "letters": ["ر", "ز", "ط", "ظ", "ع", "غ"],
+      "joinExample": "أ + س + ر + ت + ي ← أُسْرَتِي",
+      "note": "Huruf ر dan ز meluncur turun di bawah garis dasar dan tidak menyambung ke huruf kirinya."
+    },
+    "culturalNote": "Kata هٰذَا dan هٰذِهِ dilafalkan panjang pada suku pertama (hā-dzā / hā-dzi-hi) dengan alif kecil (alif khanjariyyah) di atas هٰ."
+  },
+  "nodes": [
+    {
+      "id": "u03-n1",
+      "unitId": "u03",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Album Keluarga",
+      "arabicTitle": "الِاسْتِمَاعُ: صُورَةُ الْأُسْرَةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak Khalid memperkenalkan anggota keluarganya lewat album foto + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u03-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Melihat Album Foto Keluarga di Ruang Tamu",
+          "subtitle": "Perhatikan penggunaan هٰذَا (laki-laki) dan هٰذِهِ (perempuan) saat memperkenalkan keluarga.",
+          "posterImage": "/images/unit3-usrah.jpg",
+          "durationLabel": "0:46",
+          "dialogLines": [
+            {
+              "id": "u3d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "تَفَضَّلْ! هٰذِهِ صُورَةُ أُسْرَتِي.",
+              "transliteration": "Tafadhdhal! Hādzihi shūratu usratī.",
+              "indonesian": "Silakan! Ini adalah foto keluargaku.",
+              "durationSec": 4,
+              "highlightToken": "أُسْرَتِي"
+            },
+            {
+              "id": "u3d2",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "مَا شَاءَ اللَّهُ! مَنْ هٰذَا؟",
+              "transliteration": "Mā syā'allāh! Man hādzā?",
+              "indonesian": "MasyaAllah! Siapa ini (laki-laki)?",
+              "durationSec": 4
+            },
+            {
+              "id": "u3d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "هٰذَا أَبِي، اِسْمُهُ عُمَرُ. وَهٰذِهِ أُمِّي، اِسْمُهَا فَاطِمَةُ.",
+              "transliteration": "Hādzā abī, ismuhu 'Umaru. Wa hādzihi ummī, ismuhā Fāthimatu.",
+              "indonesian": "Ini ayahku, namanya Umar. Dan ini ibuku, namanya Fatimah.",
+              "durationSec": 5,
+              "highlightToken": "أَبِي"
+            },
+            {
+              "id": "u3d4",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "وَمَنْ هٰذِهِ الْفَتَاةُ؟",
+              "transliteration": "Wa man hādzihil-fatātu?",
+              "indonesian": "Dan siapa pemudi ini?",
+              "durationSec": 4
+            },
+            {
+              "id": "u3d5",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "هٰذِهِ أُخْتِي سَلْمَى، وَهٰذَا أَخِي الصَّغِيرُ زَيْدٌ.",
+              "transliteration": "Hādzihi ukhtī Salmā, wa hādzā akhīsh-shaghīru Zaidun.",
+              "indonesian": "Ini saudariku Salma, dan ini adik laki-lakiku Zaid.",
+              "durationSec": 5
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Berdasarkan dialog, siapa nama ibu Khalid?",
+          "arabicPrompt": "وَهٰذِهِ أُمِّي، اِسْمُهَا فَاطِمَةُ",
+          "audioText": "وَهٰذِهِ أُمِّي، اِسْمُهَا فَاطِمَةُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Fatimah", "arabic": "فَاطِمَةُ" },
+            { "id": "b", "label": "Salma", "arabic": "سَلْمَى" },
+            { "id": "c", "label": "Khaulah", "arabic": "خَوْلَةُ" },
+            { "id": "d", "label": "Umar", "arabic": "عُمَرُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أُمِّي berarti 'ibuku', dan untuk menunjuk perempuan digunakan هٰذِهِ.",
+          "weakWordRef": {
+            "id": "ww-u3-ummi",
+            "unitId": "u03",
+            "arabic": "هٰذِهِ أُمِّي",
+            "transliteration": "Hādzihi ummī",
+            "meaning": "Ini adalah ibuku",
+            "grammarNote": "أُمِّي (ibuku) adalah mu'annats sehingga memakai kata tunjuk هٰذِهِ.",
+            "distractorMeanings": ["Ini adalah ayahku", "Ini adalah saudaraku", "Ini foto rumahku"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa arti frasa هٰذَا أَخِي الصَّغِيرُ?",
+          "audioText": "هٰذَا أَخِي الصَّغِيرُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ini adik laki-lakiku" },
+            { "id": "b", "label": "Ini kakak perempuanku" },
+            { "id": "c", "label": "Ini kakekku" },
+            { "id": "d", "label": "Ini pamanku" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَخِي (saudara laki-lakiku) + الصَّغِيرُ (yang kecil / adik).",
+          "weakWordRef": {
+            "id": "ww-u3-akhi",
+            "unitId": "u03",
+            "arabic": "أَخِي",
+            "transliteration": "Akhī",
+            "meaning": "Saudara laki-lakiku",
+            "grammarNote": "Akhiran ـِي menyatakan kepemilikan 'milikku': أَخِي (saudaraku lk), أُخْتِي (saudariku pr).",
+            "distractorMeanings": ["Saudara perempuanku", "Ayahku", "Kakekku"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u03-n2",
+      "unitId": "u03",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Kenali seluruh anggota keluarga inti dan susun kalimat perkenalan keluarga RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "أُسْرَتِي",
+          "audioText": "أُسْرَتِي",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Keluargaku" },
+            { "id": "b", "label": "Sekolahku" },
+            { "id": "c", "label": "Negaraku" },
+            { "id": "d", "label": "Namaku" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أُسْرَةٌ (keluarga) + ـِي (milikku) → أُسْرَتِي (Ta' Marbuthah terbuka menjadi ت)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u03-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Ini ayahku dan ini ibuku.",
+          "audioText": "هٰذَا أَبِي وَهٰذِهِ أُمِّي",
+          "correctTokens": ["هٰذَا", "أَبِي", "وَهٰذِهِ", "أُمِّي"],
+          "distractorTokens": ["أَخِي", "أُخْتِي", "هَلْ"],
+          "grammarNote": "هٰذَا untuk mudzakkar (أَبِي) dan هٰذِهِ untuk mu'annats (أُمِّي)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Pilih arti yang tepat untuk kata:",
+          "arabicPrompt": "جَدِّي وَجَدَّتِي",
+          "audioText": "جَدِّي وَجَدَّتِي",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kakekku dan nenekku" },
+            { "id": "b", "label": "Ayahku dan ibuku" },
+            { "id": "c", "label": "Pamanku dan bibiku" },
+            { "id": "d", "label": "Saudaraku dan saudariku" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "جَدٌّ (kakek) → جَدِّي (kakekku), dan جَدَّةٌ (nenek) → جَدَّتِي (nenekku).",
+          "weakWordRef": {
+            "id": "ww-u3-jaddi",
+            "unitId": "u03",
+            "arabic": "جَدِّي وَجَدَّتِي",
+            "transliteration": "Jaddī wa jaddatī",
+            "meaning": "Kakekku dan nenekku",
+            "grammarNote": "جَدِّي memakai tasydid pada dal; جَدَّتِي membuka ta' marbuthah saat ditambah ـِي.",
+            "distractorMeanings": ["Ayahku dan ibuku", "Kakakku dan adikku", "Temanku"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u03-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Ini saudara perempuanku Salma.",
+          "audioText": "هٰذِهِ أُخْتِي سَلْمَى",
+          "correctTokens": ["هٰذِهِ", "أُخْتِي", "سَلْمَى"],
+          "distractorTokens": ["هٰذَا", "أَخِي", "عُمَرُ"],
+          "grammarNote": "أُخْتِي (saudara perempuanku) selalu menggunakan kata tunjuk هٰذِهِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Apa makna pertanyaan singkat berikut?",
+          "arabicPrompt": "مَنْ هٰذَا؟",
+          "audioText": "مَنْ هٰذَا؟",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Siapa ini? (untuk laki-laki)" },
+            { "id": "b", "label": "Dari mana ini?" },
+            { "id": "c", "label": "Di mana ayahmu?" },
+            { "id": "d", "label": "Siapa ini? (untuk perempuan)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَنْ artinya 'siapa' (khusus untuk manusia/berakal), berbeda dengan مَا ('apa')."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u03-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun frasa kepemilikan berikut:",
+          "sourceSentence": "Ini adalah foto keluargaku.",
+          "audioText": "هٰذِهِ صُورَةُ أُسْرَتِي",
+          "correctTokens": ["هٰذِهِ", "صُورَةُ", "أُسْرَتِي"],
+          "distractorTokens": ["هٰذَا", "بَلَدِي", "أَبِي"],
+          "grammarNote": "صُورَةُ أُسْرَتِي adalah susunan idhofah ('foto keluargaku')."
+        }
+      ]
+    },
+    {
+      "id": "u03-n3",
+      "unitId": "u03",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: هٰذَا وَهٰذِهِ وَيَاءُ الْمِلْكِيَّةِ",
+      "maharahLabel": "Kaidah Mikro (Nahwu)",
+      "shortDescription": "Bedah isim isyarah dekat (هٰذَا/هٰذِهِ) dan idhofah milik (أَبِي، أُمِّي، أُسْرَتِي).",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u03-n3-s1",
+          "badge": "Kaidah Mikro #2 · Nahwu",
+          "title": "Isim Isyarah Dekat & Idhofah Kepemilikan",
+          "arabicTitle": "هٰذَا / هٰذِهِ · أَبِي / أُمِّي",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u3g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "نَشِيرُ لِلْمُذَكَّرِ الْقَرِيبِ بِـ (هٰذَا): هٰذَا أَبِي، هٰذَا أَخِي.",
+              "transliteration": "Nusyīru lil-mudzakkaril-qarībi bi (hādzā): hādzā abī, hādzā akhī.",
+              "indonesian": "Kita menunjuk laki-laki dekat dengan هٰذَا: ini ayahku, ini saudaraku.",
+              "durationSec": 5
+            },
+            {
+              "id": "u3g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "وَلِلْمُؤَنَّثِ الْقَرِيبِ بِـ (هٰذِهِ): هٰذِهِ أُمِّي، هٰذِهِ أُخْتِي.",
+              "transliteration": "Wa lil-mu'annatsil-qarībi bi (hādzihi): hādzihi ummī, hādzihi ukhtī.",
+              "indonesian": "Dan untuk perempuan dekat dengan هٰذِهِ: ini ibuku, ini saudariku.",
+              "durationSec": 5
+            },
+            {
+              "id": "u3g3",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "عِنْدَ إِضَافَةِ (ـِي)، تَتَحَوَّلُ (ة) إِلَى (ت): أُسْرَةٌ ← أُسْرَتِي.",
+              "transliteration": "'Inda idhāfati (-ī), tataḥawwalu (ة) ilā (ت): usratun → usratī.",
+              "indonesian": "Saat menambah ـِي (milikku), huruf ة berubah menjadi ت: أُسْرَةٌ → أُسْرَتِي.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 3",
+          "ruleSummary": "Pasangkan هٰذَا dengan kata benda mudzakkar dan هٰذِهِ dengan kata benda mu'annats. Tambahkan akhiran ـِي untuk makna 'milikku'.",
+          "colLeftHeader": "Mudzakkar (هٰذَا)",
+          "colRightHeader": "Mu'annats (هٰذِهِ)",
+          "comparisons": [
+            {
+              "label": "Ayah / Ibu",
+              "masculine": "هٰذَا أَبِي",
+              "masculineMeaning": "ini ayahku",
+              "feminine": "هٰذِهِ أُمِّي",
+              "feminineMeaning": "ini ibuku"
+            },
+            {
+              "label": "Saudara",
+              "masculine": "هٰذَا أَخِي",
+              "masculineMeaning": "ini saudaraku (lk)",
+              "feminine": "هٰذِهِ أُخْتِي",
+              "feminineMeaning": "ini saudariku (pr)"
+            },
+            {
+              "label": "Kakek / Nenek",
+              "masculine": "هٰذَا جَدِّي",
+              "masculineMeaning": "ini kakekku",
+              "feminine": "هٰذِهِ جَدَّتِي",
+              "feminineMeaning": "ini nenekku"
+            }
+          ],
+          "keyTakeaway": "Huruf akhir kata sebelum ya' milik (ـِي) selalu dikasrahkan, dan ة terbuka menjadi ت (أُسْرَتِي)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Jika kata جَدَّةٌ (nenek) diberi akhiran milikku (ـِي), bentuk yang benar adalah:",
+          "options": [
+            { "id": "a", "label": "Ta' terbuka menjadi ت", "arabic": "جَدَّتِي" },
+            { "id": "b", "label": "Tetap ة", "arabic": "جَدَّةِي" },
+            { "id": "c", "label": "Tanpa ت", "arabic": "جَدِّي" },
+            { "id": "d", "label": "Pakai tanwin", "arabic": "جَدَّةٌي" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Ta' Marbuthah (ة) selalu terbuka menjadi ت saat disambung akhiran dhamir: جَدَّةٌ → جَدَّتِي."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Kata tunjuk yang benar untuk صُورَةُ أُسْرَتِي (foto keluargaku) adalah:",
+          "options": [
+            { "id": "a", "label": "Ini (mu'annats)", "arabic": "هٰذِهِ" },
+            { "id": "b", "label": "Ini (mudzakkar)", "arabic": "هٰذَا" },
+            { "id": "c", "label": "Apakah", "arabic": "هَلْ" },
+            { "id": "d", "label": "Siapa", "arabic": "مَنْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "صُورَةٌ (foto) berakhiran Ta' Marbuthah (mu'annats), sehingga memakai هٰذِهِ."
+        }
+      ]
+    },
+    {
+      "id": "u03-n4",
+      "unitId": "u03",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Nahwu)",
+      "shortDescription": "Latih kesesuaian هٰذَا/هٰذِهِ dan kepemilikan ـِي dalam 4 soal pola kalimat.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Lengkapi kalimat berikut: _____ جَدِّي وَ _____ جَدَّتِي.",
+          "options": [
+            { "id": "a", "label": "هٰذَا ... هٰذِهِ", "arabic": "هٰذَا جَدِّي وَهٰذِهِ جَدَّتِي" },
+            { "id": "b", "label": "هٰذِهِ ... هٰذَا", "arabic": "هٰذِهِ جَدِّي وَهٰذَا جَدَّتِي" },
+            { "id": "c", "label": "هٰذَا ... هٰذَا", "arabic": "هٰذَا جَدِّي وَهٰذَا جَدَّتِي" },
+            { "id": "d", "label": "هٰذِهِ ... هٰذِهِ", "arabic": "هٰذِهِ جَدِّي وَهٰذِهِ جَدَّتِي" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "جَدِّي (kakekku = mudzakkar) memakai هٰذَا, sedangkan جَدَّتِي (nenekku = mu'annats) memakai هٰذِهِ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Manakah kalimat yang SALAH secara kesesuaian gender?",
+          "options": [
+            { "id": "a", "label": "Kalimat 1", "arabic": "هٰذَا أَبِي عُمَرُ" },
+            { "id": "b", "label": "Kalimat 2", "arabic": "هٰذِهِ أُمِّي فَاطِمَةُ" },
+            { "id": "c", "label": "Kalimat 3", "arabic": "هٰذَا أُخْتِي سَلْمَى" },
+            { "id": "d", "label": "Kalimat 4", "arabic": "هٰذَا أَخِي زَيْدٌ" }
+          ],
+          "correctOptionId": "c",
+          "grammarNote": "أُخْتِي (saudara perempuanku) adalah mu'annats, sehingga wajib memakai هٰذِهِ bukan هٰذَا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Pilih bentuk idhofah 'pamanku' dari kata عَمٌّ (paman):",
+          "options": [
+            { "id": "a", "label": "Pamanku", "arabic": "عَمِّي" },
+            { "id": "b", "label": "Pamanmu (lk)", "arabic": "عَمُّكَ" },
+            { "id": "c", "label": "Pamanmu (pr)", "arabic": "عَمُّكِ" },
+            { "id": "d", "label": "Seorang paman", "arabic": "عَمٌّ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Akhiran ـِي menempel pada عَمٌّ menjadi عَمِّي (pamanku)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u03-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Siapa ini (perempuan)? Ini ibuku.",
+          "audioText": "مَنْ هٰذِهِ؟ هٰذِهِ أُمِّي",
+          "correctTokens": ["مَنْ", "هٰذِهِ؟", "هٰذِهِ", "أُمِّي"],
+          "distractorTokens": ["هٰذَا؟", "أَبِي", "مَا"],
+          "grammarNote": "Pertanyaan memakai مَنْ هٰذِهِ؟ karena menanyakan sosok perempuan (أُمِّي)."
+        }
+      ]
+    },
+    {
+      "id": "u03-n5",
+      "unitId": "u03",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · ر ز ط ظ ع غ",
+      "arabicTitle": "مَهَارَةُ الْكِتَابَةِ: ر ز ط ظ ع غ",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Tracing 6 huruf baru (ر ز ط ظ ع غ) + kuis sambung kata أُسْرَتِي.",
+      "xpReward": 35,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "letter_tracing",
+          "id": "u03-n5-s1",
+          "letterId": "ra",
+          "prompt": "Tebalkan huruf Ra' (ر) yang meluncur halus ke bawah garis dasar:",
+          "arabicChar": "ر",
+          "name": "Ra' (رَاء)",
+          "soundHint": "Bunyi 'r' jelas",
+          "strokeGuide": "Mulai tepat di atas garis dasar lalu lengkung meluncur ke kiri bawah. Tidak menyambung ke kiri.",
+          "forms": { "isolated": "ر", "initial": "ر", "medial": "ـر", "final": "ـر" },
+          "exampleWord": { "arabic": "أُسْرَتِي", "transliteration": "usratī", "meaning": "keluargaku" },
+          "grammarNote": "Huruf ر tidak menyambung dengan huruf berikutnya; pada أُسْرَتِي, huruf ت berdiri terpisah setelah ر."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u03-n5-s2",
+          "letterId": "zay",
+          "prompt": "Tebalkan huruf Zay (ز) dengan 1 titik di atas kepala:",
+          "arabicChar": "ز",
+          "name": "Zay (زَاي)",
+          "soundHint": "Bunyi 'z' berdesis getar",
+          "strokeGuide": "Identik dengan lengkung Ra', ditambah 1 titik di atas kepala.",
+          "forms": { "isolated": "ز", "initial": "ز", "medial": "ـز", "final": "ـز" },
+          "exampleWord": { "arabic": "زَيْدٌ", "transliteration": "Zaidun", "meaning": "Zaid (nama)" },
+          "grammarNote": "Seperti Ra', Zay (ز) juga hanya menyambung dari kanan (ـز) dan terputus di sebelah kiri."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u03-n5-s3",
+          "letterId": "tha",
+          "prompt": "Tebalkan huruf Tha' (ط) — kepala oval di garis dasar dengan tiang tegak:",
+          "arabicChar": "ط",
+          "name": "Tha' (طَاء)",
+          "soundHint": "Bunyi 't' tebal (isti'la')",
+          "strokeGuide": "Buat kepala oval duduk di garis dasar lalu tarik garis vertikal lurus dari atas menempel sisi kiri oval.",
+          "forms": { "isolated": "ط", "initial": "طـ", "medial": "ـطـ", "final": "ـط" },
+          "exampleWord": { "arabic": "فَاطِمَةُ", "transliteration": "Fāthimatu", "meaning": "Fatimah" },
+          "grammarNote": "Bentuk tubuh ط konsisten di semua posisi (awal, tengah, akhir) dan menyambung dari dua sisi."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u03-n5-s4",
+          "letterId": "zha",
+          "prompt": "Tebalkan huruf Zha' (ظ) dengan 1 titik di sebelah kanan tiangnya:",
+          "arabicChar": "ظ",
+          "name": "Zha' (ظَاء)",
+          "soundHint": "Bunyi 'dz' tebal",
+          "strokeGuide": "Sama persis seperti Tha', ditambah 1 titik di sisi kanan tiang vertikal.",
+          "forms": { "isolated": "ظ", "initial": "ظـ", "medial": "ـظـ", "final": "ـظ" },
+          "exampleWord": { "arabic": "ظُهْرًا", "transliteration": "zhuhran", "meaning": "siang hari" },
+          "grammarNote": "Huruf ظ menyambung dari kanan maupun kiri di dalam kata."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u03-n5-s5",
+          "letterId": "ain",
+          "prompt": "Tebalkan huruf 'Ain (ع) — kepala kecil di atas, lengkung lebar di bawah:",
+          "arabicChar": "ع",
+          "name": "'Ain (عَيْن)",
+          "soundHint": "Bunyi 'a' menekan dari tengah tenggorokan",
+          "strokeGuide": "Buat bulan sabit kecil terbuka ke kanan di atas garis, lalu lengkung perut lebar ke bawah garis.",
+          "forms": { "isolated": "ع", "initial": "عـ", "medial": "ـعـ", "final": "ـع" },
+          "exampleWord": { "arabic": "عُمَرُ", "transliteration": "'Umaru", "meaning": "Umar" },
+          "grammarNote": "Di posisi tengah (ـعـ) dan akhir sambung (ـع), kepala 'Ain berbentuk segitiga tertutup."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u03-n5-s6",
+          "letterId": "ghain",
+          "prompt": "Tebalkan huruf Ghain (غ) dengan 1 titik di atas kepala:",
+          "arabicChar": "غ",
+          "name": "Ghain (غَيْن)",
+          "soundHint": "Bunyi 'gh' dari tenggorokan atas",
+          "strokeGuide": "Identik dengan 'Ain, ditambah 1 titik di atas lengkung kepala.",
+          "forms": { "isolated": "غ", "initial": "غـ", "medial": "ـغـ", "final": "ـغ" },
+          "exampleWord": { "arabic": "صَغِيرٌ", "transliteration": "shaghīrun", "meaning": "kecil" },
+          "grammarNote": "Pada kata صَغِيرٌ (kecil), Ghain berada di tengah (ـغـ) dengan kepala segitiga tertutup dan 1 titik di atas."
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u03-n5-s7",
+          "prompt": "Kuis Sambung Huruf: Gabungkan huruf-huruf ini menjadi kata 'keluargaku':",
+          "isolatedLetters": ["أ", "س", "ر", "ت", "ي"],
+          "targetWord": "أُسْرَتِي",
+          "meaning": "keluargaku",
+          "options": [
+            { "id": "a", "arabic": "أُسْرَتِي", "isCorrect": true },
+            { "id": "b", "arabic": "أُـسـرـتـي", "isCorrect": false },
+            { "id": "c", "arabic": "يَتْرَسُأ", "isCorrect": false },
+            { "id": "d", "arabic": "أُصْرَتِي", "isCorrect": false }
+          ],
+          "grammarNote": "أ terpisah dari سـ; سـ menyambung ke ـر (سْر); ر terpisah dari تـ; dan تـ menyambung ke ـي (تِي) → أُسْرَتِي.",
+          "weakWordRef": {
+            "id": "ww-u3-usrati",
+            "unitId": "u03",
+            "arabic": "أُسْرَتِي",
+            "transliteration": "Usratī",
+            "meaning": "Keluargaku",
+            "grammarNote": "Terdiri dari أ + س + ر + ت + ي; huruf أ dan ر tidak menyambung ke kiri.",
+            "distractorMeanings": ["Rumahku", "Ayahku", "Sekolahku"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u03-n6",
+      "unitId": "u03",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca cerita keluarga besar Khalid (klik tiap kata) + tantangan bicara Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u03-n6-s1",
+          "title": "Keluarga Bahagia di Rumah",
+          "arabicTitle": "أُسْرَةٌ سَعِيدَةٌ",
+          "posterImage": "/images/unit3-usrah.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u3p1",
+              "speaker": "Khālid",
+              "fullArabic": "هٰذِهِ أُسْرَتِي الصَّغِيرَةُ. أَنَا أُحِبُّ أُسْرَتِي.",
+              "fullIndonesian": "Ini adalah keluarga kecilku. Saya mencintai keluargaku.",
+              "words": [
+                { "arabic": "هٰذِهِ", "transliteration": "Hādzihi", "meaning": "Ini (pr)", "grammarTag": "Isim Isyarah Mu'annats" },
+                { "arabic": "أُسْرَتِي", "transliteration": "usratī", "meaning": "keluargaku", "grammarTag": "Idhofah Milik (ـِي)" },
+                { "arabic": "الصَّغِيرَةُ.", "transliteration": "ash-shaghīratu", "meaning": "yang kecil", "grammarTag": "Sifat Mu'annats" },
+                { "arabic": "أَنَا", "transliteration": "Anā", "meaning": "Saya", "grammarTag": "Dhamir" },
+                { "arabic": "أُحِبُّ", "transliteration": "uḥibbu", "meaning": "mencintai / menyukai", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "أُسْرَتِي.", "transliteration": "usratī", "meaning": "keluargaku", "grammarTag": "Objek" }
+              ]
+            },
+            {
+              "id": "u3p2",
+              "speaker": "Khālid",
+              "fullArabic": "هٰذَا أَبِي عُمَرُ، هُوَ طَبِيبٌ. وَهٰذِهِ أُمِّي فَاطِمَةُ، هِيَ مُدَرِّسَةٌ.",
+              "fullIndonesian": "Ini ayahku Umar, dia seorang dokter. Dan ini ibuku Fatimah, dia seorang guru.",
+              "words": [
+                { "arabic": "هٰذَا", "transliteration": "Hādzā", "meaning": "Ini (lk)", "grammarTag": "Isyarah Mudzakkar" },
+                { "arabic": "أَبِي", "transliteration": "abī", "meaning": "ayahku", "grammarTag": "Idhofah Milik" },
+                { "arabic": "عُمَرُ،", "transliteration": "'Umaru", "meaning": "Umar", "grammarTag": "Nama" },
+                { "arabic": "هُوَ", "transliteration": "huwa", "meaning": "dia (lk)", "grammarTag": "Dhamir Orang 3" },
+                { "arabic": "طَبِيبٌ.", "transliteration": "thabībun", "meaning": "dokter (lk)", "grammarTag": "Profesi Mudzakkar" },
+                { "arabic": "وَهٰذِهِ", "transliteration": "wa hādzihi", "meaning": "dan ini (pr)", "grammarTag": "Isyarah Mu'annats" },
+                { "arabic": "أُمِّي", "transliteration": "ummī", "meaning": "ibuku", "grammarTag": "Idhofah Milik" },
+                { "arabic": "فَاطِمَةُ،", "transliteration": "Fāthimatu", "meaning": "Fatimah", "grammarTag": "Nama" },
+                { "arabic": "هِيَ", "transliteration": "hiya", "meaning": "dia (pr)", "grammarTag": "Dhamir Orang 3" },
+                { "arabic": "مُدَرِّسَةٌ.", "transliteration": "mudarrisatun", "meaning": "guru (pr)", "grammarTag": "Profesi Mu'annats" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa profesi ayah Khalid menurut bacaan di atas?",
+            "options": [
+              { "id": "a", "label": "Dokter (طَبِيبٌ)" },
+              { "id": "b", "label": "Guru (مُدَرِّسَةٌ)" },
+              { "id": "c", "label": "Mahasiswa (طَالِبٌ)" },
+              { "id": "d", "label": "Arsitek (مُهَنْدِسٌ)" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "Kalimat هُوَ طَبِيبٌ menunjukkan ayah Khalid berprofesi sebagai dokter, sedangkan ibunya guru (مُدَرِّسَةٌ)."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u03-n6-s2",
+          "prompt": "Tantangan Bicara: Ucapkan kalimat perkenalan orang tua berikut:",
+          "arabicPhrase": "هٰذَا أَبِي وَهٰذِهِ أُمِّي",
+          "transliteration": "Hādzā abī wa hādzihi ummī",
+          "indonesianMeaning": "Ini ayahku dan ini ibuku",
+          "acceptableNormalized": ["هذا ابي", "وهذه امي", "ابي", "امي"],
+          "grammarNote": "Bedakan pengucapan ujung ذَ (dzā) pada هٰذَا dan هِ (hi) pada هٰذِهِ."
+        }
+      ]
+    },
+    {
+      "id": "u03-n7",
+      "unitId": "u03",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 3 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الثَّالِثَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 4!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "هٰذِهِ صُورَةُ أُسْرَتِي",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Ini adalah foto keluargaku" },
+            { "id": "b", "label": "Ini adalah adik laki-lakiku" },
+            { "id": "c", "label": "Saya tinggal di Jakarta" },
+            { "id": "d", "label": "Siapa namamu?" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هٰذِهِ صُورَةُ أُسْرَتِي berarti 'Ini adalah foto keluargaku'."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Isim Isyarah",
+          "prompt": "Pilih kalimat yang tepat secara kaidah gender:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "هٰذَا جَدِّي وَهٰذِهِ أُخْتِي" },
+            { "id": "b", "label": "Opsi B", "arabic": "هٰذِهِ جَدِّي وَهٰذَا أُخْتِي" },
+            { "id": "c", "label": "Opsi C", "arabic": "هٰذَا أُمِّي وَهٰذَا أَبِي" },
+            { "id": "d", "label": "Opsi D", "arabic": "هٰذِهِ أَخِي الصَّغِيرُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هٰذَا berpasangan dengan جَدِّي (lk), dan هٰذِهِ berpasangan dengan أُخْتِي (pr)."
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u03-n7-s3",
+          "prompt": "Ujian Kitabah · Sambungkan huruf-huruf berikut menjadi satu kata utuh:",
+          "isolatedLetters": ["أ", "س", "ر", "ت", "ي"],
+          "targetWord": "أُسْرَتِي",
+          "meaning": "keluargaku",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "arabic": "أُسْرَتِي", "isCorrect": true },
+            { "id": "b", "arabic": "أُـسـرـتـي", "isCorrect": false },
+            { "id": "c", "arabic": "أُسْرَةِي", "isCorrect": false },
+            { "id": "d", "arabic": "يَتْرَسُأ", "isCorrect": false }
+          ],
+          "grammarNote": "أُسْرَتِي memutus sambungan setelah أ dan ر, serta membuka ة menjadi ت."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u03-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat Bahasa Arab berikut tanpa petunjuk:",
+          "sourceSentence": "Ini ayahku dan ini ibuku.",
+          "hideHints": true,
+          "correctTokens": ["هٰذَا", "أَبِي", "وَهٰذِهِ", "أُمِّي"],
+          "distractorTokens": ["أَخِي", "أُخْتِي", "مَنْ"],
+          "grammarNote": "هٰذَا أَبِي (ini ayahku) + وَهٰذِهِ أُمِّي (dan ini ibuku)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u03-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «هٰذِهِ جَدَّتِي وَهٰذَا أَخِي الصَّغِيرُ.» Siapa saja yang diperkenalkan?",
+          "arabicPrompt": "هٰذِهِ جَدَّتِي وَهٰذَا أَخِي الصَّغِيرُ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Nenekku dan adik laki-lakiku" },
+            { "id": "b", "label": "Kakekku dan kakak perempuanku" },
+            { "id": "c", "label": "Ayahku dan ibuku" },
+            { "id": "d", "label": "Pamanku dan saudariku" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "جَدَّتِي = nenekku, أَخِي الصَّغِيرُ = adik laki-lakiku."
+        }
+      ]
+    }
+  ]
+}

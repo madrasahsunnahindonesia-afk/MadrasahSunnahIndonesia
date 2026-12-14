@@ -41,6 +41,9 @@ export interface CheckpointMeta {
   arabicTitle: string;
   description: string;
   unitsCovered: string;
+  badgeId?: string;
+  badgeTitle?: string;
+  unlocksUnitId?: string;
 }
 
 export interface UnitSyllabus {
@@ -92,6 +95,7 @@ export interface VideoDialogStep {
   badge: string;
   title: string;
   subtitle: string;
+  /** Optional future MP4 / embed URL (currently renders interactive illustrated scene slides + audio) */
   videoUrl?: string;
   posterImage: string;
   durationLabel: string;
@@ -153,10 +157,13 @@ export interface GrammarGuidebookStep {
   title: string;
   arabicTitle: string;
   posterImage: string;
+  /** Optional future MP4 / embed URL */
   videoUrl?: string;
   videoLines: DialogLine[];
   ruleTitle: string;
   ruleSummary: string;
+  colLeftHeader?: string;
+  colRightHeader?: string;
   comparisons: GrammarComparisonRow[];
   keyTakeaway: string;
 }
@@ -177,6 +184,8 @@ export interface LetterTracingStep {
   name: string;
   soundHint: string;
   strokeGuide: string;
+  isNumeral?: boolean;
+  numeralValue?: number;
   forms: LetterForms;
   exampleWord: {
     arabic: string;
@@ -203,14 +212,20 @@ export interface LetterJoiningStep {
   weakWordRef?: WeakWordSeed;
 }
 
-export interface ArabicKeyboardDictationStep {
-  kind: "arabic_keyboard";
+export interface TypingImlaStep {
+  kind: "typing-imla" | "arabic_keyboard";
   id: string;
+  maharah?: Maharah;
+  badge?: string;
   prompt: string;
   audioText: string;
-  indonesianHint: string;
+  audioUrl?: string;
+  indonesianHint?: string;
+  hideHints?: boolean;
   expectedArabic: string;
+  acceptableAnswers?: string[];
   grammarNote: string;
+  weakWordRef?: WeakWordSeed;
 }
 
 export interface TabirEditorStep {
@@ -262,6 +277,7 @@ export interface VoiceShadowingStep {
   arabicPhrase: string;
   transliteration: string;
   indonesianMeaning: string;
+  hideHints?: boolean;
   acceptableNormalized: string[];
   audioUrl?: string;
   grammarNote: string;
@@ -274,7 +290,7 @@ export type LessonStep =
   | GrammarGuidebookStep
   | LetterTracingStep
   | LetterJoiningStep
-  | ArabicKeyboardDictationStep
+  | TypingImlaStep
   | TabirEditorStep
   | InteractiveStoryStep
   | VoiceShadowingStep;
@@ -310,6 +326,8 @@ export interface UnitGuidebook {
   grammarSpotlight: {
     title: string;
     explanation: string;
+    colLeftHeader?: string;
+    colRightHeader?: string;
     rows: GrammarComparisonRow[];
     memoryTip: string;
   };
@@ -333,6 +351,24 @@ export interface UnitContent {
   nodes: UnitNodeDefinition[];
 }
 
+export interface CheckpointExamContent {
+  id: string;
+  checkpointNumber: number;
+  title: string;
+  arabicTitle: string;
+  subtitle: string;
+  unitsCovered: string;
+  passThresholdPercent: number;
+  xpReward: number;
+  badgeId: string;
+  badgeTitle: string;
+  badgeArabic: string;
+  unlocksUnitId: string;
+  steps: LessonStep[];
+}
+
+export type LetterGroupId = "u1" | "u2" | "u3" | "u4" | "u5" | "u6";
+
 export interface ArabicLetterMeta {
   id: string;
   arabic: string;
@@ -340,6 +376,9 @@ export interface ArabicLetterMeta {
   transliteration: string;
   makhraj: string;
   connectsAfter: boolean;
+  isNumeral?: boolean;
+  numeralValue?: number;
+  groupId: LetterGroupId;
   forms: LetterForms;
   strokeGuide: string;
   unitIntroduced: number;
@@ -348,6 +387,14 @@ export interface ArabicLetterMeta {
     transliteration: string;
     meaning: string;
   };
+}
+
+export interface EarnedBadgeRecord {
+  id: string;
+  title: string;
+  arabicTitle: string;
+  earnedAt: string;
+  scorePercent: number;
 }
 
 export interface UserProgressState {
@@ -364,6 +411,15 @@ export interface UserProgressState {
       attempts: number;
     }
   >;
+  completedCheckpoints: Record<
+    string,
+    {
+      completedAt: string;
+      bestScore: number;
+      attempts: number;
+    }
+  >;
+  earnedBadges: EarnedBadgeRecord[];
   unlockedUnits: string[];
   weakWords: WeakWordRecord[];
   audioMuted: boolean;

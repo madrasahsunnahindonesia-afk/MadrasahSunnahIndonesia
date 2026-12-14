@@ -1,0 +1,779 @@
+{
+  "unitId": "u04",
+  "unitNumber": 4,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْبَيْتُ وَالْغُرَفُ",
+  "indonesianTitle": "Rumah & Ruangan",
+  "guidebook": {
+    "unitId": "u04",
+    "arabicTitle": "الْبَيْتُ وَالْغُرَفُ",
+    "indonesianTitle": "Panduan Unit 4 · Rumah & Ruangan",
+    "overview": "Unit 4 memperkenalkan kosakata rumah, kamar, dapur, dan perabot, serta dua kaidah inti: membedakan kata benda Nakirah (umum, bertanwin) vs Ma'rifah (tertentu, ber-الـ) dan kata letak benda (عَلَى، تَحْتَ، أَمَامَ).",
+    "phrases": [
+      {
+        "arabic": "بَيْتٌ / الْبَيْتُ",
+        "transliteration": "Baitun / Al-baitu",
+        "indonesian": "Sebuah rumah / Rumah itu",
+        "usage": "Nakirah (tanwin) vs Ma'rifah (الْـ tanpa tanwin)"
+      },
+      {
+        "arabic": "غُرْفَةُ النَّوْمِ",
+        "transliteration": "Ghurfatun-naumi",
+        "indonesian": "Kamar tidur",
+        "usage": "غُرْفَةٌ (ruangan) + النَّوْمِ (tidur)"
+      },
+      {
+        "arabic": "الْمَطْبَخُ نَظِيفٌ",
+        "transliteration": "Al-mathbakhu nazhīfun",
+        "indonesian": "Dapur itu bersih",
+        "usage": "Subjek Ma'rifah (الْمَطْبَخُ) + Predikat Nakirah (نَظِيفٌ)"
+      },
+      {
+        "arabic": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+        "transliteration": "Al-kitābu 'alal-maktabi",
+        "indonesian": "Buku itu di atas meja",
+        "usage": "عَلَى (di atas) mengkasrahkan الْمَكْتَبِ"
+      },
+      {
+        "arabic": "الْحَقِيبَةُ تَحْتَ السَّرِيرِ",
+        "transliteration": "Al-ḥaqībatu taḥtas-sarīri",
+        "indonesian": "Tas itu di bawah tempat tidur",
+        "usage": "تَحْتَ (di bawah) mengkasrahkan السَّرِيرِ"
+      },
+      {
+        "arabic": "الْحَدِيقَةُ أَمَامَ الْبَيْتِ",
+        "transliteration": "Al-ḥadīqatu amāmal-baiti",
+        "indonesian": "Taman itu di depan rumah",
+        "usage": "أَمَامَ (di depan) mengkasrahkan الْبَيْتِ"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Ma'rifah (الْـ) vs Nakirah (Tanwin) & Letak Benda (عَلَى، تَحْتَ، أَمَامَ)",
+      "explanation": "Alif-Lam (الْـ) dan Tanwin (ـٌ ـً ـٍ) tidak pernah bertemu dalam satu kata! Kata umum (nakirah) memakai tanwin (بَيْتٌ = sebuah rumah), sedangkan kata spesifik (ma'rifah) memakai الْـ tanpa tanwin (الْبَيْتُ = rumah itu). Kata benda setelah عَلَى (di atas), تَحْتَ (di bawah), dan أَمَامَ (di depan) selalu berharakat kasrah.",
+      "colLeftHeader": "Nakirah (Umum · Tanwin)",
+      "colRightHeader": "Ma'rifah (Tertentu · الْـ)",
+      "rows": [
+        {
+          "label": "Rumah",
+          "masculine": "بَيْتٌ",
+          "masculineMeaning": "sebuah rumah",
+          "feminine": "الْبَيْتُ",
+          "feminineMeaning": "rumah itu"
+        },
+        {
+          "label": "Kamar",
+          "masculine": "غُرْفَةٌ",
+          "masculineMeaning": "sebuah kamar",
+          "feminine": "الْغُرْفَةُ",
+          "feminineMeaning": "kamar itu"
+        },
+        {
+          "label": "Meja",
+          "masculine": "مَكْتَبٌ",
+          "masculineMeaning": "sebuah meja",
+          "feminine": "الْمَكْتَبُ",
+          "feminineMeaning": "meja itu"
+        }
+      ],
+      "memoryTip": "Rumus emas: الْـ tidak pernah bersama tanwin! Salah: الْبَيْتٌ ✗ — Benar: بَيْتٌ atau الْبَيْتُ ✓."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 4",
+      "letters": ["ف", "ق", "ك", "ل", "م", "ن"],
+      "joinExample": "بَيْتٌ (Nakirah) ↔ الْبَيْتُ (Ma'rifah)",
+      "note": "Keenam huruf ف ق ك ل م ن semuanya dapat menyambung ke kanan maupun ke kiri."
+    },
+    "culturalNote": "Dzarf makan seperti تَحْتَ (di bawah) dan أَمَامَ (di depan) selalu berakhiran fathah, sedangkan kata benda di belakangnya berakhiran kasrah: أَمَامَ الْبَيْتِ."
+  },
+  "nodes": [
+    {
+      "id": "u04-n1",
+      "unitId": "u04",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Mengenal Rumah",
+      "arabicTitle": "الِاسْتِمَاعُ: فِي الْبَيْتِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak Khaulah menjelaskan ruangan dan letak benda di rumahnya + 2 soal pemanasan.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u04-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Berkunjung ke Rumah Baru Khaulah",
+          "subtitle": "Perhatikan pasangan Nakirah/Ma'rifah dan kata letak benda (عَلَى، تَحْتَ، أَمَامَ).",
+          "posterImage": "/images/unit4-bayt.jpg",
+          "durationLabel": "0:48",
+          "dialogLines": [
+            {
+              "id": "u4d1",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "أَهْلًا وَسَهْلًا! هٰذَا بَيْتٌ جَدِيدٌ. الْبَيْتُ وَاسِعٌ.",
+              "transliteration": "Ahlan wa sahlan! Hādzā baitun jadīdun. Al-baitu wāsi'un.",
+              "indonesian": "Selamat datang! Ini sebuah rumah baru. Rumah itu luas.",
+              "durationSec": 5,
+              "highlightToken": "الْبَيْتُ"
+            },
+            {
+              "id": "u4d2",
+              "speaker": "Maryam",
+              "speakerRole": "female",
+              "arabic": "مَا شَاءَ اللَّهُ! أَيْنَ الْمَطْبَخُ وَأَيْنَ غُرْفَةُ النَّوْمِ؟",
+              "transliteration": "Mā syā'allāh! Ainal-mathbakhu wa aina ghurfatun-naumi?",
+              "indonesian": "MasyaAllah! Di mana dapur dan di mana kamar tidur?",
+              "durationSec": 5
+            },
+            {
+              "id": "u4d3",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "هٰذَا الْمَطْبَخُ، وَتِلْكَ غُرْفَةُ النَّوْمِ.",
+              "transliteration": "Hādzal-mathbakhu, wa tilka ghurfatun-naumi.",
+              "indonesian": "Ini dapurnya, dan itu kamar tidurnya.",
+              "durationSec": 4
+            },
+            {
+              "id": "u4d4",
+              "speaker": "Maryam",
+              "speakerRole": "female",
+              "arabic": "وَأَيْنَ الْكِتَابُ وَالْحَقِيبَةُ؟",
+              "transliteration": "Wa ainal-kitābu wal-ḥaqībatu?",
+              "indonesian": "Dan di mana buku serta tasnya?",
+              "durationSec": 4
+            },
+            {
+              "id": "u4d5",
+              "speaker": "Khaulah",
+              "speakerRole": "female",
+              "arabic": "الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْحَقِيبَةُ تَحْتَ السَّرِيرِ، وَالْحَدِيقَةُ أَمَامَ الْبَيْتِ.",
+              "transliteration": "Al-kitābu 'alal-maktabi, wal-ḥaqībatu taḥtas-sarīri, wal-ḥadīqatu amāmal-baiti.",
+              "indonesian": "Buku di atas meja, tas di bawah tempat tidur, dan taman di depan rumah.",
+              "durationSec": 6,
+              "highlightToken": "عَلَى الْمَكْتَبِ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Di manakah letak buku menurut penjelasan Khaulah?",
+          "arabicPrompt": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+          "audioText": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Di atas meja" },
+            { "id": "b", "label": "Di bawah tempat tidur" },
+            { "id": "c", "label": "Di depan rumah" },
+            { "id": "d", "label": "Di dalam dapur" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "عَلَى artinya 'di atas' dan الْمَكْتَبِ artinya 'meja itu' (berkasrah).",
+          "weakWordRef": {
+            "id": "ww-u4-ala-maktab",
+            "unitId": "u04",
+            "arabic": "عَلَى الْمَكْتَبِ",
+            "transliteration": "'Alal-maktabi",
+            "meaning": "Di atas meja",
+            "grammarNote": "عَلَى (di atas) mengkasrahkan kata benda setelahnya: الْمَكْتَبِ.",
+            "distractorMeanings": ["Di bawah tempat tidur", "Di depan rumah", "Di dalam kamar"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa arti dari أَمَامَ الْبَيْتِ?",
+          "audioText": "أَمَامَ الْبَيْتِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Di depan rumah" },
+            { "id": "b", "label": "Di atas rumah" },
+            { "id": "c", "label": "Di bawah rumah" },
+            { "id": "d", "label": "Di dalam kamar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَمَامَ adalah dzarf makan yang bermakna 'di depan'."
+        }
+      ]
+    },
+    {
+      "id": "u04-n2",
+      "unitId": "u04",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih kosakata ruangan & perabot rumah serta susun kalimat posisi benda RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih arti yang benar:",
+          "arabicPrompt": "الْمَطْبَخُ",
+          "audioText": "الْمَطْبَخُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Dapur" },
+            { "id": "b", "label": "Kamar tidur" },
+            { "id": "c", "label": "Taman" },
+            { "id": "d", "label": "Jendela" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمَطْبَخُ (dapur itu) adalah bentuk Ma'rifah dari مَطْبَخٌ (sebuah dapur).",
+          "weakWordRef": {
+            "id": "ww-u4-matbakh",
+            "unitId": "u04",
+            "arabic": "الْمَطْبَخُ",
+            "transliteration": "Al-mathbakhu",
+            "meaning": "Dapur itu",
+            "grammarNote": "Tanpa tanwin karena diawali الْـ (Ma'rifah).",
+            "distractorMeanings": ["Kamar tidur", "Meja tulis", "Taman depan"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u04-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Buku itu di atas meja.",
+          "audioText": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+          "correctTokens": ["الْكِتَابُ", "عَلَى", "الْمَكْتَبِ"],
+          "distractorTokens": ["تَحْتَ", "السَّرِيرِ", "مَكْتَبٌ"],
+          "grammarNote": "الْكِتَابُ (buku itu) + عَلَى (di atas) + الْمَكْتَبِ (meja itu)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti frasa berikut?",
+          "arabicPrompt": "تَحْتَ السَّرِيرِ",
+          "audioText": "تَحْتَ السَّرِيرِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Di bawah tempat tidur" },
+            { "id": "b", "label": "Di atas meja" },
+            { "id": "c", "label": "Di depan taman" },
+            { "id": "d", "label": "Di dalam dapur" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَحْتَ berarti 'di bawah', dan السَّرِيرِ berarti 'tempat tidur' (berkasrah)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u04-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun kalimat deskripsi berikut:",
+          "sourceSentence": "Rumah itu luas.",
+          "audioText": "الْبَيْتُ وَاسِعٌ",
+          "correctTokens": ["الْبَيْتُ", "وَاسِعٌ"],
+          "distractorTokens": ["بَيْتٌ", "الْوَاسِعُ", "تَحْتَ"],
+          "grammarNote": "Subjek memakai Ma'rifah (الْبَيْتُ), sedangkan predikat memakai Nakirah (وَاسِعٌ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih arti dari kata berikut:",
+          "arabicPrompt": "غُرْفَةُ النَّوْمِ",
+          "audioText": "غُرْفَةُ النَّوْمِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kamar tidur" },
+            { "id": "b", "label": "Ruang kelas" },
+            { "id": "c", "label": "Dapur bersih" },
+            { "id": "d", "label": "Taman depan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غُرْفَةُ (ruangan/kamar) + النَّوْمِ (tidur) = kamar tidur."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u04-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab:",
+          "sourceSentence": "Taman itu di depan rumah.",
+          "audioText": "الْحَدِيقَةُ أَمَامَ الْبَيْتِ",
+          "correctTokens": ["الْحَدِيقَةُ", "أَمَامَ", "الْبَيْتِ"],
+          "distractorTokens": ["عَلَى", "بَيْتٌ", "الْمَطْبَخُ"],
+          "grammarNote": "أَمَامَ (di depan) selalu mengkasrahkan kata setelahnya: الْبَيْتِ."
+        }
+      ]
+    },
+    {
+      "id": "u04-n3",
+      "unitId": "u04",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: الْمَعْرِفَةُ وَالنَّكِرَةُ وَالظَّرْفُ",
+      "maharahLabel": "Kaidah Mikro (Nahwu)",
+      "shortDescription": "Bedah Ma'rifah (الْـ) vs Nakirah (tanwin) serta dzarf makan عَلَى، تَحْتَ، أَمَامَ.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u04-n3-s1",
+          "badge": "Kaidah Mikro #2 · Nahwu",
+          "title": "Ma'rifah (الْـ) vs Nakirah (Tanwin) & Dzarf Makan",
+          "arabicTitle": "بَيْتٌ / الْبَيْتُ · عَلَى · تَحْتَ · أَمَامَ",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u4g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "بَيْتٌ نَكِرَةٌ بِالتَّنْوِينِ، وَالْبَيْتُ مَعْرِفَةٌ بِـ (الْـ) بِلَا تَنْوِينٍ.",
+              "transliteration": "Baitun nakiratun bit-tanwīni, wal-baitu ma'rifatun bi (al-) bilā tanwīnin.",
+              "indonesian": "بَيْتٌ adalah nakirah bertanwin, sedangkan الْبَيْتُ adalah ma'rifah ber-الْـ tanpa tanwin.",
+              "durationSec": 5
+            },
+            {
+              "id": "u4g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "عَلَى الْمَكْتَبِ، تَحْتَ السَّرِيرِ، أَمَامَ الْبَيْتِ — آخِرُ الِاسْمِ مَكْسُورٌ.",
+              "transliteration": "'Alal-maktabi, taḥtas-sarīri, amāmal-baiti — ākhirul-ismi maksūrun.",
+              "indonesian": "Di atas meja, di bawah kasur, di depan rumah — huruf akhir kata bendanya kasrah.",
+              "durationSec": 5
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 4",
+          "ruleSummary": "Tambahkan الْـ dan hapus tanwin untuk mengubah kata benda umum (sebuah...) menjadi tertentu (...itu). Setelah عَلَى / تَحْتَ / أَمَامَ, kata benda selalu berharakat kasrah.",
+          "colLeftHeader": "Nakirah (Tanwin)",
+          "colRightHeader": "Ma'rifah (الْـ)",
+          "comparisons": [
+            {
+              "label": "Rumah",
+              "masculine": "بَيْتٌ",
+              "masculineMeaning": "sebuah rumah",
+              "feminine": "الْبَيْتُ",
+              "feminineMeaning": "rumah itu"
+            },
+            {
+              "label": "Kamar",
+              "masculine": "غُرْفَةٌ",
+              "masculineMeaning": "sebuah kamar",
+              "feminine": "الْغُرْفَةُ",
+              "feminineMeaning": "kamar itu"
+            },
+            {
+              "label": "Dapur",
+              "masculine": "مَطْبَخٌ",
+              "masculineMeaning": "sebuah dapur",
+              "feminine": "الْمَطْبَخُ",
+              "feminineMeaning": "dapur itu"
+            }
+          ],
+          "keyTakeaway": "Ingat selalu: الْـ dan Tanwin (ـٌ) tidak boleh muncul bersamaan pada satu kata!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Manakah penulisan Ma'rifah yang BENAR untuk kata 'rumah itu'?",
+          "options": [
+            { "id": "a", "label": "Tanpa tanwin", "arabic": "الْبَيْتُ" },
+            { "id": "b", "label": "Dengan tanwin", "arabic": "الْبَيْتٌ" },
+            { "id": "c", "label": "Tanpa Alif-Lam", "arabic": "بَيْتٌ" },
+            { "id": "d", "label": "Sukun di akhir", "arabic": "الْبَيْتْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Saat الْـ masuk di awal kata, tanwin (ـٌ) otomatis berubah menjadi dammah tunggal (ـُ): الْبَيْتُ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Harakat akhir kata الْمَكْتَب setelah تَحْتَ atau عَلَى adalah:",
+          "options": [
+            { "id": "a", "label": "Kasrah (الْمَكْتَبِ)" },
+            { "id": "b", "label": "Dammah (الْمَكْتَبُ)" },
+            { "id": "c", "label": "Tanwin (الْمَكْتَبٌ)" },
+            { "id": "d", "label": "Fathah (الْمَكْتَبَ)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Baik huruf jarr عَلَى maupun dzarf makan تَحْتَ / أَمَامَ mewajibkan kasrah pada kata benda sesudahnya."
+        }
+      ]
+    },
+    {
+      "id": "u04-n4",
+      "unitId": "u04",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Nahwu)",
+      "shortDescription": "Uji ketepatan Ma'rifah/Nakirah serta عَلَى، تَحْتَ، أَمَامَ dalam 4 soal.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Pilih kalimat yang benar secara harakat untuk 'Tas itu di bawah meja':",
+          "options": [
+            { "id": "a", "label": "Opsi 1", "arabic": "الْحَقِيبَةُ تَحْتَ الْمَكْتَبِ" },
+            { "id": "b", "label": "Opsi 2", "arabic": "الْحَقِيبَةٌ تَحْتَ الْمَكْتَبُ" },
+            { "id": "c", "label": "Opsi 3", "arabic": "حَقِيبَةُ تَحْتَ الْمَكْتَبَ" },
+            { "id": "d", "label": "Opsi 4", "arabic": "الْحَقِيبَةُ أَمَامَ الْمَكْتَبُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْحَقِيبَةُ (ma'rifah tanpa tanwin) + تَحْتَ (di bawah) + الْمَكْتَبِ (kasrah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Manakah kata yang termasuk NAKIRAH (belum tentu / bermakna 'sebuah')?",
+          "options": [
+            { "id": "a", "label": "Kata 1", "arabic": "غُرْفَةٌ" },
+            { "id": "b", "label": "Kata 2", "arabic": "الْغُرْفَةُ" },
+            { "id": "c", "label": "Kata 3", "arabic": "الْبَيْتُ" },
+            { "id": "d", "label": "Kata 4", "arabic": "الْمَطْبَخُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غُرْفَةٌ bertanwin tanpa الْـ sehingga berstatus Nakirah ('sebuah kamar')."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Lengkapi: السَّيَّارَةُ _____ الْبَيْتِ (Mobil itu di depan rumah).",
+          "options": [
+            { "id": "a", "label": "di depan", "arabic": "أَمَامَ" },
+            { "id": "b", "label": "di bawah", "arabic": "تَحْتَ" },
+            { "id": "c", "label": "di atas", "arabic": "عَلَى" },
+            { "id": "d", "label": "dari", "arabic": "مِنْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَمَامَ berarti 'di depan', cocok untuk posisi mobil di halaman depan rumah."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u04-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun kalimat berikut dari kanan ke kiri:",
+          "sourceSentence": "Dapur itu bersih.",
+          "audioText": "الْمَطْبَخُ نَظِيفٌ",
+          "correctTokens": ["الْمَطْبَخُ", "نَظِيفٌ"],
+          "distractorTokens": ["مَطْبَخٌ", "النَّظِيفُ", "عَلَى"],
+          "grammarNote": "الْمَطْبَخُ (Ma'rifah = subjek) + نَظِيفٌ (Nakirah = predikat) membentuk kalimat lengkap."
+        }
+      ]
+    },
+    {
+      "id": "u04-n5",
+      "unitId": "u04",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · ف ق ك ل م ن",
+      "arabicTitle": "مَهَارَةُ الْكِتَابَةِ: ف ق ك ل م ن",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Tracing 6 huruf (ف ق ك ل م ن) + pasangan Nakirah/Ma'rifah بَيْتٌ / الْبَيْتُ.",
+      "xpReward": 35,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "letter_tracing",
+          "id": "u04-n5-s1",
+          "letterId": "fa",
+          "prompt": "Tebalkan huruf Fa' (ف) — kepala bulat kecil dengan badan datar & 1 titik di atas:",
+          "arabicChar": "ف",
+          "name": "Fa' (فَاء)",
+          "soundHint": "Bunyi 'f' lembut",
+          "strokeGuide": "Buat kepala bulat kecil di atas garis lalu badan datar di garis dasar, 1 titik di atas kepala.",
+          "forms": { "isolated": "ف", "initial": "فـ", "medial": "ـفـ", "final": "ـف" },
+          "exampleWord": { "arabic": "غُرْفَةٌ", "transliteration": "ghurfatun", "meaning": "kamar" },
+          "grammarNote": "Fa' duduk rata di garis dasar, berbeda dengan Qaf yang mangkuknya turun ke bawah garis."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u04-n5-s2",
+          "letterId": "qaf",
+          "prompt": "Tebalkan huruf Qaf (ق) — mangkuk dalam dengan 2 titik di atas:",
+          "arabicChar": "ق",
+          "name": "Qaf (قَاف)",
+          "soundHint": "Bunyi 'q' tebal dari pangkal lidah",
+          "strokeGuide": "Kepala bulat lalu lengkung mangkuk dalam ke bawah garis dasar, bubuhkan 2 titik sejajar di atas.",
+          "forms": { "isolated": "ق", "initial": "قـ", "medial": "ـقـ", "final": "ـق" },
+          "exampleWord": { "arabic": "حَقِيبَةٌ", "transliteration": "ḥaqībatun", "meaning": "tas" },
+          "grammarNote": "Di awal dan tengah (قـ / ـقـ), Qaf terlihat mirip Fa' kecuali jumlah titiknya 2 di atas."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u04-n5-s3",
+          "letterId": "kaf",
+          "prompt": "Tebalkan huruf Kaf (ك) — garis tegak belok datar dengan tanda kaf mini:",
+          "arabicChar": "ك",
+          "name": "Kaf (كَاف)",
+          "soundHint": "Bunyi 'k' jernih",
+          "strokeGuide": "Tarik vertikal turun lalu datar ke kiri di garis dasar, tambah simbol kaf kecil di dalam.",
+          "forms": { "isolated": "ك", "initial": "كـ", "medial": "ـكـ", "final": "ـك" },
+          "exampleWord": { "arabic": "مَكْتَبٌ", "transliteration": "maktabun", "meaning": "meja" },
+          "grammarNote": "Di awal dan tengah kata, bentuk Kaf berubah menjadi miring bersudut (كـ / ـكـ)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u04-n5-s4",
+          "letterId": "lam",
+          "prompt": "Tebalkan huruf Lam (ل) — tiang tinggi turun melengkung seperti kail:",
+          "arabicChar": "ل",
+          "name": "Lam (لَام)",
+          "soundHint": "Bunyi 'l'",
+          "strokeGuide": "Tarik garis panjang lurus dari garis atas ke bawah garis dasar lalu lengkung naik.",
+          "forms": { "isolated": "ل", "initial": "لـ", "medial": "ـلـ", "final": "ـل" },
+          "exampleWord": { "arabic": "الْبَيْتُ", "transliteration": "al-baitu", "meaning": "rumah itu" },
+          "grammarNote": "Berbeda dengan Alif, Lam (لـ) selalu menyambung ke kiri seperti pada awalan الْـ."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u04-n5-s5",
+          "letterId": "mim",
+          "prompt": "Tebalkan huruf Mim (م) — kepala bulat kecil diikuti ekor turun:",
+          "arabicChar": "م",
+          "name": "Mim (مِيم)",
+          "soundHint": "Bunyi 'm'",
+          "strokeGuide": "Buat lingkaran kecil di garis dasar, tarik datar sedikit ke kiri lalu ekor lurus ke bawah.",
+          "forms": { "isolated": "م", "initial": "مـ", "medial": "ـمـ", "final": "ـم" },
+          "exampleWord": { "arabic": "مَطْبَخٌ", "transliteration": "mathbakhun", "meaning": "dapur" },
+          "grammarNote": "Di awal dan tengah kata (مـ / ـمـ), ekor panjang Mim tidak ditulis."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u04-n5-s6",
+          "letterId": "nun",
+          "prompt": "Tebalkan huruf Nun (ن) — mangkuk dalam dengan 1 titik di tengah atas:",
+          "arabicChar": "ن",
+          "name": "Nun (نُون)",
+          "soundHint": "Bunyi 'n'",
+          "strokeGuide": "Buat mangkuk lengkung turun di bawah garis dasar lalu letakkan 1 titik di tengah atas.",
+          "forms": { "isolated": "ن", "initial": "نـ", "medial": "ـنـ", "final": "ـن" },
+          "exampleWord": { "arabic": "نَظِيفٌ", "transliteration": "nazhīfun", "meaning": "bersih" },
+          "grammarNote": "Di awal/tengah (نـ / ـنـ), Nun satu gigi dengan 1 titik di atas (kebalikan Ba' yang titiknya di bawah)."
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u04-n5-s7",
+          "prompt": "Pasangan Nakirah & Ma'rifah: Gabungkan ال + ب + ي + ت menjadi 'rumah itu' (Ma'rifah):",
+          "isolatedLetters": ["ا", "ل", "ب", "ي", "ت"],
+          "targetWord": "الْبَيْتُ",
+          "meaning": "rumah itu (Ma'rifah dari بَيْتٌ)",
+          "options": [
+            { "id": "a", "arabic": "الْبَيْتُ", "isCorrect": true },
+            { "id": "b", "arabic": "الْبَيْتٌ", "isCorrect": false },
+            { "id": "c", "arabic": "بَيْتٌ", "isCorrect": false },
+            { "id": "d", "arabic": "اَلـبـيـت", "isCorrect": false }
+          ],
+          "grammarNote": "Pasangan tepat: بَيْتٌ (Nakirah/sebuah rumah) ↔ الْبَيْتُ (Ma'rifah/rumah itu, tanpa tanwin).",
+          "weakWordRef": {
+            "id": "ww-u4-albait",
+            "unitId": "u04",
+            "arabic": "بَيْتٌ / الْبَيْتُ",
+            "transliteration": "Baitun / Al-baitu",
+            "meaning": "Sebuah rumah / Rumah itu",
+            "grammarNote": "Ketika الْـ ditambahkan di depan بَيْتٌ, tanwin hilang menjadi dammah tunggal الْبَيْتُ.",
+            "distractorMeanings": ["Sebuah meja / Meja itu", "Di depan rumah", "Kamar tidur"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u04-n6",
+      "unitId": "u04",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca deskripsi rumah Khaulah (klik tiap kata) + latihan pelafalan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u04-n6-s1",
+          "title": "Di Dalam Rumah Baru",
+          "arabicTitle": "فِي الْبَيْتِ الْجَدِيدِ",
+          "posterImage": "/images/unit4-bayt.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, kaidah, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u4p1",
+              "speaker": "Narasi",
+              "fullArabic": "هٰذَا بَيْتٌ جَمِيلٌ. الْبَيْتُ نَظِيفٌ وَوَاسِعٌ.",
+              "fullIndonesian": "Ini sebuah rumah yang indah. Rumah itu bersih dan luas.",
+              "words": [
+                { "arabic": "هٰذَا", "transliteration": "Hādzā", "meaning": "Ini (lk)", "grammarTag": "Isyarah" },
+                { "arabic": "بَيْتٌ", "transliteration": "baitun", "meaning": "sebuah rumah", "grammarTag": "Nakirah (Tanwin)" },
+                { "arabic": "جَمِيلٌ.", "transliteration": "jamīlun", "meaning": "indah", "grammarTag": "Sifat" },
+                { "arabic": "الْبَيْتُ", "transliteration": "Al-baitu", "meaning": "Rumah itu", "grammarTag": "Ma'rifah (الْـ)" },
+                { "arabic": "نَظِيفٌ", "transliteration": "nazhīfun", "meaning": "bersih", "grammarTag": "Khabar" },
+                { "arabic": "وَوَاسِعٌ.", "transliteration": "wa wāsi'un", "meaning": "dan luas", "grammarTag": "Athaf + Khabar" }
+              ]
+            },
+            {
+              "id": "u4p2",
+              "speaker": "Narasi",
+              "fullArabic": "فِي غُرْفَةِ النَّوْمِ مَكْتَبٌ وَسَرِيرٌ. الْكِتَابُ عَلَى الْمَكْتَبِ، وَالْحَدِيقَةُ أَمَامَ الْبَيْتِ.",
+              "fullIndonesian": "Di kamar tidur ada sebuah meja dan tempat tidur. Buku itu di atas meja, dan taman itu di depan rumah.",
+              "words": [
+                { "arabic": "فِي", "transliteration": "Fī", "meaning": "Di dalam", "grammarTag": "Huruf Jarr" },
+                { "arabic": "غُرْفَةِ", "transliteration": "ghurfati", "meaning": "kamar", "grammarTag": "Majrur (Kasrah)" },
+                { "arabic": "النَّوْمِ", "transliteration": "an-naumi", "meaning": "tidur", "grammarTag": "Idhofah" },
+                { "arabic": "مَكْتَبٌ", "transliteration": "maktabun", "meaning": "sebuah meja", "grammarTag": "Nakirah" },
+                { "arabic": "وَسَرِيرٌ.", "transliteration": "wa sarīrun", "meaning": "dan tempat tidur", "grammarTag": "Nakirah" },
+                { "arabic": "الْكِتَابُ", "transliteration": "Al-kitābu", "meaning": "Buku itu", "grammarTag": "Ma'rifah" },
+                { "arabic": "عَلَى", "transliteration": "'alā", "meaning": "di atas", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْمَكْتَبِ،", "transliteration": "al-maktabi", "meaning": "meja itu", "grammarTag": "Majrur (Kasrah)" },
+                { "arabic": "وَالْحَدِيقَةُ", "transliteration": "wal-ḥadīqatu", "meaning": "dan taman itu", "grammarTag": "Ma'rifah" },
+                { "arabic": "أَمَامَ", "transliteration": "amāma", "meaning": "di depan", "grammarTag": "Dzarf Makan" },
+                { "arabic": "الْبَيْتِ.", "transliteration": "al-baiti", "meaning": "rumah itu", "grammarTag": "Majrur (Kasrah)" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang berada di depan rumah menurut bacaan di atas?",
+            "options": [
+              { "id": "a", "label": "Taman (الْحَدِيقَةُ)" },
+              { "id": "b", "label": "Dapur (الْمَطْبَخُ)" },
+              { "id": "c", "label": "Tempat tidur (السَّرِيرُ)" },
+              { "id": "d", "label": "Meja belajar (الْمَكْتَبُ)" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "وَالْحَدِيقَةُ أَمَامَ الْبَيْتِ berarti 'dan taman itu berada di depan rumah'."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u04-n6-s2",
+          "prompt": "Tantangan Bicara: Tirukan kalimat posisi benda berikut:",
+          "arabicPhrase": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+          "transliteration": "Al-kitābu 'alal-maktabi",
+          "indonesianMeaning": "Buku itu di atas meja",
+          "acceptableNormalized": ["الكتاب على المكتب", "على المكتب", "الكتاب"],
+          "grammarNote": "Pastikan akhiran kasrah terdengar pada الْمَكْتَبِ karena didahului عَلَى."
+        }
+      ]
+    },
+    {
+      "id": "u04-n7",
+      "unitId": "u04",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 4 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الرَّابِعَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 5!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks berikut lalu pilih maknanya:",
+          "audioText": "الْحَقِيبَةُ تَحْتَ السَّرِيرِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Tas itu di bawah tempat tidur" },
+            { "id": "b", "label": "Buku itu di atas meja" },
+            { "id": "c", "label": "Taman itu di depan rumah" },
+            { "id": "d", "label": "Dapur itu bersih dan luas" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْحَقِيبَةُ (tas) + تَحْتَ (di bawah) + السَّرِيرِ (tempat tidur)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Ma'rifah vs Nakirah",
+          "prompt": "Manakah pasangan Nakirah → Ma'rifah yang BENAR?",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "بَيْتٌ ← الْبَيْتُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "بَيْتٌ ← الْبَيْتٌ" },
+            { "id": "c", "label": "Opsi C", "arabic": "الْبَيْتُ ← بَيْتُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَطْبَخٌ ← الْمَطْبَخٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Saat menjadi Ma'rifah dengan الْـ, tanwin wajib hilang: بَيْتٌ → الْبَيْتُ."
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u04-n7-s3",
+          "prompt": "Ujian Kitabah · Sambungkan huruf-huruf berikut menjadi kata 'kamar / ruangan':",
+          "isolatedLetters": ["غ", "ر", "ف", "ة"],
+          "targetWord": "غُرْفَةٌ",
+          "meaning": "kamar / ruangan",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "arabic": "غُرْفَةٌ", "isCorrect": true },
+            { "id": "b", "arabic": "غـرـفـة", "isCorrect": false },
+            { "id": "c", "arabic": "عُرْفَةٌ", "isCorrect": false },
+            { "id": "d", "arabic": "غُرْفَهٌ", "isCorrect": false }
+          ],
+          "grammarNote": "غـ menyambung ke ـر, lalu فـ menyambung ke ـة (Ta' Marbuthah bertitik 2): غُرْفَةٌ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u04-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat berikut tanpa petunjuk:",
+          "sourceSentence": "Taman itu di depan rumah.",
+          "hideHints": true,
+          "correctTokens": ["الْحَدِيقَةُ", "أَمَامَ", "الْبَيْتِ"],
+          "distractorTokens": ["تَحْتَ", "عَلَى", "بَيْتٌ"],
+          "grammarNote": "الْحَدِيقَةُ أَمَامَ الْبَيْتِ (taman itu di depan rumah)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u04-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «الْمَطْبَخُ نَظِيفٌ وَالْبَيْتُ وَاسِعٌ.» Apa artinya?",
+          "arabicPrompt": "الْمَطْبَخُ نَظِيفٌ وَالْبَيْتُ وَاسِعٌ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Dapur itu bersih dan rumah itu luas" },
+            { "id": "b", "label": "Kamar tidur itu kecil dan jauh" },
+            { "id": "c", "label": "Buku itu di atas meja bersih" },
+            { "id": "d", "label": "Taman itu berada di depan sekolah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نَظِيفٌ = bersih, وَاسِعٌ = luas."
+        }
+      ]
+    }
+  ]
+}

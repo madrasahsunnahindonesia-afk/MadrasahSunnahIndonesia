@@ -1,0 +1,177 @@
+{
+  "id": "cp01",
+  "checkpointNumber": 1,
+  "title": "Checkpoint 1 · Ujian Paruh Section 1",
+  "arabicTitle": "نُقْطَةُ التَّقْيِيمِ الْأُولَى",
+  "subtitle": "10 soal campuran Unit 1–7 mencakup 4 maharah (Istima', Kalam, Qira'ah, Kitabah) tanpa hint. Skor ≥80% menganugerahkan lencana Fondasi Paruh 1 & membuka Unit 8.",
+  "unitsCovered": "Unit 1 – Unit 7",
+  "passThresholdPercent": 80,
+  "xpReward": 100,
+  "badgeId": "fondasi-paruh-1",
+  "badgeTitle": "Fondasi Paruh 1",
+  "badgeArabic": "أَسَاسُ النِّصْفِ الْأَوَّلِ",
+  "unlocksUnitId": "u08",
+  "steps": [
+    {
+      "kind": "multiple_choice",
+      "id": "cp01-s1",
+      "maharah": "istima",
+      "badge": "Soal 1/10 · Istima' (Unit 1)",
+      "prompt": "Dengarkan audio salam berikut tanpa teks lalu pilih arti yang tepat:",
+      "audioText": "صَبَاحُ النُّورِ، كَيْفَ حَالُكِ؟",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Selamat pagi (balasan), bagaimana kabarmu? (kepada perempuan)" },
+        { "id": "b", "label": "Selamat pagi (balasan), bagaimana kabarmu? (kepada laki-laki)" },
+        { "id": "c", "label": "Sampai jumpa, siapa namamu?" },
+        { "id": "d", "label": "Selamat sore, saya baik" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "صَبَاحُ النُّورِ (balasan pagi) + حَالُكِ berkasrah khusus untuk perempuan.",
+      "weakWordRef": {
+        "id": "ww-cp1-haluki",
+        "unitId": "u01",
+        "arabic": "كَيْفَ حَالُكِ؟",
+        "transliteration": "Kaifa ḥāluki?",
+        "meaning": "Bagaimana kabarmu? (perempuan)",
+        "grammarNote": "Akhiran ـكِ (kasrah) ditujukan untuk lawan bicara perempuan.",
+        "distractorMeanings": ["Bagaimana kabarmu? (laki-laki)", "Siapa namamu?", "Selamat pagi"]
+      }
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp01-s2",
+      "maharah": "istima",
+      "badge": "Soal 2/10 · Istima' (Unit 6)",
+      "prompt": "Dengarkan audio waktu berikut tanpa teks lalu pilih pukul yang disebutkan:",
+      "audioText": "السَّاعَةُ السَّابِعَةُ صَبَاحًا",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Pukul 07:00 pagi" },
+        { "id": "b", "label": "Pukul 08:00 pagi" },
+        { "id": "c", "label": "Pukul 03:00 sore" },
+        { "id": "d", "label": "Pukul 10:00 malam" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "السَّابِعَةُ = pukul tujuh (7), صَبَاحًا = pagi hari."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp01-s3",
+      "maharah": "qiraah",
+      "badge": "Soal 3/10 · Qira'ah & Kaidah (Unit 2)",
+      "prompt": "Pilih kalimat yang benar saat menanyakan kebangsaan seorang mahasiswi:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "هَلْ أَنْتِ إِنْدُونِيسِيَّةٌ؟" },
+        { "id": "b", "label": "Opsi B", "arabic": "هَلْ أَنْتَ إِنْدُونِيسِيَّةٌ؟" },
+        { "id": "c", "label": "Opsi C", "arabic": "هَلْ أَنْتِ إِنْدُونِيسِيٌّ؟" },
+        { "id": "d", "label": "Opsi D", "arabic": "فِي أَنْتِ إِنْدُونِيسِيَا؟" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "هَلْ + أَنْتِ (perempuan) + إِنْدُونِيسِيَّةٌ (Ya' Nisbah mu'annats)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp01-s4",
+      "maharah": "qiraah",
+      "badge": "Soal 4/10 · Qira'ah & Kaidah (Unit 3)",
+      "prompt": "Pilih kalimat perkenalan keluarga yang 100% selaras gendernya:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "هٰذَا أَبِي وَهٰذِهِ أُمِّي" },
+        { "id": "b", "label": "Opsi B", "arabic": "هٰذِهِ أَبِي وَهٰذَا أُمِّي" },
+        { "id": "c", "label": "Opsi C", "arabic": "هٰذَا أُخْتِي وَهٰذِهِ أَخِي" },
+        { "id": "d", "label": "Opsi D", "arabic": "هٰذَا صُورَةُ أُسْرَتِي" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "هٰذَا untuk mudzakkar (أَبِي) dan هٰذِهِ untuk mu'annats (أُمِّي)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp01-s5",
+      "maharah": "qiraah",
+      "badge": "Soal 5/10 · Qira'ah & Kaidah (Unit 4)",
+      "prompt": "Manakah kalimat posisi benda yang tepat harakat dan kaidah Ma'rifah-nya?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "الْكِتَابُ عَلَى الْمَكْتَبِ" },
+        { "id": "b", "label": "Opsi B", "arabic": "الْكِتَابٌ عَلَى الْمَكْتَبُ" },
+        { "id": "c", "label": "Opsi C", "arabic": "كِتَابُ عَلَى الْمَكْتَبَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "الْكِتَابُ عَلَى مَكْتَبٌ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "الْكِتَابُ tanpa tanwin, dan الْمَكْتَبِ berharakat kasrah setelah عَلَى."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp01-s6",
+      "maharah": "qiraah",
+      "badge": "Soal 6/10 · Qira'ah & Kaidah (Unit 5)",
+      "prompt": "Baca: «تِلْكَ السَّبُّورَةُ كَبِيرَةٌ وَذٰلِكَ الْقَلَمُ جَدِيدٌ.» Apa artinya?",
+      "arabicPrompt": "تِلْكَ السَّبُّورَةُ كَبِيرَةٌ وَذٰلِكَ الْقَلَمُ جَدِيدٌ.",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Papan tulis itu besar dan pena itu baru" },
+        { "id": "b", "label": "Sekolah ini kecil dan buku itu lama" },
+        { "id": "c", "label": "Dapur itu bersih dan rumah itu luas" },
+        { "id": "d", "label": "Guru itu rajin dan murid itu di kelas" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "السَّبُّورَةُ = papan tulis (pakai تِلْكَ), الْقَلَمُ = pena (pakai ذٰلِكَ)."
+    },
+    {
+      "kind": "letter_joining",
+      "id": "cp01-s7",
+      "prompt": "Soal 7/10 · Kitabah (Unit 3): Sambungkan huruf-huruf berikut menjadi kata yang tepat:",
+      "isolatedLetters": ["أ", "س", "ر", "ت", "ي"],
+      "targetWord": "أُسْرَتِي",
+      "meaning": "keluargaku",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "arabic": "أُسْرَتِي", "isCorrect": true },
+        { "id": "b", "arabic": "أُسْرَةِي", "isCorrect": false },
+        { "id": "c", "arabic": "أُـسـرـتـي", "isCorrect": false },
+        { "id": "d", "arabic": "يَتْرَسُأ", "isCorrect": false }
+      ],
+      "grammarNote": "أُسْرَتِي memutus sambungan setelah أ dan ر, serta membuka ة menjadi ت."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp01-s8",
+      "maharah": "kitabah",
+      "badge": "Soal 8/10 · Kitabah Imla' (Unit 7)",
+      "prompt": "Dengarkan audio lalu ketik kata kerja (Fi'il Mudhari') tersebut menggunakan Keyboard Arab:",
+      "audioText": "أَذْهَبُ",
+      "hideHints": true,
+      "expectedArabic": "أَذْهَبُ",
+      "acceptableAnswers": ["اذهب", "أذهب", "أَذْهَبُ"],
+      "grammarNote": "Penulisan berharakat lengkap: أَذْهَبُ (saya pergi)."
+    },
+    {
+      "kind": "word_bank",
+      "id": "cp01-s9",
+      "maharah": "qiraah",
+      "badge": "Soal 9/10 · Susun Kalimat RTL (Unit 7)",
+      "prompt": "Susun kalimat Bahasa Arab berikut tanpa petunjuk:",
+      "sourceSentence": "Saya membaca buku di malam hari.",
+      "hideHints": true,
+      "correctTokens": ["أَقْرَأُ", "الْكِتَابَ", "مَسَاءً"],
+      "distractorTokens": ["أَكْتُبُ", "صَبَاحًا", "تَقْرَأُ"],
+      "grammarNote": "أَقْرَأُ (saya membaca) + الْكِتَابَ (buku) + مَسَاءً (sore/malam hari)."
+    },
+    {
+      "kind": "voice_shadowing",
+      "id": "cp01-s10",
+      "prompt": "Soal 10/10 · Kalam (Unit 1–7): Ucapkan kalimat perkenalan utuh berikut dengan lantang:",
+      "arabicPhrase": "السَّلَامُ عَلَيْكُمْ، أَنَا إِنْدُونِيسِيٌّ وَأَدْرُسُ صَبَاحًا",
+      "transliteration": "As-salāmu 'alaikum, anā Indūnīsiyyun wa adrusu shabāḥan",
+      "indonesianMeaning": "Semoga keselamatan atas kalian, saya orang Indonesia dan saya belajar di pagi hari",
+      "hideHints": true,
+      "acceptableNormalized": ["السلام عليكم", "انا اندونيسي", "ادرس صباحا", "اندونيسي"],
+      "grammarNote": "Kalimat ini memadukan salam (Unit 1), Ya' nisbah (Unit 2), dan Fi'il Mudhari' + keterangan waktu (Unit 7)."
+    }
+  ]
+}

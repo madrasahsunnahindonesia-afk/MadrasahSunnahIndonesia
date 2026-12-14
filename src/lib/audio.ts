@@ -136,7 +136,7 @@ export function playArabicAudio({
     try {
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.lang = "ar-SA";
-      utterance.rate = slow ? 0.58 : 0.94;
+      utterance.rate = slow ? 0.75 : 1.0;
       utterance.pitch = 1.0;
 
       const voices = window.speechSynthesis.getVoices();
@@ -171,7 +171,7 @@ export function playArabicAudio({
 
   if (audioUrl) {
     const audio = new Audio(audioUrl);
-    audio.playbackRate = slow ? 0.65 : 1.0;
+    audio.playbackRate = slow ? 0.75 : 1.0;
     currentHtmlAudio = audio;
     audio.onplay = () => onStart?.();
     audio.onended = () => {
@@ -194,7 +194,7 @@ export function playArabicAudio({
 
 /**
  * Strips Arabic diacritics (harakat/tashkeel), punctuation, and normalizes
- * Alef/Ta' Marbuthah forms for forgiving comparison in Voice Shadowing & A2 Imla'.
+ * Alef/Ta' Marbuthah forms for forgiving comparison in Voice Shadowing & typing-imla.
  */
 export function normalizeArabic(input: string): string {
   return input
@@ -205,4 +205,9 @@ export function normalizeArabic(input: string): string {
     .replace(/[؟?!.,،؛:"'«»\-ـ]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+/** Checks whether a user-typed Arabic string includes diacritic marks (harakat). */
+export function hasArabicHarakat(input: string): boolean {
+  return /[\u064B-\u0652\u0670]/.test(input);
 }

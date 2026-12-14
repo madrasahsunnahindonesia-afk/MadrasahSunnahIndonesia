@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Volume2, Languages, BookOpen } from "lucide-react";
+import { Volume2, Languages, BookOpen, Turtle } from "lucide-react";
 import { InteractiveStoryStep, StoryWordToken } from "@/types/curriculum";
 import { playArabicAudio } from "@/lib/audio";
 
@@ -89,19 +89,38 @@ export function InteractiveStoryView({
       >
         {inspectedWord ? (
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2.5">
               <button
                 type="button"
                 onClick={() =>
                   playArabicAudio({
                     text: inspectedWord.arabic,
+                    slow: false,
                     muted: audioMuted,
                   })
                 }
-                aria-label="Putar kata terpilih"
-                className="w-10 h-10 rounded-xl bg-[#9a4e1c] border border-[#723813] text-[#fcfaf5] flex items-center justify-center cursor-pointer shrink-0"
+                aria-label="Putar kata kecepatan normal 1x"
+                title="Normal (1x)"
+                className="px-2.5 h-9 rounded-xl bg-[#9a4e1c] border border-[#723813] text-[#fcfaf5] flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0"
               >
-                <Volume2 className="w-5 h-5" />
+                <Volume2 className="w-4 h-4" />
+                <span>1x</span>
+              </button>
+              <button
+                type="button"
+                onClick={() =>
+                  playArabicAudio({
+                    text: inspectedWord.arabic,
+                    slow: true,
+                    muted: audioMuted,
+                  })
+                }
+                aria-label="Putar kata kecepatan lambat 0.75x"
+                title="Lambat (0.75x)"
+                className="px-2.5 h-9 rounded-xl bg-[#ffffff] border border-[#dfbfa6] text-[#9a4e1c] flex items-center gap-1 text-xs font-bold cursor-pointer shrink-0 hover:border-[#9a4e1c]"
+              >
+                <Turtle className="w-4 h-4" />
+                <span>0.75x</span>
               </button>
               <div>
                 <div className="flex items-center gap-2 flex-wrap">
@@ -129,7 +148,7 @@ export function InteractiveStoryView({
         ) : (
           <p className="text-xs sm:text-sm text-[#5c6660] text-center">
             Sentuh atau klik kata Arab mana saja di bawah untuk melihat arti,
-            kaidah, dan mendengarkan audionya.
+            kaidah, dan mendengarkan audionya (1x / 0.75x).
           </p>
         )}
       </div>
@@ -141,20 +160,41 @@ export function InteractiveStoryView({
             key={para.id}
             className="p-3.5 rounded-xl bg-[#fcfaf5] border border-[#e6dfd0] space-y-2"
           >
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
                 {para.speaker ?? "Narasi"}
               </span>
-              <button
-                type="button"
-                onClick={() =>
-                  playArabicAudio({ text: para.fullArabic, muted: audioMuted })
-                }
-                className="px-2.5 py-1 rounded-lg bg-[#ffffff] border border-[#d6ccb8] text-[11px] font-semibold text-[#1b4332] inline-flex items-center gap-1 cursor-pointer hover:border-[#1b4332]"
-              >
-                <Volume2 className="w-3.5 h-3.5" />
-                <span>Simak Kalimat</span>
-              </button>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() =>
+                    playArabicAudio({
+                      text: para.fullArabic,
+                      slow: false,
+                      muted: audioMuted,
+                    })
+                  }
+                  className="px-2.5 py-1 rounded-lg bg-[#ffffff] border border-[#d6ccb8] text-[11px] font-semibold text-[#1b4332] inline-flex items-center gap-1 cursor-pointer hover:border-[#1b4332]"
+                >
+                  <Volume2 className="w-3.5 h-3.5" />
+                  <span>Normal (1x)</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    playArabicAudio({
+                      text: para.fullArabic,
+                      slow: true,
+                      muted: audioMuted,
+                    })
+                  }
+                  className="px-2.5 py-1 rounded-lg bg-[#ffffff] border border-[#d6ccb8] text-[11px] font-semibold text-[#5c6660] inline-flex items-center gap-1 cursor-pointer hover:border-[#1b4332] hover:text-[#1b4332]"
+                  title="Putar lambat 0.75x (mode kura-kura)"
+                >
+                  <Turtle className="w-3.5 h-3.5" />
+                  <span>Lambat (0.75x)</span>
+                </button>
+              </div>
             </div>
 
             <div className="flex flex-wrap gap-x-2 gap-y-1.5" dir="rtl">

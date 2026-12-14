@@ -1,0 +1,826 @@
+{
+  "unitId": "u02",
+  "unitNumber": 2,
+  "sectionId": 1,
+  "level": "A1",
+  "arabicTitle": "الْجِنْسِيَّةُ وَالْبَلَدُ",
+  "indonesianTitle": "Asal & Kebangsaan",
+  "guidebook": {
+    "unitId": "u02",
+    "arabicTitle": "الْجِنْسِيَّةُ وَالْبَلَدُ",
+    "indonesianTitle": "Panduan Unit 2 · Asal & Kebangsaan",
+    "overview": "Di Unit 2, Anda mempelajari cara menyebutkan asal negara, tempat tinggal dengan huruf jarr (مِنْ، فِي), bertanya ya/tidak dengan هَلْ, serta membentuk kata kebangsaan menggunakan Ya' Nisbah (ـيٌّ / ـيَّةٌ).",
+    "phrases": [
+      {
+        "arabic": "مِنْ أَيْنَ أَنْتَ؟ / أَنْتِ؟",
+        "transliteration": "Min aina anta? / anti?",
+        "indonesian": "Dari mana asalmu? (lk / pr)",
+        "usage": "Menanyakan negara atau kota asal"
+      },
+      {
+        "arabic": "أَنَا مِنْ إِنْدُونِيسِيَا",
+        "transliteration": "Anā min Indūnīsiyā",
+        "indonesian": "Saya dari Indonesia",
+        "usage": "Huruf jarr مِنْ berarti 'dari'"
+      },
+      {
+        "arabic": "أَنَا إِنْدُونِيسِيٌّ / إِنْدُونِيسِيَّةٌ",
+        "transliteration": "Anā Indūnīsiyyun / Indūnīsiyyatun",
+        "indonesian": "Saya orang Indonesia (lk / pr)",
+        "usage": "Ya' Nisbah bertasydid + ة untuk perempuan"
+      },
+      {
+        "arabic": "أَنَا مِصْرِيٌّ / مِصْرِيَّةٌ",
+        "transliteration": "Anā Mishriyyun / Mishriyyatun",
+        "indonesian": "Saya orang Mesir (lk / pr)",
+        "usage": "Dibentuk dari nama negara مِصْرُ (Mesir)"
+      },
+      {
+        "arabic": "أَسْكُنُ فِي جَاكَرْتَا",
+        "transliteration": "Askunu fī Jākartā",
+        "indonesian": "Saya tinggal di Jakarta",
+        "usage": "Huruf jarr فِي berarti 'di / di dalam'"
+      },
+      {
+        "arabic": "هَلْ أَنْتَ مِصْرِيٌّ؟ نَعَمْ / لَا",
+        "transliteration": "Hal anta Mishriyyun? Na'am / Lā",
+        "indonesian": "Apakah kamu orang Mesir? Ya / Tidak",
+        "usage": "Kata tanya هَلْ dijawab dengan نَعَمْ (ya) atau لَا (tidak)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Ya' Nisbah (ـيٌّ / ـيَّةٌ), Huruf Jarr (مِنْ، فِي) & هَلْ",
+      "explanation": "Untuk mengubah nama negara menjadi kata kebangsaan, tambahkan Ya' Nisbah bertasydid (ـيٌّ) untuk laki-laki dan tambahkan Ta' Marbuthah (ـيَّةٌ) untuk perempuan. Gunakan مِنْ (dari) untuk asal, فِي (di) untuk tempat tinggal, dan هَلْ (apakah) untuk pertanyaan ya/tidak.",
+      "colLeftHeader": "Mudzakkar (ـيٌّ)",
+      "colRightHeader": "Mu'annats (ـيَّةٌ)",
+      "rows": [
+        {
+          "label": "Indonesia (إِنْدُونِيسِيَا)",
+          "masculine": "إِنْدُونِيسِيٌّ",
+          "masculineMeaning": "orang Indonesia (lk)",
+          "feminine": "إِنْدُونِيسِيَّةٌ",
+          "feminineMeaning": "orang Indonesia (pr)"
+        },
+        {
+          "label": "Mesir (مِصْرُ)",
+          "masculine": "مِصْرِيٌّ",
+          "masculineMeaning": "orang Mesir (lk)",
+          "feminine": "مِصْرِيَّةٌ",
+          "feminineMeaning": "orang Mesir (pr)"
+        },
+        {
+          "label": "Malaysia (مَالِيزِيَا)",
+          "masculine": "مَالِيزِيٌّ",
+          "masculineMeaning": "orang Malaysia (lk)",
+          "feminine": "مَالِيزِيَّةٌ",
+          "feminineMeaning": "orang Malaysia (pr)"
+        }
+      ],
+      "memoryTip": "Jika nama negara berakhiran alif (إِنْدُونِيسِيَا), buang alif akhirnya lalu tempelkan ـيٌّ (lk) atau ـيَّةٌ (pr). Kata benda biasa setelah فِي berharakat kasrah: فِي الْقَاهِرَةِ (di Kairo)."
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 2",
+      "letters": ["ج", "ح", "خ", "د", "ذ"],
+      "joinExample": "م + ص + ر + ي ← مِصْرِيٌّ",
+      "note": "Huruf د dan ذ hanya menyambung dari kanan, tidak menyambung ke huruf di sebelah kirinya."
+    },
+    "culturalNote": "Nama negara مِصْرُ (Mesir) termasuk kata mamnu' minash-sharf, sehingga saat didahului مِنْ berbunyi مِنْ مِصْرَ (bukan kasrah)."
+  },
+  "nodes": [
+    {
+      "id": "u02-n1",
+      "unitId": "u02",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Asal & Negara",
+      "arabicTitle": "الِاسْتِمَاعُ: مِنْ أَيْنَ أَنْتَ؟",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak perkenalan Khalid (Indonesia) dan Ahmad (Mesir) beserta 2 soal pemanasan Istima'.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u02-n1-s1",
+          "badge": "Adegan Dialog #1 · Istima'",
+          "title": "Bertemu Mahasiswa Baru di Lobi Kampus",
+          "subtitle": "Simak dialog Khalid dan Ahmad tentang negara asal dan kota tempat tinggal.",
+          "posterImage": "/images/unit2-asal.jpg",
+          "durationLabel": "0:45",
+          "dialogLines": [
+            {
+              "id": "u2d1",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "السَّلَامُ عَلَيْكُمْ! هَلْ أَنْتَ طَالِبٌ جَدِيدٌ؟",
+              "transliteration": "As-salāmu 'alaikum! Hal anta thālibun jadīdun?",
+              "indonesian": "Semoga keselamatan atas kalian! Apakah kamu mahasiswa baru?",
+              "durationSec": 4
+            },
+            {
+              "id": "u2d2",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "وَعَلَيْكُمُ السَّلَامُ! نَعَمْ، اِسْمِي أَحْمَدُ. مِنْ أَيْنَ أَنْتَ؟",
+              "transliteration": "Wa 'alaikumus-salām! Na'am, ismī Aḥmadu. Min aina anta?",
+              "indonesian": "Dan atas kalian keselamatan! Ya, nama saya Ahmad. Dari mana asalmu?",
+              "durationSec": 5
+            },
+            {
+              "id": "u2d3",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "أَنَا مِنْ إِنْدُونِيسِيَا، أَنَا إِنْدُونِيسِيٌّ. وَأَنْتَ؟",
+              "transliteration": "Anā min Indūnīsiyā, anā Indūnīsiyyun. Wa anta?",
+              "indonesian": "Saya dari Indonesia, saya orang Indonesia. Dan kamu?",
+              "durationSec": 5,
+              "highlightToken": "إِنْدُونِيسِيٌّ"
+            },
+            {
+              "id": "u2d4",
+              "speaker": "Aḥmad",
+              "speakerRole": "male",
+              "arabic": "أَنَا مِنْ مِصْرَ، أَنَا مِصْرِيٌّ. أَسْكُنُ فِي الْقَاهِرَةِ.",
+              "transliteration": "Anā min Mishr, anā Mishriyyun. Askunu fil-Qāhirati.",
+              "indonesian": "Saya dari Mesir, saya orang Mesir. Saya tinggal di Kairo.",
+              "durationSec": 5,
+              "highlightToken": "مِصْرِيٌّ"
+            },
+            {
+              "id": "u2d5",
+              "speaker": "Khālid",
+              "speakerRole": "male",
+              "arabic": "أَهْلًا بِكَ يَا أَحْمَدُ! أَنَا أَسْكُنُ فِي جَاكَرْتَا.",
+              "transliteration": "Ahlan bika yā Aḥmadu! Anā askunu fī Jākartā.",
+              "indonesian": "Selamat datang Ahmad! Saya tinggal di Jakarta.",
+              "durationSec": 4
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Dari negara manakah Ahmad berasal dalam dialog tersebut?",
+          "arabicPrompt": "أَنَا مِنْ مِصْرَ، أَنَا مِصْرِيٌّ.",
+          "audioText": "أَنَا مِنْ مِصْرَ، أَنَا مِصْرِيٌّ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Mesir", "arabic": "مِصْرُ" },
+            { "id": "b", "label": "Indonesia", "arabic": "إِنْدُونِيسِيَا" },
+            { "id": "c", "label": "Malaysia", "arabic": "مَالِيزِيَا" },
+            { "id": "d", "label": "Arab Saudi", "arabic": "السُّعُودِيَّةُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مِصْرُ adalah Mesir, dan kebangsaannya bagi laki-laki adalah مِصْرِيٌّ.",
+          "weakWordRef": {
+            "id": "ww-u2-misri",
+            "unitId": "u02",
+            "arabic": "مِصْرِيٌّ",
+            "transliteration": "Mishriyyun",
+            "meaning": "Orang Mesir (laki-laki)",
+            "grammarNote": "Ya' nisbah (ـيٌّ) mengubah nama negara مِصْرُ menjadi kata kebangsaan مِصْرِيٌّ.",
+            "distractorMeanings": ["Orang Indonesia (lk)", "Kota Kairo", "Mahasiswa baru"]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Kata tanya apakah yang dipakai Khalid untuk menanyakan 'Apakah kamu mahasiswa baru?'",
+          "audioText": "هَلْ أَنْتَ طَالِبٌ جَدِيدٌ؟",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Apakah", "arabic": "هَلْ" },
+            { "id": "b", "label": "Bagaimana", "arabic": "كَيْفَ" },
+            { "id": "c", "label": "Dari", "arabic": "مِنْ" },
+            { "id": "d", "label": "Di dalam", "arabic": "فِي" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هَلْ digunakan untuk membentuk pertanyaan ya/tidak yang dijawab نَعَمْ (ya) atau لَا (tidak).",
+          "weakWordRef": {
+            "id": "ww-u2-hal",
+            "unitId": "u02",
+            "arabic": "هَلْ",
+            "transliteration": "Hal",
+            "meaning": "Apakah (pertanyaan ya/tidak)",
+            "grammarNote": "Kata tanya هَلْ selalu dijawab dengan نَعَمْ (ya) atau لَا (tidak).",
+            "distractorMeanings": ["Dari mana", "Di dalam", "Bagaimana"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "u02-n2",
+      "unitId": "u02",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata & Susun Kalimat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَتَرْتِيبُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Mufradat",
+      "shortDescription": "Latih pendengaran kosakata negara & kebangsaan (1x / 0.75x) lalu susun kalimat RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Arti · 1/6",
+          "prompt": "Dengarkan audio lalu pilih arti kata berikut:",
+          "arabicPrompt": "الْجِنْسِيَّةُ",
+          "audioText": "الْجِنْسِيَّةُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kebangsaan / kewarganegaraan" },
+            { "id": "b", "label": "Rumah sakit" },
+            { "id": "c", "label": "Selamat malam" },
+            { "id": "d", "label": "Buku tulis" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْجِنْسِيَّةُ berarti kebangsaan, sedangkan الْبَلَدُ berarti negara/negeri.",
+          "weakWordRef": {
+            "id": "ww-u2-jinsiyyah",
+            "unitId": "u02",
+            "arabic": "الْجِنْسِيَّةُ",
+            "transliteration": "Al-jinsiyyatu",
+            "meaning": "Kebangsaan / kewarganegaraan",
+            "grammarNote": "Contoh tanya: مَا جِنْسِيَّتُكَ؟ (Apa kebangsaanmu?).",
+            "distractorMeanings": ["Negara", "Ibu kota", "Pelajar baru"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u02-n2-s2",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 2/6",
+          "prompt": "Susun kalimat berikut dalam Bahasa Arab (kanan ke kiri):",
+          "sourceSentence": "Saya orang Indonesia (perempuan).",
+          "audioText": "أَنَا إِنْدُونِيسِيَّةٌ",
+          "correctTokens": ["أَنَا", "إِنْدُونِيسِيَّةٌ"],
+          "distractorTokens": ["إِنْدُونِيسِيٌّ", "مِنْ", "هَلْ"],
+          "grammarNote": "Untuk pembicara perempuan, kata kebangsaan memakai Ya' Nisbah + Ta' Marbuthah (إِنْدُونِيسِيَّةٌ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n2-s3",
+          "maharah": "istima",
+          "badge": "Audio Arti · 3/6",
+          "prompt": "Apa arti kalimat berikut?",
+          "arabicPrompt": "أَسْكُنُ فِي الْقَاهِرَةِ",
+          "audioText": "أَسْكُنُ فِي الْقَاهِرَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Saya tinggal di Kairo" },
+            { "id": "b", "label": "Saya berasal dari Jakarta" },
+            { "id": "c", "label": "Apakah kamu dari Mesir?" },
+            { "id": "d", "label": "Nama saya Ahmad" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَسْكُنُ (saya tinggal) + huruf jarr فِي (di) + الْقَاهِرَةِ (berharakat kasrah di akhir).",
+          "weakWordRef": {
+            "id": "ww-u2-askunu",
+            "unitId": "u02",
+            "arabic": "أَسْكُنُ فِي",
+            "transliteration": "Askunu fī",
+            "meaning": "Saya tinggal di",
+            "grammarNote": "Kata kerja أَسْكُنُ selalu berpasangan dengan huruf jarr فِي untuk menyebutkan tempat tinggal.",
+            "distractorMeanings": ["Saya pergi ke", "Saya berasal dari", "Saya membaca di"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u02-n2-s4",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 4/6",
+          "prompt": "Susun pertanyaan berikut dalam Bahasa Arab:",
+          "sourceSentence": "Apakah kamu orang Mesir? (laki-laki)",
+          "audioText": "هَلْ أَنْتَ مِصْرِيٌّ؟",
+          "correctTokens": ["هَلْ", "أَنْتَ", "مِصْرِيٌّ؟"],
+          "distractorTokens": ["مِصْرِيَّةٌ؟", "أَنْتِ", "فِي"],
+          "grammarNote": "هَلْ + أَنْتَ (laki-laki) + مِصْرِيٌّ (kebangsaan laki-laki)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n2-s5",
+          "maharah": "istima",
+          "badge": "Audio Arti · 5/6",
+          "prompt": "Pilih pasangan arti yang tepat untuk kata:",
+          "arabicPrompt": "بَلَدٌ جَمِيلٌ",
+          "audioText": "بَلَدٌ جَمِيلٌ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Negara yang indah" },
+            { "id": "b", "label": "Mahasiswa baru" },
+            { "id": "c", "label": "Kota yang jauh" },
+            { "id": "d", "label": "Keluarga kecil" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بَلَدٌ berarti negara/negeri, dan جَمِيلٌ berarti indah."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u02-n2-s6",
+          "maharah": "qiraah",
+          "badge": "Susun Kalimat RTL · 6/6",
+          "prompt": "Susun jawaban positif berikut:",
+          "sourceSentence": "Ya, saya dari Malaysia.",
+          "audioText": "نَعَمْ، أَنَا مِنْ مَالِيزِيَا",
+          "correctTokens": ["نَعَمْ،", "أَنَا", "مِنْ", "مَالِيزِيَا"],
+          "distractorTokens": ["لَا،", "فِي", "مِصْرَ"],
+          "grammarNote": "نَعَمْ (ya) diikuti kalimat lengkap أَنَا مِنْ مَالِيزِيَا."
+        }
+      ]
+    },
+    {
+      "id": "u02-n3",
+      "unitId": "u02",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Kaidah Mikro #2 + Guidebook",
+      "arabicTitle": "الْقَاعِدَةُ: يَاءُ النِّسْبَةِ وَحُرُوفُ الْجَرِّ",
+      "maharahLabel": "Kaidah Mikro (Nahwu-Sharf)",
+      "shortDescription": "Bedah Ya' Nisbah (إِنْدُونِيسِيٌّ/ةٌ), huruf jarr (مِنْ، فِي), dan fungsi kata tanya هَلْ.",
+      "xpReward": 20,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u02-n3-s1",
+          "badge": "Kaidah Mikro #2 · Nahwu-Sharf",
+          "title": "Ya' Nisbah (ـيٌّ / ـيَّةٌ), Huruf Jarr & هَلْ",
+          "arabicTitle": "يَاءُ النِّسْبَةِ · مِنْ · فِي · هَلْ",
+          "posterImage": "/images/unit1-grammar.jpg",
+          "videoLines": [
+            {
+              "id": "u2g1",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "لِلنِّسْبَةِ نُضِيفُ يَاءً مُشَدَّدَةً: مِصْرُ ← مِصْرِيٌّ وَمِصْرِيَّةٌ.",
+              "transliteration": "Lin-nisbati nudhīfu yā'an musyaddadatan: Mishru → Mishriyyun wa Mishriyyatun.",
+              "indonesian": "Untuk nisbah kita tambahkan ya' bertasydid: Mesir → orang Mesir (lk & pr).",
+              "durationSec": 5
+            },
+            {
+              "id": "u2g2",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "نَسْتَعْمِلُ (مِنْ) لِلْأَصْلِ، وَ(فِي) لِلسَّكَنِ: أَنَا مِنْ إِنْدُونِيسِيَا، أَسْكُنُ فِي جَاكَرْتَا.",
+              "transliteration": "Nasta'milu (min) lil-ashli, wa (fī) lis-sakani.",
+              "indonesian": "Kita pakai مِنْ untuk asal, dan فِي untuk tempat tinggal.",
+              "durationSec": 5
+            },
+            {
+              "id": "u2g3",
+              "speaker": "Ustadz (Narator)",
+              "speakerRole": "narrator",
+              "arabic": "هَلْ أَنْتِ إِنْدُونِيسِيَّةٌ؟ نَعَمْ، أَنَا إِنْدُونِيسِيَّةٌ.",
+              "transliteration": "Hal anti Indūnīsiyyatun? Na'am, anā Indūnīsiyyatun.",
+              "indonesian": "Apakah kamu orang Indonesia (pr)? Ya, saya orang Indonesia.",
+              "durationSec": 4
+            }
+          ],
+          "ruleTitle": "Ringkasan Guidebook Unit 2",
+          "ruleSummary": "Akhiran ـيٌّ menunjukkan kebangsaan laki-laki dan ـيَّةٌ untuk perempuan. Huruf jarr مِنْ (dari) dan فِي (di) mengkasrahkan kata benda berakhiran normal setelahnya.",
+          "colLeftHeader": "Mudzakkar (ـيٌّ)",
+          "colRightHeader": "Mu'annats (ـيَّةٌ)",
+          "comparisons": [
+            {
+              "label": "Indonesia",
+              "masculine": "إِنْدُونِيسِيٌّ",
+              "masculineMeaning": "orang Indonesia (lk)",
+              "feminine": "إِنْدُونِيسِيَّةٌ",
+              "feminineMeaning": "orang Indonesia (pr)"
+            },
+            {
+              "label": "Mesir",
+              "masculine": "مِصْرِيٌّ",
+              "masculineMeaning": "orang Mesir (lk)",
+              "feminine": "مِصْرِيَّةٌ",
+              "feminineMeaning": "orang Mesir (pr)"
+            },
+            {
+              "label": "Malaysia",
+              "masculine": "مَالِيزِيٌّ",
+              "masculineMeaning": "orang Malaysia (lk)",
+              "feminine": "مَالِيزِيَّةٌ",
+              "feminineMeaning": "orang Malaysia (pr)"
+            }
+          ],
+          "keyTakeaway": "Gunakan مِنْ untuk negara asal (أَنَا مِنْ مِصْرَ), فِي untuk tempat tinggal (أَسْكُنُ فِي الْقَاهِرَةِ), dan هَلْ untuk pertanyaan ya/tidak."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n3-s2",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 1/2",
+          "prompt": "Bagaimana bentuk kata kebangsaan 'orang Indonesia' untuk seorang PEREMPUAN?",
+          "options": [
+            { "id": "a", "label": "Mudzakkar", "arabic": "إِنْدُونِيسِيٌّ" },
+            { "id": "b", "label": "Mu'annats", "arabic": "إِنْدُونِيسِيَّةٌ" },
+            { "id": "c", "label": "Nama negara", "arabic": "إِنْدُونِيسِيَا" },
+            { "id": "d", "label": "Huruf jarr", "arabic": "مِنْ إِنْدُونِيسِيَا" }
+          ],
+          "correctOptionId": "b",
+          "grammarNote": "Tambahkan ـيَّةٌ (ya' bertasydid + ta' marbuthah) untuk kebangsaan perempuan: إِنْدُونِيسِيَّةٌ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n3-s3",
+          "maharah": "kaidah",
+          "badge": "Cek Kaidah · 2/2",
+          "prompt": "Huruf jarr manakah yang tepat untuk kalimat 'Saya tinggal DI Kairo'?",
+          "arabicPrompt": "أَسْكُنُ _____ الْقَاهِرَةِ",
+          "options": [
+            { "id": "a", "label": "di / di dalam", "arabic": "فِي" },
+            { "id": "b", "label": "dari", "arabic": "مِنْ" },
+            { "id": "c", "label": "apakah", "arabic": "هَلْ" },
+            { "id": "d", "label": "siapa/apa", "arabic": "مَا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "فِي (di) digunakan bersama kata kerja أَسْكُنُ (tinggal) dan membuat الْقَاهِرَةِ berharakat kasrah."
+        }
+      ]
+    },
+    {
+      "id": "u02-n4",
+      "unitId": "u02",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola Kaidah",
+      "arabicTitle": "تَدْرِيبُ الْقَوَاعِدِ",
+      "maharahLabel": "Kaidah (Nahwu-Sharf)",
+      "shortDescription": "Terapkan Ya' Nisbah, huruf jarr مِنْ / فِي, dan struktur tanya-jawab هَلْ dalam 4 konteks.",
+      "xpReward": 25,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 1/4",
+          "prompt": "Pilih kalimat yang benar untuk memperkenalkan Khaulah (perempuan) sebagai warga Mesir:",
+          "options": [
+            { "id": "a", "label": "Opsi 1", "arabic": "خَوْلَةُ مِصْرِيَّةٌ، هِيَ مِنْ مِصْرَ" },
+            { "id": "b", "label": "Opsi 2", "arabic": "خَوْلَةُ مِصْرِيٌّ، هِيَ مِنْ مِصْرَ" },
+            { "id": "c", "label": "Opsi 3", "arabic": "خَوْلَةُ مِنْ مِصْرِيَّةٌ" },
+            { "id": "d", "label": "Opsi 4", "arabic": "خَوْلَةُ فِي مِصْرِيٌّ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Khaulah (perempuan) memakai مِصْرِيَّةٌ (mu'annats) dan مِنْ مِصْرَ (dari Mesir)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 2/4",
+          "prompt": "Lengkapi pertanyaan ya/tidak berikut kepada teman perempuan: '_____ أَنْتِ مِنْ إِنْدُونِيسِيَا؟'",
+          "options": [
+            { "id": "a", "label": "Apakah", "arabic": "هَلْ" },
+            { "id": "b", "label": "Dari", "arabic": "مِنْ" },
+            { "id": "c", "label": "Di", "arabic": "فِي" },
+            { "id": "d", "label": "Ya", "arabic": "نَعَمْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هَلْ mengawali kalimat tanya ya/tidak: هَلْ أَنْتِ مِنْ إِنْدُونِيسِيَا؟."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah · 3/4",
+          "prompt": "Perhatikan harakat akhir kata setelah huruf jarr فِي. Manakah yang benar?",
+          "options": [
+            { "id": "a", "label": "Kasrah di akhir", "arabic": "أَسْكُنُ فِي الْمَدِينَةِ" },
+            { "id": "b", "label": "Dammah di akhir", "arabic": "أَسْكُنُ فِي الْمَدِينَةُ" },
+            { "id": "c", "label": "Fathah di akhir", "arabic": "أَسْكُنُ فِي الْمَدِينَةَ" },
+            { "id": "d", "label": "Tanpa huruf jarr", "arabic": "أَسْكُنُ مِنْ الْمَدِينَةُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Huruf jarr فِي mewajibkan kata benda setelahnya majrur (berharakat kasrah): فِي الْمَدِينَةِ.",
+          "weakWordRef": {
+            "id": "ww-u2-madinah",
+            "unitId": "u02",
+            "arabic": "فِي الْمَدِينَةِ",
+            "transliteration": "Fil-madīnati",
+            "meaning": "Di kota (berkasrah karena فِي)",
+            "grammarNote": "Setelah huruf jarr فِي, kata benda normal berharakat kasrah di akhir.",
+            "distractorMeanings": ["Dari negara", "Di rumah", "Orang kota"]
+          }
+        },
+        {
+          "kind": "word_bank",
+          "id": "u02-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Terapkan Pola · 4/4",
+          "prompt": "Susun jawaban negatif berikut dalam Bahasa Arab:",
+          "sourceSentence": "Tidak, saya orang Indonesia (laki-laki).",
+          "audioText": "لَا، أَنَا إِنْدُونِيسِيٌّ",
+          "correctTokens": ["لَا،", "أَنَا", "إِنْدُونِيسِيٌّ"],
+          "distractorTokens": ["نَعَمْ،", "إِنْدُونِيسِيَّةٌ", "هَلْ"],
+          "grammarNote": "لَا (tidak) menjawab pertanyaan هَلْ, dilanjutkan identitas yang tepat (إِنْدُونِيسِيٌّ)."
+        }
+      ]
+    },
+    {
+      "id": "u02-n5",
+      "unitId": "u02",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Maharah Kitabah · ج ح خ د ذ",
+      "arabicTitle": "مَهَارَةُ الْكِتَابَةِ: ج ح خ د ذ",
+      "maharahLabel": "Kitabah (Menulis)",
+      "shortDescription": "Tracing 5 huruf baru (ج ح خ د ذ) + kuis sambung kata مِصْرِيٌّ & بَلَدٌ.",
+      "xpReward": 35,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "letter_tracing",
+          "id": "u02-n5-s1",
+          "letterId": "jim",
+          "prompt": "Tebalkan huruf Jim (ج) dengan 1 titik di tengah perutnya:",
+          "arabicChar": "ج",
+          "name": "Jim (جِيم)",
+          "soundHint": "Bunyi 'j' dari tengah lidah",
+          "strokeGuide": "Tarik kepala miring di atas garis lalu lengkung perut turun ke bawah garis, bubuhkan 1 titik di tengah.",
+          "forms": { "isolated": "ج", "initial": "جـ", "medial": "ـجـ", "final": "ـج" },
+          "exampleWord": { "arabic": "جِنْسِيَّةٌ", "transliteration": "jinsiyyatun", "meaning": "kebangsaan" },
+          "grammarNote": "Di awal dan tengah kata (جـ / ـجـ), perut bawah Jim diringkas menjadi garis datar dengan 1 titik di bawah."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u02-n5-s2",
+          "letterId": "ha",
+          "prompt": "Tebalkan huruf Ha' (ح) yang bersih tanpa titik:",
+          "arabicChar": "ح",
+          "name": "Ha' (حَاء)",
+          "soundHint": "Bunyi 'ḥ' bersih dari tengah tenggorokan",
+          "strokeGuide": "Tulis persis seperti bentuk Jim, tanpa titik di mana pun.",
+          "forms": { "isolated": "ح", "initial": "حـ", "medial": "ـحـ", "final": "ـح" },
+          "exampleWord": { "arabic": "أَحْمَدُ", "transliteration": "Aḥmadu", "meaning": "Ahmad" },
+          "grammarNote": "Huruf ج ح خ satu rumpun bentuk; bedanya hanya pada posisi titik (tengah, tanpa titik, atas)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u02-n5-s3",
+          "letterId": "kha",
+          "prompt": "Tebalkan huruf Kha' (خ) dengan 1 titik di atas kepala:",
+          "arabicChar": "خ",
+          "name": "Kha' (خَاء)",
+          "soundHint": "Bunyi 'kh' dari tenggorokan atas",
+          "strokeGuide": "Bentuk identik dengan Ha', ditambah 1 titik di bagian atas kepala huruf.",
+          "forms": { "isolated": "خ", "initial": "خـ", "medial": "ـخـ", "final": "ـخ" },
+          "exampleWord": { "arabic": "خَالِدٌ", "transliteration": "Khālidun", "meaning": "Khalid" },
+          "grammarNote": "Di awal kata seperti خَالِدٌ, huruf خـ menyambung langsung ke Alif (خَا)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u02-n5-s4",
+          "letterId": "dal",
+          "prompt": "Tebalkan huruf Dal (د) — duduk rapi di atas garis dasar:",
+          "arabicChar": "د",
+          "name": "Dal (دَال)",
+          "soundHint": "Bunyi 'd' jelas",
+          "strokeGuide": "Tarik lengkung siku pendek miring dari atas duduk di garis dasar. Tidak menyambung ke kiri.",
+          "forms": { "isolated": "د", "initial": "د", "medial": "ـد", "final": "ـد" },
+          "exampleWord": { "arabic": "بَلَدٌ", "transliteration": "baladun", "meaning": "negara" },
+          "grammarNote": "Dal (د) termasuk 6 huruf non-sambung ke kiri; ia hanya menerima sambungan dari huruf sebelumnya (ـد)."
+        },
+        {
+          "kind": "letter_tracing",
+          "id": "u02-n5-s5",
+          "letterId": "dzal",
+          "prompt": "Tebalkan huruf Dzal (ذ) dengan 1 titik di atasnya:",
+          "arabicChar": "ذ",
+          "name": "Dzal (ذَال)",
+          "soundHint": "Bunyi 'dz' — ujung lidah di ujung gigi atas",
+          "strokeGuide": "Sama persis dengan bentuk Dal, lalu bubuhkan 1 titik tepat di atas lengkung.",
+          "forms": { "isolated": "ذ", "initial": "ذ", "medial": "ـذ", "final": "ـذ" },
+          "exampleWord": { "arabic": "هٰذَا", "transliteration": "hādzā", "meaning": "ini (lk)" },
+          "grammarNote": "Seperti Dal, Dzal (ذ) juga tidak pernah menyambung dengan huruf di sebelah kirinya."
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u02-n5-s6",
+          "prompt": "Kuis Sambung Huruf 1/2: Gabungkan huruf-huruf ini menjadi 'orang Mesir (lk)':",
+          "isolatedLetters": ["م", "ص", "ر", "ي"],
+          "targetWord": "مِصْرِيٌّ",
+          "meaning": "orang Mesir (laki-laki)",
+          "options": [
+            { "id": "a", "arabic": "مِصْرِيٌّ", "isCorrect": true },
+            { "id": "b", "arabic": "مـصـرـي", "isCorrect": false },
+            { "id": "c", "arabic": "يَرْصِمُ", "isCorrect": false },
+            { "id": "d", "arabic": "مِسْرِيٌّ", "isCorrect": false }
+          ],
+          "grammarNote": "مـ + ـصـ + ـر menyambung mulus (مِصْر), lalu karena ر tidak menyambung ke kiri, huruf يٌّ berdiri utuh di akhir: مِصْرِيٌّ.",
+          "weakWordRef": {
+            "id": "ww-u2-misri-join",
+            "unitId": "u02",
+            "arabic": "مِصْرِيٌّ",
+            "transliteration": "Mishriyyun",
+            "meaning": "Orang Mesir (laki-laki)",
+            "grammarNote": "Huruf ر tidak menyambung ke kiri sehingga يٌّ berdiri sendiri di akhir: مِصْرِيٌّ.",
+            "distractorMeanings": ["Orang Indonesia", "Negara Mesir", "Kota Kairo"]
+          }
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u02-n5-s7",
+          "prompt": "Kuis Sambung Huruf 2/2: Gabungkan 3 huruf ini menjadi kata 'negara':",
+          "isolatedLetters": ["ب", "ل", "د"],
+          "targetWord": "بَلَدٌ",
+          "meaning": "negara",
+          "options": [
+            { "id": "a", "arabic": "دَلَبٌ", "isCorrect": false },
+            { "id": "b", "arabic": "بَلَدٌ", "isCorrect": true },
+            { "id": "c", "arabic": "بَلَذٌ", "isCorrect": false },
+            { "id": "d", "arabic": "بـلـد", "isCorrect": false }
+          ],
+          "grammarNote": "Ketiga huruf menyambung dari kanan ke kiri: بـ + ـلـ + ـد = بَلَدٌ."
+        }
+      ]
+    },
+    {
+      "id": "u02-n6",
+      "unitId": "u02",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Story Interaktif & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ",
+      "maharahLabel": "Qira'ah & Kalam",
+      "shortDescription": "Baca kisah klik-kata teman baru lintas negara, lalu latih pelafalan Voice Shadowing.",
+      "xpReward": 30,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u02-n6-s1",
+          "title": "Teman Baru dari Dua Negara",
+          "arabicTitle": "صَدِيقَانِ مِنْ بَلَدَيْنِ",
+          "posterImage": "/images/unit2-asal.jpg",
+          "contextNote": "Klik kata Arab mana saja untuk melihat arti, transliterasi, dan mendengarkan audionya.",
+          "paragraphs": [
+            {
+              "id": "u2p1",
+              "speaker": "Khālid",
+              "fullArabic": "هَلْ أَنْتِ مِصْرِيَّةٌ يَا مَرْيَمُ؟",
+              "fullIndonesian": "Apakah kamu orang Mesir, wahai Maryam?",
+              "words": [
+                { "arabic": "هَلْ", "transliteration": "Hal", "meaning": "Apakah", "grammarTag": "Kata Tanya Ya/Tidak" },
+                { "arabic": "أَنْتِ", "transliteration": "anti", "meaning": "kamu (pr)", "grammarTag": "Dhamir Mu'annats" },
+                { "arabic": "مِصْرِيَّةٌ", "transliteration": "Mishriyyatun", "meaning": "orang Mesir (pr)", "grammarTag": "Ya' Nisbah Mu'annats" },
+                { "arabic": "يَا", "transliteration": "yā", "meaning": "wahai", "grammarTag": "Nida'" },
+                { "arabic": "مَرْيَمُ؟", "transliteration": "Maryamu", "meaning": "Maryam", "grammarTag": "Nama Perempuan" }
+              ]
+            },
+            {
+              "id": "u2p2",
+              "speaker": "Maryam",
+              "fullArabic": "نَعَمْ، أَنَا مِصْرِيَّةٌ، أَسْكُنُ فِي الْقَاهِرَةِ.",
+              "fullIndonesian": "Ya, saya orang Mesir, saya tinggal di Kairo.",
+              "words": [
+                { "arabic": "نَعَمْ،", "transliteration": "Na'am", "meaning": "Ya", "grammarTag": "Jawaban Positif" },
+                { "arabic": "أَنَا", "transliteration": "anā", "meaning": "saya", "grammarTag": "Dhamir Orang 1" },
+                { "arabic": "مِصْرِيَّةٌ،", "transliteration": "Mishriyyatun", "meaning": "orang Mesir (pr)", "grammarTag": "Ya' Nisbah Mu'annats" },
+                { "arabic": "أَسْكُنُ", "transliteration": "askunu", "meaning": "saya tinggal", "grammarTag": "Fi'il Mudhari'" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "الْقَاهِرَةِ.", "transliteration": "al-Qāhirati", "meaning": "Kairo", "grammarTag": "Majrur (Kasrah)" }
+              ]
+            },
+            {
+              "id": "u2p3",
+              "speaker": "Khālid",
+              "fullArabic": "مَا شَاءَ اللَّهُ! أَنَا إِنْدُونِيسِيٌّ وَأَسْكُنُ فِي بَانْدُونْغ.",
+              "fullIndonesian": "MasyaAllah! Saya orang Indonesia dan saya tinggal di Bandung.",
+              "words": [
+                { "arabic": "مَا شَاءَ اللَّهُ!", "transliteration": "Mā syā'allāh", "meaning": "MasyaAllah (kagum)", "grammarTag": "Ungkapan" },
+                { "arabic": "أَنَا", "transliteration": "anā", "meaning": "saya", "grammarTag": "Dhamir Orang 1" },
+                { "arabic": "إِنْدُونِيسِيٌّ", "transliteration": "Indūnīsiyyun", "meaning": "orang Indonesia (lk)", "grammarTag": "Ya' Nisbah Mudzakkar" },
+                { "arabic": "وَأَسْكُنُ", "transliteration": "wa askunu", "meaning": "dan saya tinggal", "grammarTag": "Athaf + Fi'il" },
+                { "arabic": "فِي", "transliteration": "fī", "meaning": "di", "grammarTag": "Huruf Jarr" },
+                { "arabic": "بَانْدُونْغ.", "transliteration": "Bāndūng", "meaning": "Bandung", "grammarTag": "Nama Kota" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Di kota manakah Maryam tinggal menurut cerita di atas?",
+            "options": [
+              { "id": "a", "label": "Kairo (الْقَاهِرَةِ)" },
+              { "id": "b", "label": "Bandung (بَانْدُونْغ)" },
+              { "id": "c", "label": "Jakarta (جَاكَرْتَا)" },
+              { "id": "d", "label": "Kuala Lumpur" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "Maryam berkata أَسْكُنُ فِي الْقَاهِرَةِ yang artinya 'Saya tinggal di Kairo'."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u02-n6-s2",
+          "prompt": "Tantangan Bicara: Dengarkan contoh lalu ucapkan kalimat identitas kebangsaan berikut:",
+          "arabicPhrase": "أَنَا إِنْدُونِيسِيٌّ، وَأَسْكُنُ فِي جَاكَرْتَا",
+          "transliteration": "Anā Indūnīsiyyun, wa askunu fī Jākartā",
+          "indonesianMeaning": "Saya orang Indonesia (lk), dan saya tinggal di Jakarta",
+          "acceptableNormalized": ["انا اندونيسي", "اسكن في جاكرتا", "اندونيسي", "جاكرتا"],
+          "grammarNote": "Tekankan tasydid pada Ya' Nisbah di akhir إِنْدُونِيسِيٌّ agar bunyinya mantap."
+        }
+      ]
+    },
+    {
+      "id": "u02-n7",
+      "unitId": "u02",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Muraja'ah Spiral & Unit 2 Test",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ الثَّانِيَةِ",
+      "maharahLabel": "Ujian 4 Maharah · Tanpa Hint",
+      "shortDescription": "Tinjauan kata lemah + ujian 4 maharah tanpa petunjuk. Skor ≥80% membuka Unit 3!",
+      "xpReward": 50,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian · Istima' (Tanpa Hint)",
+          "prompt": "Dengarkan audio tanpa teks berikut, lalu pilih maknanya:",
+          "audioText": "أَنَا مِنْ مِصْرَ، أَسْكُنُ فِي الْقَاهِرَةِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Saya dari Mesir, saya tinggal di Kairo" },
+            { "id": "b", "label": "Saya dari Indonesia, saya tinggal di Jakarta" },
+            { "id": "c", "label": "Apakah kamu dari Malaysia?" },
+            { "id": "d", "label": "Selamat pagi, siapa namamu?" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مِنْ مِصْرَ (dari Mesir) + أَسْكُنُ فِي الْقَاهِرَةِ (saya tinggal di Kairo)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian · Ya' Nisbah",
+          "prompt": "Pilih kalimat yang benar untuk menanyakan kebangsaan seorang mahasiswi (perempuan):",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "هَلْ أَنْتِ إِنْدُونِيسِيَّةٌ؟" },
+            { "id": "b", "label": "Opsi B", "arabic": "هَلْ أَنْتَ إِنْدُونِيسِيَّةٌ؟" },
+            { "id": "c", "label": "Opsi C", "arabic": "هَلْ أَنْتِ إِنْدُونِيسِيٌّ؟" },
+            { "id": "d", "label": "Opsi D", "arabic": "مِنْ أَنْتِ إِنْدُونِيسِيَا؟" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "هَلْ + أَنْتِ (perempuan) + إِنْدُونِيسِيَّةٌ (Ya' Nisbah mu'annats)."
+        },
+        {
+          "kind": "letter_joining",
+          "id": "u02-n7-s3",
+          "prompt": "Ujian Kitabah · Sambungkan huruf-huruf berikut menjadi kata yang benar:",
+          "isolatedLetters": ["م", "ص", "ر", "ي"],
+          "targetWord": "مِصْرِيٌّ",
+          "meaning": "orang Mesir (lk)",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "arabic": "مِصْرِيٌّ", "isCorrect": true },
+            { "id": "b", "arabic": "مـصـرـي", "isCorrect": false },
+            { "id": "c", "arabic": "مِسْرِيٌّ", "isCorrect": false },
+            { "id": "d", "arabic": "رِصْمِيٌّ", "isCorrect": false }
+          ],
+          "grammarNote": "مِصْرِيٌّ memakai huruf ص (bukan س) dan huruf ر tidak menyambung ke ي."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u02-n7-s4",
+          "maharah": "qiraah",
+          "badge": "Ujian · Susun Kalimat RTL",
+          "prompt": "Susun kalimat Bahasa Arab berikut tanpa petunjuk:",
+          "sourceSentence": "Saya tinggal di Jakarta.",
+          "hideHints": true,
+          "correctTokens": ["أَسْكُنُ", "فِي", "جَاكَرْتَا"],
+          "distractorTokens": ["مِنْ", "هَلْ", "مِصْرَ"],
+          "grammarNote": "أَسْكُنُ (saya tinggal) + فِي (di) + جَاكَرْتَا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u02-n7-s5",
+          "maharah": "qiraah",
+          "badge": "Ujian · Qira'ah",
+          "prompt": "Baca: «هَلْ أَنْتَ مَالِيزِيٌّ؟ لَا، أَنَا إِنْدُونِيسِيٌّ.» Apa kesimpulannya?",
+          "arabicPrompt": "هَلْ أَنْتَ مَالِيزِيٌّ؟ لَا، أَنَا إِنْدُونِيسِيٌّ.",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Pembicara bukan orang Malaysia, melainkan orang Indonesia" },
+            { "id": "b", "label": "Pembicara berasal dari Malaysia" },
+            { "id": "c", "label": "Pembicara tinggal di Mesir" },
+            { "id": "d", "label": "Pembicara adalah seorang perempuan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَا (tidak) menyangkal مَالِيزِيٌّ dan menegaskan أَنَا إِنْدُونِيسِيٌّ."
+        }
+      ]
+    }
+  ]
+}

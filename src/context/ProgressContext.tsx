@@ -22,14 +22,27 @@ interface ProgressContextValue {
   progress: UserProgressState;
   hydrated: boolean;
   isUnitUnlocked: (unitId: string) => boolean;
+  isUnitCompleted: (unitId: string) => boolean;
   isNodeCompleted: (nodeId: string) => boolean;
   isNodeUnlocked: (unitId: string, nodeNumber: number) => boolean;
+  isCheckpointUnlocked: (checkpointId: string) => boolean;
+  isCheckpointCompleted: (checkpointId: string) => boolean;
+  hasBadge: (badgeId: string) => boolean;
   getCompletedNodeCount: (unitId: string) => number;
   completeNode: (params: {
     unitId: string;
     nodeId: string;
     xpEarned: number;
     scorePercent: number;
+    unlockNextUnitId?: string;
+  }) => void;
+  completeCheckpoint: (params: {
+    checkpointId: string;
+    xpEarned: number;
+    scorePercent: number;
+    badgeId: string;
+    badgeTitle: string;
+    badgeArabic: string;
     unlockNextUnitId?: string;
   }) => void;
   recordMistake: (seed: WeakWordSeed) => void;
@@ -81,6 +94,11 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     [progress.completedNodes]
   );
 
+  const isUnitCompleted = useCallback(
+    (unitId: string) => Boolean(progress.completedNodes[`${unitId}-n7`]),
+    [progress.completedNodes]
+  );
+
   const isNodeUnlocked = useCallback(
     (unitId: string, nodeNumber: number) => {
       if (progress.adminPreviewMode) return true;
@@ -94,6 +112,30 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       progress.unlockedUnits,
       progress.completedNodes,
     ]
+  );
+
+  const isCheckpointUnlocked = useCallback(
+    (checkpointId: string) => {
+      if (progress.adminPreviewMode) return true;
+      if (checkpointId === "cp01") {
+        return Boolean(progress.completedNodes["u07-n7"]);
+      }
+      if (checkpointId === "cp02") {
+        return Boolean(progress.completedNodes["u14-n7"]);
+      }
+      return false;
+    },
+    [progress.adminPreviewMode, progress.completedNodes]
+  );
+
+  const isCheckpointCompleted = useCallback(
+    (checkpointId: string) => Boolean(progress.completedCheckpoints[checkpointId]),
+    [progress.completedCheckpoints]
+  );
+
+  const hasBadge = useCallback(
+    (badgeId: string) => progress.earnedBadges.some((b) => b.id === badgeId),
+    [progress.earnedBadges]
   );
 
   const getCompletedNodeCount = useCallback(
@@ -140,6 +182,74 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           completedNodes: {
             ...prev.completedNodes,
             [nodeId]: {
+              completedAt: new Date().toISOString(),
+              bestScore: Math.max(existing?.bestScore ?? 0, scorePercent),
+              attempts: (existing?.attempts ?? 0) + 1,
+            },
+          },
+        };
+      });
+    },
+    [persist]
+  );
+
+  const completeCheckpoint = useCallback(
+    ({
+      checkpointId,
+      xpEarned,
+      scorePercent,
+      badgeId,
+      badgeTitle,
+      badgeArabic,
+      unlockNextUnitId,
+    }: {
+      checkpointId: string;
+      xpEarned: number;
+      scorePercent: number;
+      badgeId: string;
+      badgeTitle: string;
+      badgeArabic: string;
+      unlockNextUnitId?: string;
+    }) => {
+      persist((prev) => {
+        const existing = prev.completedCheckpoints[checkpointId];
+        const nextStreak = computeNextStreak(
+          prev.streak,
+          prev.lastActivityDate
+        );
+        const nextUnlockedUnits =
+          unlockNextUnitId && !prev.unlockedUnits.includes(unlockNextUnitId)
+            ? [...prev.unlockedUnits, unlockNextUnitId]
+            : prev.unlockedUnits;
+
+        const alreadyHasBadge = prev.earnedBadges.some((b) => b.id === badgeId);
+        const nextBadges = alreadyHasBadge
+          ? prev.earnedBadges.map((b) =>
+              b.id === badgeId
+                ? { ...b, scorePercent: Math.max(b.scorePercent, scorePercent) }
+                : b
+            )
+          : [
+              ...prev.earnedBadges,
+              {
+                id: badgeId,
+                title: badgeTitle,
+                arabicTitle: badgeArabic,
+                earnedAt: new Date().toISOString(),
+                scorePercent,
+              },
+            ];
+
+        return {
+          ...prev,
+          xp: prev.xp + xpEarned,
+          streak: nextStreak.streak,
+          lastActivityDate: nextStreak.lastActivityDate,
+          unlockedUnits: nextUnlockedUnits,
+          earnedBadges: nextBadges,
+          completedCheckpoints: {
+            ...prev.completedCheckpoints,
+            [checkpointId]: {
               completedAt: new Date().toISOString(),
               bestScore: Math.max(existing?.bestScore ?? 0, scorePercent),
               attempts: (existing?.attempts ?? 0) + 1,
@@ -242,10 +352,15 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       progress,
       hydrated,
       isUnitUnlocked,
+      isUnitCompleted,
       isNodeCompleted,
       isNodeUnlocked,
+      isCheckpointUnlocked,
+      isCheckpointCompleted,
+      hasBadge,
       getCompletedNodeCount,
       completeNode,
+      completeCheckpoint,
       recordMistake,
       markWeakWordMastered,
       addBonusXp,
@@ -260,10 +375,15 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       progress,
       hydrated,
       isUnitUnlocked,
+      isUnitCompleted,
       isNodeCompleted,
       isNodeUnlocked,
+      isCheckpointUnlocked,
+      isCheckpointCompleted,
+      hasBadge,
       getCompletedNodeCount,
       completeNode,
+      completeCheckpoint,
       recordMistake,
       markWeakWordMastered,
       addBonusXp,

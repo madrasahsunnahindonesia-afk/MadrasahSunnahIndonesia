@@ -9,6 +9,8 @@ export const DEFAULT_USER_PROGRESS: UserProgressState = {
   hearts: 5,
   maxHearts: 5,
   completedNodes: {},
+  completedCheckpoints: {},
+  earnedBadges: [],
   unlockedUnits: ["u01"],
   weakWords: [],
   audioMuted: false,
@@ -41,6 +43,10 @@ class LocalStorageProgressAdapter implements ProgressStorageAdapter {
         ...DEFAULT_USER_PROGRESS,
         ...parsed,
         completedNodes: parsed.completedNodes ?? {},
+        completedCheckpoints: parsed.completedCheckpoints ?? {},
+        earnedBadges: Array.isArray(parsed.earnedBadges)
+          ? parsed.earnedBadges
+          : [],
         unlockedUnits:
           Array.isArray(parsed.unlockedUnits) && parsed.unlockedUnits.length > 0
             ? parsed.unlockedUnits

@@ -151,12 +151,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       {/* Main Content Area */}
-      <div className="flex-1 lg:pl-64 flex flex-col min-h-screen">
+      <div className="flex-1 lg:pl-64 flex flex-col min-h-screen min-w-0 overflow-x-clip">
         {/* Sticky Editorial Top Bar */}
         <header className="sticky top-0 z-20 bg-[#fcfaf5] border-b-[1.5px] border-[#d6ccb8]">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+          <div className="max-w-5xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
             {/* Left: Mobile Brand + Section Selector */}
-            <div className="flex items-center gap-2.5 min-w-0">
+            <div className="flex items-center gap-2 min-w-0 shrink-0">
               <Link
                 href="/"
                 className="lg:hidden w-8 h-8 rounded-lg bg-[#1b4332] flex items-center justify-center shrink-0"
@@ -176,12 +176,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   id="section-selector-btn"
                   type="button"
                   onClick={() => setSectionMenuOpen((o) => !o)}
-                  className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#ffffff] border-[1.5px] border-[#d6ccb8] hover:border-[#1b4332] transition-colors text-left cursor-pointer"
+                  className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-xl bg-[#ffffff] border-[1.5px] border-[#d6ccb8] hover:border-[#1b4332] transition-colors text-left cursor-pointer"
                 >
                   <span className="px-1.5 py-0.5 text-[11px] font-bold rounded bg-[#eaf3ee] text-[#1b4332]">
                     {activeSection.code}
                   </span>
-                  <span className="text-xs sm:text-sm font-semibold text-[#1f2421] truncate max-w-[115px] sm:max-w-[190px]">
+                  <span className="hidden sm:inline text-sm font-semibold text-[#1f2421] truncate max-w-[180px]">
                     {activeSection.shortLabel}
                   </span>
                   <ChevronDown className="w-4 h-4 text-[#5c6660] shrink-0" />
@@ -255,10 +255,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
               <div
                 title="Daily Streak Belajar"
-                className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8]"
+                className="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8]"
               >
                 <Flame
-                  className="w-4 h-4 text-[#9a4e1c]"
+                  className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#9a4e1c]"
                   fill="#9a4e1c"
                   strokeWidth={1.8}
                 />
@@ -269,10 +269,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
               <div
                 title="Total Poin XP"
-                className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-[#f9efe6] border border-[#dfbfa6]"
+                className="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-xl bg-[#f9efe6] border border-[#dfbfa6]"
               >
                 <Star
-                  className="w-4 h-4 text-[#9a4e1c]"
+                  className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#9a4e1c]"
                   fill="#9a4e1c"
                   strokeWidth={1.8}
                 />
@@ -287,10 +287,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   type="button"
                   onClick={() => setHeartTipOpen((o) => !o)}
                   title="Nyawa / Hati Sesi Latihan"
-                  className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-[#fdf2f1] border border-[#eab7b2] cursor-pointer"
+                  className="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-xl bg-[#fdf2f1] border border-[#eab7b2] cursor-pointer"
                 >
                   <Heart
-                    className="w-4 h-4 text-[#b42318]"
+                    className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#b42318]"
                     fill="#b42318"
                     strokeWidth={1.8}
                   />

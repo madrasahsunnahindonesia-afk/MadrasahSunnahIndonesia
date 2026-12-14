@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { Eraser, Eye, EyeOff, Volume2, CheckCircle2 } from "lucide-react";
+import { Eraser, Eye, EyeOff, Volume2, Turtle, CheckCircle2 } from "lucide-react";
 import { LetterForms } from "@/types/curriculum";
 import { playArabicAudio } from "@/lib/audio";
 
@@ -10,6 +10,8 @@ interface LetterTracingCanvasProps {
   name: string;
   soundHint: string;
   strokeGuide: string;
+  isNumeral?: boolean;
+  numeralValue?: number;
   forms: LetterForms;
   exampleWord: {
     arabic: string;
@@ -25,6 +27,8 @@ export function LetterTracingCanvas({
   name,
   soundHint,
   strokeGuide,
+  isNumeral = false,
+  numeralValue,
   forms,
   exampleWord,
   audioMuted,
@@ -194,26 +198,44 @@ export function LetterTracingCanvas({
           </div>
         </div>
 
-        <button
-          type="button"
-          onClick={() =>
-            playArabicAudio({
-              text: exampleWord.arabic,
-              muted: audioMuted,
-            })
-          }
-          className="btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-2"
-        >
-          <Volume2 className="w-4 h-4 text-[#1b4332]" />
-          <span>Contoh:</span>
-          <span
-            className="font-arabic-compact text-base font-bold text-[#1b4332]"
-            dir="rtl"
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() =>
+              playArabicAudio({
+                text: exampleWord.arabic,
+                slow: false,
+                muted: audioMuted,
+              })
+            }
+            className="btn-secondary px-3 py-2 text-xs inline-flex items-center gap-1.5"
           >
-            {exampleWord.arabic}
-          </span>
-          <span className="text-[#5c6660]">({exampleWord.meaning})</span>
-        </button>
+            <Volume2 className="w-4 h-4 text-[#1b4332]" />
+            <span>1x:</span>
+            <span
+              className="font-arabic-compact text-base font-bold text-[#1b4332]"
+              dir="rtl"
+            >
+              {exampleWord.arabic}
+            </span>
+            <span className="text-[#5c6660]">({exampleWord.meaning})</span>
+          </button>
+          <button
+            type="button"
+            onClick={() =>
+              playArabicAudio({
+                text: exampleWord.arabic,
+                slow: true,
+                muted: audioMuted,
+              })
+            }
+            className="btn-secondary px-2.5 py-2 text-xs inline-flex items-center gap-1"
+            title="Putar lambat 0.75x"
+          >
+            <Turtle className="w-3.5 h-3.5 text-[#1b4332]" />
+            <span>0.75x</span>
+          </button>
+        </div>
       </div>
 
       {/* Tracing Board */}
@@ -265,10 +287,11 @@ export function LetterTracingCanvas({
             className="w-full h-[220px] sm:h-[260px] rounded-xl border-[1.5px] border-[#d6ccb8] touch-none cursor-crosshair block"
           />
 
-          <div className="mt-2.5 flex items-center justify-between text-xs">
+          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
             <span className="text-[#5c6660]">
-              Tulis dari <strong>kanan ke kiri</strong> memakai jari atau mouse
-              ({strokeCount} goresan).
+              {isNumeral
+                ? `Tebalkan angka Arab ${arabicChar} memakai jari atau mouse (${strokeCount} goresan).`
+                : `Tulis dari kanan ke kiri memakai jari atau mouse (${strokeCount} goresan).`}
             </span>
             {inkReady && (
               <span className="inline-flex items-center gap-1 font-bold text-[#1b4332]">
@@ -280,35 +303,66 @@ export function LetterTracingCanvas({
         </div>
       </div>
 
-      {/* 4 Positional Forms Strip */}
-      <div className="editorial-card p-4">
-        <p className="text-xs font-bold uppercase tracking-wider text-[#5c6660] mb-3">
-          4 Bentuk Posisi Huruf dalam Kata
-        </p>
-        <div className="grid grid-cols-4 gap-2.5" dir="rtl">
-          {[
-            { label: "Terpisah", ar: "مُنْفَصِل", val: forms.isolated },
-            { label: "Awal", ar: "أَوَّل", val: forms.initial },
-            { label: "Tengah", ar: "وَسَط", val: forms.medial },
-            { label: "Akhir", ar: "آخِر", val: forms.final },
-          ].map((pos) => (
-            <div
-              key={pos.label}
-              className="p-2.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-center"
-            >
-              <p className="font-arabic-compact text-3xl font-bold text-[#1b4332]">
-                {pos.val}
-              </p>
-              <p className="text-[11px] font-bold text-[#1f2421] mt-1">
-                {pos.label}
-              </p>
-              <p className="font-arabic-compact text-[11px] text-[#5c6660]">
-                {pos.ar}
+      {/* 4 Positional Forms Strip OR Numeral Reference Strip */}
+      {isNumeral ? (
+        <div className="editorial-card p-4">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#5c6660] mb-3">
+            Referensi Bilangan Arab-Indic (Unit 6)
+          </p>
+          <div className="grid grid-cols-3 gap-2.5">
+            <div className="p-3 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-center">
+              <p className="text-[11px] font-bold text-[#5c6660]">Angka Arab</p>
+              <p className="font-arabic-compact text-3xl font-bold text-[#1b4332] mt-1">
+                {arabicChar}
               </p>
             </div>
-          ))}
+            <div className="p-3 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-center">
+              <p className="text-[11px] font-bold text-[#5c6660]">Nilai Latin</p>
+              <p className="text-3xl font-bold text-[#9a4e1c] mt-1 tabular-nums">
+                {numeralValue ?? exampleWord.meaning}
+              </p>
+            </div>
+            <div className="p-3 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-center">
+              <p className="text-[11px] font-bold text-[#5c6660]">Pelafalan</p>
+              <p
+                className="font-arabic-compact text-2xl font-bold text-[#1b4332] mt-1"
+                dir="rtl"
+              >
+                {exampleWord.arabic}
+              </p>
+            </div>
+          </div>
         </div>
-      </div>
+      ) : (
+        <div className="editorial-card p-4">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#5c6660] mb-3">
+            4 Bentuk Posisi Huruf dalam Kata
+          </p>
+          <div className="grid grid-cols-4 gap-2.5" dir="rtl">
+            {[
+              { label: "Terpisah", ar: "مُنْفَصِل", val: forms.isolated },
+              { label: "Awal", ar: "أَوَّل", val: forms.initial },
+              { label: "Tengah", ar: "وَسَط", val: forms.medial },
+              { label: "Akhir", ar: "آخِر", val: forms.final },
+            ].map((pos) => (
+              <div
+                key={pos.label}
+                className="p-2.5 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-center"
+              >
+                <p className="font-arabic-compact text-3xl font-bold text-[#1b4332]">
+                  {pos.val}
+                </p>
+                <p className="text-[11px] font-bold text-[#1f2421] mt-1">
+                  {pos.label}
+                </p>
+                <p className="font-arabic-compact text-[11px] text-[#5c6660]">
+                  {pos.ar}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

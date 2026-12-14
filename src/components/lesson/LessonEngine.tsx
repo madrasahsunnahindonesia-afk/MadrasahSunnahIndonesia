@@ -15,6 +15,7 @@ import {
   RotateCcw,
   ArrowRight,
   Unlock,
+  Flag,
 } from "lucide-react";
 import {
   LessonStep,
@@ -22,8 +23,10 @@ import {
   UnitContent,
   UnitNodeDefinition,
 } from "@/types/curriculum";
+import { SECTION_1_UNITS } from "@/data/section1-units";
 import { useProgress } from "@/context/ProgressContext";
 import {
+  hasArabicHarakat,
   normalizeArabic,
   playArabicAudio,
   playCompleteSound,
@@ -35,7 +38,7 @@ import {
 import { VideoDialogView } from "@/components/lesson/VideoDialogView";
 import { GrammarGuidebookView } from "@/components/lesson/GrammarGuidebookView";
 import { LetterTracingCanvas } from "@/components/lesson/LetterTracingCanvas";
-import { ArabicVirtualKeyboard } from "@/components/lesson/ArabicVirtualKeyboard";
+import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { TabirEditor } from "@/components/lesson/TabirEditor";
 import { InteractiveStoryView } from "@/components/lesson/InteractiveStoryView";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
@@ -109,7 +112,8 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
         id: stepId,
         maharah: "istima",
         badge: `Muraja'ah Spiral ${idx + 1}/${activeWeak.length} · Kata Lemah Anda`,
-        prompt: "Ulangi kata yang pernah keliru sebelumnya — pilih arti yang tepat:",
+        prompt:
+          "Ulangi kata yang pernah keliru sebelumnya — pilih arti yang tepat:",
         arabicPrompt: w.arabic,
         audioText: w.arabic,
         showAudioControls: true,
@@ -124,7 +128,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
       activeSteps: [...spiralSteps, ...node.steps],
       weakWordStepMap: map,
     };
-    // Lock step list once hydrated so answering a weak word doesn't shift array indices mid-session!
+    // Lock step list once hydrated so answering a weak word doesn't shift indices mid-session
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [node.id, hydrated]);
 
@@ -195,6 +199,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
         return selectedWordIndices.length > 0;
       case "letter_tracing":
         return tracingReady;
+      case "typing-imla":
       case "arabic_keyboard":
         return keyboardInput.trim().length > 0;
       case "tabir_editor":
@@ -215,7 +220,6 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
   const handleCheck = () => {
     if (!currentStep || feedback.status !== "idle") return;
 
-    // Informational video / guidebook steps advance directly
     if (isInfoOnlyStep) {
       handleContinue();
       return;
@@ -283,14 +287,26 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
         break;
       }
 
+      case "typing-imla":
       case "arabic_keyboard": {
-        isCorrect =
-          normalizeArabic(keyboardInput) ===
-          normalizeArabic(currentStep.expectedArabic);
-        grammarNote = currentStep.grammarNote;
+        const normInput = normalizeArabic(keyboardInput);
+        const candidates = [
+          currentStep.expectedArabic,
+          ...(currentStep.acceptableAnswers ?? []),
+        ].map((c) => normalizeArabic(c));
+
+        isCorrect = normInput.length > 0 && candidates.includes(normInput);
+        const typedWithHarakat = hasArabicHarakat(keyboardInput);
+        grammarNote =
+          isCorrect && !typedWithHarakat
+            ? `Ejaan huruf sudah tepat! Penulisan berharakat lengkap: ${currentStep.expectedArabic}. ${currentStep.grammarNote}`
+            : currentStep.grammarNote;
         correctAnswerDisplay = currentStep.expectedArabic;
         correctAnswerIsArabic = true;
         xpGain = 15;
+        if (!isCorrect && currentStep.weakWordRef) {
+          recordMistake(currentStep.weakWordRef);
+        }
         break;
       }
 
@@ -347,6 +363,12 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     }
   };
 
+  // Next unit metadata when passing Unit Test (Unit 1..6 -> Unit 2..7; Unit 7 -> Checkpoint 1)
+  const nextUnitMeta =
+    unit.unitNumber >= 1 && unit.unitNumber <= 6
+      ? SECTION_1_UNITS.find((u) => u.unitNumber === unit.unitNumber + 1) ?? null
+      : null;
+
   const handleContinue = () => {
     stopArabicAudio();
     if (stepIndex + 1 < activeSteps.length) {
@@ -367,15 +389,17 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     if (passed) {
       playCompleteSound(progress.audioMuted);
       const totalAwardedXp = Math.max(node.xpReward, sessionXp);
-      const shouldUnlockUnit2 =
-        node.type === "spiral_unit_test" && unit.unitNumber === 1;
+      const unlockNextUnitId =
+        node.type === "spiral_unit_test" && nextUnitMeta
+          ? nextUnitMeta.id
+          : undefined;
 
       completeNode({
         unitId: unit.unitId,
         nodeId: node.id,
         xpEarned: totalAwardedXp,
         scorePercent: finalAccuracy,
-        unlockNextUnitId: shouldUnlockUnit2 ? "u02" : undefined,
+        unlockNextUnitId,
       });
     } else {
       playWrongSound(progress.audioMuted);
@@ -397,7 +421,11 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
 
   const progressPercent = completed
     ? 100
-    : Math.round(((stepIndex + (feedback.status !== "idle" ? 1 : 0)) / Math.max(1, activeSteps.length)) * 100);
+    : Math.round(
+        ((stepIndex + (feedback.status !== "idle" ? 1 : 0)) /
+          Math.max(1, activeSteps.length)) *
+          100
+      );
 
   // Out of Hearts Guard Screen
   if (!completed && !progress.adminPreviewMode && progress.hearts <= 0) {
@@ -443,6 +471,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
       ? Math.max(node.xpReward, sessionXp)
       : 0;
     const isUnitTest = node.type === "spiral_unit_test";
+    const unlocksCheckpoint1 = isUnitTest && unit.unitNumber === 7;
 
     return (
       <div className="min-h-screen bg-[#fcfaf5] flex items-center justify-center p-5">
@@ -471,14 +500,14 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
             <h1 className="text-2xl font-bold text-[#1f2421] mt-2">
               {testPassed
                 ? isUnitTest
-                  ? "Lulus Ujian Unit 1!"
-                  : `Node ${node.nodeNumber} Selesai!`
+                  ? `Lulus Ujian Unit ${unit.unitNumber}!`
+                  : `Unit ${unit.unitNumber} · Node ${node.nodeNumber} Selesai!`
                 : "Belum Mencapai Skor 80%"}
             </h1>
             <p className="text-sm text-[#5c6660] mt-1.5">
               {testPassed
                 ? node.title
-                : `Anda memperoleh ${finalAccuracy}%. Capai minimal 80% untuk menuntaskan Unit 1 dan membuka Unit 2.`}
+                : `Anda memperoleh ${finalAccuracy}%. Capai minimal 80% untuk menuntaskan Unit ${unit.unitNumber} dan membuka tahap berikutnya.`}
             </p>
           </div>
 
@@ -502,8 +531,8 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
             </div>
           </div>
 
-          {/* Unit 2 Unlock Celebration Banner */}
-          {testPassed && isUnitTest && unit.unitNumber === 1 && (
+          {/* Mastery Unlock Banner (Unit 2..7 OR Checkpoint 1) */}
+          {testPassed && isUnitTest && nextUnitMeta && (
             <div className="p-4 rounded-xl bg-[#1b4332] text-[#fcfaf5] text-left flex items-center gap-3.5">
               <div className="w-11 h-11 rounded-xl bg-[#122e22] flex items-center justify-center shrink-0">
                 <Unlock className="w-5 h-5 text-[#f6f1e6]" />
@@ -513,8 +542,25 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                   Mastery Unlock Berhasil
                 </p>
                 <p className="text-sm font-bold mt-0.5">
-                  Unit 2 (الْجِنْسِيَّةُ وَالْبَلَدُ — Kebangsaan &amp; Asal
-                  Negara) kini terbuka!
+                  Unit {nextUnitMeta.unitNumber} ({nextUnitMeta.arabicTitle} —{" "}
+                  {nextUnitMeta.indonesianTitle}) kini terbuka!
+                </p>
+              </div>
+            </div>
+          )}
+
+          {testPassed && unlocksCheckpoint1 && (
+            <div className="p-4 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] text-left flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#723813] flex items-center justify-center shrink-0">
+                <Flag className="w-5 h-5 text-[#fcfaf5]" />
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-[#f9efe6]">
+                  Paruh Pertama Section 1 Tuntas!
+                </p>
+                <p className="text-sm font-bold mt-0.5">
+                  Checkpoint 1 (Ujian Paruh Section 1 · 10 Soal 4 Maharah) kini
+                  terbuka di Peta Jalur Belajar!
                 </p>
               </div>
             </div>
@@ -645,7 +691,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                     )}
 
                     {currentStep.showAudioControls && currentStep.audioText && (
-                      <div className="flex items-center justify-center gap-2.5">
+                      <div className="flex flex-wrap items-center justify-center gap-2.5">
                         <button
                           id="mc-play-normal-btn"
                           type="button"
@@ -653,13 +699,14 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                             playArabicAudio({
                               text: currentStep.audioText!,
                               audioUrl: currentStep.audioUrl,
+                              slow: false,
                               muted: progress.audioMuted,
                             })
                           }
                           className="btn-primary px-4 py-2.5 text-xs sm:text-sm inline-flex items-center gap-2"
                         >
                           <Volume2 className="w-4 h-4" />
-                          <span>Putar Audio</span>
+                          <span>Normal (1x)</span>
                         </button>
                         <button
                           id="mc-play-slow-btn"
@@ -673,10 +720,10 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                             })
                           }
                           className="btn-secondary px-3.5 py-2.5 text-xs sm:text-sm inline-flex items-center gap-1.5"
-                          title="Kecepatan lambat (mode kura-kura)"
+                          title="Kecepatan lambat 0.75x (mode kura-kura)"
                         >
                           <Turtle className="w-4 h-4 text-[#1b4332]" />
-                          <span>Kura-kura</span>
+                          <span>Lambat (0.75x)</span>
                         </button>
                       </div>
                     )}
@@ -716,11 +763,11 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                         }}
                         className="choice-tile p-4 text-left flex items-center justify-between gap-3"
                       >
-                        <div className="flex items-start gap-3 min-w-0">
+                        <div className="flex items-start gap-3 min-w-0 w-full">
                           <span className="w-6 h-6 rounded-lg bg-[#f6f1e6] border border-[#d6ccb8] text-xs font-bold text-[#5c6660] flex items-center justify-center shrink-0 mt-0.5">
                             {idx + 1}
                           </span>
-                          <div className="min-w-0">
+                          <div className="min-w-0 flex-1">
                             {opt.arabic ? (
                               <>
                                 <p
@@ -780,13 +827,14 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                         onClick={() =>
                           playArabicAudio({
                             text: currentStep.audioText!,
+                            slow: false,
                             muted: progress.audioMuted,
                           })
                         }
-                        className="btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5"
+                        className="btn-secondary px-3 py-2 text-xs inline-flex items-center gap-1.5"
                       >
                         <Volume2 className="w-4 h-4 text-[#1b4332]" />
-                        <span>Dengar</span>
+                        <span>Normal (1x)</span>
                       </button>
                       <button
                         type="button"
@@ -797,10 +845,11 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                             muted: progress.audioMuted,
                           })
                         }
-                        className="btn-secondary p-2"
-                        title="Putar lambat"
+                        className="btn-secondary px-3 py-2 text-xs inline-flex items-center gap-1.5"
+                        title="Putar lambat 0.75x"
                       >
                         <Turtle className="w-4 h-4 text-[#1b4332]" />
+                        <span>0.75x</span>
                       </button>
                     </div>
                   )}
@@ -887,12 +936,14 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
               </div>
             )}
 
-            {/* 5. LETTER TRACING (Node 5 Kitabah Level A1) */}
+            {/* 5. LETTER / NUMERAL TRACING (Node 5 Kitabah Level A1) */}
             {currentStep.kind === "letter_tracing" && (
               <div className="space-y-4 animate-editorial-enter">
                 <div>
                   <span className="inline-block px-2.5 py-1 rounded-lg bg-[#f9efe6] border border-[#dfbfa6] text-xs font-bold text-[#9a4e1c]">
-                    Maharah Kitabah · Tracing Level A1
+                    {currentStep.isNumeral
+                      ? "Maharah Kitabah · Tracing Angka Arab"
+                      : "Maharah Kitabah · Tracing Level A1"}
                   </span>
                   <h1 className="text-xl sm:text-2xl font-bold text-[#1f2421] mt-2">
                     {currentStep.prompt}
@@ -904,6 +955,8 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                   name={currentStep.name}
                   soundHint={currentStep.soundHint}
                   strokeGuide={currentStep.strokeGuide}
+                  isNumeral={currentStep.isNumeral}
+                  numeralValue={currentStep.numeralValue}
                   forms={currentStep.forms}
                   exampleWord={currentStep.exampleWord}
                   audioMuted={progress.audioMuted}
@@ -987,22 +1040,25 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
               </div>
             )}
 
-            {/* 7. LEVEL A2 VIRTUAL ARABIC KEYBOARD */}
-            {currentStep.kind === "arabic_keyboard" && (
+            {/* 7. TYPING IMLA / VIRTUAL ARABIC KEYBOARD (Unit 6, Unit 7 & A2) */}
+            {(currentStep.kind === "typing-imla" ||
+              currentStep.kind === "arabic_keyboard") && (
               <div className="space-y-4 animate-editorial-enter">
                 <div>
                   <span className="inline-block px-2.5 py-1 rounded-lg bg-[#f9efe6] border border-[#dfbfa6] text-xs font-bold text-[#9a4e1c]">
-                    Maharah Kitabah · Imla&apos; Level A2
+                    {currentStep.badge ?? "Maharah Kitabah · Imla' Keyboard Arab"}
                   </span>
                   <h1 className="text-xl sm:text-2xl font-bold text-[#1f2421] mt-2">
                     {currentStep.prompt}
                   </h1>
                 </div>
-                <ArabicVirtualKeyboard
+                <ArabicKeyboard
                   value={keyboardInput}
                   onChange={setKeyboardInput}
                   audioText={currentStep.audioText}
+                  audioUrl={currentStep.audioUrl}
                   indonesianHint={currentStep.indonesianHint}
+                  hideHints={currentStep.hideHints}
                   audioMuted={progress.audioMuted}
                   disabled={feedback.status !== "idle"}
                 />
@@ -1056,7 +1112,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
           <div className="bg-[#fcfaf5] border-t-[1.5px] border-[#d6ccb8]">
             <div className="max-w-3xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
               <p className="text-xs text-[#5c6660] hidden sm:block">
-                {node.title} · {node.maharahLabel}
+                Unit {unit.unitNumber} · {node.title} · {node.maharahLabel}
               </p>
               <button
                 id="lesson-check-btn"

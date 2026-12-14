@@ -125,7 +125,7 @@ export function GrammarGuidebookView({
               >
                 <div>
                   <span className="text-[10px] font-bold uppercase text-[#1b4332] block">
-                    Laki-laki (ـكَ)
+                    {step.colLeftHeader ?? "Laki-laki (ـكَ)"}
                   </span>
                   <span className="text-xs text-[#122e22]">
                     {row.masculineMeaning}
@@ -151,7 +151,7 @@ export function GrammarGuidebookView({
               >
                 <div>
                   <span className="text-[10px] font-bold uppercase text-[#9a4e1c] block">
-                    Perempuan (ـكِ)
+                    {step.colRightHeader ?? "Perempuan (ـكِ)"}
                   </span>
                   <span className="text-xs text-[#723813]">
                     {row.feminineMeaning}

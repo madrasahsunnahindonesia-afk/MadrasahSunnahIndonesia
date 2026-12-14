@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import {
   RotateCcw,
   Volume2,
+  Turtle,
   CheckCircle2,
   Sparkles,
   Heart,
@@ -12,6 +13,8 @@ import {
 } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
 import { useProgress } from "@/context/ProgressContext";
+import { getUnitWeakWordSeeds } from "@/data/registry";
+import { SECTION_1_UNITS } from "@/data/section1-units";
 import {
   playArabicAudio,
   playCompleteSound,
@@ -20,78 +23,119 @@ import {
 } from "@/lib/audio";
 import { WeakWordSeed } from "@/types/curriculum";
 
-const FALLBACK_SPIRAL_DECK: WeakWordSeed[] = [
-  {
-    id: "drill-sabah",
-    unitId: "u01",
-    arabic: "صَبَاحُ النُّورِ",
-    transliteration: "Shabāḥun-nūr",
-    meaning: "Selamat pagi (balasan)",
-    grammarNote: "Balasan standar untuk sapaan صَبَاحُ الْخَيْرِ.",
-    distractorMeanings: ["Selamat sore", "Sampai jumpa", "Terima kasih"],
-  },
-  {
-    id: "drill-masmuki",
-    unitId: "u01",
-    arabic: "مَا اسْمُكِ؟",
-    transliteration: "Masmuki?",
-    meaning: "Siapa namamu? (perempuan)",
-    grammarNote: "Kasrah (ـكِ) menandakan lawan bicara perempuan (mu'annats).",
-    distractorMeanings: [
-      "Siapa namamu? (laki-laki)",
-      "Bagaimana kabarmu?",
-      "Nama saya Khaulah",
-    ],
-  },
-  {
-    id: "drill-tasyarrafna",
-    unitId: "u01",
-    arabic: "تَشَرَّفْنَا",
-    transliteration: "Tasyarrafnā",
-    meaning: "Senang berkenalan denganmu",
-    grammarNote: "Ungkapan sopan setelah saling memperkenalkan diri.",
-    distractorMeanings: ["Selamat jalan", "Baik alhamdulillah", "Sama-sama"],
-  },
+interface DrillCard extends WeakWordSeed {
+  sourceTag: "weak" | "spiral";
+}
+
+const UNIT_FILTERS = [
+  { id: "all", label: "Semua Unit" },
+  ...SECTION_1_UNITS.filter((u) => u.hasFullContent).map((u) => ({
+    id: u.id,
+    label: `Unit ${u.unitNumber}`,
+  })),
 ];
 
-export default function MurajaahPage() {
-  const {
-    progress,
-    markWeakWordMastered,
-    addBonusXp,
-    refillHearts,
-  } = useProgress();
+function getUnitLabel(unitId: string): string {
+  const num = Number(unitId.replace("u", ""));
+  return Number.isFinite(num) && num > 0 ? `Unit ${num}` : "Unit 1";
+}
 
+export default function MurajaahPage() {
+  const { progress, markWeakWordMastered, addBonusXp, refillHearts } =
+    useProgress();
+
+  const [selectedUnitFilter, setSelectedUnitFilter] = useState<string>("all");
   const [inDrill, setInDrill] = useState(false);
+  const [drillDeck, setDrillDeck] = useState<DrillCard[]>([]);
   const [drillIdx, setDrillIdx] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [checked, setChecked] = useState<"idle" | "correct" | "wrong">("idle");
   const [drillDone, setDrillDone] = useState(false);
   const [drillXp, setDrillXp] = useState(0);
+  const [drillCorrectCount, setDrillCorrectCount] = useState(0);
 
-  const activeWeakWords = progress.weakWords.filter((w) => !w.masteredInReview);
-  const masteredWeakWords = progress.weakWords.filter((w) => w.masteredInReview);
-
-  const drillDeck: WeakWordSeed[] = useMemo(
-    () => (activeWeakWords.length > 0 ? activeWeakWords : FALLBACK_SPIRAL_DECK),
-    [activeWeakWords]
+  const allActiveWeak = useMemo(
+    () => progress.weakWords.filter((w) => !w.masteredInReview),
+    [progress.weakWords]
   );
+
+  const filteredActiveWeak = useMemo(() => {
+    if (selectedUnitFilter === "all") return allActiveWeak;
+    return allActiveWeak.filter((w) => w.unitId === selectedUnitFilter);
+  }, [allActiveWeak, selectedUnitFilter]);
+
+  const filteredMasteredWeak = useMemo(() => {
+    const mastered = progress.weakWords.filter((w) => w.masteredInReview);
+    if (selectedUnitFilter === "all") return mastered;
+    return mastered.filter((w) => w.unitId === selectedUnitFilter);
+  }, [progress.weakWords, selectedUnitFilter]);
+
+  const countByUnit = useMemo(() => {
+    const counts: Record<string, number> = { all: allActiveWeak.length };
+    for (const w of allActiveWeak) {
+      counts[w.unitId] = (counts[w.unitId] ?? 0) + 1;
+    }
+    return counts;
+  }, [allActiveWeak]);
 
   const currentCard = drillDeck[drillIdx];
 
   const currentOptions = useMemo(() => {
     if (!currentCard) return [];
-    const all = [currentCard.meaning, ...currentCard.distractorMeanings.slice(0, 3)];
+    const all = [
+      currentCard.meaning,
+      ...currentCard.distractorMeanings.slice(0, 3),
+    ];
     return [...all].sort((a, b) => a.localeCompare(b));
   }, [currentCard]);
 
-  const startDrill = () => {
+  /**
+   * Builds a 5–8 question mixed review quiz automatically prioritizing
+   * the user's recorded Weak Words across all units (or the active unit filter)
+   * and blending cross-unit spiral seeds when fewer than 5 mistakes exist.
+   */
+  const startWeakWordsQuiz = () => {
+    const chosen: DrillCard[] = [];
+    const seenIds = new Set<string>();
+
+    // 1. Prioritize user's actual mistakes (up to 8 questions)
+    const prioritizedWeak =
+      filteredActiveWeak.length > 0 ? filteredActiveWeak : allActiveWeak;
+
+    for (const w of prioritizedWeak) {
+      if (chosen.length >= 8) break;
+      if (!seenIds.has(w.id)) {
+        seenIds.add(w.id);
+        chosen.push({ ...w, sourceTag: "weak" });
+      }
+    }
+
+    // 2. Ensure quiz always has 5–8 questions by topping up from Unit 1–7 spiral seeds
+    const targetMin = 6;
+    if (chosen.length < targetMin) {
+      const unitSeeds = getUnitWeakWordSeeds(
+        selectedUnitFilter === "all" ? undefined : selectedUnitFilter
+      );
+      const fallbackAllSeeds =
+        unitSeeds.length < targetMin ? getUnitWeakWordSeeds() : unitSeeds;
+
+      for (const seed of [...unitSeeds, ...fallbackAllSeeds]) {
+        if (chosen.length >= targetMin) break;
+        if (!seenIds.has(seed.id)) {
+          seenIds.add(seed.id);
+          chosen.push({ ...seed, sourceTag: "spiral" });
+        }
+      }
+    }
+
+    setDrillDeck(chosen);
     setInDrill(true);
     setDrillIdx(0);
     setSelectedAnswer(null);
     setChecked("idle");
     setDrillDone(false);
     setDrillXp(0);
+    setDrillCorrectCount(0);
   };
 
   const handleCheck = () => {
@@ -101,7 +145,8 @@ export default function MurajaahPage() {
     if (isCorrect) {
       playCorrectSound(progress.audioMuted);
       setDrillXp((x) => x + 10);
-      if (activeWeakWords.some((w) => w.id === currentCard.id)) {
+      setDrillCorrectCount((c) => c + 1);
+      if (allActiveWeak.some((w) => w.id === currentCard.id)) {
         markWeakWordMastered(currentCard.id);
       }
     } else {
@@ -116,7 +161,7 @@ export default function MurajaahPage() {
       setChecked("idle");
     } else {
       playCompleteSound(progress.audioMuted);
-      addBonusXp(Math.max(10, drillXp));
+      addBonusXp(Math.max(15, drillXp));
       if (progress.hearts < progress.maxHearts) {
         refillHearts();
       }
@@ -131,14 +176,14 @@ export default function MurajaahPage() {
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#e6dfd0] pb-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-              Retensi Spaced &amp; Spiral Review
+              Retensi Spaced &amp; Muraja&apos;ah Lintas Unit (1–7)
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-1">
               Muraja&apos;ah &amp; Kata Lemah
             </h1>
             <p className="text-sm text-[#5c6660] mt-1">
-              Setiap kekeliruan saat latihan otomatis tersimpan di sini agar
-              Anda dapat mengulangnya hingga benar-benar tuntas.
+              Saring catatan kesalahan berdasarkan unit, atau jalankan kuis
+              otomatis 5–8 soal untuk menguasai kembali seluruh Weak Words Anda.
             </p>
           </div>
           <p
@@ -160,11 +205,15 @@ export default function MurajaahPage() {
                 Sesi Muraja&apos;ah Tuntas!
               </h2>
               <p className="text-sm text-[#5c6660]">
-                Anda memperoleh{" "}
-                <strong className="text-[#9a4e1c]">
-                  +{Math.max(10, drillXp)} XP
+                Skor Anda:{" "}
+                <strong className="text-[#1b4332]">
+                  {drillCorrectCount}/{drillDeck.length} benar
                 </strong>{" "}
-                dan nyawa belajar Anda telah dipulihkan penuh (5/5 ♥).
+                · memperoleh{" "}
+                <strong className="text-[#9a4e1c]">
+                  +{Math.max(15, drillXp)} XP
+                </strong>{" "}
+                dan nyawa dipulihkan penuh (5/5 ♥).
               </p>
               <button
                 type="button"
@@ -177,10 +226,26 @@ export default function MurajaahPage() {
           ) : (
             currentCard && (
               <div className="editorial-card p-5 sm:p-6 space-y-5 animate-editorial-enter">
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
-                    Kartu {drillIdx + 1} dari {drillDeck.length}
-                  </span>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#9a4e1c]">
+                      Soal {drillIdx + 1} dari {drillDeck.length}
+                    </span>
+                    <span className="px-2 py-0.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] text-[11px] font-bold text-[#1b4332]">
+                      {getUnitLabel(currentCard.unitId)}
+                    </span>
+                    <span
+                      className={`px-2 py-0.5 rounded-full text-[11px] font-bold border ${
+                        currentCard.sourceTag === "weak"
+                          ? "bg-[#fdf2f1] border-[#eab7b2] text-[#b42318]"
+                          : "bg-[#eaf3ee] border-[#a8c9b8] text-[#1b4332]"
+                      }`}
+                    >
+                      {currentCard.sourceTag === "weak"
+                        ? "Kesalahan Saya"
+                        : "Spiral Review"}
+                    </span>
+                  </div>
                   <button
                     type="button"
                     onClick={() => setInDrill(false)}
@@ -190,6 +255,20 @@ export default function MurajaahPage() {
                   </button>
                 </div>
 
+                {/* Progress Bar */}
+                <div className="h-2.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] overflow-hidden">
+                  <div
+                    className="h-full bg-[#1b4332] rounded-full transition-all duration-300"
+                    style={{
+                      width: `${Math.round(
+                        ((drillIdx + (checked !== "idle" ? 1 : 0)) /
+                          Math.max(1, drillDeck.length)) *
+                          100
+                      )}%`,
+                    }}
+                  />
+                </div>
+
                 <div className="p-6 rounded-2xl bg-[#fcfaf5] border border-[#d6ccb8] text-center space-y-3">
                   <p
                     className="font-arabic text-3xl sm:text-4xl font-bold text-[#1b4332]"
@@ -197,19 +276,36 @@ export default function MurajaahPage() {
                   >
                     {currentCard.arabic}
                   </p>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      playArabicAudio({
-                        text: currentCard.arabic,
-                        muted: progress.audioMuted,
-                      })
-                    }
-                    className="btn-secondary px-4 py-2 text-xs inline-flex items-center gap-1.5"
-                  >
-                    <Volume2 className="w-4 h-4 text-[#1b4332]" />
-                    <span>Putar Audio</span>
-                  </button>
+                  <div className="flex flex-wrap items-center justify-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        playArabicAudio({
+                          text: currentCard.arabic,
+                          slow: false,
+                          muted: progress.audioMuted,
+                        })
+                      }
+                      className="btn-secondary px-4 py-2 text-xs inline-flex items-center gap-1.5"
+                    >
+                      <Volume2 className="w-4 h-4 text-[#1b4332]" />
+                      <span>Normal (1x)</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        playArabicAudio({
+                          text: currentCard.arabic,
+                          slow: true,
+                          muted: progress.audioMuted,
+                        })
+                      }
+                      className="btn-secondary px-3.5 py-2 text-xs inline-flex items-center gap-1.5"
+                    >
+                      <Turtle className="w-4 h-4 text-[#1b4332]" />
+                      <span>Lambat (0.75x)</span>
+                    </button>
+                  </div>
                 </div>
 
                 <div className="grid sm:grid-cols-2 gap-2.5">
@@ -265,6 +361,7 @@ export default function MurajaahPage() {
                 <div className="flex justify-end">
                   {checked === "idle" ? (
                     <button
+                      id="murajaah-check-btn"
                       type="button"
                       disabled={!selectedAnswer}
                       onClick={handleCheck}
@@ -274,11 +371,14 @@ export default function MurajaahPage() {
                     </button>
                   ) : (
                     <button
+                      id="murajaah-next-btn"
                       type="button"
                       onClick={handleNext}
                       className="btn-primary px-6 py-2.5 text-sm uppercase tracking-wider"
                     >
-                      Lanjutkan
+                      {drillIdx + 1 < drillDeck.length
+                        ? "Lanjutkan"
+                        : "Selesaikan"}
                     </button>
                   )}
                 </div>
@@ -293,62 +393,100 @@ export default function MurajaahPage() {
                 <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1b4332]">
                   <Sparkles className="w-4 h-4" />
                   <span>
-                    {activeWeakWords.length > 0
-                      ? `${activeWeakWords.length} Kata Lemah Siap Diulang`
-                      : "Daftar Kata Lemah Bersih — Latih Penyegaran Unit 1"}
+                    {allActiveWeak.length > 0
+                      ? `${allActiveWeak.length} Kata Lemah Lintas Unit Siap Dilatih`
+                      : "Sesi Kuis Otomatis 6 Soal Lintas Unit 1–7"}
                   </span>
                 </div>
                 <p className="text-sm text-[#5c6660]">
-                  Menuntaskan 1 sesi Muraja&apos;ah menambah XP dan memulihkan
-                  nyawa belajar Anda menjadi 5{" "}
+                  Menyusun kuis 5–8 soal otomatis dari jawaban yang pernah salah
+                  di unit mana pun, sekaligus memulihkan nyawa menjadi 5{" "}
                   <Heart className="w-3.5 h-3.5 inline text-[#b42318] fill-[#b42318]" />
                   .
                 </p>
               </div>
               <button
-                id="start-murajaah-drill-btn"
+                id="start-weak-words-quiz-btn"
                 type="button"
-                onClick={startDrill}
+                onClick={startWeakWordsQuiz}
                 className="btn-primary px-5 py-3 text-sm inline-flex items-center justify-center gap-2 shrink-0"
               >
                 <RotateCcw className="w-4 h-4" />
-                <span>
-                  {activeWeakWords.length > 0
-                    ? "Ulangi Kata Lemah"
-                    : "Latihan Penyegaran"}
-                </span>
+                <span>Latih Kesalahan Saya (Weak Words)</span>
               </button>
+            </div>
+
+            {/* Filter per Unit (Semua / Unit 1–7) */}
+            <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+              {UNIT_FILTERS.map((uf) => {
+                const active = selectedUnitFilter === uf.id;
+                const count = countByUnit[uf.id] ?? 0;
+                return (
+                  <button
+                    key={uf.id}
+                    id={`murajaah-filter-${uf.id}`}
+                    type="button"
+                    onClick={() => setSelectedUnitFilter(uf.id)}
+                    className={`px-3 py-2 rounded-xl border-[1.5px] text-xs font-bold whitespace-nowrap transition-colors cursor-pointer inline-flex items-center gap-1.5 ${
+                      active
+                        ? "bg-[#1b4332] border-[#122e22] text-[#fcfaf5]"
+                        : "bg-[#ffffff] border-[#d6ccb8] text-[#5c6660] hover:border-[#1b4332] hover:text-[#1f2421]"
+                    }`}
+                  >
+                    <span>{uf.label}</span>
+                    {count > 0 && (
+                      <span
+                        className={`px-1.5 py-0.5 rounded-full text-[10px] ${
+                          active
+                            ? "bg-[#9a4e1c] text-[#fcfaf5]"
+                            : "bg-[#f9efe6] text-[#9a4e1c]"
+                        }`}
+                      >
+                        {count}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
             </div>
 
             {/* Active Weak Words List */}
             <section className="space-y-3">
               <h2 className="text-sm font-bold uppercase tracking-wider text-[#5c6660]">
-                Perlu Perhatian Khusus ({activeWeakWords.length})
+                Perlu Perhatian Khusus ({filteredActiveWeak.length})
               </h2>
 
-              {activeWeakWords.length === 0 ? (
+              {filteredActiveWeak.length === 0 ? (
                 <div className="editorial-card p-6 text-center space-y-2">
                   <BookOpen className="w-8 h-8 mx-auto text-[#1b4332]" />
                   <p className="text-sm font-bold text-[#1f2421]">
-                    Belum ada catatan kesalahan aktif.
+                    {selectedUnitFilter === "all"
+                      ? "Belum ada catatan kesalahan aktif."
+                      : `Tidak ada kesalahan aktif pada ${getUnitLabel(selectedUnitFilter)}.`}
                   </p>
                   <p className="text-xs text-[#5c6660] max-w-md mx-auto leading-relaxed">
-                    Saat Anda menjawab keliru di Node latihan mana pun, kata
-                    tersebut akan tercatat otomatis di sini dan diujikan kembali
-                    di Node 7 (Muraja&apos;ah Spiral).
+                    Saat Anda menjawab keliru di Unit 1–7 maupun Checkpoint 1,
+                    kata tersebut otomatis tercatat di sini. Anda tetap bisa
+                    menekan tombol <strong>Latih Kesalahan Saya</strong> untuk
+                    kuis penyegaran lintas unit.
                   </p>
                 </div>
               ) : (
                 <div className="grid sm:grid-cols-2 gap-3">
-                  {activeWeakWords.map((word) => (
+                  {filteredActiveWeak.map((word) => (
                     <div
                       key={word.id}
                       className="editorial-card p-4 flex items-start justify-between gap-3"
                     >
                       <div className="space-y-1 min-w-0">
-                        <span className="px-2 py-0.5 rounded-full bg-[#fdf2f1] border border-[#eab7b2] text-[10px] font-bold text-[#b42318]">
-                          Keliru {word.mistakes}×
-                        </span>
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          <span className="px-2 py-0.5 rounded-full bg-[#fdf2f1] border border-[#eab7b2] text-[10px] font-bold text-[#b42318]">
+                            Keliru {word.mistakes}×
+                          </span>
+                          <span className="px-2 py-0.5 rounded-full bg-[#f6f1e6] border border-[#d6ccb8] text-[10px] font-bold text-[#1b4332]">
+                            {getUnitLabel(word.unitId)}
+                          </span>
+                        </div>
                         <p className="text-sm font-bold text-[#1f2421] pt-0.5">
                           {word.meaning}
                         </p>
@@ -366,19 +504,38 @@ export default function MurajaahPage() {
                         >
                           {word.arabic}
                         </p>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            playArabicAudio({
-                              text: word.arabic,
-                              muted: progress.audioMuted,
-                            })
-                          }
-                          aria-label={`Putar ${word.transliteration}`}
-                          className="p-2 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-[#1b4332] cursor-pointer hover:border-[#1b4332]"
-                        >
-                          <Volume2 className="w-4 h-4" />
-                        </button>
+                        <div className="flex items-center gap-1">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              playArabicAudio({
+                                text: word.arabic,
+                                slow: false,
+                                muted: progress.audioMuted,
+                              })
+                            }
+                            aria-label={`Putar normal ${word.transliteration}`}
+                            title="Normal (1x)"
+                            className="p-2 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-[#1b4332] cursor-pointer hover:border-[#1b4332]"
+                          >
+                            <Volume2 className="w-3.5 h-3.5" />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              playArabicAudio({
+                                text: word.arabic,
+                                slow: true,
+                                muted: progress.audioMuted,
+                              })
+                            }
+                            aria-label={`Putar lambat ${word.transliteration}`}
+                            title="Lambat (0.75x)"
+                            className="p-2 rounded-xl bg-[#f6f1e6] border border-[#d6ccb8] text-[#5c6660] cursor-pointer hover:border-[#1b4332] hover:text-[#1b4332]"
+                          >
+                            <Turtle className="w-3.5 h-3.5" />
+                          </button>
+                        </div>
                       </div>
                     </div>
                   ))}
@@ -387,18 +544,21 @@ export default function MurajaahPage() {
             </section>
 
             {/* Mastered Weak Words History */}
-            {masteredWeakWords.length > 0 && (
+            {filteredMasteredWeak.length > 0 && (
               <section className="space-y-3">
                 <h2 className="text-sm font-bold uppercase tracking-wider text-[#1b4332]">
-                  Sudah Dikuasai Kembali ({masteredWeakWords.length})
+                  Sudah Dikuasai Kembali ({filteredMasteredWeak.length})
                 </h2>
                 <div className="grid sm:grid-cols-2 gap-3">
-                  {masteredWeakWords.map((word) => (
+                  {filteredMasteredWeak.map((word) => (
                     <div
                       key={word.id}
                       className="p-4 rounded-2xl bg-[#eaf3ee] border border-[#a8c9b8] flex items-center justify-between gap-3"
                     >
                       <div>
+                        <span className="text-[10px] font-bold uppercase text-[#1b4332]">
+                          {getUnitLabel(word.unitId)}
+                        </span>
                         <p className="text-sm font-bold text-[#122e22]">
                           {word.meaning}
                         </p>
