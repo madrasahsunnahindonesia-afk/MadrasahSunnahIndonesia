@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ilustrasi Editorial Keluarga dan Pendidikan Anak">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect x="44" y="36" width="872" height="468" rx="20" fill="#f6f1e6" stroke="#d6ccb8" stroke-width="2"/>
+
+  <!-- Warm home living/study room -->
+  <rect x="120" y="110" width="260" height="220" rx="12" fill="#fcfaf5" stroke="#d6ccb8" stroke-width="2"/>
+  <line x1="250" y1="110" x2="250" y2="330" stroke="#d6ccb8" stroke-width="2"/>
+  <line x1="120" y1="220" x2="380" y2="220" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- Growing sapling / tree motif symbolizing tarbiyah (growth) -->
+  <rect x="514" y="130" width="318" height="200" rx="14" fill="#ffffff" stroke="#d6ccb8" stroke-width="2"/>
+  <path d="M673 304 V224" stroke="#9a4e1c" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="673" cy="192" r="40" fill="#1b4332"/>
+  <circle cx="634" cy="212" r="28" fill="#2d6a4f"/>
+  <circle cx="712" cy="212" r="28" fill="#2d6a4f"/>
+  <rect x="640" y="300" width="66" height="14" rx="6" fill="#9a4e1c"/>
+
+  <!-- Family reading table -->
+  <rect x="148" y="374" width="664" height="22" rx="6" fill="#9a4e1c" stroke="#6f3611" stroke-width="2"/>
+  <rect x="190" y="396" width="580" height="108" fill="#efe6d3" stroke="#d6ccb8" stroke-width="1.5"/>
+
+  <!-- Open children's storybook & parent notebook on table -->
+  <rect x="234" y="328" width="204" height="46" rx="8" fill="#1b4332"/>
+  <rect x="244" y="316" width="90" height="48" rx="4" fill="#ffffff" stroke="#d6ccb8"/>
+  <rect x="338" y="316" width="90" height="48" rx="4" fill="#fcfaf5" stroke="#d6ccb8"/>
+  <g stroke="#5c6660" stroke-width="2.2" stroke-linecap="round">
+    <line x1="258" y1="332" x2="320" y2="332"/>
+    <line x1="258" y1="346" x2="312" y2="346"/>
+    <line x1="352" y1="332" x2="414" y2="332"/>
+    <line x1="352" y1="346" x2="404" y2="346"/>
+  </g>
+
+  <!-- Reading lamp -->
+  <rect x="494" y="358" width="52" height="16" rx="4" fill="#1b4332"/>
+  <line x1="520" y1="358" x2="520" y2="288" stroke="#1b4332" stroke-width="5"/>
+  <path d="M488 288 L504 252 L536 252 L552 288 Z" fill="#c79b5b" stroke="#9a4e1c" stroke-width="2"/>
+
+  <!-- Stacked books & pencil cup -->
+  <rect x="614" y="348" width="120" height="26" rx="4" fill="#1b4332"/>
+  <rect x="626" y="326" width="98" height="22" rx="4" fill="#9a4e1c"/>
+  <rect x="748" y="330" width="32" height="44" rx="5" fill="#ffffff" stroke="#1b4332" stroke-width="2"/>
+  <line x1="758" y1="330" x2="754" y2="306" stroke="#9a4e1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="770" y1="330" x2="776" y2="308" stroke="#1b4332" stroke-width="3.5" stroke-linecap="round"/>
+
+  <rect x="316" y="48" width="328" height="34" rx="17" fill="#1b4332"/>
+  <text x="480" y="70" text-anchor="middle" fill="#fcfaf5" font-family="serif" font-size="16" font-weight="600">الْأُسْرَةُ وَالتَّرْبِيَةُ · مَدْرَسَةُ الْأَخْلَاقِ</text>
+</svg>

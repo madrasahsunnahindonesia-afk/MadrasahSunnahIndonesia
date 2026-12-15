@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ilustrasi Editorial Ekonomi dan Muamalah Halal">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect x="44" y="36" width="872" height="468" rx="20" fill="#f6f1e6" stroke="#d6ccb8" stroke-width="2"/>
+
+  <!-- Arch frame -->
+  <path d="M220 468 V186 Q220 112 480 96 Q740 112 740 186 V468 Z" fill="#efe6d3" stroke="#d6ccb8" stroke-width="2"/>
+
+  <!-- Classical Balanced Scale of Fair Trade (Mizan) -->
+  <rect x="412" y="410" width="136" height="22" rx="6" fill="#1b4332"/>
+  <rect x="446" y="392" width="68" height="20" rx="4" fill="#9a4e1c"/>
+  <rect x="473" y="178" width="14" height="216" rx="4" fill="#9a4e1c"/>
+  <circle cx="480" cy="176" r="14" fill="#1b4332" stroke="#fcfaf5" stroke-width="3"/>
+  <!-- Crossbar -->
+  <line x1="300" y1="202" x2="660" y2="202" stroke="#1b4332" stroke-width="8" stroke-linecap="round"/>
+  <!-- Left scale pan -->
+  <line x1="316" y1="202" x2="278" y2="302" stroke="#9a4e1c" stroke-width="2.5"/>
+  <line x1="316" y1="202" x2="354" y2="302" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M266 302 Q316 340 366 302 Z" fill="#c79b5b" stroke="#6f3611" stroke-width="2"/>
+  <!-- Gold dinar coins on left pan -->
+  <ellipse cx="304" cy="296" rx="18" ry="6" fill="#e2b969" stroke="#9a4e1c" stroke-width="1.5"/>
+  <ellipse cx="328" cy="294" rx="18" ry="6" fill="#e2b969" stroke="#9a4e1c" stroke-width="1.5"/>
+  <ellipse cx="316" cy="285" rx="18" ry="6" fill="#f0cf85" stroke="#9a4e1c" stroke-width="1.5"/>
+
+  <!-- Right scale pan -->
+  <line x1="644" y1="202" x2="606" y2="302" stroke="#9a4e1c" stroke-width="2.5"/>
+  <line x1="644" y1="202" x2="682" y2="302" stroke="#9a4e1c" stroke-width="2.5"/>
+  <path d="M594 302 Q644 340 694 302 Z" fill="#c79b5b" stroke="#6f3611" stroke-width="2"/>
+  <!-- Contract ledger book on right pan -->
+  <rect x="614" y="274" width="60" height="28" rx="4" fill="#ffffff" stroke="#1b4332" stroke-width="2"/>
+  <line x1="624" y1="284" x2="664" y2="284" stroke="#1b4332" stroke-width="2"/>
+  <line x1="624" y1="292" x2="656" y2="292" stroke="#9a4e1c" stroke-width="2"/>
+
+  <!-- Side ledger cards -->
+  <rect x="92" y="294" width="110" height="146" rx="10" fill="#ffffff" stroke="#d6ccb8" stroke-width="2"/>
+  <rect x="92" y="294" width="110" height="30" rx="8" fill="#1b4332"/>
+  <line x1="110" y1="344" x2="184" y2="344" stroke="#5c6660" stroke-width="3" stroke-linecap="round"/>
+  <line x1="110" y1="366" x2="176" y2="366" stroke="#5c6660" stroke-width="3" stroke-linecap="round"/>
+  <line x1="110" y1="388" x2="182" y2="388" stroke="#9a4e1c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="110" y1="410" x2="164" y2="410" stroke="#1b4332" stroke-width="3" stroke-linecap="round"/>
+
+  <rect x="758" y="294" width="110" height="146" rx="10" fill="#ffffff" stroke="#d6ccb8" stroke-width="2"/>
+  <rect x="758" y="294" width="110" height="30" rx="8" fill="#9a4e1c"/>
+  <circle cx="813" cy="368" r="28" fill="#eaf3ee" stroke="#1b4332" stroke-width="2"/>
+  <path d="M800 368 L810 378 L828 358" fill="none" stroke="#1b4332" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="813" y="422" text-anchor="middle" fill="#1b4332" font-family="serif" font-size="14" font-weight="700">حَلَالٌ طَيِّبٌ</text>
+
+  <rect x="326" y="48" width="308" height="34" rx="17" fill="#1b4332"/>
+  <text x="480" y="70" text-anchor="middle" fill="#fcfaf5" font-family="serif" font-size="16" font-weight="600">الْاِقْتِصَادُ وَالْمَالُ · مِيزَانُ الْعَدْلِ</text>
+</svg>

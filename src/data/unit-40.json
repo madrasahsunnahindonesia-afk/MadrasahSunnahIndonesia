@@ -1,0 +1,667 @@
+{
+  "unitId": "u40",
+  "unitNumber": 40,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "آدَابُ طَالِبِ الْعِلْمِ",
+  "indonesianTitle": "Adab Penuntut Ilmu",
+  "guidebook": {
+    "unitId": "u40",
+    "arabicTitle": "آدَابُ طَالِبِ الْعِلْمِ",
+    "indonesianTitle": "Panduan Unit 40 · Adab Penuntut Ilmu (Level B1)",
+    "overview": "Unit 40 membahas adab-adab mulia penuntut ilmu berdasarkan nasihat ulama dan hadits Nabi ﷺ, sekaligus membedah pilar Sharf terpenting sebelum teks gundul B2: Al-Fi'l al-Mu'tall (kata kerja yang mengandung huruf 'illat و / ا / ي) — Mitsal (وَعَدَ), Ajwaf (قَالَ), dan Naqish (دَعَا) — serta perubahan huruf 'illat-nya saat mudhari', amr, dan jazm!",
+    "phrases": [
+      {
+        "arabic": "وَعَدَ الطَّالِبُ أُسْتَاذَهُ خَيْرًا، وَهُوَ يَعِدُ وَيَفِي بِالْعَهْدِ",
+        "transliteration": "Wa'adaṭ-ṭālibu ustādzahu khairan, wa huwa ya'idu wa yafī bil-'ahdi",
+        "indonesian": "Pelajar itu berjanji baik kepada gurunya, dan ia berjanji lalu menepati janji",
+        "usage": "MITSAL (awal و): وَعَدَ → يَعِدُ → عِدْ (huruf و gugur di mudhari' dan amr!)"
+      },
+      {
+        "arabic": "قَالَ الْعَالِمُ لِتِلْمِيذِهِ: قُلْ خَيْرًا وَقُمْ لِطَلَبِ الْعِلْمِ مُخْلِصًا",
+        "transliteration": "Qālal-'ālimu litilmīdzihi: qul khairan wa qum liṭalabil-'ilmi mukhliṣan",
+        "indonesian": "Ulama itu berkata kepada muridnya: ucapkanlah kebaikan dan bangkitlah menuntut ilmu dengan ikhlas",
+        "usage": "AJWAF (tengah ا/و/ي): قَالَ → يَقُولُ → قُلْ / لَمْ يَقُلْ (huruf mad و gugur saat huruf akhir sukun!)"
+      },
+      {
+        "arabic": "دَعَا الْمُعَلِّمُ لِطُلَّابِهِ، وَلَمْ يَدْعُ إِلَّا إِلَى الْخَيْرِ وَالتَّوَاضُعِ",
+        "transliteration": "Da'al-mu'allimu liṭullābihi, wa lam yad'u illā ilal-khairi wat-tawāḍu'i",
+        "indonesian": "Guru itu mendoakan para muridnya, dan ia tidak mengajak kecuali kepada kebaikan dan kerendahan hati",
+        "usage": "NAQISH (akhir ا/و/ي): دَعَا → يَدْعُو → اُدْعُ / لَمْ يَدْعُ (huruf 'illat و DIBUANG saat amr/majzum!)"
+      },
+      {
+        "arabic": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ",
+        "transliteration": "Man salaka ṭarīqan yaltamisu fīhi 'ilman sahhalallāhu lahu ṭarīqan ilal-jannati",
+        "indonesian": "Barang siapa menempuh jalan untuk menuntut ilmu, Allah mudahkan baginya jalan menuju surga",
+        "usage": "Hadits masyhur (HR. Muslim) tentang keutamaan menuntut ilmu"
+      },
+      {
+        "arabic": "اسْعَ فِي طَلَبِ الْعِلْمِ وَلَا تَنْسَ الْأَدَبَ قَبْلَ الْحِفْظِ",
+        "transliteration": "Is'a fī ṭalabil-'ilmi wa lā tansal-adaba qablal-ḥifẓi",
+        "indonesian": "Berusahalah menuntut ilmu dan jangan lupakan adab sebelum hafalan",
+        "usage": "NAQISH: سَعَى → يَسْعَى → اسْعَ (buang ى); نَسِيَ → يَنْسَى → لَا تَنْسَ (buang ى saat nahyi!)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Al-Fi'l al-Mu'tall (Mitsal · Ajwaf · Naqish)",
+      "explanation": "Fi'il Mu'tall adalah kata kerja yang salah satu dari 3 akar hurufnya berupa huruf 'illat (و / ا / ي). Kenali 3 jenis utama dan pola perubahan huruf 'illat-nya: (1) MITSAL (awal و): gugur و pada mudhari' & amr (وَعَدَ ← يَعِدُ ← عِدْ; وَجَدَ ← يَجِدُ ← جِدْ); (2) AJWAF (tengah huruf mad): berubah menjadi mad di mudhari' lalu GUGUR huruf mad-nya saat sukun/jazm/amr (قَالَ ← يَقُولُ ← قُلْ / لَمْ يَقُلْ; كَانَ ← يَكُونُ ← كُنْ / لَمْ يَكُنْ); (3) NAQISH (akhir huruf 'illat): DIBUANG huruf akhirnya saat jazm (لَمْ / لَا / شَرْط) dan Fi'il Amr (دَعَا ← يَدْعُو ← لَمْ يَدْعُ / اُدْعُ; سَعَى ← يَسْعَى ← لَمْ يَسْعَ / اسْعَ; قَضَى ← يَقْضِي ← لَمْ يَقْضِ / اقْضِ)!",
+      "colLeftHeader": "Jenis & Akar Kata",
+      "colRightHeader": "Madhi → Mudhari' → Jazm / Amr",
+      "rows": [
+        {
+          "label": "Mitsal (Awal و)",
+          "masculine": "وَعَدَ (berjanji) · وَجَدَ (mendapati)",
+          "masculineMeaning": "huruf و di posisi Fa' fi'il",
+          "feminine": "يَعِدُ / عِدْ · يَجِدُ / جِدْ",
+          "feminineMeaning": "huruf و gugur di mudhari' & amr"
+        },
+        {
+          "label": "Ajwaf (Tengah 'Illat)",
+          "masculine": "قَالَ (berkata) · كَانَ · بَاعَ",
+          "masculineMeaning": "huruf 'illat di posisi 'Ain fi'il",
+          "feminine": "يَقُولُ → لَمْ يَقُلْ / قُلْ · يَبِيعُ → بِعْ",
+          "feminineMeaning": "mad gugur saat huruf akhir sukun!"
+        },
+        {
+          "label": "Naqish (Akhir و/ي/ى)",
+          "masculine": "دَعَا (menyeru) · سَعَى (berusaha)",
+          "masculineMeaning": "huruf 'illat di posisi Lam fi'il",
+          "feminine": "يَدْعُو → لَمْ يَدْعُ / اُدْعُ · يَسْعَى → اسْعَ",
+          "feminineMeaning": "tanda jazm = BUANG HURUF 'ILLAT!"
+        },
+        {
+          "label": "Naqish Kasrah (ي)",
+          "masculine": "مَشَى (berjalan) · نَسِيَ (lupa)",
+          "masculineMeaning": "sering muncul di larangan لَا",
+          "feminine": "لَمْ يَمْشِ / اِمْشِ · لَا تَنْسَ",
+          "feminineMeaning": "kasrah/fathah tersisa jadi petunjuk!"
+        }
+      ],
+      "memoryTip": "Ciri cepat tanda jazm Naqish: tidak ada sukun, melainkan HURUF 'ILLAT-NYA DIBUANG dan menyisakan harakat sebelumnya — لَمْ يَدْعُ (sisa dhammah ganti و), لَمْ يَقْضِ (sisa kasrah ganti ي), لَا تَنْسَ (sisa fathah ganti ى)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 40 (Harakat Selector 'Illat & Tashrif Fi'il Mu'tall)",
+      "letters": ["يَعِدُ", "قُلْ", "لَمْ يَدْعُ", "لَا تَنْسَ"],
+      "joinExample": "قُلْ خَيْرًا، وَاسْعَ فِي طَلَبِ الْعِلْمِ، وَلَا تَنْسَ التَّوَاضُعَ.",
+      "note": "Latih pembuangan huruf 'illat (Harakat Selector) lalu tashrif dan ketik kalimat adab penuntut ilmu memakai Fi'il Mu'tall."
+    },
+    "culturalNote": "Imam Malik rahimahullah menasihati muridnya: «تَعَلَّمِ الْأَدَبَ قَبْلَ أَنْ تَتَعَلَّمَ الْعِلْمَ» (Pelajarilah adab sebelum engkau mempelajari ilmu)."
+  },
+  "nodes": [
+    {
+      "id": "u40-n1",
+      "unitId": "u40",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Nasihat #1 · Adab Penuntut Ilmu & Hadits",
+      "arabicTitle": "الِاسْتِمَاعُ: وَصَايَا الْعُلَمَاءِ لِطَالِبِ الْعِلْمِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak nasihat ulama dan hadits keutamaan ilmu yang sarat Fi'il Mu'tall (وَعَدَ، قَالَ، دَعَا، سَعَى) + 2 pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u40-n1-s1",
+          "badge": "Adegan Halaqah #1 · Istima' B1",
+          "title": "Nasihat Guru tentang Keikhlasan & Adab Menuntut Ilmu",
+          "subtitle": "Perhatikan bentuk Fi'il Mu'tall saat mudhari', amr, dan jazm (يَجِدْ، قُلْ، كُنْ، لَمْ يَدْعُ، لَا تَنْسَ).",
+          "posterImage": "/images/unit40-adab-ilm.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u40d1",
+              "speaker": "Syaikh (الشَّيْخُ)",
+              "speakerRole": "male",
+              "arabic": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ».",
+              "transliteration": "Qāla Rasūlullāhi ṣallallāhu 'alaihi wa sallama: man salaka ṭarīqan yaltamisu fīhi 'ilman, sahhalallāhu lahu bihi ṭarīqan ilal-jannati.",
+              "indonesian": "Rasulullah ﷺ bersabda: 'Barang siapa menempuh jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju surga.'",
+              "durationSec": 7,
+              "highlightToken": "قَالَ"
+            },
+            {
+              "id": "u40d2",
+              "speaker": "Syaikh (الشَّيْخُ)",
+              "speakerRole": "male",
+              "arabic": "فَاسْعَ يَا بُنَيَّ فِي طَلَبِ الْعِلْمِ النَّافِعِ، وَكُنْ مُتَوَاضِعًا مَعَ مُعَلِّمِيكَ، وَقُلْ خَيْرًا دَائِمًا.",
+              "transliteration": "Fas'a yā bunayya fī ṭalabil-'ilmin-nāfi'i, wa kun mutawāḍi'an ma'a mu'allimīka, wa qul khairan dā'iman.",
+              "indonesian": "Maka berusahalah wahai anakku menuntut ilmu yang bermanfaat, jadilah rendah hati kepada guru-gurumu, dan ucapkanlah kebaikan selalu.",
+              "durationSec": 7,
+              "highlightToken": "اسْعَ"
+            },
+            {
+              "id": "u40d3",
+              "speaker": "Murid (التِّلْمِيذُ)",
+              "speakerRole": "male",
+              "arabic": "وَعَدْتُ نَفْسِي أَنْ أُخْلِصَ النِّيَّةَ، فَمَنْ يَجِدِ الصَّبْرَ وَيَفِ بِالْعَهْدِ يَنَلْ ثَمَرَةَ الْعِلْمِ.",
+              "transliteration": "Wa'adtu nafsī an ukhliṣan-niyyata, faman yajidiṣ-ṣabra wa yafi bil-'ahdi yanal tsamaratal-'ilmi.",
+              "indonesian": "Saya berjanji pada diri sendiri untuk mengikhlaskan niat; siapa pun yang mendapati kesabaran dan menepati janji, niscaya ia meraih buah ilmu.",
+              "durationSec": 6,
+              "highlightToken": "يَجِدِ"
+            },
+            {
+              "id": "u40d4",
+              "speaker": "Syaikh (الشَّيْخُ)",
+              "speakerRole": "male",
+              "arabic": "أَحْسَنْتَ! فَالْعَالِمُ الرَّبَّانِيُّ لَمْ يَدْعُ إِلَّا إِلَى الْحَقِّ، وَلَا تَنْسَ الْعَمَلَ بِمَا تَعَلَّمْتَ.",
+              "transliteration": "Aḥsanta! Fal-'ālimur-rabbāniyyu lam yad'u illā ilal-ḥaqqi, wa lā tansal-'amala bimā ta'allamta.",
+              "indonesian": "Bagus! Ulama rabbani tidak mengajak kecuali kepada kebenaran, dan jangan lupakan mengamalkan apa yang telah engkau pelajari.",
+              "durationSec": 6,
+              "highlightToken": "لَمْ يَدْعُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u40-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa balasan bagi orang yang menempuh jalan menuntut ilmu menurut hadits yang dibacakan Syaikh?",
+          "arabicPrompt": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+          "audioText": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Allah memudahkan baginya jalan menuju surga (سَهَّلَ اللهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ)" },
+            { "id": "b", "label": "Ia dibebaskan dari kewajiban menghormati guru" },
+            { "id": "c", "label": "Ia tidak perlu mengamalkan ilmu yang dipelajarinya" },
+            { "id": "d", "label": "Ia langsung menjadi pedagang kaya tanpa berusaha" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "سَلَكَ طَرِيقًا (menempuh jalan); يَلْتَمِسُ (mencari · wazan اِفْتَعَلَ); سَهَّلَ (memudahkan · wazan فَعَّلَ).",
+          "weakWordRef": {
+            "id": "ww-u40-mutall",
+            "unitId": "u40",
+            "arabic": "وَعَدَ (يَعِدُ) · قَالَ (قُلْ) · دَعَا (لَمْ يَدْعُ)",
+            "transliteration": "wa'ada (ya'idu) · qāla (qul) · da'ā (lam yad'u)",
+            "meaning": "berjanji (Mitsal) · berkata (Ajwaf) · mengajak/berdoa (Naqish)",
+            "grammarNote": "Tiga pola inti Fi'il Mu'tall: Mitsal gugur و, Ajwaf gugur mad saat sukun, Naqish buang 'illat saat jazm/amr.",
+            "distractorMeanings": [
+              "menjual · membeli · menyewa",
+              "mengumumkan · mengatur · memanfaatkan",
+              "berkunjung · berjalan · kembali"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u40-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Mengapa kata «يَدْعُ» pada «لَمْ يَدْعُ إِلَّا إِلَى الْحَقِّ» ditulis tanpa huruf «و» di akhirnya?",
+          "arabicPrompt": "الْعَالِمُ الرَّبَّانِيُّ لَمْ يَدْعُ إِلَّا إِلَى الْحَقِّ",
+          "audioText": "الْعَالِمُ الرَّبَّانِيُّ لَمْ يَدْعُ إِلَّا إِلَى الْحَقِّ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Karena يَدْعُو adalah Fi'il Mu'tall Naqish, sehingga saat majzum setelah لَمْ huruf 'illat «و» dibuang" },
+            { "id": "b", "label": "Karena يَدْعُ adalah kata benda Mamnu' minash-Sharf" },
+            { "id": "c", "label": "Karena لَمْ menyebabkan huruf akhir menjadi kasrah" },
+            { "id": "d", "label": "Karena يَدْعُ berbentuk Fi'il Madhi" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَدْعُو (marfu') → لَمْ يَدْعُ (majzum dengan membuang huruf 'illat و, dhammah pada ع tetap sebagai penanda)!"
+        }
+      ]
+    },
+    {
+      "id": "u40-n2",
+      "unitId": "u40",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Adab Ilmu & Susun Fi'il Mu'tall",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالْفِعْلُ الْمُعْتَلُّ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata adab ilmu (إِخْلَاص، تَوَاضُع، وَفَاء، صَبْر) lalu susun kalimat Fi'il Mu'tall.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u40-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan nasihat ulama berikut lalu pilih artinya:",
+          "arabicPrompt": "كُنْ صَابِرًا فِي مَجْلِسِ الْعِلْمِ، وَلَا تَقُلْ بِغَيْرِ عِلْمٍ",
+          "audioText": "كُنْ صَابِرًا فِي مَجْلِسِ الْعِلْمِ، وَلَا تَقُلْ بِغَيْرِ عِلْمٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jadilah sabar di majelis ilmu, dan jangan berbicara tanpa dasar ilmu" },
+            { "id": "b", "label": "Berangkatlah pagi hari ke pasar lalu belilah buku catatan" },
+            { "id": "c", "label": "Kunjungilah perpustakaan kota pada akhir pekan ini" },
+            { "id": "d", "label": "Tundalah tugas menulis esai sampai bulan depan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "كُنْ (amr Ajwaf dari كَانَ/يَكُونُ) & لَا تَقُلْ (nahyi Ajwaf dari قَالَ/يَقُولُ) — huruf mad gugur!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u40-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih jenis Fi'il Mu'tall yang tepat untuk «وَعَدَ، قَالَ، دَعَا»:",
+          "arabicPrompt": "وَعَدَ الطَّالِبُ وَقَالَ صِدْقًا وَدَعَا لِأُسْتَاذِهِ",
+          "audioText": "وَعَدَ الطَّالِبُ وَقَالَ صِدْقًا وَدَعَا لِأُسْتَاذِهِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "وَعَدَ = Mitsal (awal 'illat) · قَالَ = Ajwaf (tengah 'illat) · دَعَا = Naqish (akhir 'illat)" },
+            { "id": "b", "label": "وَعَدَ = Naqish · قَالَ = Mitsal · دَعَا = Ajwaf" },
+            { "id": "c", "label": "Ketiganya adalah Fi'il Shahih tanpa huruf 'illat" },
+            { "id": "d", "label": "Ketiganya adalah Fi'il Mazid 3 huruf" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Urutan posisi huruf 'illat (و/ا/ي): Awal = Mitsal (وَعَدَ), Tengah = Ajwaf (قَالَ), Akhir = Naqish (دَعَا)!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u40-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Ajwaf Amr",
+          "prompt": "Susun nasihat adab memakai Fi'il Amr Ajwaf berikut:",
+          "sourceSentence": "Ucapkanlah kebenaran dan jadilah rendah hati bersama para gurumu.",
+          "audioText": "قُلِ الْحَقَّ وَكُنْ مُتَوَاضِعًا مَعَ مُعَلِّمِيكَ",
+          "correctTokens": ["قُلِ", "الْحَقَّ", "وَكُنْ", "مُتَوَاضِعًا", "مَعَ", "مُعَلِّمِيكَ"],
+          "distractorTokens": ["قُولْ", "كُونْ"],
+          "grammarNote": "قُلْ (bukan قُولْ) dan كُنْ (bukan كُونْ) karena huruf mad و gugur saat bertemu sukun!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u40-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Naqish Amr & Nahyi",
+          "prompt": "Susun nasihat memakai Fi'il Naqish berikut:",
+          "sourceSentence": "Berusahalah dalam menuntut ilmu dan jangan lupakan adab.",
+          "audioText": "اسْعَ فِي طَلَبِ الْعِلْمِ وَلَا تَنْسَ الْأَدَبَ",
+          "correctTokens": ["اسْعَ", "فِي", "طَلَبِ", "الْعِلْمِ", "وَلَا", "تَنْسَ", "الْأَدَبَ"],
+          "distractorTokens": ["اسْعَى", "تَنْسَى"],
+          "grammarNote": "اسْعَ (buang ى) & لَا تَنْسَ (buang ى saat nahyi)!"
+        }
+      ]
+    },
+    {
+      "id": "u40-n3",
+      "unitId": "u40",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Al-Fi'l al-Mu'tall (Mitsal, Ajwaf, Naqish)",
+      "arabicTitle": "الْقَوَاعِدُ: الْفِعْلُ الْمُعْتَلُّ وَتَغَيُّرُ حُرُوفِ الْعِلَّةِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami mekanisme perubahan dan pembuangan huruf 'illat (و/ا/ي) pada Mitsal, Ajwaf, dan Naqish.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u40-n3-s1",
+          "badge": "Kaidah Mikro #40 · Sharf B1 → B2",
+          "title": "Al-Fi'l al-Mu'tall: Mitsal · Ajwaf · Naqish",
+          "arabicTitle": "أَنْوَاعُ الْفِعْلِ الْمُعْتَلِّ وَتَصْرِيفُهُ",
+          "posterImage": "/images/unit40-adab-ilm.svg",
+          "videoLines": [
+            {
+              "id": "u40g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الْفِعْلُ الْمِثَالُ أَوَّلُهُ وَاوٌ مِثْلَ «وَعَدَ، وَجَدَ، وَصَلَ»: تُحْذَفُ الْوَاوُ فِي الْمُضَارِعِ وَالْأَمْرِ (يَعِدُ ← عِدْ · يَجِدُ ← جِدْ).",
+              "transliteration": "Al-fi'lul-mitsālu awwaluhu wāwun mitsla wa'ada, wajada: tuḥdzafu-l-wāwu fil-muḍāri'i wal-amri.",
+              "indonesian": "Fi'il Mitsal diawali huruf و seperti وَعَدَ، وَجَدَ، وَصَلَ: huruf و gugur di mudhari' dan amr (يَعِدُ ← عِدْ · يَجِدُ ← جِدْ).",
+              "durationSec": 6
+            },
+            {
+              "id": "u40g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الْفِعْلُ الْأَجْوَفُ وَسَطُهُ حَرْفُ عِلَّةٍ مِثْلَ «قَالَ، كَانَ، نَالَ»: يُحْذَفُ حَرْفُ الْعِلَّةِ عِنْدَ السُّكُونِ مَنْعًا لِالْتِقَاءِ السَّاكِنَيْنِ (لَمْ يَقُلْ / قُلْ · قُلْتُ).",
+              "transliteration": "Al-fi'lul-ajwafu wasaṭuhu ḥarfu 'illatin: yuḥdzafu 'indas-sukūni man'an liltiqā'is-sākinaini.",
+              "indonesian": "Fi'il Ajwaf memiliki huruf 'illat di tengah seperti قَالَ، كَانَ، نَالَ: huruf mad gugur saat akhir fi'il sukun agar tidak bertemu dua sukun (لَمْ يَقُلْ / قُلْ / قُلْتُ).",
+              "durationSec": 7
+            },
+            {
+              "id": "u40g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَالْفِعْلُ النَّاقِصُ آخِرُهُ حَرْفُ عِلَّةٍ مِثْلَ «دَعَا، سَعَى، قَضَى»: يُجْزَمُ وَيُبْنَى لِلْأَمْرِ بِحَذْفِ حَرْفِ الْعِلَّةِ (لَمْ يَدْعُ / اُدْعُ · لَمْ يَسْعَ / اسْعَ · لَمْ يَقْضِ / اقْضِ).",
+              "transliteration": "Wal-fi'lun-nāqiṣu ākhiruhu ḥarfu 'illatin: yujzamu wa yubnā lil-amri biḥadzfi ḥarfil-'illati.",
+              "indonesian": "Sedangkan Fi'il Naqish berakhiran huruf 'illat seperti دَعَا، سَعَى، قَضَى: tanda jazm dan amr-nya adalah MEMBUANG HURUF 'ILLAT (لَمْ يَدْعُ / اُدْعُ · اسْعَ · اقْضِ).",
+              "durationSec": 7
+            }
+          ],
+          "ruleTitle": "Peta Tashrif & Pembuangan 'Illat (Mitsal · Ajwaf · Naqish)",
+          "ruleSummary": "Menguasai 3 pola ini adalah kunci membaca teks gundul B2 tanpa bingung ketika melihat kata pendek seperti «قُلْ»، «عِدْ»، «لَمْ يَدْعُ», atau «لَا تَنْسَ»!",
+          "colLeftHeader": "Bentuk Asal (Madhi → Mudhari')",
+          "colRightHeader": "Saat Jazm (لَمْ / لَا) & Fi'il Amr",
+          "comparisons": [
+            {
+              "label": "Mitsal (وَعَدَ / وَصَلَ)",
+              "masculine": "وَعَدَ → يَعِدُ · وَصَلَ → يَصِلُ",
+              "masculineMeaning": "و awal gugur di mudhari'",
+              "feminine": "لَمْ يَعِدْ · عِدْ · صِلْ",
+              "feminineMeaning": "sukun normal di akhir"
+            },
+            {
+              "label": "Ajwaf (قَالَ / بَاعَ)",
+              "masculine": "قَالَ → يَقُولُ · بَاعَ → يَبِيعُ",
+              "masculineMeaning": "mad di tengah masih utuh",
+              "feminine": "لَمْ يَقُلْ / قُلْ · لَمْ يَبِعْ / بِعْ",
+              "feminineMeaning": "mad tengah gugur + akhir sukun!"
+            },
+            {
+              "label": "Naqish و (دَعَا / نَجَا)",
+              "masculine": "دَعَا → يَدْعُو · نَجَا → يَنْجُو",
+              "masculineMeaning": "akhir و saat marfu'",
+              "feminine": "لَمْ يَدْعُ / اُدْعُ · لَمْ يَنْجُ",
+              "feminineMeaning": "buang و (sisa dhammah)"
+            },
+            {
+              "label": "Naqish ي/ى (سَعَى / نَسِيَ)",
+              "masculine": "سَعَى → يَسْعَى · نَسِيَ → يَنْسَى",
+              "masculineMeaning": "akhir ى saat marfu'",
+              "feminine": "لَمْ يَسْعَ / اسْعَ · لَا تَنْسَ",
+              "feminineMeaning": "buang ى (sisa fathah)"
+            }
+          ],
+          "keyTakeaway": "Saat bertemu bentuk super-singkat di teks Arab (قُلْ، كُنْ، لَمْ يَدْعُ، لَا تَنْسَ، عِدْ), kembalikan huruf 'illat-nya untuk langsung tahu akar 3 hurufnya!"
+        }
+      ]
+    },
+    {
+      "id": "u40-n4",
+      "unitId": "u40",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Harakat & Buang 'Illat · Fi'il Mu'tall",
+      "arabicTitle": "تَدْرِيبَاتُ الْفِعْلِ الْمُعْتَلِّ وَحَذْفِ الْعِلَّةِ",
+      "maharahLabel": "Pola Kaidah · Harakat",
+      "shortDescription": "Tentukan bentuk akhir & pembuangan huruf 'illat pada Fi'il Naqish, Ajwaf, dan Mitsal via Harakat Selector.",
+      "xpReward": 35,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "harakat-selector",
+          "id": "u40-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 1/4 · Fi'il Naqish Majzum",
+          "prompt": "Pilih bentuk jazm yang TEPAT untuk kata kerja Naqish «يدعو» setelah «لَمْ»:",
+          "sentenceBefore": "الْعَالِمُ الْمُخْلِصُ لَمْ",
+          "targetWordBare": "يَدْعُو",
+          "sentenceAfter": "إِلَّا إِلَى الْحَقِّ وَالْخَيْرِ",
+          "targetTranslation": "Ulama yang ikhlas itu tidak mengajak kecuali kepada kebenaran dan kebaikan.",
+          "audioText": "الْعَالِمُ الْمُخْلِصُ لَمْ يَدْعُ إِلَّا إِلَى الْحَقِّ وَالْخَيْرِ",
+          "options": [
+            { "id": "a", "label": "Buang Huruf 'Illat (حَذْفُ الْوَاوِ)", "markSymbol": "حَذْف", "resultingWord": "يَدْعُ" },
+            { "id": "b", "label": "Dhammah tetap dengan و", "markSymbol": "ـُو", "resultingWord": "يَدْعُو" },
+            { "id": "c", "label": "Fathah (ـَ) · Manshub", "markSymbol": "ـَ", "resultingWord": "يَدْعُوَ" },
+            { "id": "d", "label": "Sukun di atas و", "markSymbol": "ـْ", "resultingWord": "يَدْعُوْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Tanda jazm Fi'il Naqish adalah MEMBUANG HURUF 'ILLAT: لَمْ يَدْعُ (buang و, sisa dhammah di ع)!"
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u40-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 2/4 · Fi'il Ajwaf Majzum",
+          "prompt": "Pilih bentuk majzum yang TEPAT untuk Fi'il Ajwaf «يقول» setelah «لَا النَّاهِيَةُ»:",
+          "sentenceBefore": "يَا طَالِبَ الْعِلْمِ، لَا",
+          "targetWordBare": "تَقُول",
+          "sentenceAfter": "بِغَيْرِ عِلْمٍ وَلَا تَتَكَبَّرْ",
+          "targetTranslation": "Wahai penuntut ilmu, jangan berbicara tanpa ilmu dan jangan sombong.",
+          "audioText": "يَا طَالِبَ الْعِلْمِ، لَا تَقُلْ بِغَيْرِ عِلْمٍ وَلَا تَتَكَبَّرْ",
+          "options": [
+            { "id": "a", "label": "Sukun + Gugur Mad (تَقُلْ)", "markSymbol": "ـْ", "resultingWord": "تَقُلْ" },
+            { "id": "b", "label": "Dhammah (تَقُولُ)", "markSymbol": "ـُ", "resultingWord": "تَقُولُ" },
+            { "id": "c", "label": "Fathah (تَقُولَ)", "markSymbol": "ـَ", "resultingWord": "تَقُولَ" },
+            { "id": "d", "label": "Sukun dengan و tetap", "markSymbol": "وْ", "resultingWord": "تَقُولْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Pada Fi'il Ajwaf, saat akhir fi'il disukunkan (لَا تَقُلْ), huruf mad و di tengah wajib gugur mencegah 2 sukun bertemu!"
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u40-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 3/4 · Naqish dengan ى",
+          "prompt": "Pilih bentuk jazm yang TEPAT untuk Fi'il Naqish «تنسى» setelah «لَا» larangan:",
+          "sentenceBefore": "احْفَظِ الدَّرْسَ جَيِّدًا وَلَا",
+          "targetWordBare": "تَنْسَى",
+          "sentenceAfter": "تَوَاضُعَ الْعُلَمَاءِ",
+          "targetTranslation": "Hafalkan pelajaran dengan baik dan jangan lupakan kerendahan hati para ulama.",
+          "audioText": "احْفَظِ الدَّرْسَ جَيِّدًا وَلَا تَنْسَ تَوَاضُعَ الْعُلَمَاءِ",
+          "options": [
+            { "id": "a", "label": "Buang Huruf 'Illat (حَذْفُ الْأَلِفِ)", "markSymbol": "حَذْف", "resultingWord": "تَنْسَ" },
+            { "id": "b", "label": "Alif Maqshurah tetap", "markSymbol": "ـَى", "resultingWord": "تَنْسَى" },
+            { "id": "c", "label": "Kasrah (ـِ)", "markSymbol": "ـِ", "resultingWord": "تَنْسِ" },
+            { "id": "d", "label": "Dhammah (ـُ)", "markSymbol": "ـُ", "resultingWord": "تَنْسُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَنْسَى → لَا تَنْسَ (buang alif maqshurah ى, sisa fathah pada س sebagai petunjuk)!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u40-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Tashrif Mitsal",
+          "prompt": "Manakah tashrif Mudhari' dan Fi'il Amr yang tepat dari Fi'il Mitsal «وَعَدَ» dan «وَجَدَ»?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "وَعَدَ ← يَعِدُ ← عِدْ  |  وَجَدَ ← يَجِدُ ← جِدْ" },
+            { "id": "b", "label": "Opsi B", "arabic": "وَعَدَ ← يَوْعِدُ ← اِوْعِدْ  |  وَجَدَ ← يَوْجِدُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "وَعَدَ ← يَعُودُ ← عُدْ  |  وَجَدَ ← يَجُودُ" },
+            { "id": "d", "label": "Opsi D", "arabic": "وَعَدَ ← يَعْدُو ← اُعْدُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Fi'il Mitsal berawalan و (وَعَدَ/وَجَدَ/وَصَلَ) menggugurkan و di mudhari' dan amr: يَعِدُ/عِدْ · يَجِدُ/جِدْ!"
+        }
+      ]
+    },
+    {
+      "id": "u40-n5",
+      "unitId": "u40",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Tashrif & Imla' · Fi'il Mu'tall",
+      "arabicTitle": "الْكِتَابَةُ: تَصْرِيفُ وَإِمْلَاءُ الْفِعْلِ الْمُعْتَلِّ",
+      "maharahLabel": "Kitabah (Imla' B1)",
+      "shortDescription": "Ketik 2 kalimat adab penuntut ilmu memakai perubahan tepat Fi'il Ajwaf & Naqish (قُلْ، لَمْ يَدْعُ، لَا تَنْسَ).",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u40-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah B1 · Tashrif & Imla' 1/2 (Ajwaf & Naqish)",
+          "prompt": "Dengarkan audio lalu ketik nasihat adab ilmu memakai Fi'il Ajwaf «قُلْ» & Naqish «تَنْسَ»:",
+          "audioText": "قُلْ خَيْرًا وَلَا تَنْسَ الْأَدَبَ",
+          "indonesianHint": "Ucapkanlah kebaikan dan jangan lupakan adab.",
+          "strictSpelling": true,
+          "expectedArabic": "قُلْ خَيْرًا وَلَا تَنْسَ الْأَدَبَ",
+          "acceptableAnswers": ["قل خيرا ولا تنس الأدب", "قُلْ خَيْرًا وَلَا تَنْسَ الْأَدَبَ"],
+          "grammarNote": "قُلْ (tanpa و), تَنْسَ (tanpa ى setelah لَا nahiyah), الْأَدَبَ (hamzah qatha' أ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u40-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Kitabah B1 · Tashrif & Imla' 2/2 (Naqish Majzum)",
+          "prompt": "Ubah dan ketik kalimat dengan «لَمْ» untuk «يَدْعُو الْعَالِمُ إِلَى الْخَيْرِ» (dengarkan audio sebagai panduan):",
+          "audioText": "لَمْ يَدْعُ الْعَالِمُ إِلَّا إِلَى الْخَيْرِ",
+          "indonesianHint": "Ulama itu tidak mengajak kecuali kepada kebaikan.",
+          "strictSpelling": true,
+          "expectedArabic": "لَمْ يَدْعُ الْعَالِمُ إِلَّا إِلَى الْخَيْرِ",
+          "acceptableAnswers": ["لم يدع العالم إلا إلى الخير", "لَمْ يَدْعُ الْعَالِمُ إِلَّا إِلَى الْخَيْرِ"],
+          "grammarNote": "لَمْ يَدْعُ (wajib buang و!) + إِلَّا إِلَى (keduanya hamzah bawah إ)."
+        }
+      ]
+    },
+    {
+      "id": "u40-n6",
+      "unitId": "u40",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Teks Adab Penuntut Ilmu (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: مِنْ آدَابِ طَالِبِ الْعِلْمِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca teks adab penuntut ilmu berharakat parsial + popover akar/wazan lalu ucap ulang dan jelaskan inti hadits.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u40-n6-s1",
+          "title": "Adab Mulia Penuntut Ilmu",
+          "arabicTitle": "من آدابِ طالبِ العلمِ في تراثِ العلماءِ",
+          "posterImage": "/images/unit40-adab-ilm.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan (lihat akar Fi'il Mu'tall!), atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Klik kata Mu'tall singkat (يجدْ، يقفْ، ينلْ، يسعَ) untuk melihat akar 3 huruf aslinya di popover!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u40p1",
+              "speaker": "Adab Ilmu · Paragraf 1",
+              "fullArabic": "أَوَّلُ آدَابِ طَالِبِ الْعِلْمِ إِخْلَاصُ النِّيَّةِ للهِ وَالتَّوَاضُعُ، فَمَنْ يَسْعَ فِي الْعِلْمِ مُخْلِصًا يَجِدْ بَرَكَتَهُ فِي حَيَاتِهِ.",
+              "textPartial": "أولُ آدابِ طالبِ العلمِ إخلاصُ النيةِ للهِ والتواضعُ، فمن يسعَ في العلمِ مخلصًا يجدْ بركتَه في حياتِه.",
+              "textFull": "أَوَّلُ آدَابِ طَالِبِ الْعِلْمِ إِخْلَاصُ النِّيَّةِ للهِ وَالتَّوَاضُعُ، فَمَنْ يَسْعَ فِي الْعِلْمِ مُخْلِصًا يَجِدْ بَرَكَتَهُ فِي حَيَاتِهِ.",
+              "fullIndonesian": "Adab pertama penuntut ilmu adalah mengikhlaskan niat karena Allah dan rendah hati; barang siapa berusaha mencari ilmu dengan ikhlas, ia akan mendapati keberkahannya dalam hidup.",
+              "words": [
+                { "arabic": "إخلاصُ النيةِ", "arabicFull": "إِخْلَاصُ النِّيَّةِ", "transliteration": "ikhlāṣun-niyyati", "meaning": "mengikhlaskan niat", "grammarTag": "Mashdar Mazid", "root": "خ-ل-ص", "wazan": "إِفْعَالٌ", "pos": "Mashdar" },
+                { "arabic": "يسعَ", "arabicFull": "يَسْعَ", "transliteration": "yas'a", "meaning": "berusaha sungguh-sungguh", "grammarTag": "Naqish Majzum (Buang ى)", "root": "س-ع-ي", "wazan": "يَفْعَ", "pos": "Fi'il Mu'tall Naqish" },
+                { "arabic": "يجدْ", "arabicFull": "يَجِدْ", "transliteration": "yajid", "meaning": "mendapati", "grammarTag": "Mitsal Majzum (Gugur و)", "root": "و-ج-د", "wazan": "يَعِلْ", "pos": "Fi'il Mu'tall Mitsal" }
+              ]
+            },
+            {
+              "id": "u40p2",
+              "speaker": "Adab Ilmu · Paragraf 2",
+              "fullArabic": "وَعَلَيْهِ أَنْ يُوَقِّرَ أُسْتَاذَهُ، وَلَا يَقُولَ بِغَيْرِ عِلْمٍ، وَأَنْ يَفِيَ بِمَا وَعَدَ مِنْ حِفْظٍ وَمُرَاجَعَةٍ.",
+              "textPartial": "وعليه أن يوقرَ أستاذَه، ولا يقولَ بغيرِ علمٍ، وأن يفيَ بما وعدَ من حفظٍ ومراجعةٍ.",
+              "textFull": "وَعَلَيْهِ أَنْ يُوَقِّرَ أُسْتَاذَهُ، وَلَا يَقُولَ بِغَيْرِ عِلْمٍ، وَأَنْ يَفِيَ بِمَا وَعَدَ مِنْ حِفْظٍ وَمُرَاجَعَةٍ.",
+              "fullIndonesian": "Ia hendaknya memuliakan gurunya, tidak berbicara tanpa ilmu, dan menepati apa yang dijanjikannya berupa hafalan dan pengulangan.",
+              "words": [
+                { "arabic": "يوقرَ", "arabicFull": "يُوَقِّرَ", "transliteration": "yuwaqqira", "meaning": "memuliakan / menghormati", "grammarTag": "Mazid 1 Huruf", "root": "و-ق-ر", "wazan": "فَعَّلَ", "pos": "Fi'il Mudhari' Manshub" },
+                { "arabic": "يقولَ", "arabicFull": "يَقُولَ", "transliteration": "yaqūla", "meaning": "berkata / berbicara", "grammarTag": "Ajwaf Manshub", "root": "ق-و-ل", "wazan": "يَفْعُلَ", "pos": "Fi'il Mu'tall Ajwaf" },
+                { "arabic": "يفيَ", "arabicFull": "يَفِيَ", "transliteration": "yafiya", "meaning": "menepati (janji)", "grammarTag": "Lafif Mafruq (و-ف-ي)", "root": "و-ف-ي", "wazan": "يَعِيَ", "pos": "Fi'il Mu'tall" }
+              ]
+            },
+            {
+              "id": "u40p3",
+              "speaker": "Adab Ilmu · Paragraf 3",
+              "fullArabic": "قَالَ الْإِمَامُ مَالِكٌ: تَعَلَّمِ الْأَدَبَ قَبْلَ الْعِلْمِ؛ فَبِالْأَدَبِ تَنَالُ رِضَا اللهِ وَتَصِلُ إِلَى الْفَهْمِ السَّدِيدِ.",
+              "textPartial": "قالَ الإمامُ مالكٌ: تعلمِ الأدبَ قبلَ العلمِ؛ فبالأدبِ تنالُ رضا اللهِ وتصلُ إلى الفهمِ السديدِ.",
+              "textFull": "قَالَ الْإِمَامُ مَالِكٌ: تَعَلَّمِ الْأَدَبَ قَبْلَ الْعِلْمِ؛ فَبِالْأَدَبِ تَنَالُ رِضَا اللهِ وَتَصِلُ إِلَى الْفَهْمِ السَّدِيدِ.",
+              "fullIndonesian": "Imam Malik berkata: Pelajarilah adab sebelum ilmu; karena dengan adab engkau meraih ridha Allah dan sampai pada pemahaman yang lurus.",
+              "words": [
+                { "arabic": "تنالُ", "arabicFull": "تَنَالُ", "transliteration": "tanālu", "meaning": "engkau meraih", "grammarTag": "Ajwaf Marfu'", "root": "ن-ي-ل", "wazan": "تَفْعَلُ", "pos": "Fi'il Mu'tall Ajwaf" },
+                { "arabic": "وتصلُ", "arabicFull": "وَتَصِلُ", "transliteration": "wa taṣilu", "meaning": "dan engkau sampai", "grammarTag": "Mitsal (Gugur و)", "root": "و-ص-ل", "wazan": "تَعِلُ", "pos": "Fi'il Mu'tall Mitsal" },
+                { "arabic": "السديدِ.", "arabicFull": "السَّدِيدِ.", "transliteration": "as-sadīdi", "meaning": "yang lurus dan tepat", "grammarTag": "Shifat Musyabbahah", "root": "س-د-د", "wazan": "فَعِيلٌ", "pos": "Shifat" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa akar 3 huruf (Jadzr) yang tepat dari dua fi'il singkat «يَجِدْ» dan «تَصِلُ» dalam teks di atas?",
+            "options": [
+              { "id": "a", "label": "و-ج-د (dari وَجَدَ) dan و-ص-ل (dari وَصَلَ) — keduanya Fi'il Mitsal yang gugur و di mudhari'" },
+              { "id": "b", "label": "ج-د-د dan ص-ل-ل" },
+              { "id": "c", "label": "ي-ج-د dan ت-ص-ل" },
+              { "id": "d", "label": "أ-ج-د dan أ-ص-ل" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "Mengembalikan huruf و pada Fi'il Mitsal (يَجِدُ ← وَجَدَ; تَصِلُ ← وَصَلَ) adalah kunci mencari arti di kamus Arab!"
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u40-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Ucapkan ulang matan hadits keutamaan menuntut ilmu dengan fasih:",
+          "arabicPhrase": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا، سَهَّلَ اللهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ",
+          "transliteration": "Man salaka ṭarīqan yaltamisu fīhi 'ilman, sahhalallāhu lahu ṭarīqan ilal-jannati",
+          "indonesianMeaning": "Barang siapa menempuh jalan untuk mencari ilmu, Allah mudahkan baginya jalan menuju surga",
+          "acceptableNormalized": ["من سلك طريقا يلتمس فيه علما", "سهل الله له طريقا الى الجنة", "طريقا الى الجنة"],
+          "grammarNote": "Pelafalan matan hadits dengan harakat akhir yang jelas."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u40-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Jelaskan inti adab penuntut ilmu memakai Fi'il Mu'tall:",
+          "arabicPhrase": "اسْعَ فِي طَلَبِ الْعِلْمِ مُخْلِصًا، وَكُنْ مُتَوَاضِعًا وَلَا تَنْسَ الْأَدَبَ",
+          "transliteration": "Is'a fī ṭalabil-'ilmi mukhliṣan, wa kun mutawāḍi'an wa lā tansal-adaba",
+          "indonesianMeaning": "Berusahalah menuntut ilmu dengan ikhlas, jadilah rendah hati dan jangan lupakan adab",
+          "acceptableNormalized": ["اسع في طلب العلم مخلصا", "وكن متواضعا ولا تنس الادب", "ولا تنس الادب"],
+          "grammarNote": "اسْعَ (Naqish), كُنْ (Ajwaf), لَا تَنْسَ (Naqish) — tiga perubahan 'illat sekaligus!"
+        }
+      ]
+    },
+    {
+      "id": "u40-n7",
+      "unitId": "u40",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 40 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٤٠",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 40 termasuk Pemilih Harakat (Buang 'Illat) tanpa hint. Skor ≥80% membuka Unit 41 (Kisah-Kisah Al-Qur'an).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u40-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio nasihat ulama tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "قَالَ الشَّيْخُ: تَعَلَّمِ الْأَدَبَ قَبْلَ الْعِلْمِ، وَعِدْ نَفْسَكَ أَنْ تَفِيَ بِالْمُرَاجَعَةِ كُلَّ يَوْمٍ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Syaikh berkata: Pelajarilah adab sebelum ilmu, dan janjikan dirimu untuk konsisten mengulang pelajaran setiap hari" },
+            { "id": "b", "label": "Pedagang berkata: Jangan kurangi timbangan saat menjual barang di pasar" },
+            { "id": "c", "label": "Pembicara berkata: Bahasa Arab adalah salah satu bahasa resmi dunia" },
+            { "id": "d", "label": "Ayah berkata: Kapan pun keluarga bekerja sama, rumah menjadi tenang" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قَالَ (Ajwaf), عِدْ (Amr Mitsal dari وَعَدَ), تَفِيَ (Mudhari' dari وَفَى)."
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u40-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Pemilih Harakat & Buang 'Illat (Tanpa Hint)",
+          "prompt": "Pilih bentuk jazm yang 100% BENAR untuk Fi'il Naqish «يمشي» setelah «لَمْ»:",
+          "sentenceBefore": "طَالِبُ الْعِلْمِ الصَّادِقُ لَمْ",
+          "targetWordBare": "يَمْشِي",
+          "sentenceAfter": "فِي طَرِيقِ الْكَسَلِ وَالْغُرُورِ",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Buang Huruf 'Illat (يَمْشِ)", "markSymbol": "حَذْف", "resultingWord": "يَمْشِ" },
+            { "id": "b", "label": "Sukun dengan ي tetap", "markSymbol": "يْ", "resultingWord": "يَمْشِيْ" },
+            { "id": "c", "label": "Fathah (يَمْشِيَ)", "markSymbol": "ـَ", "resultingWord": "يَمْشِيَ" },
+            { "id": "d", "label": "Dhammah (يَمْشِيُ)", "markSymbol": "ـُ", "resultingWord": "يَمْشِيُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "لَمْ يَمْشِ — tanda jazm Fi'il Naqish adalah membuang huruf 'illat ي (sisa kasrah di ش)!"
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u40-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Fi'il Mu'tall",
+          "prompt": "Dengarkan audio lalu ketik nasihat dengan Fi'il Ajwaf & Naqish berikut tanpa petunjuk:",
+          "audioText": "اسْعَ فِي طَلَبِ الْعِلْمِ وَكُنْ مُتَوَاضِعًا",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "اسْعَ فِي طَلَبِ الْعِلْمِ وَكُنْ مُتَوَاضِعًا",
+          "acceptableAnswers": ["اسع في طلب العلم وكن متواضعا", "اسْعَ فِي طَلَبِ الْعِلْمِ وَكُنْ مُتَوَاضِعًا"],
+          "grammarNote": "اسْعَ (hamzah washal ا + buang ى) dan كُنْ (Ajwaf gugur و)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u40-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat adab ilmu berikut:",
+          "arabicPhrase": "مَنْ يَسْعَ فِي الْعِلْمِ مُخْلِصًا يَجِدْ بَرَكَتَهُ فِي حَيَاتِهِ",
+          "transliteration": "Man yas'a fil-'ilmi mukhliṣan yajid barakatahu fī ḥayātihi",
+          "indonesianMeaning": "Barang siapa berusaha mencari ilmu dengan ikhlas, ia mendapati keberkahannya dalam hidup",
+          "hideHints": true,
+          "acceptableNormalized": ["من يسع في العلم مخلصا", "يجد بركته في حياته", "في العلم مخلصا"],
+          "grammarNote": "Mumtaz! Unit 40 tuntas dan Unit 41 (Kisah-Kisah Al-Qur'an) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

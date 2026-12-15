@@ -261,9 +261,10 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
         const unitsToAdd: string[] = [];
         if (unlockNextUnitId) unitsToAdd.push(unlockNextUnitId);
-        // Unlocking Section 2 automatically unlocks Unit 15; Section 3 unlocks Unit 29
+        // Unlocking Section 2 unlocks Unit 15; Section 3 unlocks Unit 29; Section 4 unlocks Unit 43
         if (unlockNextSectionId === 2) unitsToAdd.push("u15");
         if (unlockNextSectionId === 3) unitsToAdd.push("u29");
+        if (unlockNextSectionId === 4) unitsToAdd.push("u43");
 
         const nextUnlockedUnits = [...prev.unlockedUnits];
         for (const uid of unitsToAdd) {

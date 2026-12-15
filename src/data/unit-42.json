@@ -1,0 +1,665 @@
+{
+  "unitId": "u42",
+  "unitNumber": 42,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "مُخْتَارَاتٌ أَدَبِيَّةٌ",
+  "indonesianTitle": "Pilihan Sastra & Opini",
+  "guidebook": {
+    "unitId": "u42",
+    "arabicTitle": "مُخْتَارَاتٌ أَدَبِيَّةٌ",
+    "indonesianTitle": "Panduan Unit 42 · Pilihan Sastra & Opini (Penutup Level B1)",
+    "overview": "Unit 42 menutup perjalanan seluruh Section 3 (Level B1 · Unit 29–42) dengan prosa sastra Fusha pilihan serta dua gaya retoris yang paling memikat dalam sastra dan opini Arab: Uslub at-Ta'ajjub (ungkapan kekaguman: مَا أَجْمَلَ! / أَجْمِلْ بِـ!) serta Uslub al-Madh wadz-Dzamm (pujian dan celaan tegas: نِعْمَ / بِئْسَ), ditutup penulisan esai pendek B1 5–6 kalimat menuju Level B2 (Teks Gundul)!",
+    "phrases": [
+      {
+        "arabic": "مَا أَجْمَلَ الْأَدَبَ الْعَرَبِيَّ وَمَا أَرْوَعَ بَلَاغَتَهُ!",
+        "transliteration": "Mā ajmalal-adabal-'arabiyya wa mā arwa'a balāghatahu!",
+        "indonesian": "Alangkah indahnya sastra Arab dan alangkah memukaunya balaghahnya!",
+        "usage": "مَا أَفْعَلَ + MANSHUB (الْأَدَبَ / بَلَاغَتَهُ = Maf'ul Bih / Mut'ajjab Minhu wajib fathah!)"
+      },
+      {
+        "arabic": "أَعْظِمْ بِالصِّدْقِ وَالْأَمَانَةِ فِي حَيَاةِ الْإِنْسَانِ!",
+        "transliteration": "A'ẓim biṣ-ṣidqi wal-amānati fī ḥayātil-insāni!",
+        "indonesian": "Betapa agungnya kejujuran dan amanah dalam kehidupan manusia!",
+        "usage": "Pola kedua Ta'ajjub: أَفْعِلْ بِـ (huruf ب tambahan + isim sesudahnya majrur secara lafaz)"
+      },
+      {
+        "arabic": "نِعْمَ الصَّدِيقُ الْكِتَابُ النَّافِعُ فِي وَقْتِ الْفَرَاغِ",
+        "transliteration": "Ni'maṣ-ṣadīqul-kitābun-nāfi'u fī waqtil-farāghi",
+        "indonesian": "Sebaik-baik sahabat adalah buku yang bermanfaat di waktu luang",
+        "usage": "نِعْمَ (pujian) + Fa'il (الصَّدِيقُ marfu') + Makhshush bil-Madh (الْكِتَابُ marfu'!)"
+      },
+      {
+        "arabic": "بِئْسَ الْخُلُقُ الْكَسَلُ وَتَضْيِيعُ الْأَوْقَاتِ",
+        "transliteration": "Bi'sal-khuluqul-kasalu wa taḍyī'ul-auqāti",
+        "indonesian": "Seburuk-buruk perangai adalah kemalasan dan menyia-nyiakan waktu",
+        "usage": "بِئْسَ (celaan) + Fa'il (الْخُلُقُ marfu') + Makhshush bidz-Dzamm (الْكَسَلُ marfu'!)"
+      },
+      {
+        "arabic": "مَا أَحْسَنَ أَنْ يَجْمَعَ الْمَرْءُ بَيْنَ الْعِلْمِ وَالْأَدَبِ!",
+        "transliteration": "Mā aḥsana an yajma'al-mar'u bainal-'ilmi wal-adabi!",
+        "indonesian": "Alangkah baiknya bila seseorang memadukan antara ilmu dan adab!",
+        "usage": "مَا أَحْسَنَ + أَنْ + Fi'il Mudhari' Manshub (gaya opini B1–B2 yang sangat halus)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Uslub at-Ta'ajjub (مَا أَجْمَلَ!) & Al-Madh wadz-Dzamm (نِعْمَ / بِئْسَ)",
+      "explanation": "Dua gaya retoris utama dalam sastra dan esai opini Fusha: (1) USLUB AT-TA'AJJUB (Kekaguman) memiliki 2 pola baku: «مَا أَفْعَلَهُ!» (مَا + fi'il ta'ajjub fathah + objek MANSHUB: مَا أَجْمَلَ الصِّدْقَ!) dan «أَفْعِلْ بِهِ!» (أَجْمِلْ بِالصِّدْقِ!). (2) USLUB AL-MADH WADZ-DZAMM memakai «نِعْمَ» (sebaik-baik...) untuk pujian dan «بِئْسَ» (seburuk-buruk...) untuk celaan, diikuti Fa'il (umumnya ber-ال atau mudhaf) + Makhshush (hal yang dipuji/dicela, berstatus MARFU': نِعْمَ الصَّدِيقُ الْكِتَابُ / بِئْسَ الصِّفَةُ الْكَذِبُ)!",
+      "colLeftHeader": "Uslub at-Ta'ajjub (Kekaguman)",
+      "colRightHeader": "Al-Madh wadz-Dzamm (نِعْمَ / بِئْسَ)",
+      "rows": [
+        {
+          "label": "Pola 1 (Utama)",
+          "masculine": "مَا أَجْمَلَ الْعِلْمَ! (Manshub ـَ)",
+          "masculineMeaning": "Alangkah indahnya ilmu!",
+          "feminine": "نِعْمَ الصَّدِيقُ الْكِتَابُ (Marfu' ـُ)",
+          "feminineMeaning": "Sebaik-baik sahabat adalah buku"
+        },
+        {
+          "label": "Pola 2",
+          "masculine": "أَجْمِلْ بِالْعِلْمِ! (بِـ + Majrur)",
+          "masculineMeaning": "Betapa indahnya ilmu!",
+          "feminine": "بِئْسَ الْخُلُقُ الْكَسَلُ (Marfu' ـُ)",
+          "feminineMeaning": "Seburuk-buruk perangai adalah malas"
+        },
+        {
+          "label": "Dengan Mashdar / Mudhaf",
+          "masculine": "مَا أَرْوَعَ طَلَبَ الْعِلْمِ!",
+          "masculineMeaning": "Alangkah indahnya menuntut ilmu!",
+          "feminine": "نِعْمَ عَمَلُ الْمَرْءِ الصِّدْقُ",
+          "feminineMeaning": "Fa'il mudhaf (عَمَلُ الْمَرْءِ) + الصِّدْقُ"
+        },
+        {
+          "label": "Beda dengan Tafdhil",
+          "masculine": "مَا أَجْمَلَ السَّمَاءَ! (Ta'ajjub · Fathah)",
+          "masculineMeaning": "أَجْمَلَ = Fi'il Madhi Ta'ajjub",
+          "feminine": "مَا أَجْمَلُ السَّمَاءِ؟ (Tanya · Dhammah)",
+          "feminineMeaning": "Apa yang paling indah di langit?"
+        }
+      ],
+      "memoryTip": "Ingat harakat penentu arti: «مَا أَجْمَلَ السَّمَاءَ!» (fathah + fathah = KAGUM: Alangkah indahnya langit!), sedangkan «نِعْمَ / بِئْسَ» diikuti dua kata marfu' (نِعْمَ الصَّدِيقُ الْكِتَابُ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 42 (Esai Pendek B1 Puncak · 5–6 Kalimat)",
+      "letters": ["مَا أَجْمَلَ", "أَعْظِمْ بِـ", "نِعْمَ", "بِئْسَ"],
+      "joinExample": "مَا أَجْمَلَ الْقِرَاءَةَ وَالْأَدَبَ! فَنِعْمَ الصَّدِيقُ الْكِتَابُ، وَبِئْسَ الْعَادَةُ الْكَسَلُ.",
+      "note": "Tulis esai pendek B1 5–6 kalimat bertema cinta membaca/ilmu/adab dengan menerapkan Ta'ajjub dan نِعْمَ/بِئْسَ via TabirEditor."
+    },
+    "culturalNote": "Para sastrawan klasik seperti Al-Jahizh dan Ibnu Al-Muqaffa' banyak memuji buku sebagai sahabat terbaik yang tidak pernah membosankan («نِعْمَ الْجَلِيسُ الْكِتَابُ»)."
+  },
+  "nodes": [
+    {
+      "id": "u42-n1",
+      "unitId": "u42",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Sastra #1 · Prosa Keindahan Ilmu & Buku",
+      "arabicTitle": "الِاسْتِمَاعُ: نَصٌّ أَدَبِيٌّ فِي فَضْلِ الْكِتَابِ وَالْأَدَبِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak pembacaan prosa sastra Arab yang sarat ungkapan Ta'ajjub (مَا أَجْمَلَ!) & Pujian/Celaan (نِعْمَ / بِئْسَ) + 2 pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u42-n1-s1",
+          "badge": "Adegan Sastra #1 · Istima' B1",
+          "title": "Petikan Prosa Sastra tentang Sahabat Terbaik: Buku",
+          "subtitle": "Perhatikan nada kekaguman pada مَا أَجْمَلَ / أَعْظِمْ بِـ serta penegasan nilai lewat نِعْمَ dan بِئْسَ.",
+          "posterImage": "/images/unit42-adabiyyat.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u42d1",
+              "speaker": "Sastrawan (الْأَدِيبُ)",
+              "speakerRole": "male",
+              "arabic": "مَا أَجْمَلَ الْقِرَاءَةَ حِينَ تَفْتَحُ لِلْإِنْسَانِ أَبْوَابَ الْحِكْمَةِ وَالتَّجَارِبِ عَبْرَ الْعُصُورِ!",
+              "transliteration": "Mā ajmalal-qirā'ata ḥīna taftaḥu lil-insāni abwābal-ḥikmati wat-tajāribi 'abral-'uṣūri!",
+              "indonesian": "Alangkah indahnya membaca ketika ia membuka bagi manusia pintu-pintu hikmah dan pengalaman lintas zaman!",
+              "durationSec": 6,
+              "highlightToken": "مَا أَجْمَلَ الْقِرَاءَةَ"
+            },
+            {
+              "id": "u42d2",
+              "speaker": "Sastrawan (الْأَدِيبُ)",
+              "speakerRole": "male",
+              "arabic": "نِعْمَ الْجَلِيسُ الْكِتَابُ؛ إِذْ يُؤْنِسُكَ فِي وَحْدَتِكَ، وَيَزِيدُكَ عِلْمًا وَلَا يَمَلُّ مِنْ سُؤَالِكَ.",
+              "transliteration": "Ni'mal-jalīsul-kitābu; idz yu'nisuka fī waḥdatika, wa yazīduka 'ilman wa lā yamallu min su'ālika.",
+              "indonesian": "Sebaik-baik teman duduk adalah buku; ia menemanimu dalam kesendirian, menambah ilmumu, dan tak pernah bosan dari pertanyaanmu.",
+              "durationSec": 7,
+              "highlightToken": "نِعْمَ الْجَلِيسُ"
+            },
+            {
+              "id": "u42d3",
+              "speaker": "Sastrawan (الْأَدِيبُ)",
+              "speakerRole": "male",
+              "arabic": "وَبِئْسَ الْعَادَةُ الْكَسَلُ وَإِضَاعَةُ السَّاعَاتِ فِيمَا لَا يَنْفَعُ الْعَقْلَ وَلَا يُهَذِّبُ الرُّوحَ.",
+              "transliteration": "Wa bi'sal-'ādatul-kasalu wa iḍā'atus-sā'āti fīmā lā yanfa'ul-'aqla wa lā yuhadzdzibur-rūḥa.",
+              "indonesian": "Dan seburuk-buruk kebiasaan adalah kemalasan serta menyia-nyiakan jam-jam pada hal yang tak bermanfaat bagi akal maupun jiwa.",
+              "durationSec": 7,
+              "highlightToken": "بِئْسَ الْعَادَةُ"
+            },
+            {
+              "id": "u42d4",
+              "speaker": "Sastrawan (الْأَدِيبُ)",
+              "speakerRole": "male",
+              "arabic": "فَأَعْظِمْ بِأُمَّةٍ تَقْرَأُ وَتَتَدَبَّرُ، وَمَا أَرْوَعَ أَنْ يَجْمَعَ الشَّابُّ بَيْنَ الْعِلْمِ وَحُسْنِ الْبَيَانِ!",
+              "transliteration": "Fa'a'ẓim bi'ummatin taqra'u wa tatadabbaru, wa mā arwa'a an yajma'asy-syābbu bainal-'ilmi wa ḥusnil-bayāni!",
+              "indonesian": "Betapa agungnya umat yang membaca dan merenung, dan alangkah indahnya bila seorang pemuda memadukan ilmu serta keindahan tutur!",
+              "durationSec": 7,
+              "highlightToken": "أَعْظِمْ بِأُمَّةٍ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Mengapa buku dipuji sebagai «نِعْمَ الْجَلِيسُ» (sebaik-baik teman duduk) dalam prosa tadi?",
+          "arabicPrompt": "نِعْمَ الْجَلِيسُ الْكِتَابُ؛ يُؤْنِسُكَ فِي وَحْدَتِكَ وَيَزِيدُكَ عِلْمًا",
+          "audioText": "نِعْمَ الْجَلِيسُ الْكِتَابُ؛ يُؤْنِسُكَ فِي وَحْدَتِكَ وَيَزِيدُكَ عِلْمًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Karena ia menemani dalam kesendirian, menambah ilmu, dan tak pernah bosan ditanya" },
+            { "id": "b", "label": "Karena harganya lebih murah daripada tiket perjalanan" },
+            { "id": "c", "label": "Karena bisa dimainkan sebagai olahraga di lapangan" },
+            { "id": "d", "label": "Karena tidak pernah membutuhkan waktu untuk dibaca" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نِعْمَ الْجَلِيسُ الْكِتَابُ (نِعْمَ = fi'il madh, الْجَلِيسُ = fa'il, الْكِتَابُ = makhshush bil-madh marfu').",
+          "weakWordRef": {
+            "id": "ww-u42-taajjub",
+            "unitId": "u42",
+            "arabic": "مَا أَجْمَلَ...! / نِعْمَ... / بِئْسَ...",
+            "transliteration": "mā ajmala...! / ni'ma... / bi'sa...",
+            "meaning": "alangkah indahnya...! / sebaik-baik... / seburuk-buruk...",
+            "grammarNote": "Setelah مَا أَفْعَلَ → manshub; setelah نِعْمَ / بِئْسَ → marfu'.",
+            "distractorMeanings": [
+              "jika... maka... / kapan pun...",
+              "kecuali... / selain...",
+              "wahai... / dirinya sendiri..."
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa harakat kata «الْقِرَاءَةَ» dalam ungkapan kekaguman «مَا أَجْمَلَ الْقِرَاءَةَ!»?",
+          "arabicPrompt": "مَا أَجْمَلَ الْقِرَاءَةَ حِينَ تَفْتَحُ أَبْوَابَ الْحِكْمَةِ!",
+          "audioText": "مَا أَجْمَلَ الْقِرَاءَةَ حِينَ تَفْتَحُ أَبْوَابَ الْحِكْمَةِ!",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Fathah (manshub) karena menjadi Mut'ajjab Minhu / Maf'ul Bih setelah مَا أَجْمَلَ" },
+            { "id": "b", "label": "Dhammah (marfu')" },
+            { "id": "c", "label": "Kasrah (majrur)" },
+            { "id": "d", "label": "Sukun (majzum)" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Pada pola «مَا أَفْعَلَ + isim!», isim yang dikagumi WAJIB berharakat fathah (manshub)!"
+        }
+      ]
+    },
+    {
+      "id": "u42-n2",
+      "unitId": "u42",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Sastra & Susun Ta'ajjub/Madh",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالتَّعَجُّبُ وَالْمَدْحُ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata sastra Fusha (أَدِيب، جَلِيس، بَيَان، حِكْمَة) lalu susun kalimat Ta'ajjub & نِعْمَ/بِئْسَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan ungkapan sastra berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "نِعْمَ الصِّفَةُ التَّوَاضُعُ، وَبِئْسَ الصِّفَةُ الْغُرُورُ وَالْكِبْرُ",
+          "audioText": "نِعْمَ الصِّفَةُ التَّوَاضُعُ، وَبِئْسَ الصِّفَةُ الْغُرُورُ وَالْكِبْرُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Sebaik-baik sifat adalah rendah hati, dan seburuk-buruk sifat adalah keangkuhan dan kesombongan" },
+            { "id": "b", "label": "Sebaik-baik pasar adalah pasar yang dekat dengan stasiun kereta" },
+            { "id": "c", "label": "Alangkah dinginnya cuaca pada musim salju di pegunungan" },
+            { "id": "d", "label": "Jangan lupa mencatat alamat surat sebelum mengirimkannya" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نِعْمَ الصِّفَةُ التَّوَاضُعُ (pujian) · بِئْسَ الصِّفَةُ الْغُرُورُ (celaan) — keduanya marfu'."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan kalimat kekaguman pola kedua berikut lalu pilih artinya:",
+          "arabicPrompt": "أَكْرِمْ بِصَدِيقٍ يَنْصَحُكَ بِصِدْقٍ وَيُشَجِّعُكَ عَلَى الْخَيْرِ!",
+          "audioText": "أَكْرِمْ بِصَدِيقٍ يَنْصَحُكَ بِصِدْقٍ وَيُشَجِّعُكَ عَلَى الْخَيْرِ!",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Betapa mulianya seorang sahabat yang menasihatimu dengan jujur dan menyemangatimu berbuat baik!" },
+            { "id": "b", "label": "Berikan hadiah kepada pedagang yang membuka toko lebih awal" },
+            { "id": "c", "label": "Kunjungilah perpustakaan kota untuk mencari buku kamus baru" },
+            { "id": "d", "label": "Simaklah wawancara radio tentang jadwal olahraga akhir pekan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَكْرِمْ بِصَدِيقٍ! = pola kedua Ta'ajjub (أَفْعِلْ بِـ) + يَنْصَحُكَ (Jumlah Na'at setelah nakirah صَدِيقٍ)!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u42-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Uslub Ta'ajjub",
+          "prompt": "Susun ungkapan kekaguman sastra berikut:",
+          "sourceSentence": "Alangkah indahnya sastra Arab dan alangkah agungnya hikmahnya!",
+          "audioText": "مَا أَجْمَلَ الْأَدَبَ الْعَرَبِيَّ وَمَا أَعْظَمَ حِكْمَتَهُ",
+          "correctTokens": ["مَا", "أَجْمَلَ", "الْأَدَبَ", "الْعَرَبِيَّ", "وَمَا", "أَعْظَمَ", "حِكْمَتَهُ"],
+          "distractorTokens": ["أَجْمَلُ", "الْأَدَبُ"],
+          "grammarNote": "مَا أَجْمَلَ الْأَدَبَ & مَا أَعْظَمَ حِكْمَتَهُ (keduanya fathah manshub!)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u42-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · نِعْمَ & بِئْسَ",
+          "prompt": "Susun kalimat pujian dan celaan berikut:",
+          "sourceSentence": "Sebaik-baik sahabat adalah buku dan seburuk-buruk kebiasaan adalah kemalasan.",
+          "audioText": "نِعْمَ الصَّدِيقُ الْكِتَابُ وَبِئْسَ الْعَادَةُ الْكَسَلُ",
+          "correctTokens": ["نِعْمَ", "الصَّدِيقُ", "الْكِتَابُ", "وَبِئْسَ", "الْعَادَةُ", "الْكَسَلُ"],
+          "distractorTokens": ["الْكِتَابَ", "الْكَسَلَ"],
+          "grammarNote": "الْكِتَابُ & الْكَسَلُ keduanya MARFU' (dhammah) sebagai Makhshush bil-Madh/Dzamm."
+        }
+      ]
+    },
+    {
+      "id": "u42-n3",
+      "unitId": "u42",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Ta'ajjub (مَا أَجْمَلَ!) & Madh/Dzamm (نِعْمَ/بِئْسَ)",
+      "arabicTitle": "الْقَوَاعِدُ: التَّعَجُّبُ وَالْمَدْحُ وَالذَّمُّ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Kuasai dua gaya retoris puncak Level B1 untuk memperkaya esai opini dan mengapresiasi sastra Arab.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u42-n3-s1",
+          "badge": "Kaidah Mikro #42 · Nahwu & Balaghah B1",
+          "title": "Uslub at-Ta'ajjub & Al-Madh wadz-Dzamm",
+          "arabicTitle": "أُسْلُوبُ التَّعَجُّبِ وَأُسْلُوبُ الْمَدْحِ وَالذَّمِّ",
+          "posterImage": "/images/unit42-adabiyyat.svg",
+          "videoLines": [
+            {
+              "id": "u42g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "لِلتَّعَجُّبِ صِيغَتَانِ قِيَاسِيَّتَانِ: «مَا أَفْعَلَهُ!» مِثْلَ «مَا أَجْمَلَ الْعِلْمَ!»، وَ«أَفْعِلْ بِهِ!» مِثْلَ «أَجْمِلْ بِالْعِلْمِ!».",
+              "transliteration": "Lit-ta'ajjubi ṣīghatāni qiyāsiyyatāni: 'mā af'alahu!' mitsla 'mā ajmalal-'ilma!', wa 'af'il bihi!' mitsla 'ajmil bil-'ilmi!'.",
+              "indonesian": "Ta'ajjub memiliki dua pola baku: «مَا أَفْعَلَهُ!» seperti «مَا أَجْمَلَ الْعِلْمَ!», dan «أَفْعِلْ بِهِ!» seperti «أَجْمِلْ بِالْعِلْمِ!».",
+              "durationSec": 6
+            },
+            {
+              "id": "u42g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَلِلْمَدْحِ نَسْتَعْمِلُ «نِعْمَ» وَلِلذَّمِّ «بِئْسَ»، وَيَأْتِي بَعْدَهُمَا الْفَاعِلُ ثُمَّ الْمَخْصُوصُ مَرْفُوعًا: نِعْمَ الصَّدِيقُ الْكِتَابُ · بِئْسَ الْخُلُقُ الْكَسَلُ.",
+              "transliteration": "Wa lil-madḥi nasta'milu 'ni'ma' wa lidz-dzammi 'bi'sa', wa ya'tī ba'dahumal-fā'ilu tsummal-makhṣūṣu marfū'an.",
+              "indonesian": "Untuk pujian kita pakai «نِعْمَ» dan untuk celaan «بِئْسَ», diikuti Fa'il lalu hal yang dipuji/dicela (Makhshush) berstatus MARFU': نِعْمَ الصَّدِيقُ الْكِتَابُ.",
+              "durationSec": 7
+            },
+            {
+              "id": "u42g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "بِإِتْقَانِ هٰذِهِ الْأَسَالِيبِ تَكُونُ قَدْ أَكْمَلْتَ قَوَاعِدَ الْمُسْتَوَى الثَّالِثِ (B1) وَأَصْبَحْتَ مُسْتَعِدًّا لِقِرَاءَةِ النُّصُوصِ الْمُجَرَّدَةِ (B2)!",
+              "transliteration": "Bi'itqāni hādzihil-asālībi takūnu qad akmalta qawā'idal-mustawats-tsālitsi (B1) wa aṣbaḥta musta'iddan li-B2!",
+              "indonesian": "Dengan menguasai gaya bahasa ini, Anda telah menuntaskan kaidah Level B1 dan siap melangkah ke Teks Gundul Level B2!",
+              "durationSec": 7
+            }
+          ],
+          "ruleTitle": "Sintesis Gaya Bahasa Sastra & Opini B1",
+          "ruleSummary": "Padukan Ta'ajjub (مَا أَجْمَلَ! / أَعْظِمْ بِـ!) dengan Madh/Dzamm (نِعْمَ / بِئْسَ) untuk memberi bobot retoris yang kuat pada esai pendek B1 Anda!",
+          "colLeftHeader": "Ta'ajjub (مَا أَفْعَلَ / أَفْعِلْ بِـ)",
+          "colRightHeader": "Madh & Dzamm (نِعْمَ / بِئْسَ)",
+          "comparisons": [
+            {
+              "label": "Pola Utama",
+              "masculine": "مَا أَجْمَلَ الْحِكْمَةَ! (Manshub)",
+              "masculineMeaning": "Alangkah indahnya hikmah!",
+              "feminine": "نِعْمَ الْجَلِيسُ الْكِتَابُ (Marfu')",
+              "feminineMeaning": "Sebaik-baik teman duduk adalah buku"
+            },
+            {
+              "label": "Pola Kedua / Celaan",
+              "masculine": "أَعْظِمْ بِالصَّبْرِ! (بِـ + Majrur)",
+              "masculineMeaning": "Betapa agungnya kesabaran!",
+              "feminine": "بِئْسَ الصِّفَةُ الْكَذِبُ (Marfu')",
+              "feminineMeaning": "Seburuk-buruk sifat adalah dusta"
+            },
+            {
+              "label": "Dengan Klausa أَنْ",
+              "masculine": "مَا أَرْوَعَ أَنْ نَقْرَأَ كُلَّ يَوْمٍ!",
+              "masculineMeaning": "Alangkah indahnya bila kita membaca setiap hari!",
+              "feminine": "نِعْمَ شِعَارُ الطَّالِبِ الْجِدُّ",
+              "feminineMeaning": "Sebaik-baik semboyan pelajar adalah kesungguhan"
+            },
+            {
+              "label": "Tanda Baca",
+              "masculine": "Wajib tanda seru (!) di akhir",
+              "masculineMeaning": "membedakan dari kalimat tanya (؟)",
+              "feminine": "Berakhir titik (.) sebagai pernyataan",
+              "feminineMeaning": "menegaskan pujian atau kecaman"
+            }
+          ],
+          "keyTakeaway": "Tuntaskan Unit 42 ini untuk membuka Checkpoint 6 — ujian kenaikan terakhir menuju Level B2 (Teks Gundul)!"
+        }
+      ]
+    },
+    {
+      "id": "u42-n4",
+      "unitId": "u42",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Ta'ajjub, Madh & Dzamm",
+      "arabicTitle": "تَدْرِيبَاتُ التَّعَجُّبِ وَالْمَدْحِ وَالذَّمِّ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Pilih harakat dan konstruksi yang tepat bagi Uslub at-Ta'ajjub dan نِعْمَ / بِئْسَ.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4 · Ta'ajjub مَا أَفْعَلَ",
+          "prompt": "Pilih bentuk yang TEPAT untuk melengkapi ungkapan kekaguman berikut:",
+          "arabicPrompt": "مَا أَجْمَلَ ___ وَأَعْظَمَ أَثَرَهُ فِي النُّفُوسِ!",
+          "options": [
+            { "id": "a", "label": "Opsi A (Manshub fathah)", "arabic": "الْأَدَبَ الْفَصِيحَ" },
+            { "id": "b", "label": "Opsi B (Marfu' dhammah)", "arabic": "الْأَدَبُ الْفَصِيحُ" },
+            { "id": "c", "label": "Opsi C (Majrur kasrah)", "arabic": "الْأَدَبِ الْفَصِيحِ" },
+            { "id": "d", "label": "Opsi D (Jarr)", "arabic": "بِالْأَدَبِ الْفَصِيحِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Setelah «مَا أَجْمَلَ», objek kekaguman wajib MANSHUB → الْأَدَبَ الْفَصِيحَ!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4 · Pola Kedua أَفْعِلْ بِـ",
+          "prompt": "Manakah ungkapan kekaguman berpola «أَفْعِلْ بِـ» yang 100% BENAR?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "أَعْظِمْ بِالْعِلْمِ وَأَكْرِمْ بِطَالِبِهِ الصَّادِقِ!" },
+            { "id": "b", "label": "Opsi B", "arabic": "أَعْظَمَ الْعِلْمِ وَأَكْرَمَ طَالِبِهِ!" },
+            { "id": "c", "label": "Opsi C", "arabic": "مَا أَعْظِمْ بِالْعِلْمِ!" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَعْظِمْ الْعِلْمُ!" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Pola kedua Ta'ajjub memakai «أَفْعِلْ بِـ» (tanpa مَا, diikuti بِـ + isim majrur lafaz)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4 · Madh & Dzamm",
+          "prompt": "Pilih kalimat dengan i'rab نِعْمَ dan بِئْسَ yang 100% tepat:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "نِعْمَ الْجَلِيسُ الْكِتَابُ النَّافِعُ، وَبِئْسَ الْخُلُقُ التَّكَاسُلُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "نِعْمَ الْجَلِيسَ الْكِتَابَ النَّافِعَ، وَبِئْسَ الْخُلُقَ التَّكَاسُلَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "نِعْمَ جَلِيسِ الْكِتَابِ، وَبِئْسَ خُلُقِ التَّكَاسُلِ" },
+            { "id": "d", "label": "Opsi D", "arabic": "نِعْمَ الْجَلِيسُ الْكِتَابِ، وَبِئْسَ الْخُلُقُ التَّكَاسُلَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Fa'il (الْجَلِيسُ / الْخُلُقُ) dan Makhshush (الْكِتَابُ / التَّكَاسُلُ) keduanya wajib MARFU'!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u42-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat Retoris",
+          "prompt": "Susun kalimat opini sastra berikut:",
+          "sourceSentence": "Alangkah indahnya bila seseorang memadukan ilmu dan akhlak!",
+          "audioText": "مَا أَجْمَلَ أَنْ يَجْمَعَ الْمَرْءُ بَيْنَ الْعِلْمِ وَالْأَخْلَاقِ",
+          "correctTokens": ["مَا", "أَجْمَلَ", "أَنْ", "يَجْمَعَ", "الْمَرْءُ", "بَيْنَ", "الْعِلْمِ", "وَالْأَخْلَاقِ"],
+          "distractorTokens": ["يَجْمَعُ", "أَجْمَلُ"],
+          "grammarNote": "مَا أَجْمَلَ + أَنْ يَجْمَعَ (Mashdar Mu'awwal menempati posisi manshub Ta'ajjub)."
+        }
+      ]
+    },
+    {
+      "id": "u42-n5",
+      "unitId": "u42",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 Puncak · Esai Pendek 5–6 Kalimat",
+      "arabicTitle": "الْكِتَابَةُ: مَقَالٌ قَصِيرٌ فِي فَضْلِ الْقِرَاءَةِ وَالْأَدَبِ",
+      "maharahLabel": "Kitabah (Esai Pendek B1)",
+      "shortDescription": "Tulis esai pendek B1 5–6 kalimat terkoreksi AI memakai Uslub at-Ta'ajjub (مَا أَجْمَلَ!) & Madh/Dzamm (نِعْمَ/بِئْسَ).",
+      "xpReward": 50,
+      "estimatedMinutes": 7,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u42-n5-s1",
+          "badge": "Kitabah B1 Puncak · Esai Pendek 5–6 Kalimat (Unit 42)",
+          "level": "B1",
+          "prompt": "Tulislah esai pendek 5–6 kalimat berbahasa Arab Fusha tentang keindahan membaca, sastra, atau menuntut ilmu dengan memadukan Uslub at-Ta'ajjub (مَا أَجْمَلَ / مَا أَرْوَعَ / أَعْظِمْ بِـ) dan Uslub al-Madh wadz-Dzamm (نِعْمَ / بِئْسَ)!",
+          "topicArabic": "مَقَالٌ قَصِيرٌ: نِعْمَ الْجَلِيسُ الْكِتَابُ",
+          "guidelines": [
+            "Tulis esai pendek 5–6 kalimat utuh (minimal 25 kata Arab) dengan kalimat pembuka, isi, dan penutup.",
+            "Gunakan minimal 1 ungkapan Ta'ajjub (مَا أَجْمَلَ / مَا أَرْوَعَ / مَا أَعْظَمَ / أَعْظِمْ بِـ) dan 1 pola Pujian/Celaan (نِعْمَ dan/atau بِئْسَ).",
+            "Klik «Koreksi Tulisan (AI)» dan raih skor kelayakan ≥70 untuk menuntaskan Maharah Kitabah B1!"
+          ],
+          "minWords": 25,
+          "minSentences": 5,
+          "grammarChecklist": [
+            {
+              "id": "uslub-taajjub",
+              "label": "Uslub at-Ta'ajjub (مَا أَجْمَلَ / مَا أَرْوَعَ / مَا أَعْظَمَ / أَعْظِمْ بِـ)",
+              "description": "Gunakan minimal 1 pola ungkapan kekaguman Fusha",
+              "patterns": ["ما اجمل", "ما اروع", "ما اعظم", "ما احسن", "اعظم ب", "اجمل ب", "اكرم ب"]
+            },
+            {
+              "id": "madh-nima",
+              "label": "Uslub al-Madh dengan «نِعْمَ» (نِعْمَ الصَّدِيقُ / نِعْمَ الْجَلِيسُ)",
+              "description": "Gunakan kata pujian نِعْمَ diikuti Fa'il & Makhshush",
+              "patterns": ["نعم الصديق", "نعم الجليس", "نعم الخلق", "نعم العمل", "نعم الصفة", "نعم الكتاب", "نعم"]
+            },
+            {
+              "id": "dzamm-bisa",
+              "label": "Uslub adz-Dzamm dengan «بِئْسَ» (بِئْسَ الْعَادَةُ / بِئْسَ الْخُلُقُ)",
+              "description": "Gunakan kata celaan بِئْسَ untuk mempertegas argumen kontras",
+              "patterns": ["بئس العادة", "بئس الخلق", "بئس الصفة", "بئس العمل", "بئس"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "مَا أَجْمَلَ الْقِرَاءَةَ وَمَا أَرْوَعَ الْأَدَبَ الْعَرَبِيَّ!", "meaning": "alangkah indahnya membaca & sastra Arab! (Ta'ajjub)" },
+            { "arabic": "نِعْمَ الْجَلِيسُ الْكِتَابُ الَّذِي يُوَسِّعُ الْعَقْلَ وَيُهَذِّبُ الرُّوحَ", "meaning": "sebaik-baik teman duduk adalah buku... (Madh)" },
+            { "arabic": "وَبِئْسَ الْعَادَةُ الْكَسَلُ وَإِضَاعَةُ الْوَقْتِ فِيمَا لَا يَنْفَعُ", "meaning": "dan seburuk-buruk kebiasaan adalah kemalasan... (Dzamm)" },
+            { "arabic": "أَعْظِمْ بِطَالِبٍ يَجْمَعُ بَيْنَ الْعِلْمِ وَحُسْنِ الْأَخْلَاقِ!", "meaning": "betapa agungnya pelajar yang memadukan ilmu & akhlak!" }
+          ],
+          "targetKeywords": ["ما اجمل", "نعم", "بئس", "الكتاب", "القراءة", "الادب", "العلم"],
+          "sampleReference": "مَا أَجْمَلَ الْقِرَاءَةَ حِينَ تَفْتَحُ لِلْإِنْسَانِ آفَاقَ الْمَعْرِفَةِ وَالْحِكْمَةِ! إِنَّ الْأَدَبَ الْعَرَبِيَّ يَصْقُلُ اللِّسَانَ وَيُهَذِّبُ النَّفْسَ وَيَرْتَقِي بِالْفِكْرِ. لِذٰلِكَ قَالَ الْحُكَمَاءُ قَدِيمًا: نِعْمَ الْجَلِيسُ الْكِتَابُ النَّافِعُ الَّذِي لَا يَمَلُّ مِنْ صُحْبَتِكَ. وَفِي الْمُقَابِلِ، بِئْسَ الْعَادَةُ الْكَسَلُ وَإِضَاعَةُ الْأَوْقَاتِ الثَّمِينَةِ فِيمَا لَا يَنْفَعُ. فَأَعْظِمْ بِطَالِبٍ يَجْعَلُ الْمُطَالَعَةَ عَادَةً يَوْمِيَّةً لِيَبْنِيَ مُسْتَقْبَلَهُ وَيَخْدِمَ أُمَّتَهُ.",
+          "grammarNote": "Mumtaz jiddan! Esai pendek 5–6 kalimat Anda membuktikan kematangan gaya Fusha B1 siap menuju B2!"
+        }
+      ]
+    },
+    {
+      "id": "u42-n6",
+      "unitId": "u42",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Prosa Sastra Pilihan (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: مُخْتَارَاتٌ مِنْ رَوَائِعِ النَّثْرِ الْعَرَبِيِّ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca prosa sastra pilihan berharakat parsial + popover akar/wazan lalu latih ekspresi pujian & kekaguman.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u42-n6-s1",
+          "title": "Petikan Prosa Sastra Klasik tentang Ilmu & Adab",
+          "arabicTitle": "مختاراتٌ من روائعِ النثرِ العربيِّ في العلمِ والأدبِ",
+          "posterImage": "/images/unit42-adabiyyat.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1 Puncak: Nikmati prosa sastra berharakat parsial ini sebagai pemanasan sebelum Checkpoint 6 & Level B2 (Teks Gundul)!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u42p1",
+              "speaker": "Prosa Sastra · Paragraf 1",
+              "fullArabic": "قَالَ بَعْضُ الْأُدَبَاءِ: مَا أَجْمَلَ الْكَلِمَةَ الطَّيِّبَةَ! إِنَّهَا كَالشَّجَرَةِ الْمُثْمِرَةِ تَنْشُرُ الظِّلَّ وَتُطَيِّبُ الْقُلُوبَ.",
+              "textPartial": "قالَ بعضُ الأدباءِ: ما أجملَ الكلمةَ الطيبةَ! إنها كالشجرةِ المثمرةِ تنشرُ الظلَّ وتطيبُ القلوبَ.",
+              "textFull": "قَالَ بَعْضُ الْأُدَبَاءِ: مَا أَجْمَلَ الْكَلِمَةَ الطَّيِّبَةَ! إِنَّهَا كَالشَّجَرَةِ الْمُثْمِرَةِ تَنْشُرُ الظِّلَّ وَتُطَيِّبُ الْقُلُوبَ.",
+              "fullIndonesian": "Sebagian sastrawan berkata: Alangkah indahnya kata yang baik! Ia bagaikan pohon berbuah yang menebarkan keteduhan dan menenteramkan hati.",
+              "words": [
+                { "arabic": "الأدباءِ:", "arabicFull": "الْأُدَبَاءِ:", "transliteration": "al-udabā'i", "meaning": "para sastrawan", "grammarTag": "Jamak Taksir", "root": "أ-د-ب", "wazan": "فُعَلَاءُ", "pos": "Isim Jamak" },
+                { "arabic": "ما أجملَ", "arabicFull": "مَا أَجْمَلَ", "transliteration": "mā ajmala", "meaning": "alangkah indahnya", "grammarTag": "Uslub Ta'ajjub", "root": "ج-م-ل", "wazan": "مَا أَفْعَلَ", "pos": "Fi'il Ta'ajjub" },
+                { "arabic": "المثمرةِ", "arabicFull": "الْمُثْمِرَةِ", "transliteration": "al-mutsmirati", "meaning": "yang berbuah", "grammarTag": "Isim Fa'il Mazid", "root": "ث-م-ر", "wazan": "مُفْعِلَةٌ", "pos": "Isim Fa'il" }
+              ]
+            },
+            {
+              "id": "u42p2",
+              "speaker": "Prosa Sastra · Paragraf 2",
+              "fullArabic": "وَنِعْمَ الذُّخْرُ الْعِلْمُ النَّافِعُ؛ لِأَنَّ الْمَالَ يَنْقُصُ بِالْإِنْفَاقِ، بَيْنَمَا يَزْدَادُ الْعِلْمُ كُلَّمَا أَنْفَقْتَ مِنْهُ وَعَلَّمْتَهُ النَّاسَ.",
+              "textPartial": "ونعمَ الذخرُ العلمُ النافعُ؛ لأن المالَ ينقصُ بالإنفاقِ، بينما يزدادُ العلمُ كلما أنفقتَ منه وعلمتَه الناسَ.",
+              "textFull": "وَنِعْمَ الذُّخْرُ الْعِلْمُ النَّافِعُ؛ لِأَنَّ الْمَالَ يَنْقُصُ بِالْإِنْفَاقِ، بَيْنَمَا يَزْدَادُ الْعِلْمُ كُلَّمَا أَنْفَقْتَ مِنْهُ وَعَلَّمْتَهُ النَّاسَ.",
+              "fullIndonesian": "Dan sebaik-baik simpanan adalah ilmu yang bermanfaat; karena harta berkurang bila dibelanjakan, sedangkan ilmu makin bertambah setiap kali engkau bagikan dan ajarkan kepada manusia.",
+              "words": [
+                { "arabic": "نعمَ الذخرُ", "arabicFull": "نِعْمَ الذُّخْرُ", "transliteration": "ni'madz-dzukhru", "meaning": "sebaik-baik simpanan", "grammarTag": "Uslub Madh", "root": "ذ-خ-ر", "wazan": "فُعْلٌ", "pos": "Fi'il Madh + Fa'il" },
+                { "arabic": "بالإنفاقِ،", "arabicFull": "بِالْإِنْفَاقِ،", "transliteration": "bil-infāqi", "meaning": "dengan dibelanjakan", "grammarTag": "Mashdar Mazid", "root": "ن-ف-ق", "wazan": "إِفْعَالٌ", "pos": "Mashdar" },
+                { "arabic": "وعلمتَه", "arabicFull": "وَعَلَّمْتَهُ", "transliteration": "wa 'allamtahu", "meaning": "dan engkau ajarkan ia", "grammarTag": "Mazid 1 Huruf", "root": "ع-ل-م", "wazan": "فَعَّلَ", "pos": "Fi'il Madhi" }
+              ]
+            },
+            {
+              "id": "u42p3",
+              "speaker": "Prosa Sastra · Paragraf 3",
+              "fullArabic": "فَبِئْسَ الْخُلُقُ الْبُخْلُ بِالْعِلْمِ، وَأَكْرِمْ بِمُتَعَلِّمٍ يَجْعَلُ مَعْرِفَتَهُ نُورًا يَسْتَضِيءُ بِهِ مُجْتَمَعُهُ!",
+              "textPartial": "فبئسَ الخلقُ البخلُ بالعلمِ، وأكرمْ بمتعلمٍ يجعلُ معرفتَه نورًا يستضيءُ به مجتمعُه!",
+              "textFull": "فَبِئْسَ الْخُلُقُ الْبُخْلُ بِالْعِلْمِ، وَأَكْرِمْ بِمُتَعَلِّمٍ يَجْعَلُ مَعْرِفَتَهُ نُورًا يَسْتَضِيءُ بِهِ مُجْتَمَعُهُ!",
+              "fullIndonesian": "Maka seburuk-buruk perangai adalah kikir berbagi ilmu, dan betapa mulianya pelajar yang menjadikan pengetahuannya cahaya penerang bagi masyarakatnya!",
+              "words": [
+                { "arabic": "بئسَ الخلقُ", "arabicFull": "بِئْسَ الْخُلُقُ", "transliteration": "bi'sal-khuluqu", "meaning": "seburuk-buruk perangai", "grammarTag": "Uslub Dzamm", "root": "خ-ل-ق", "wazan": "فُعُلٌ", "pos": "Fi'il Dzamm + Fa'il" },
+                { "arabic": "البخلُ", "arabicFull": "الْبُخْلُ", "transliteration": "al-bukhlu", "meaning": "sifat kikir / pelit", "grammarTag": "Makhshush Marfu'", "root": "ب-خ-ل", "wazan": "فُعْلٌ", "pos": "Mashdar" },
+                { "arabic": "يستضيءُ", "arabicFull": "يَسْتَضِيءُ", "transliteration": "yastaḍī'u", "meaning": "mencari penerangan / diterangi", "grammarTag": "Mazid 3 Huruf", "root": "ض-و-أ", "wazan": "اِسْتَفْعَلَ", "pos": "Fi'il Mudhari'" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa perbedaan antara harta (الْمَالُ) dan ilmu (الْعِلْمُ) menurut prosa sastra di paragraf kedua?",
+            "options": [
+              { "id": "a", "label": "Harta berkurang bila dibelanjakan, sedangkan ilmu justru makin bertambah setiap kali diajarkan kepada manusia" },
+              { "id": "b", "label": "Ilmu berkurang bila dibagikan, sedangkan harta selalu bertambah sendiri" },
+              { "id": "c", "label": "Keduanya sama-sama berkurang apabila digunakan di sekolah" },
+              { "id": "d", "label": "Buku tidak termasuk sumber ilmu yang bermanfaat" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "الْمَالَ يَنْقُصُ بِالْإِنْفَاقِ، بَيْنَمَا يَزْدَادُ الْعِلْمُ كُلَّمَا أَنْفَقْتَ مِنْهُ وَعَلَّمْتَهُ النَّاسَ."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u42-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Sampaikan ungkapan kekaguman sastra dengan intonasi ekspresif:",
+          "arabicPhrase": "مَا أَجْمَلَ الْكَلِمَةَ الطَّيِّبَةَ وَمَا أَرْوَعَ الْعِلْمَ النَّافِعَ!",
+          "transliteration": "Mā ajmalal-kalimataṭ-ṭayyibata wa mā arwa'al-'ilman-nāfi'a!",
+          "indonesianMeaning": "Alangkah indahnya kata yang baik dan alangkah memukaunya ilmu yang bermanfaat!",
+          "acceptableNormalized": ["ما اجمل الكلمة الطيبة", "وما اروع العلم النافع", "الكلمة الطيبة"],
+          "grammarNote": "Tekankan intonasi kekaguman pada مَا أَجْمَلَ dan مَا أَرْوَعَ."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u42-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Sampaikan pujian dan celaan tegas memakai نِعْمَ dan بِئْسَ:",
+          "arabicPhrase": "نِعْمَ الصَّدِيقُ الْكِتَابُ، وَبِئْسَ الْعَادَةُ الْكَسَلُ وَالتَّأْجِيلُ",
+          "transliteration": "Ni'maṣ-ṣadīqul-kitābu, wa bi'sal-'ādatul-kasalu wat-ta'jīlu",
+          "indonesianMeaning": "Sebaik-baik sahabat adalah buku, dan seburuk-buruk kebiasaan adalah kemalasan serta penundaan",
+          "acceptableNormalized": ["نعم الصديق الكتاب", "وبئس العادة الكسل", "نعم الصديق"],
+          "grammarNote": "Kontras retoris yang kuat menggunakan pasangan نِعْمَ dan بِئْسَ!"
+        }
+      ]
+    },
+    {
+      "id": "u42-n7",
+      "unitId": "u42",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 42 · 4 Maharah (Penutup B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٤٢",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 42 tanpa hint. Skor ≥80% membuka Checkpoint 6 (Ujian Kenaikan ke Section 4 Level B2)!",
+      "xpReward": 60,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan petikan prosa sastra tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "نِعْمَ الذُّخْرُ الْعِلْمُ النَّافِعُ، وَبِئْسَ الْخُلُقُ الْبُخْلُ بِهِ، فَمَا أَعْظَمَ أَجْرَ الْمُعَلِّمِ الصَّادِقِ!",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Sebaik-baik simpanan adalah ilmu bermanfaat, seburuk-buruk perangai adalah kikir berbagi ilmu, maka alangkah besarnya pahala guru yang jujur!" },
+            { "id": "b", "label": "Para pedagang sedang menimbang hasil panen di pasar pagi desa" },
+            { "id": "c", "label": "Para relawan menyiapkan paket makanan bagi korban banjir" },
+            { "id": "d", "label": "Keluarga mengunjungi museum sejarah Islam pada akhir pekan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نِعْمَ الذُّخْرُ (Madh) + بِئْسَ الْخُلُقُ (Dzamm) + مَا أَعْظَمَ أَجْرَ (Ta'ajjub)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u42-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Ta'ajjub & Madh/Dzamm",
+          "prompt": "Pilih kalimat dengan i'rab Ta'ajjub dan Madh/Dzamm yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَا أَجْمَلَ الْقِرَاءَةَ! فَنِعْمَ الصَّدِيقُ الْكِتَابُ، وَبِئْسَ الصِّفَةُ الْكَسَلُ" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَا أَجْمَلُ الْقِرَاءَةُ! فَنِعْمَ الصَّدِيقَ الْكِتَابَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "أَجْمِلْ الْقِرَاءَةَ وَبِئْسَ الصِّفَةَ الْكَسَلَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَا أَجْمَلَ بِالْقِرَاءَةِ وَنِعْمَ الصَّدِيقِ الْكِتَابِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَا أَجْمَلَ الْقِرَاءَةَ (manshub) + نِعْمَ الصَّدِيقُ الْكِتَابُ & بِئْسَ الصِّفَةُ الْكَسَلُ (marfu')."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u42-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Ta'ajjub & Madh",
+          "prompt": "Dengarkan audio lalu ketik kalimat sastra berikut tanpa petunjuk:",
+          "audioText": "مَا أَجْمَلَ الْعِلْمَ وَنِعْمَ الصَّدِيقُ الْكِتَابُ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "مَا أَجْمَلَ الْعِلْمَ وَنِعْمَ الصَّدِيقُ الْكِتَابُ",
+          "acceptableAnswers": ["ما أجمل العلم ونعم الصديق الكتاب", "مَا أَجْمَلَ الْعِلْمَ وَنِعْمَ الصَّدِيقُ الْكِتَابُ"],
+          "grammarNote": "أَجْمَلَ wajib hamzah qatha' أ; الْعِلْمَ manshub; الصَّدِيقُ الْكِتَابُ marfu'."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u42-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam Penutup Unit 42: Ucapkan ungkapan penutup Level B1 untuk membuka Checkpoint 6:",
+          "arabicPhrase": "أَعْظِمْ بِالْعِلْمِ وَالْأَدَبِ، فَنِعْمَ طَرِيقُ النَّجَاحِ الْمُثَابَرَةُ",
+          "transliteration": "A'ẓim bil-'ilmi wal-adabi, fani'ma ṭarīqun-najāḥil-mutsābaratu",
+          "indonesianMeaning": "Betapa agungnya ilmu dan adab, maka sebaik-baik jalan keberhasilan adalah ketekunan",
+          "hideHints": true,
+          "acceptableNormalized": ["اعظم بالعلم والادب", "فنعم طريق النجاح المثابرة", "طريق النجاح المثابرة"],
+          "grammarNote": "Mumtaz! Seluruh 14 Unit Section 3 (Level B1) tuntas dan Checkpoint 6 kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

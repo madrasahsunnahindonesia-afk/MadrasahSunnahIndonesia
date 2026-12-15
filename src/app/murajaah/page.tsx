@@ -106,12 +106,12 @@ export default function MurajaahPage() {
         id: "all",
         label:
           sectionScope === "all"
-            ? "Semua Unit (1–35)"
+            ? "Semua Unit (1–42)"
             : sectionScope === 1
               ? "Semua Unit A1 (1–14)"
               : sectionScope === 2
                 ? "Semua Unit A2 (15–28)"
-                : "Semua Unit B1 (29–35)",
+                : "Semua Unit B1 (29–42)",
       },
       ...scopedPlayableUnits.map((u) => ({
         id: u.id,
@@ -331,7 +331,7 @@ export default function MurajaahPage() {
             </h1>
             <p className="text-sm text-[#5c6660] mt-1">
               Saring berdasarkan Section 1 (A1), Section 2 (A2), atau Section 3
-              (B1), cari kosakata Arab/Indonesia Unit 1–35, atau latih kesalahan
+              (B1), cari kosakata Arab/Indonesia Unit 1–42, atau latih kesalahan
               Anda.
             </p>
           </div>
@@ -556,7 +556,7 @@ export default function MurajaahPage() {
                 },
                 {
                   id: 3 as const,
-                  label: "Section 3 · B1 (Unit 29–35)",
+                  label: "Section 3 · B1 (Unit 29–42)",
                   count: countBySection.s3,
                 },
               ].map((tab) => {
@@ -700,8 +700,8 @@ export default function MurajaahPage() {
                         : `Tidak ada kesalahan aktif pada ${getUnitLabel(selectedUnitFilter)}.`}
                   </p>
                   <p className="text-xs text-[#5c6660] max-w-md mx-auto leading-relaxed">
-                    Saat Anda menjawab keliru di Unit 1–35 maupun Checkpoint
-                    1–5, kata tersebut otomatis tercatat di sini. Gunakan Bank
+                    Saat Anda menjawab keliru di Unit 1–42 maupun Checkpoint
+                    1–6, kata tersebut otomatis tercatat di sini. Gunakan Bank
                     Kosakata di bawah untuk muraja&apos;ah mandiri kapan saja.
                   </p>
                 </div>
@@ -822,12 +822,12 @@ export default function MurajaahPage() {
                   {selectedUnitFilter !== "all"
                     ? getUnitLabel(selectedUnitFilter)
                     : sectionScope === "all"
-                      ? "Section 1–3 (Unit 1–35)"
+                      ? "Section 1–3 (Unit 1–42)"
                       : sectionScope === 1
                         ? "Section 1 · A1 (Unit 1–14)"
                         : sectionScope === 2
                           ? "Section 2 · A2 (Unit 15–28)"
-                          : "Section 3 · B1 (Unit 29–35)"}{" "}
+                          : "Section 3 · B1 (Unit 29–42)"}{" "}
                   ({filteredGlossary.length})
                 </h2>
                 {searchQuery.trim() && (

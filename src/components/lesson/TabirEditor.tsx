@@ -14,26 +14,12 @@ import {
 import { CefrLevel, TabirGrammarRuleCheck } from "@/types/curriculum";
 import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { normalizeArabic, playArabicAudio, playTapSound } from "@/lib/audio";
+import {
+  CheckTabirResponse,
+  runLocalTabirEvaluator,
+} from "@/lib/tabir-evaluator";
 
-interface TabirChecklistEvalItem {
-  id: string;
-  label: string;
-  met: boolean;
-  matchedToken?: string;
-}
-
-interface CheckTabirResult {
-  provider: "gemini-api" | "local-fallback";
-  passed: boolean;
-  score: number;
-  wordCount: number;
-  sentenceCount: number;
-  matchedKeywords: string[];
-  checklistResults?: TabirChecklistEvalItem[];
-  imla: string;
-  nahwuSharf: string;
-  fushaSuggestion: string;
-}
+type CheckTabirResult = CheckTabirResponse;
 
 interface TabirEditorProps {
   topicArabic: string;
@@ -144,33 +130,39 @@ export function TabirEditor({
   const handleSubmitReview = async () => {
     setError(null);
     setLoading(true);
+    const payload = {
+      text,
+      prompt,
+      topicArabic,
+      targetKeywords,
+      grammarChecklist,
+      minWords,
+      minSentences,
+      level,
+    };
+
     try {
       const res = await fetch("/api/check-tabir", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          text,
-          prompt,
-          topicArabic,
-          targetKeywords,
-          grammarChecklist,
-          minWords,
-          minSentences,
-          level,
-        }),
+        body: JSON.stringify(payload),
       });
-      const data = await res.json();
-      if (!res.ok) {
-        setError(data.error ?? "Gagal memproses koreksi tulisan.");
-      } else {
-        const typed = data as CheckTabirResult;
+      if (res.ok) {
+        const typed = (await res.json()) as CheckTabirResult;
         setResult(typed);
         onReviewed?.(typed.score, typed.passed);
+      } else if (res.status === 400) {
+        const data = (await res.json().catch(() => ({}))) as { error?: string };
+        setError(data.error ?? "Teks karangan Arab belum lengkap.");
+      } else {
+        const fallback = runLocalTabirEvaluator(payload);
+        setResult(fallback);
+        onReviewed?.(fallback.score, fallback.passed);
       }
     } catch {
-      setError(
-        "Koneksi ke API koreksi (/api/check-tabir) gagal. Silakan coba lagi."
-      );
+      const fallback = runLocalTabirEvaluator(payload);
+      setResult(fallback);
+      onReviewed?.(fallback.score, fallback.passed);
     } finally {
       setLoading(false);
     }

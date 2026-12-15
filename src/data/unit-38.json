@@ -1,0 +1,690 @@
+{
+  "unitId": "u38",
+  "unitNumber": 38,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "الْأُسْرَةُ وَالتَّرْبِيَةُ",
+  "indonesianTitle": "Keluarga & Pendidikan Anak",
+  "guidebook": {
+    "unitId": "u38",
+    "arabicTitle": "الْأُسْرَةُ وَالتَّرْبِيَةُ",
+    "indonesianTitle": "Panduan Unit 38 · Keluarga & Pendidikan Anak (Level B1)",
+    "overview": "Unit 38 mengangkat tema pola asuh teladan dan pendidikan karakter anak dalam keluarga melalui struktur sebab-akibat terkuat dalam Bahasa Arab: Uslub asy-Syarth Jazim (kalimat bersyarat dengan إِنْ، مَنْ، مَا، مَتَى) yang menjazmkan DUA fi'il mudhari' sekaligus — Fi'il Syarth dan Jawab Syarth!",
+    "phrases": [
+      {
+        "arabic": "إِنْ تَجْتَهِدْ فِي التَّرْبِيَةِ تَحْصُدْ ثَمَرَةً طَيِّبَةً",
+        "transliteration": "In tajtahid fit-tarbiyati taḥṣud tsamaratan ṭayyibatan",
+        "indonesian": "Jika engkau bersungguh-sungguh dalam mendidik, niscaya engkau menuai buah yang baik",
+        "usage": "إِنْ (jika) menjazmkan dua fi'il: تَجْتَهِدْ (Fi'il Syarth · sukun) + تَحْصُدْ (Jawab Syarth · sukun)"
+      },
+      {
+        "arabic": "مَنْ يَزْرَعِ الْقُدْوَةَ الْحَسَنَةَ يَجِدْ أَبْنَاءً صَالِحِينَ",
+        "transliteration": "Man yazra'il-qudwatal-ḥasanata yajid abnā'an ṣāliḥīna",
+        "indonesian": "Barang siapa menanam keteladanan baik, ia akan mendapati anak-anak yang shalih",
+        "usage": "مَنْ (barang siapa) → يَزْرَعْ (Fi'il Syarth) + يَجِدْ (Jawab Syarth)"
+      },
+      {
+        "arabic": "مَا تَقْرَأْهُ مَعَ أَطْفَالِكَ يَبْقَ أَثَرُهُ فِي عُقُولِهِمْ",
+        "transliteration": "Mā taqra'hu ma'a aṭfālika yabqa atsaruhu fī 'uqūlihim",
+        "indonesian": "Apa pun yang engkau baca bersama anak-anakmu, jejaknya akan menetap di benak mereka",
+        "usage": "مَا (apa pun) → تَقْرَأْ (sukun) + يَبْقَ (buang huruf 'illat ى saat jazm!)"
+      },
+      {
+        "arabic": "مَتَى يَتَعَاوَنِ الْوَالِدَانِ تَسْتَقِرَّ الْأُسْرَةُ وَتَسْعَدْ",
+        "transliteration": "Matā yata'āwanil-wālidāni tastaqirril-usratu wa tas'ad",
+        "indonesian": "Kapan pun kedua orang tua bekerja sama, keluarga menjadi stabil dan bahagia",
+        "usage": "مَتَى (kapan pun) untuk syarat waktu"
+      },
+      {
+        "arabic": "الْأُسْرَةُ هِيَ الْمَدْرَسَةُ الْأُولَى الَّتِي تَغْرِسُ الْأَخْلَاقَ",
+        "transliteration": "Al-usratu hiyal-madrasatul-ūlal-latī taghrisul-akhlāqa",
+        "indonesian": "Keluarga adalah sekolah pertama yang menanamkan akhlak",
+        "usage": "غَرَسَ – يَغْرِسُ (menanam nilai/akhlak), الْقُدْوَةُ (keteladanan), التَّرْبِيَةُ (pendidikan/pengasuhan)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Uslub asy-Syarth Jazim (إِنْ، مَنْ، مَا، مَتَى)",
+      "explanation": "Kalimat syarat terdiri dari 3 unsur: (1) Adat Syarth Jazimah: إِنْ (jika), مَنْ (siapa pun · berakal), مَا (apa pun · benda/perbuatan), مَتَى (kapan pun · waktu); (2) Fi'il Syarth (aksi syarat — MAJZUM); (3) Jawab Syarth (akibat/balasan — juga MAJZUM!). Tanda jazm: SUKUN (ـْ) untuk fi'il shahih akhir (يَجْتَهِدْ، يَنْجَحْ), BUANG ن untuk Af'al Khamsah (تَتَعَاوَنُوا، تَنْجَحُوا), dan BUANG HURUF 'ILLAT untuk fi'il akhir و/ي/ا (يَتَّقِ، يَبْقَ).",
+      "colLeftHeader": "Adat Syarth & Maknanya",
+      "colRightHeader": "Fi'il Syarth (Majzum) + Jawab Syarth (Majzum)",
+      "rows": [
+        {
+          "label": "إِنْ (Jika)",
+          "masculine": "Penghubung syarat umum",
+          "masculineMeaning": "menjazmkan 2 fi'il sekaligus",
+          "feminine": "إِنْ تَصْبِرْ تَظْفَرْ",
+          "feminineMeaning": "تَصْبِرْ (sukun) + تَظْفَرْ (sukun)"
+        },
+        {
+          "label": "مَنْ (Barang siapa)",
+          "masculine": "Untuk pelaku berakal",
+          "masculineMeaning": "sering dipakai dalam hikmah/hadits",
+          "feminine": "مَنْ يَزْرَعْ خَيْرًا يَحْصُدْ خَيْرًا",
+          "feminineMeaning": "يَزْرَعْ (sukun) + يَحْصُدْ (sukun)"
+        },
+        {
+          "label": "مَا (Apa pun)",
+          "masculine": "Untuk perbuatan / benda",
+          "masculineMeaning": "sering dipadu dengan fi'il transitif",
+          "feminine": "مَا تُقَدِّمْ مِنْ خَيْرٍ تَجِدْهُ",
+          "feminineMeaning": "تُقَدِّمْ (sukun) + تَجِدْ (sukun)"
+        },
+        {
+          "label": "مَتَى (Kapan pun)",
+          "masculine": "Untuk syarat waktu",
+          "masculineMeaning": "jamak: buang ن pada keduanya",
+          "feminine": "مَتَى تَجْتَهِدُوا تَنْجَحُوا",
+          "feminineMeaning": "تَجْتَهِدُوا & تَنْجَحُوا (buang ن)"
+        }
+      ],
+      "memoryTip": "Ingat rumus «1 Adat → 2 Jazm»: begitu melihat إِنْ / مَنْ / مَا / مَتَى di awal kalimat, cari DUA fi'il mudhari' dan pastikan KEDUANYA majzum (sukun / buang ن / buang 'illat)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 38 (Harakat Selector & Ta'bir Kalimat Bersyarat)",
+      "letters": ["إِنْ", "مَنْ", "مَا", "مَتَى"],
+      "joinExample": "إِنْ يَتَعَاوَنِ الْوَالِدَانِ فِي التَّرْبِيَةِ يَنْشَأِ الْأَبْنَاءُ عَلَى الْأَخْلَاقِ الْحَسَنَةِ.",
+      "note": "Latih penentuan sukun/jazm via Harakat Selector lalu tulis 4 kalimat bersyarat tentang pendidikan keluarga di TabirEditor."
+    },
+    "culturalNote": "Pepatah pendidikan Arab populer menyatakan «التَّرْبِيَةُ بِالْقُدْوَةِ أَبْلَغُ مِنَ النَّصِيحَةِ» (Mendidik dengan keteladanan jauh lebih membekas daripada sekadar nasihat lisan)."
+  },
+  "nodes": [
+    {
+      "id": "u38-n1",
+      "unitId": "u38",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Wawancara #1 · Pola Asuh Keluarga",
+      "arabicTitle": "الِاسْتِمَاعُ: حِوَارٌ حَوْلَ تَرْبِيَةِ الْأَبْنَاءِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak wawancara pakar pendidikan keluarga penuh kalimat syarat (إِنْ، مَنْ، مَا، مَتَى) + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u38-n1-s1",
+          "badge": "Adegan Wawancara #1 · Istima' B1",
+          "title": "Wawancara Pola Asuh Teladan & Komunikasi Keluarga",
+          "subtitle": "Perhatikan pasangan Fi'il Syarth & Jawab Syarth majzum setelah إِنْ، مَنْ، مَا، مَتَى.",
+          "posterImage": "/images/unit38-tarbiyah.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u38d1",
+              "speaker": "Pewawancara (الْمُحَاوِرُ)",
+              "speakerRole": "male",
+              "arabic": "مَا أَهَمُّ سِرٍّ فِي تَرْبِيَةِ الْأَبْنَاءِ تَرْبِيَةً صَالِحَةً فِي عَصْرِنَا الْحَاضِرِ يَا أُسْتَاذَةُ؟",
+              "transliteration": "Mā ahammu sirrin fī tarbiyatil-abnā'i tarbiyatan ṣāliḥatan fī 'aṣrinal-ḥāḍiri yā ustādzatu?",
+              "indonesian": "Apa rahasia terpenting dalam mendidik anak-anak dengan pendidikan yang baik di zaman kita sekarang, Ustadzah?",
+              "durationSec": 6,
+              "highlightToken": "تَرْبِيَةِ"
+            },
+            {
+              "id": "u38d2",
+              "speaker": "Ustadzah Maryam (الْأُسْتَاذَةُ مَرْيَمُ)",
+              "speakerRole": "female",
+              "arabic": "السِّرُّ الْأَوَّلُ هُوَ الْقُدْوَةُ؛ فَمَنْ يَزْرَعِ الصِّدْقَ وَالرَّحْمَةَ فِي بَيْتِهِ يَحْصُدْ جِيلًا صَالِحًا.",
+              "transliteration": "As-sirrul-awwalu huwal-qudwatu; faman yazra'iṣ-ṣidqa war-raḥmata fī baitihi yaḥṣud jīlan ṣāliḥan.",
+              "indonesian": "Rahasia pertama adalah keteladanan; siapa pun yang menanam kejujuran dan kasih sayang di rumahnya, niscaya ia menuai generasi shalih.",
+              "durationSec": 6,
+              "highlightToken": "يَحْصُدْ"
+            },
+            {
+              "id": "u38d3",
+              "speaker": "Ustadzah Maryam (الْأُسْتَاذَةُ مَرْيَمُ)",
+              "speakerRole": "female",
+              "arabic": "وَإِنْ تَسْتَمِعْ إِلَى أَطْفَالِكَ بِاهْتِمَامٍ وَحِوَارٍ هَادِئٍ، تَكْسِبْ ثِقَتَهُمْ وَمَحَبَّتَهُمْ.",
+              "transliteration": "Wa in tastami' ilā aṭfālika bihtimāmin wa ḥiwārin hādi'in, taksib tsiqatahum wa maḥabbatahum.",
+              "indonesian": "Dan jika engkau mendengarkan anak-anakmu dengan perhatian serta dialog yang tenang, engkau akan meraih kepercayaan dan cinta mereka.",
+              "durationSec": 6,
+              "highlightToken": "تَكْسِبْ"
+            },
+            {
+              "id": "u38d4",
+              "speaker": "Ustadzah Maryam (الْأُسْتَاذَةُ مَرْيَمُ)",
+              "speakerRole": "female",
+              "arabic": "وَمَتَى تَجْلِسِ الْأُسْرَةُ مَعًا لِلْقِرَاءَةِ كُلَّ أُسْبُوعٍ، تَزْدَدْ قُوَّةُ الرَّوَابِطِ الْأُسَرِيَّةِ.",
+              "transliteration": "Wa matā tajlisil-usratu ma'an lil-qirā'ati kulla usbū'in, tazdad quwwatur-rawābiṭil-usariyyati.",
+              "indonesian": "Dan kapan pun keluarga duduk bersama untuk membaca setiap pekan, semakin kuatlah ikatan kekeluargaan.",
+              "durationSec": 6,
+              "highlightToken": "تَزْدَدْ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u38-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa hasil yang diraih orang tua jika mendengarkan anak-anak dengan dialog tenang menurut Ustadzah Maryam?",
+          "arabicPrompt": "إِنْ تَسْتَمِعْ إِلَى أَطْفَالِكَ بِحِوَارٍ هَادِئٍ تَكْسِبْ ثِقَتَهُمْ",
+          "audioText": "إِنْ تَسْتَمِعْ إِلَى أَطْفَالِكَ بِحِوَارٍ هَادِئٍ تَكْسِبْ ثِقَتَهُمْ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Meraih kepercayaan dan rasa cinta mereka (تَكْسِبْ ثِقَتَهُمْ وَمَحَبَّتَهُمْ)" },
+            { "id": "b", "label": "Anak-anak menjadi malas membaca buku" },
+            { "id": "c", "label": "Keluarga pindah ke kota yang lebih ramai" },
+            { "id": "d", "label": "Waktu belajar berkurang setengahnya" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِنْ تَسْتَمِعْ (sukun) → تَكْسِبْ (sukun): keduanya majzum oleh إِنْ!",
+          "weakWordRef": {
+            "id": "ww-u38-qudwah",
+            "unitId": "u38",
+            "arabic": "الْقُدْوَةُ وَالرَّوَابِطُ الْأُسَرِيَّةُ",
+            "transliteration": "al-qudwatu war-rawābiṭul-usariyyatu",
+            "meaning": "keteladanan dan ikatan kekeluargaan",
+            "grammarNote": "قُدْوَةٌ حَسَنَةٌ (teladan yang baik); رَوَابِطُ (ikatan-ikatan, pola مَفَاعِلُ).",
+            "distractorMeanings": [
+              "akad jual beli dan timbangan",
+              "bantuan darurat dan relawan",
+              "manuskrip dan observatorium"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u38-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Manakah pasangan Fi'il Syarth dan Jawab Syarth dalam kalimat «مَنْ يَزْرَعِ الصِّدْقَ يَحْصُدْ جِيلًا صَالِحًا»?",
+          "arabicPrompt": "مَنْ يَزْرَعِ الصِّدْقَ فِي بَيْتِهِ يَحْصُدْ جِيلًا صَالِحًا",
+          "audioText": "مَنْ يَزْرَعِ الصِّدْقَ فِي بَيْتِهِ يَحْصُدْ جِيلًا صَالِحًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "يَزْرَعْ (Fi'il Syarth) dan يَحْصُدْ (Jawab Syarth) — keduanya majzum oleh مَنْ" },
+            { "id": "b", "label": "الصِّدْقَ dan جِيلًا — keduanya Badal" },
+            { "id": "c", "label": "بَيْتِهِ dan صَالِحًا — keduanya Al-Hal" },
+            { "id": "d", "label": "Hanya يَحْصُدْ saja yang majzum" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَنْ menjazmkan 2 fi'il: يَزْرَعْ (dikasrahkan saat washal ke ال menjadi يَزْرَعِ) dan يَحْصُدْ (sukun)!"
+        }
+      ]
+    },
+    {
+      "id": "u38-n2",
+      "unitId": "u38",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Tarbiyah & Susun Kalimat Syarat",
+      "arabicTitle": "الْمُفْرَدَاتُ وَأُسْلُوبُ الشَّرْطِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata pola asuh (قُدْوَة، حِوَار، ثِقَة، غَرْس) lalu susun kalimat bersyarat RTL.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u38-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio nasihat pendidikan berikut lalu pilih artinya:",
+          "arabicPrompt": "مَا تُقَدِّمْ لِأَبْنَائِكَ مِنْ رِعَايَةٍ تَجِدْ ثَمَرَتَهُ فِي الْمُسْتَقْبَلِ",
+          "audioText": "مَا تُقَدِّمْ لِأَبْنَائِكَ مِنْ رِعَايَةٍ تَجِدْ ثَمَرَتَهُ فِي الْمُسْتَقْبَلِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Apa pun perhatian yang engkau berikan kepada anak-anakmu, engkau akan mendapati buahnya di masa depan" },
+            { "id": "b", "label": "Apa pun barang yang dijual di pasar, wajib dijelaskan harganya" },
+            { "id": "c", "label": "Kapan pun pertandingan dimulai, seluruh siswa berkumpul di lapangan" },
+            { "id": "d", "label": "Barang siapa menunda pekerjaan, waktunya akan terbuang sia-sia" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَا تُقَدِّمْ (sukun) ... تَجِدْ (sukun) — pasangan syarat dan akibat dengan مَا.",
+          "weakWordRef": {
+            "id": "ww-u38-hiwar",
+            "unitId": "u38",
+            "arabic": "الْحِوَارُ الْهَادِئُ وَالثِّقَةُ",
+            "transliteration": "al-ḥiwārul-hādi'u wats-tsiqatu",
+            "meaning": "dialog yang tenang dan rasa percaya",
+            "grammarNote": "حِوَارٌ (dialog · wazan فِعَالٌ); ثِقَةٌ (kepercayaan, dari وَثِقَ).",
+            "distractorMeanings": [
+              "riba dan kecurangan",
+              "bantuan pangan dan tenda",
+              "biografi dan kitab hadits"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u38-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio syarat jamak berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "مَتَى تَتَعَاوَنُوا فِي الْبَيْتِ تَسْعَدُوا جَمِيعًا",
+          "audioText": "مَتَى تَتَعَاوَنُوا فِي الْبَيْتِ تَسْعَدُوا جَمِيعًا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Kapan pun kalian saling bekerja sama di rumah, kalian semua akan berbahagia" },
+            { "id": "b", "label": "Kapan pun kalian pergi ke pasar, belilah buah-buahan segar" },
+            { "id": "c", "label": "Jika kalian malas membaca, kalian tidak memahami sejarah" },
+            { "id": "d", "label": "Siapa pun yang terlambat hadir, ia tidak mendapat kursi depan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَتَعَاوَنُوا dan تَسْعَدُوا keduanya Af'al Khamsah majzum dengan membuang ن + Alif Fariqah!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u38-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · إِنْ Syarthiyyah",
+          "prompt": "Susun kalimat syarat sebab-akibat berikut:",
+          "sourceSentence": "Jika engkau bersungguh-sungguh dalam belajar, niscaya engkau berhasil.",
+          "audioText": "إِنْ تَجْتَهِدْ فِي الدِّرَاسَةِ تَنْجَحْ",
+          "correctTokens": ["إِنْ", "تَجْتَهِدْ", "فِي", "الدِّرَاسَةِ", "تَنْجَحْ"],
+          "distractorTokens": ["تَجْتَهِدُ", "تَنْجَحُ"],
+          "grammarNote": "إِنْ تَجْتَهِدْ ... تَنْجَحْ (keduanya majzum dengan sukun!)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u38-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · مَنْ Syarthiyyah",
+          "prompt": "Susun peribahasa syarat berikut:",
+          "sourceSentence": "Barang siapa menanam kebaikan, niscaya ia menuai kebaikan.",
+          "audioText": "مَنْ يَزْرَعْ خَيْرًا يَحْصُدْ خَيْرًا",
+          "correctTokens": ["مَنْ", "يَزْرَعْ", "خَيْرًا", "يَحْصُدْ", "خَيْرًا"],
+          "distractorTokens": ["يَزْرَعُ", "يَحْصُدُ"],
+          "grammarNote": "مَنْ يَزْرَعْ ... يَحْصُدْ (2 fi'il majzum dengan sukun)."
+        }
+      ]
+    },
+    {
+      "id": "u38-n3",
+      "unitId": "u38",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Uslub asy-Syarth Jazim",
+      "arabicTitle": "الْقَوَاعِدُ: أُسْلُوبُ الشَّرْطِ الْجَازِمِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Bedah 4 adawat syarth (إِنْ، مَنْ، مَا، مَتَى) dan 3 tanda jazm pada Fi'il Syarth & Jawab Syarth.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u38-n3-s1",
+          "badge": "Kaidah Mikro #38 · Nahwu B1 → B2",
+          "title": "Uslub asy-Syarth (Adat · Fi'il Syarth · Jawab Syarth)",
+          "arabicTitle": "أَرْكَانُ أُسْلُوبِ الشَّرْطِ وَعَلَامَاتُ الْجَزْمِ",
+          "posterImage": "/images/unit38-tarbiyah.svg",
+          "videoLines": [
+            {
+              "id": "u38g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أُسْلُوبُ الشَّرْطِ يَرْبِطُ بَيْنَ جُمْلَتَيْنِ: الْأُولَى سَبَبٌ (فِعْلُ الشَّرْطِ) وَالثَّانِيَةُ نَتِيجَةٌ (جَوَابُ الشَّرْطِ)، وَكِلَاهُمَا مَجْزُومٌ!",
+              "transliteration": "Uslūbusy-syarṭi yarbiṭu baina jumlataini: al-ūlā sababun (fi'lusy-syarṭi) wats-tsāniyatu natījatun (jawābusy-syarṭi), wa kilāhumā majzūmun!",
+              "indonesian": "Uslub Syarth menghubungkan dua klausa: pertama sebab (Fi'il Syarth) dan kedua akibat (Jawab Syarth), dan KEDUANYA wajib majzum!",
+              "durationSec": 7
+            },
+            {
+              "id": "u38g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَشْهَرُ أَدَوَاتِ الشَّرْطِ الْجَازِمَةِ: «إِنْ» لِلرَّبْطِ، «مَنْ» لِلْعَاقِلِ، «مَا» لِغَيْرِ الْعَاقِلِ، وَ«مَتَى» لِلزَّمَانِ.",
+              "transliteration": "Asyharu adawātisy-syarṭil-jāzimati: 'in' lir-rabṭi, 'man' lil-'āqili, 'mā' lighairil-'āqili, wa 'matā' liz-zamāni.",
+              "indonesian": "Adawat syarth jazimah paling utama: «إِنْ» (jika), «مَنْ» (siapa pun), «مَا» (apa pun), dan «مَتَى» (kapan pun).",
+              "durationSec": 6
+            },
+            {
+              "id": "u38g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "عَلَامَاتُ الْجَزْمِ ثَلَاثٌ: السُّكُونُ (إِنْ تَجْتَهِدْ تَنْجَحْ)، حَذْفُ النُّونِ (مَتَى تَتَعَاوَنُوا تَسْعَدُوا)، وَحَذْفُ حَرْفِ الْعِلَّةِ (مَنْ يَتَّقِ اللهَ يَجْعَلْ لَهُ مَخْرَجًا).",
+              "transliteration": "'Alāmātul-jazmi tsalātsun: as-sukūnu, ḥadzfun-nūni, wa ḥadzfu ḥarfil-'illati.",
+              "indonesian": "Tanda jazm ada tiga: Sukun (تَجْتَهِدْ تَنْجَحْ), Buang Nun (تَتَعَاوَنُوا تَسْعَدُوا), dan Buang Huruf 'Illat (يَتَّقِ dari يَتَّقِي).",
+              "durationSec": 7
+            }
+          ],
+          "ruleTitle": "3 Tanda Jazm pada Kalimat Bersyarat",
+          "ruleSummary": "Periksa huruf akhir dari Fi'il Syarth dan Jawab Syarth: konsonan sehat → sukun; Af'al Khamsah → buang ن; huruf 'illat (ا/و/ي) → buang huruf 'illat!",
+          "colLeftHeader": "Jenis Fi'il",
+          "colRightHeader": "Tanda Jazm di Syarth & Jawab",
+          "comparisons": [
+            {
+              "label": "Shahih Akhir",
+              "masculine": "يَجْتَهِدُ · يَنْجَحُ",
+              "masculineMeaning": "berakhir konsonan biasa",
+              "feminine": "إِنْ تَجْتَهِدْ تَنْجَحْ (Sukun ـْ)",
+              "feminineMeaning": "keduanya bertanda sukun"
+            },
+            {
+              "label": "Af'al Khamsah",
+              "masculine": "تَتَعَاوَنُونَ · تَسْعَدُونَ",
+              "masculineMeaning": "diakhiri ـُونَ / ـَانِ / ـِينَ",
+              "feminine": "مَتَى تَتَعَاوَنُوا تَسْعَدُوا (Buang ن)",
+              "feminineMeaning": "buang ن + Alif Fariqah (وا)"
+            },
+            {
+              "label": "Mu'tall Akhir",
+              "masculine": "يَتَّقِي · يَبْقَى · يَدْعُو",
+              "masculineMeaning": "diakhiri ي / ى / و",
+              "feminine": "مَنْ يَتَّقِ اللهَ يَنْجُ (Buang 'Illat)",
+              "feminineMeaning": "يَتَّقِي → يَتَّقِ · يَنْجُو → يَنْجُ"
+            },
+            {
+              "label": "Ajwaf (Tengah 'Illat)",
+              "masculine": "يَزْدَادُ · يَقُولُ",
+              "masculineMeaning": "huruf mad sebelum akhir",
+              "feminine": "تَزْدَدْ · تَقُلْ (Sukun + Buang Mad)",
+              "feminineMeaning": "cegah bertemunya 2 sukun!"
+            }
+          ],
+          "keyTakeaway": "Kunci baca teks gundul B2: melihat إِنْ / مَنْ / مَا / مَتَى di awal kalimat langsung memberi sinyal bahwa DUA fi'il berikutnya berstatus MAJZUM!"
+        }
+      ]
+    },
+    {
+      "id": "u38-n4",
+      "unitId": "u38",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Harakat Akhir · Syarth Jazim",
+      "arabicTitle": "تَدْرِيبَاتُ جَزْمِ فِعْلِ الشَّرْطِ وَجَوَابِهِ",
+      "maharahLabel": "Pola Kaidah · Harakat",
+      "shortDescription": "Pilih harakat sukun/jazm yang tepat pada Fi'il Syarth & Jawab Syarth lewat Harakat Selector.",
+      "xpReward": 35,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "harakat-selector",
+          "id": "u38-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 1/4 · Fi'il Syarth",
+          "prompt": "Pilih harakat akhir yang TEPAT untuk Fi'il Syarth «تجتهد» setelah «إِنْ»:",
+          "sentenceBefore": "إِنْ",
+          "targetWordBare": "تَجْتَهِد",
+          "sentenceAfter": "فِي تَرْبِيَةِ أَبْنَائِكَ تَحْصُدْ خَيْرًا",
+          "targetTranslation": "Jika engkau bersungguh-sungguh mendidik anak-anakmu, niscaya engkau menuai kebaikan.",
+          "audioText": "إِنْ تَجْتَهِدْ فِي تَرْبِيَةِ أَبْنَائِكَ تَحْصُدْ خَيْرًا",
+          "options": [
+            { "id": "a", "label": "Sukun (ـْ) · Fi'il Syarth Majzum", "markSymbol": "ـْ", "resultingWord": "تَجْتَهِدْ" },
+            { "id": "b", "label": "Dhammah (ـُ) · Marfu'", "markSymbol": "ـُ", "resultingWord": "تَجْتَهِدُ" },
+            { "id": "c", "label": "Fathah (ـَ) · Manshub", "markSymbol": "ـَ", "resultingWord": "تَجْتَهِدَ" },
+            { "id": "d", "label": "Kasrah (ـِ) · Majrur", "markSymbol": "ـِ", "resultingWord": "تَجْتَهِدِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "إِنْ adalah adat syarth jazimah, sehingga Fi'il Syarth-nya wajib MAJZUM dengan sukun → تَجْتَهِدْ!"
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u38-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 2/4 · Jawab Syarth",
+          "prompt": "Pilih harakat akhir yang TEPAT untuk Jawab Syarth «يحصد» pada kalimat berikut:",
+          "sentenceBefore": "مَنْ يَزْرَعْ مَحَبَّةً وَقُدْوَةً فِي أُسْرَتِهِ",
+          "targetWordBare": "يَحْصُد",
+          "sentenceAfter": "ثَمَرَةً طَيِّبَةً",
+          "targetTranslation": "Barang siapa menanam cinta dan keteladanan di keluarganya, ia akan menuai buah yang baik.",
+          "audioText": "مَنْ يَزْرَعْ مَحَبَّةً وَقُدْوَةً فِي أُسْرَتِهِ يَحْصُدْ ثَمَرَةً طَيِّبَةً",
+          "options": [
+            { "id": "a", "label": "Sukun (ـْ) · Jawab Syarth Majzum", "markSymbol": "ـْ", "resultingWord": "يَحْصُدْ" },
+            { "id": "b", "label": "Dhammah (ـُ) · Marfu'", "markSymbol": "ـُ", "resultingWord": "يَحْصُدُ" },
+            { "id": "c", "label": "Fathah (ـَ) · Manshub", "markSymbol": "ـَ", "resultingWord": "يَحْصُدَ" },
+            { "id": "d", "label": "Buang Huruf 'Illat", "markSymbol": "حَذْف", "resultingWord": "يَحْصُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Jawab Syarth (يَحْصُدْ) juga wajib MAJZUM oleh مَنْ dengan tanda sukun (ـْ)!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u38-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4 · Jazm Af'al Khamsah",
+          "prompt": "Pilih kalimat syarat jamak yang tanda jazm kedua fi'il-nya 100% BENAR:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "مَتَى تَتَعَاوَنُوا فِي تَرْبِيَةِ الْأَبْنَاءِ تَسْعَدُوا وَتَنْجَحُوا" },
+            { "id": "b", "label": "Opsi B", "arabic": "مَتَى تَتَعَاوَنُونَ فِي تَرْبِيَةِ الْأَبْنَاءِ تَسْعَدُونَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "مَتَى تَتَعَاوَنُوا فِي تَرْبِيَةِ الْأَبْنَاءِ تَسْعَدُونَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "مَتَى تَتَعَاوَنُو فِي تَرْبِيَةِ الْأَبْنَاءِ تَسْعَدُو" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kedua fi'il Af'al Khamsah majzum dengan membuang ن + Alif Fariqah (تَتَعَاوَنُوا / تَسْعَدُوا)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u38-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat syarat dengan مَا berikut:",
+          "sourceSentence": "Apa pun kebaikan yang engkau ajarkan kepada anakmu, engkau akan mendapati buahnya.",
+          "audioText": "مَا تُعَلِّمْ وَلَدَكَ مِنْ خَيْرٍ تَجِدْ ثَمَرَتَهُ",
+          "correctTokens": ["مَا", "تُعَلِّمْ", "وَلَدَكَ", "مِنْ", "خَيْرٍ", "تَجِدْ", "ثَمَرَتَهُ"],
+          "distractorTokens": ["تُعَلِّمُ", "تَجِدُ"],
+          "grammarNote": "مَا تُعَلِّمْ (sukun) ... تَجِدْ (sukun)."
+        }
+      ]
+    },
+    {
+      "id": "u38-n5",
+      "unitId": "u38",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · 4 Kalimat Bersyarat Tarbiyah",
+      "arabicTitle": "الْكِتَابَةُ: جُمَلٌ شَرْطِيَّةٌ عَنْ تَرْبِيَةِ الْأُسْرَةِ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis 4 kalimat bersyarat (إِنْ، مَنْ، مَا، مَتَى) tentang pendidikan keluarga via TabirEditor.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u38-n5-s1",
+          "badge": "Kitabah B1 · Paragraf Uslub Syarth (Unit 38)",
+          "level": "B1",
+          "prompt": "Tulislah 4 kalimat bersyarat (Uslub asy-Syarth Jazim) tentang peran keluarga dan pendidikan anak dengan menerapkan minimal 2 adawat syarth berbeda (إِنْ، مَنْ، مَا، مَتَى)!",
+          "topicArabic": "أَثَرُ التَّرْبِيَةِ الصَّالِحَةِ فِي الْأُسْرَةِ",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (≥18 kata Arab) tentang pola asuh & pendidikan anak.",
+            "Gunakan minimal 2 adawat syarth jazimah (إِنْ، مَنْ، مَا، atau مَتَى) lengkap dengan Fi'il Syarth & Jawab Syarth.",
+            "Sertakan kosakata pendidikan keluarga (الْأُسْرَة، التَّرْبِيَة، الْقُدْوَة، الْأَبْنَاء، الْحِوَار)."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "syarth-in-man",
+              "label": "Adat Syarth «إِنْ» atau «مَنْ» (إِنْ تَجْتَهِدْ / مَنْ يَزْرَعْ)",
+              "description": "Gunakan minimal 1 kalimat syarat dengan إِنْ atau مَنْ",
+              "patterns": ["ان تجتهد", "ان تستمع", "ان تصبر", "ان تتعاون", "من يزرع", "من يرب", "من يحترم", "من يجتهد"]
+            },
+            {
+              "id": "syarth-ma-mata",
+              "label": "Adat Syarth «مَتَى» atau «مَا» (مَتَى تَتَعَاوَنُوا / مَا تُقَدِّمْ)",
+              "description": "Gunakan minimal 1 kalimat syarat dengan مَتَى atau مَا",
+              "patterns": ["متى تجلس", "متى يتعاون", "متى تتعاون", "متى يحرص", "ما تقدم", "ما تقرا", "ما تعلم", "ما تغرس"]
+            },
+            {
+              "id": "vocab-tarbiyah",
+              "label": "Kosakata Tarbiyah (الْأُسْرَة / التَّرْبِيَة / الْقُدْوَة / الْأَبْنَاء / الْحِوَار)",
+              "description": "Sertakan kosakata inti pendidikan keluarga",
+              "patterns": ["الاسرة", "التربية", "القدوة", "الابناء", "اطفال", "الحوار", "الوالدان"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "إِنْ تَسْتَمِعْ إِلَى أَبْنَائِكَ بِحِوَارٍ هَادِئٍ تَكْسِبْ ثِقَتَهُمْ", "meaning": "jika engkau mendengar anakmu dengan dialog tenang, raih kepercayaan mereka" },
+            { "arabic": "مَنْ يَزْرَعِ الْقُدْوَةَ الْحَسَنَةَ يَحْصُدْ جِيلًا صَالِحًا", "meaning": "siapa menanam keteladanan baik, menuai generasi shalih" },
+            { "arabic": "مَا تُعَلِّمْ أَطْفَالَكَ مِنَ الْأَخْلَاقِ تَجِدْ ثَمَرَتَهُ", "meaning": "apa pun akhlak yang kau ajarkan pada anakmu, kau dapati buahnya" },
+            { "arabic": "مَتَى يَتَعَاوَنِ الْوَالِدَانِ فِي التَّرْبِيَةِ تَسْعَدِ الْأُسْرَةُ", "meaning": "kapan pun orang tua bekerja sama mendidik, keluarga berbahagia" }
+          ],
+          "targetKeywords": ["ان", "من", "متى", "ما", "الاسرة", "التربية", "القدوة", "الابناء"],
+          "sampleReference": "الْأُسْرَةُ هِيَ الْمَدْرَسَةُ الْأُولَى لِغَرْسِ الْقِيَمِ وَالْأَخْلَاقِ. مَنْ يَزْرَعِ الْقُدْوَةَ الْحَسَنَةَ فِي بَيْتِهِ يَحْصُدْ جِيلًا صَالِحًا وَنَافِعًا. وَإِنْ تَسْتَمِعْ إِلَى أَطْفَالِكَ بِحِوَارٍ هَادِئٍ تَكْسِبْ ثِقَتَهُمْ وَاحْتِرَامَهُمْ. كَمَا أَنَّ مَا تُقَدِّمْ لِلْأَبْنَاءِ مِنْ تَرْبِيَةٍ تَجِدْ ثَمَرَتَهُ، وَمَتَى يَتَعَاوَنِ الْوَالِدَانِ تَسْعَدِ الْأُسْرَةُ كُلُّهَا.",
+          "grammarNote": "Mumtaz! Keempat kalimat syarat Anda menerapkan Fi'il Syarth dan Jawab Syarth majzum dengan sangat presisi."
+        }
+      ]
+    },
+    {
+      "id": "u38-n6",
+      "unitId": "u38",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Artikel Pendidikan Keluarga (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: الْبَيْتُ السَّعِيدُ وَبِنَاءُ الْجِيلِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca artikel pendidikan keluarga berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu latih kalimat syarat & akibat.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u38-n6-s1",
+          "title": "Rumah Bahagia dan Pembentukan Generasi",
+          "arabicTitle": "البيتُ السعيدُ وبناءُ الجيلِ الصالحِ",
+          "posterImage": "/images/unit38-tarbiyah.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Temukan setiap pasangan Fi'il Syarth & Jawab Syarth majzum setelah إنْ / منْ / متى dalam artikel ini!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u38p1",
+              "speaker": "Artikel Tarbiyah · Paragraf 1",
+              "fullArabic": "تُعَدُّ الْأُسْرَةُ الْمَدْرَسَةَ الْأُولَى الَّتِي يَتَعَلَّمُ فِيهَا الطِّفْلُ الصِّدْقَ وَالْأَمَانَةَ وَاحْتِرَامَ الْكَبِيرِ.",
+              "textPartial": "تُعدُّ الأسرةُ المدرسةَ الأولى التي يتعلمُ فيها الطفلُ الصدقَ والأمانةَ واحترامَ الكبيرِ.",
+              "textFull": "تُعَدُّ الْأُسْرَةُ الْمَدْرَسَةَ الْأُولَى الَّتِي يَتَعَلَّمُ فِيهَا الطِّفْلُ الصِّدْقَ وَالْأَمَانَةَ وَاحْتِرَامَ الْكَبِيرِ.",
+              "fullIndonesian": "Keluarga dianggap sebagai sekolah pertama tempat anak belajar kejujuran, amanah, dan menghormati orang yang lebih tua.",
+              "words": [
+                { "arabic": "تُعدُّ", "arabicFull": "تُعَدُّ", "transliteration": "tu'addu", "meaning": "dianggap / terhitung", "grammarTag": "Mudhari' Majhul", "root": "ع-د-د", "wazan": "يُفْعَلُ", "pos": "Fi'il Mudhari' Majhul" },
+                { "arabic": "المدرسةَ الأولى", "arabicFull": "الْمَدْرَسَةَ الْأُولَى", "transliteration": "al-madrasatal-ūlā", "meaning": "sekolah pertama", "grammarTag": "Maf'ul + Na'at", "root": "د-ر-س", "wazan": "مَفْعَلَةٌ", "pos": "Isim Makan" },
+                { "arabic": "احترامَ", "arabicFull": "احْتِرَامَ", "transliteration": "iḥtirāma", "meaning": "penghormatan", "grammarTag": "Mashdar Mazid", "root": "ح-ر-م", "wazan": "اِفْتِعَالٌ", "pos": "Mashdar" }
+              ]
+            },
+            {
+              "id": "u38p2",
+              "speaker": "Artikel Tarbiyah · Paragraf 2",
+              "fullArabic": "فَمَنْ يَغْرِسِ الرَّحْمَةَ وَالْحِوَارَ فِي نُفُوسِ أَبْنَائِهِ، يَجْنِ ثِمَارَ الْبِرِّ وَالتَّفَوُّقِ فِي كِبَرِهِ.",
+              "textPartial": "فمن يغرسِ الرحمةَ والحوارَ في نفوسِ أبنائِه، يجنِ ثمارَ البرِّ والتفوقِ في كبرِه.",
+              "textFull": "فَمَنْ يَغْرِسِ الرَّحْمَةَ وَالْحِوَارَ فِي نُفُوسِ أَبْنَائِهِ، يَجْنِ ثِمَارَ الْبِرِّ وَالتَّفَوُّقِ فِي كِبَرِهِ.",
+              "fullIndonesian": "Maka barang siapa menanam kasih sayang dan dialog ke dalam jiwa anak-anaknya, ia akan memetik buah bakti dan prestasi di masa tuanya.",
+              "words": [
+                { "arabic": "يغرسِ", "arabicFull": "يَغْرِسِ", "transliteration": "yaghrisi", "meaning": "menanam (nilai)", "grammarTag": "Fi'il Syarth Majzum", "root": "غ-ر-س", "wazan": "يَفْعِلْ", "pos": "Fi'il Mudhari' Majzum" },
+                { "arabic": "يجنِ", "arabicFull": "يَجْنِ", "transliteration": "yajni", "meaning": "memetik (buah)", "grammarTag": "Jawab Syarth (Buang ي)", "root": "ج-ن-ي", "wazan": "يَفْعِ", "pos": "Fi'il Mudhari' Majzum" },
+                { "arabic": "البرِّ", "arabicFull": "الْبِرِّ", "transliteration": "al-birri", "meaning": "bakti / kebaikan", "grammarTag": "Mudhaf Ilaih", "root": "ب-ر-ر", "wazan": "فِعْلٌ", "pos": "Mashdar" }
+              ]
+            },
+            {
+              "id": "u38p3",
+              "speaker": "Artikel Tarbiyah · Paragraf 3",
+              "fullArabic": "وَإِنْ يَجْعَلِ الْوَالِدَانِ لِلْقِرَاءَةِ وَقْتًا يَوْمِيًّا، يَنْشَأِ الْأَطْفَالُ مُحِبِّينَ لِلْعِلْمِ وَالْمَعْرِفَةِ.",
+              "textPartial": "وإن يجعلِ الوالدانِ للقراءةِ وقتًا يوميًا، ينشأِ الأطفالُ محبينَ للعلمِ والمعرفةِ.",
+              "textFull": "وَإِنْ يَجْعَلِ الْوَالِدَانِ لِلْقِرَاءَةِ وَقْتًا يَوْمِيًّا، يَنْشَأِ الْأَطْفَالُ مُحِبِّينَ لِلْعِلْمِ وَالْمَعْرِفَةِ.",
+              "fullIndonesian": "Dan jika kedua orang tua meluangkan waktu membaca harian, anak-anak akan tumbuh mencintai ilmu dan pengetahuan.",
+              "words": [
+                { "arabic": "يجعلِ", "arabicFull": "يَجْعَلِ", "transliteration": "yaj'ali", "meaning": "menjadikan / meluangkan", "grammarTag": "Fi'il Syarth Majzum", "root": "ج-ع-ل", "wazan": "يَفْعَلْ", "pos": "Fi'il Mudhari' Majzum" },
+                { "arabic": "ينشأِ", "arabicFull": "يَنْشَأِ", "transliteration": "yansya'i", "meaning": "tumbuh berkembang", "grammarTag": "Jawab Syarth Majzum", "root": "ن-ش-أ", "wazan": "يَفْعَلْ", "pos": "Fi'il Mudhari' Majzum" },
+                { "arabic": "محبينَ", "arabicFull": "مُحِبِّينَ", "transliteration": "muḥibbīna", "meaning": "dalam keadaan mencintai", "grammarTag": "Al-Hal Jamak", "root": "ح-ب-ب", "wazan": "مُفْعِلِينَ", "pos": "Isim Fa'il (Hal)" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Mengapa kata «يَجْنِ» di paragraf kedua ditulis tanpa huruf «ي» di akhirnya (asalnya يَجْنِي)?",
+            "options": [
+              { "id": "a", "label": "Karena menjadi Jawab Syarth majzum setelah «مَنْ», dan tanda jazm fi'il mu'tall akhir adalah membuang huruf 'illat" },
+              { "id": "b", "label": "Karena merupakan Fi'il Madhi majhul" },
+              { "id": "c", "label": "Karena merupakan isim Mamnu' minash-Sharf" },
+              { "id": "d", "label": "Karena didahului oleh huruf jarr" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "يَجْنِي → يَجْنِ (buang huruf 'illat ي saat majzum sebagai Jawab Syarth)!"
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u38-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Sampaikan kalimat syarat keteladanan berikut:",
+          "arabicPhrase": "مَنْ يَزْرَعِ الْقُدْوَةَ الْحَسَنَةَ يَحْصُدْ جِيلًا صَالِحًا",
+          "transliteration": "Man yazra'il-qudwatal-ḥasanata yaḥṣud jīlan ṣāliḥan",
+          "indonesianMeaning": "Barang siapa menanam keteladanan baik, ia akan menuai generasi yang shalih",
+          "acceptableNormalized": ["من يزرع القدوة الحسنة", "يحصد جيلا صالحا", "القدوة الحسنة"],
+          "grammarNote": "Perhatikan berhenti ringan pada sukun يَحْصُدْ saat melafalkan Jawab Syarth."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u38-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ucapkan kalimat syarat kerja sama keluarga berikut:",
+          "arabicPhrase": "إِنْ تَسْتَمِعْ إِلَى أَطْفَالِكَ بِحِوَارٍ هَادِئٍ تَكْسِبْ ثِقَتَهُمْ",
+          "transliteration": "In tastami' ilā aṭfālika biḥiwārin hādi'in taksib tsiqatahum",
+          "indonesianMeaning": "Jika engkau mendengarkan anak-anakmu dengan dialog tenang, engkau meraih kepercayaan mereka",
+          "acceptableNormalized": ["ان تستمع الى اطفالك", "تكسب ثقتهم", "بحوار هادئ"],
+          "grammarNote": "إِنْ تَسْتَمِعْ ... تَكْسِبْ — artikulasi sukun yang mantap pada kedua fi'il!"
+        }
+      ]
+    },
+    {
+      "id": "u38-n7",
+      "unitId": "u38",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 38 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٨",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 38 termasuk Pemilih Harakat Akhir jazm tanpa hint. Skor ≥80% membuka Unit 39 (Kedudukan Bahasa Arab).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u38-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio pendidikan keluarga tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "مَتَى تَتَعَاوَنُوا فِي تَرْبِيَةِ الْأَبْنَاءِ تَسْعَدِ الْأُسْرَةُ وَتَقْوَ الرَّوَابِطُ بَيْنَكُمْ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Kapan pun kalian bekerja sama dalam mendidik anak-anak, keluarga menjadi bahagia dan ikatan di antara kalian makin kuat" },
+            { "id": "b", "label": "Pedagang yang amanah menunaikan zakat hartanya setiap akhir tahun" },
+            { "id": "c", "label": "Para relawan membagikan bantuan pangan sebelum waktu Zuhur" },
+            { "id": "d", "label": "Siswa yang cerdas mengatur waktunya antara ibadah dan belajar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَتَى تَتَعَاوَنُوا (buang ن) → تَسْعَدْ (sukun) وَتَقْوَ (buang ى dari تَقْوَى)."
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u38-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Pemilih Harakat Akhir (Tanpa Hint)",
+          "prompt": "Pilih tanda jazm yang 100% BENAR untuk Jawab Syarth «ينجح» pada kalimat berikut:",
+          "sentenceBefore": "إِنْ تَصْبِرْ وَتَجْتَهِدْ فِي طَلَبِ الْعِلْمِ",
+          "targetWordBare": "تَنْجَح",
+          "sentenceAfter": "فِي حَيَاتِكَ",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Sukun (ـْ)", "markSymbol": "ـْ", "resultingWord": "تَنْجَحْ" },
+            { "id": "b", "label": "Dhammah (ـُ)", "markSymbol": "ـُ", "resultingWord": "تَنْجَحُ" },
+            { "id": "c", "label": "Fathah (ـَ)", "markSymbol": "ـَ", "resultingWord": "تَنْجَحَ" },
+            { "id": "d", "label": "Kasrah (ـِ)", "markSymbol": "ـِ", "resultingWord": "تَنْجَحِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَنْجَحْ adalah Jawab Syarth majzum dengan sukun setelah إِنْ!"
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u38-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Syarth",
+          "prompt": "Dengarkan audio lalu ketik kalimat bersyarat berikut tanpa petunjuk:",
+          "audioText": "مَنْ يَزْرَعْ خَيْرًا يَحْصُدْ خَيْرًا",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "مَنْ يَزْرَعْ خَيْرًا يَحْصُدْ خَيْرًا",
+          "acceptableAnswers": ["من يزرع خيرا يحصد خيرا", "مَنْ يَزْرَعْ خَيْرًا يَحْصُدْ خَيْرًا"],
+          "grammarNote": "مَنْ يَزْرَعْ ... يَحْصُدْ (2 fi'il majzum dengan sukun)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u38-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat syarat berikut:",
+          "arabicPhrase": "مَا تُقَدِّمْ لِأَبْنَائِكَ مِنْ خَيْرٍ تَجِدْ ثَمَرَتَهُ",
+          "transliteration": "Mā tuqaddim li'abnā'ika min khairin tajid tsamaratahu",
+          "indonesianMeaning": "Apa pun kebaikan yang engkau berikan kepada anak-anakmu, engkau akan mendapati buahnya",
+          "hideHints": true,
+          "acceptableNormalized": ["ما تقدم لابنائك من خير", "تجد ثمرته", "ما تقدم لابنائك"],
+          "grammarNote": "Mumtaz! Unit 38 tuntas dan Unit 39 (Kedudukan Bahasa Arab) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "cp06",
+  "checkpointNumber": 6,
+  "title": "Checkpoint 6 · Ujian Kenaikan ke Section 4 (Level B2)",
+  "arabicTitle": "الِاخْتِبَارُ النِّهَائِيُّ لِلْمُسْتَوَى الثَّالِثِ (B1)",
+  "subtitle": "12 soal komprehensif lintas Unit 29–42 mencakup 4 maharah (termasuk Harakat Selector i'rab, imla' audio, dan esai pendek 5–6 kalimat via TabirEditor) tanpa hint dan tanpa bantuan harakat penuh. Skor ≥80% menganugerahkan lencana Menengah B1 & membuka Section 4 (Level B2).",
+  "unitsCovered": "Unit 29 – Unit 42 (Seluruh Section 3 · Level B1)",
+  "passThresholdPercent": 80,
+  "xpReward": 250,
+  "badgeId": "menengah-b1",
+  "badgeTitle": "Menengah B1",
+  "badgeArabic": "إِتْقَانُ الْمُسْتَوَى الثَّالِثِ (B1)",
+  "unlocksSectionId": 4,
+  "isSectionGraduation": true,
+  "graduationLevel": "B1",
+  "estimatedVocabMastered": 1500,
+  "estimatedVocabLabel": "~1.500",
+  "steps": [
+    {
+      "kind": "multiple_choice",
+      "id": "cp06-s1",
+      "maharah": "istima",
+      "badge": "Soal 1/12 · Istima' (Unit 29–31)",
+      "prompt": "Dengarkan audio laporan ilmiah kampus berikut tanpa teks lalu pilih pemahaman yang paling tepat:",
+      "audioText": "أُقِيمَتِ النَّدْوَةُ التَّعْلِيمِيَّةُ فِي الْجَامِعَةِ، وَاسْتَخْدَمَ الطُّلَّابُ التِّقْنِيَّةَ الْحَدِيثَةَ لِاكْتِشَافِ الْمَعَارِفِ",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Seminar pendidikan telah diselenggarakan di universitas, dan para mahasiswa memanfaatkan teknologi modern untuk menemukan pengetahuan" },
+        { "id": "b", "label": "Pertandingan sepak bola di stadion kota ditunda karena hujan lebat sepanjang hari" },
+        { "id": "c", "label": "Toko buku lama di dekat masjid ditutup sementara untuk renovasi atap" },
+        { "id": "d", "label": "Keluarga besar berangkat berwisata ke pegunungan dengan kereta malam" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "أُقِيمَتِ النَّدْوَةُ (Pasif Majhul + Na'ibul Fa'il) + اِسْتَخْدَمَ (wazan اِسْتَفْعَلَ) + اِكْتِشَاف (mashdar اِفْتَعَلَ)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp06-s2",
+      "maharah": "istima",
+      "badge": "Soal 2/12 · Istima' (Unit 36 & 39)",
+      "prompt": "Dengarkan audio nasihat sosial berikut tanpa teks lalu pilih terjemahan yang benar:",
+      "audioText": "يَا طَالِبَ الْعِلْمِ، أَعَدَّ الْخَلِيفَةُ عُمَرُ مَشَارِيعَ خَيْرِيَّةً كَثِيرَةً، وَمَا تَخَلَّفَ أَحَدٌ عَنِ التَّطَوُّعِ إِلَّا الْكَسُولَ",
+      "showAudioControls": true,
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Wahai penuntut ilmu, Khalifah Umar menyiapkan banyak proyek kebaikan, dan tidak ada seorang pun yang mundur dari kerja sukarela kecuali pemalas" },
+        { "id": "b", "label": "Wahai saudaraku, seluruh pedagang di pasar menurunkan harga kurma menjelang hari raya" },
+        { "id": "c", "label": "Wahai para petani, musim panas tahun ini lebih kering daripada musim sebelumnya" },
+        { "id": "d", "label": "Wahai para dokter, semua pasien di rumah sakit telah diperiksa sejak pagi" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "يَا طَالِبَ الْعِلْمِ (Munada Mudhaf manshub) + الْخَلِيفَةُ عُمَرُ (Badal Muthabiq) + مَا تَخَلَّفَ أَحَدٌ إِلَّا الْكَسُولَ (Istitsna' Tamm Manfi)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp06-s3",
+      "maharah": "qiraah",
+      "badge": "Soal 3/12 · Manshubat B1 (Unit 32–33)",
+      "prompt": "Pilih kalimat narasi sejarah dengan i'rab Maf'ul Muthlaq, Maf'ul li-Ajlih, Al-Hal, dan At-Tamyiz yang 100% BENAR:",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "أَسْهَمَ الْعُلَمَاءُ إِسْهَامًا عَظِيمًا ابْتِغَاءَ الْمَرْضَاةِ، وَعَمِلُوا مُخْلِصِينَ فَازْدَادَتِ الْحَضَارَةُ نُورًا" },
+        { "id": "b", "label": "Opsi B", "arabic": "أَسْهَمَ الْعُلَمَاءُ إِسْهَامٌ عَظِيمٌ ابْتِغَاءُ الْمَرْضَاةِ، وَعَمِلُوا مُخْلِصُونَ فَازْدَادَتِ الْحَضَارَةُ نُورٌ" },
+        { "id": "c", "label": "Opsi C", "arabic": "زُرْنَا الْقَلْعَةَ زِيَارَةٌ طَوِيلَةٌ رَغْبَةٌ فِي الْعِلْمِ، وَدَخَلْنَا مُتَحَمِّسُونَ" },
+        { "id": "d", "label": "Opsi D", "arabic": "قَرَأَ الطَّالِبُ قِرَاءَةٌ جَيِّدَةٌ وَامْتَلَأَتِ الْمَكْتَبَةُ كُتُبٌ قَيِّمَةٌ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "إِسْهَامًا (Maf'ul Muthlaq), ابْتِغَاءَ (Maf'ul li-Ajlih), مُخْلِصِينَ (Al-Hal manshub ـِينَ), dan نُورًا (At-Tamyiz manshub)."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp06-s4",
+      "maharah": "qiraah",
+      "badge": "Soal 4/12 · Musytaq, Taukid, Badal & Nida' (Unit 34–36)",
+      "prompt": "Manakah kalimat yang tepat seluruh kaidah Munada Mudhaf, Badal, Taukid Ma'nawi, dan Isim Maf'ul Mazid-nya?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Opsi A", "arabic": "يَا طَالِبَ الْعِلْمِ، حَضَرَ الْعَالِمُ أَحْمَدُ نَفْسُهُ فَقَدَّمَ بَحْثًا مُعْتَمَدًا" },
+        { "id": "b", "label": "Opsi B", "arabic": "يَا طَالِبُ الْعِلْمِ، حَضَرَ الْعَالِمُ أَحْمَدٍ نَفْسَهُ فَقَدَّمَ بَحْثًا مُعْتَمِدًا" },
+        { "id": "c", "label": "Opsi C", "arabic": "يَا مُعَلِّمِينَ الْمَدْرَسَةِ، أُعْجِبْتُ بِالْكِتَابِ كُلُّهُ وَالْمُؤَلَّفُ حَاضِرٌ" },
+        { "id": "d", "label": "Opsi D", "arabic": "يَا مُسْلِمًا، احْتَرِمْ أُسْتَاذَكَ نَفْسُهُ فِي كُلِّ حَالٍ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "يَا طَالِبَ الْعِلْمِ (Munada Mudhaf fathah) + أَحْمَدُ (Badal marfu') + نَفْسُهُ (Taukid marfu') + مُعْتَمَدًا (Isim Maf'ul mazid)."
+    },
+    {
+      "kind": "harakat-selector",
+      "id": "cp06-s5",
+      "maharah": "kaidah",
+      "badge": "Soal 5/12 · Harakat Selector · Mamnu' minash-Sharf (Unit 37)",
+      "prompt": "Tentukan harakat akhir yang tepat untuk kata target (tanpa hint) dalam kalimat muamalah berikut:",
+      "sentenceBefore": "يَسْتَثْمِرُ التَّاجِرُ مَالَهُ فِي",
+      "targetWordBare": "مَصَارِف",
+      "sentenceAfter": "إِسْلَامِيَّةٍ حَلَالٍ.",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Fathah (ـَ)", "markSymbol": "ـَ", "resultingWord": "مَصَارِفَ" },
+        { "id": "b", "label": "Kasratain (ـٍ)", "markSymbol": "ـٍ", "resultingWord": "مَصَارِفٍ" },
+        { "id": "c", "label": "Dhammah (ـُ)", "markSymbol": "ـُ", "resultingWord": "مَصَارِفُ" },
+        { "id": "d", "label": "Sukun (ـْ)", "markSymbol": "ـْ", "resultingWord": "مَصَارِفْ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "مَصَارِفَ (Shighah Muntahal Jumu' مَفَاعِل) adalah Al-Mamnu' minash-Sharf nakirah tanpa ال/idhofah → majrur setelah فِي dengan Fathah tanpa tanwin."
+    },
+    {
+      "kind": "harakat-selector",
+      "id": "cp06-s6",
+      "maharah": "kaidah",
+      "badge": "Soal 6/12 · Harakat Selector · Uslub asy-Syarth Jazim (Unit 38)",
+      "prompt": "Pilih tanda i'rab akhir yang tepat untuk Jawab Syarth berikut (tanpa hint):",
+      "sentenceBefore": "مَنْ يَزْرَعِ الصِّدْقَ فِي أُسْرَتِهِ",
+      "targetWordBare": "يَحْصُد",
+      "sentenceAfter": "جِيلًا صَالِحًا.",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Sukun (ـْ)", "markSymbol": "ـْ", "resultingWord": "يَحْصُدْ" },
+        { "id": "b", "label": "Dhammah (ـُ)", "markSymbol": "ـُ", "resultingWord": "يَحْصُدُ" },
+        { "id": "c", "label": "Fathah (ـَ)", "markSymbol": "ـَ", "resultingWord": "يَحْصُدَ" },
+        { "id": "d", "label": "Kasrah (ـِ)", "markSymbol": "ـِ", "resultingWord": "يَحْصُدِ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "مَنْ (adat syarth jazimah) menjazmkan dua fi'il: Fi'il Syarth يَزْرَعْ (berkasrah bertemu ال) dan Jawab Syarth يَحْصُدْ (Sukun)."
+    },
+    {
+      "kind": "harakat-selector",
+      "id": "cp06-s7",
+      "maharah": "kaidah",
+      "badge": "Soal 7/12 · Harakat Selector · Fi'il Mu'tall Naqish (Unit 40)",
+      "prompt": "Pilih bentuk akhir yang tepat untuk Fi'il Mu'tall Naqish setelah لَمْ berikut (tanpa hint):",
+      "sentenceBefore": "الْعَالِمُ الرَّبَّانِيُّ لَمْ",
+      "targetWordBare": "يَدْعُو",
+      "sentenceAfter": "إِلَّا إِلَى الْحَقِّ وَالْخَيْرِ.",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Buang Huruf 'Illat", "markSymbol": "حَذْف", "resultingWord": "يَدْعُ" },
+        { "id": "b", "label": "Tetap Wawu (و)", "markSymbol": "ـُو", "resultingWord": "يَدْعُو" },
+        { "id": "c", "label": "Fathah (ـَ)", "markSymbol": "ـَ", "resultingWord": "يَدْعُوَ" },
+        { "id": "d", "label": "Buang + Kasrah", "markSymbol": "ـِ", "resultingWord": "يَدْعِ" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "يَدْعُو (Naqish berakhiran و) bila dijazmkan لَمْ tanda jazmnya adalah membuang huruf 'illat و dengan dhammah tetap di atas ع → لَمْ يَدْعُ."
+    },
+    {
+      "kind": "multiple_choice",
+      "id": "cp06-s8",
+      "maharah": "qiraah",
+      "badge": "Soal 8/12 · I'rab al-Jumlah, Ta'ajjub & Madh (Unit 41–42)",
+      "prompt": "Manakah analisis kedudukan kalimat (I'rab al-Jumlah) dan kaidah Ta'ajjub/Madh yang 100% TEPAT?",
+      "hideHints": true,
+      "options": [
+        { "id": "a", "label": "Pada «رَأَيْتُ طَالِبًا يَتَدَبَّرُ الْقُرْآنَ» klausa يَتَدَبَّرُ = Na'at (setelah nakirah), sedangkan «مَا أَجْمَلَ الْعَرَبِيَّةَ!» & «نِعْمَ الْخُلُقُ الصِّدْقُ» tepat i'rab-nya" },
+        { "id": "b", "label": "Pada «رَأَيْتُ طَالِبًا يَتَدَبَّرُ الْقُرْآنَ» klausa يَتَدَبَّرُ = Hal, sedangkan pada «مَا أَجْمَلَ الْعَرَبِيَّةُ!» objeknya harus marfu'" },
+        { "id": "c", "label": "Setelah isim ma'rifah selalu Na'at, sedangkan setelah isim nakirah selalu Khabar" },
+        { "id": "d", "label": "Pada «نِعْمَ الْخُلُقَ الصِّدْقَ» baik fa'il maupun makhshush keduanya wajib manshub" }
+      ],
+      "correctOptionId": "a",
+      "grammarNote": "الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ (Na'at), وَبَعْدَ الْمَعَارِفِ أَحْوَالٌ (Hal); مَا أَجْمَلَ + objek manshub; نِعْمَ + Fa'il marfu' + Makhshush marfu'."
+    },
+    {
+      "kind": "typing-imla",
+      "id": "cp06-s9",
+      "maharah": "kitabah",
+      "badge": "Soal 9/12 · Kitabah Imla' Audio B1 (Unit 42)",
+      "prompt": "Dengarkan audio lalu ketik kalimat Ta'ajjub & Madh berikut dengan ejaan Arab yang tepat (tanpa petunjuk!):",
+      "audioText": "مَا أَجْمَلَ الْعِلْمَ وَنِعْمَ الصَّدِيقُ الْكِتَابُ",
+      "hideHints": true,
+      "strictSpelling": true,
+      "expectedArabic": "مَا أَجْمَلَ الْعِلْمَ وَنِعْمَ الصَّدِيقُ الْكِتَابُ",
+      "acceptableAnswers": [
+        "ما أجمل العلم ونعم الصديق الكتاب",
+        "مَا أَجْمَلَ الْعِلْمَ وَنِعْمَ الصَّدِيقُ الْكِتَابُ"
+      ],
+      "grammarNote": "مَا أَجْمَلَ الْعِلْمَ (Hamzah Qatha' أَجْمَلَ + objek manshub) + نِعْمَ الصَّدِيقُ الْكِتَابُ (Madh + Fa'il + Makhshush)."
+    },
+    {
+      "kind": "word_bank",
+      "id": "cp06-s10",
+      "maharah": "kitabah",
+      "badge": "Soal 10/12 · Susun Kalimat Istitsna' RTL (Unit 39)",
+      "prompt": "Susun kalimat Istitsna' Naqish Manfi berikut dari kanan ke kiri tanpa petunjuk:",
+      "sourceSentence": "Tidaklah bahasa Arab itu kecuali kunci untuk memahami Al-Qur'an dan khazanah ilmu.",
+      "hideHints": true,
+      "correctTokens": ["مَا", "اللُّغَةُ", "الْعَرَبِيَّةُ", "إِلَّا", "مِفْتَاحٌ", "لِفَهْمِ", "الْقُرْآنِ", "وَالتُّرَاثِ"],
+      "distractorTokens": ["مِفْتَاحًا", "غَيْرَ", "سِوَى"],
+      "grammarNote": "Istitsna' Naqish Manfi (مَا ... إِلَّا): hapus مَا dan إِلَّا → اللُّغَةُ الْعَرَبِيَّةُ مِفْتَاحٌ (Khabar marfu')."
+    },
+    {
+      "kind": "tabir_editor",
+      "id": "cp06-s11",
+      "badge": "Soal 11/12 · Kitabah Esai Kelulusan B1 (5–6 Kalimat)",
+      "level": "B1",
+      "prompt": "Tulislah esai pendek kelulusan Level B1 (5–6 kalimat berbahasa Arab Fusha) tentang keutamaan bahasa Arab, adab menuntut ilmu, atau kepedulian sosial dengan memadukan minimal 2–3 kaidah Section 3 (Syarth/Istitsna', Ta'ajjub/Madh/Nida', dan Fi'il Mazid/Manshubat)!",
+      "topicArabic": "مَقَالَةُ التَّخَرُّجِ مِنَ الْمُسْتَوَى الثَّالِثِ (B1)",
+      "guidelines": [
+        "Tulis minimal 5 kalimat utuh (≥22 kata Arab) berstruktur esai Fusha yang runtut.",
+        "Padukan Uslub Syarth (مَنْ / إِنْ) atau Istitsna' (إِلَّا / غَيْرُ) dengan Uslub Ta'ajjub/Madh (مَا أَجْمَلَ / نِعْمَ / بِئْسَ) dan Fi'il Mazid/Manshubat.",
+        "Klik «Koreksi Tulisan (AI)» dan raih skor kelayakan ≥70 sebelum menekan PERIKSA."
+      ],
+      "minWords": 22,
+      "minSentences": 5,
+      "grammarChecklist": [
+        {
+          "id": "cp06-syarth-istitsna",
+          "label": "Uslub Syarth atau Istitsna' (مَنْ / إِنْ / إِلَّا / غَيْرُ / سِوَى)",
+          "description": "Gunakan minimal 1 kalimat bersyarat (Unit 38) atau pengecualian (Unit 39)",
+          "patterns": ["من ", "إن ", "ان ", "إلا", "الا", "غير", "سوى"]
+        },
+        {
+          "id": "cp06-taajjub-madh-nida",
+          "label": "Uslub Ta'ajjub, Madh/Dzamm, atau Nida' (مَا أَجْمَلَ / مَا أَعْظَمَ / نِعْمَ / بِئْسَ / يَا)",
+          "description": "Gunakan minimal 1 ekspresi sastra/seruan B1 (Unit 36 & 42)",
+          "patterns": ["ما أجمل", "ما اجمل", "ما أعظم", "ما اعظم", "ما أروع", "ما اروع", "نعم ", "بئس", "يا "]
+        },
+        {
+          "id": "cp06-b1-vocab",
+          "label": "Kosakata Inti B1 (اللُّغَةُ الْعَرَبِيَّةُ / الْعِلْمُ / الْأَدَبُ / التَّطَوُّعُ / الصِّدْقُ / الْقُرْآنُ)",
+          "description": "Sertakan kosakata kunci lintas tema Section 3 (Unit 29–42)",
+          "patterns": ["العربية", "اللغة", "العلم", "الادب", "الأدب", "التطوع", "الصدق", "القرآن", "القران", "الأمانة", "الامانة"]
+        }
+      ],
+      "promptHints": [
+        { "arabic": "مَا أَجْمَلَ اللُّغَةَ الْعَرَبِيَّةَ وَمَا أَعْظَمَ أَثَرَهَا فِي فَهْمِ الْقُرْآنِ!", "meaning": "betapa indahnya bahasa Arab dan betapa agung pengaruhnya dalam memahami Al-Qur'an!" },
+        { "arabic": "مَنْ يَطْلُبِ الْعِلْمَ مُخْلِصًا يَجِدْ لَذَّةً فِي كُلِّ دَرْسٍ", "meaning": "siapa menuntut ilmu dengan ikhlas niscaya mendapati kenikmatan di setiap pelajaran" },
+        { "arabic": "وَمَا يَنَالُ الشَّرَفَ إِلَّا مَنْ جَمَعَ بَيْنَ الْعِلْمِ وَالْأَدَبِ", "meaning": "tidaklah meraih kemuliaan kecuali orang yang memadukan ilmu dan adab" },
+        { "arabic": "يَا طَالِبَ الْعِلْمِ، نِعْمَ الْعَمَلُ التَّطَوُّعُ لِخِدْمَةِ الْمُجْتَمَعِ وَبِئْسَ الصِّفَةُ الْكَسَلُ", "meaning": "wahai penuntut ilmu, sebaik-baik amal adalah kerja sukarela dan seburuk-buruk sifat adalah malas" }
+      ],
+      "targetKeywords": ["العربية", "العلم", "الادب", "الا", "من", "ما اجمل", "نعم", "التطوع", "القران", "الصدق"],
+      "sampleReference": "مَا أَجْمَلَ اللُّغَةَ الْعَرَبِيَّةَ وَمَا أَعْظَمَ أَثَرَهَا فِي فَهْمِ الْقُرْآنِ وَالتُّرَاثِ! مَنْ يَطْلُبِ الْعِلْمَ مُخْلِصًا يَصِلْ إِلَى النَّجَاحِ وَيَزْدَدْ فَهْمًا وَبَصِيرَةً. وَمَا يَنَالُ الْبَرَكَةَ فِي الدِّرَاسَةِ إِلَّا طَالِبٌ يَتَحَلَّى بِالصِّدْقِ وَالْأَدَبِ وَالْأَمَانَةِ. يَا طَالِبَ الْعِلْمِ، اسْتَثْمِرْ وَقْتَكَ كُلَّهُ فِي الْقِرَاءَةِ وَالْبَحْثِ وَالْعَمَلِ التَّطَوُّعِيِّ النَّافِعِ. فَنِعْمَ الصَّدِيقُ الْكِتَابُ الْمُفِيدُ، وَبِئْسَ الصِّفَةُ الْكَسَلُ وَإِضَاعَةُ الْأَوْقَاتِ.",
+      "grammarNote": "Mumtaz! Esai 5–6 kalimat Anda memadukan seluruh pilar tata bahasa dan gaya sastra Level B1 dengan sangat matang!"
+    },
+    {
+      "kind": "voice_shadowing",
+      "id": "cp06-s12",
+      "prompt": "Soal 12/12 · Kalam Penutup Kelulusan B1: Ucapkan kalimat tekad kenaikan menuju Level B2 (Teks Gundul) berikut dengan lantang:",
+      "arabicPhrase": "مَا أَجْمَلَ الْعِلْمَ وَالْأَدَبَ، فَمَنْ يَسْعَ فِي طَلَبِهِ مُخْلِصًا يَصِلْ إِلَى الْمُسْتَوَى الرَّابِعِ",
+      "transliteration": "Mā ajmalal-'ilma wal-adaba, faman yas'a fī ṭalabihi mukhliṣan yaṣil ilal-mustawar-rābi'i",
+      "indonesianMeaning": "Betapa indahnya ilmu dan adab; barang siapa berusaha menuntutnya dengan ikhlas, niscaya ia mencapai Level Keempat (B2)",
+      "hideHints": true,
+      "acceptableNormalized": ["ما أجمل العلم والأدب", "فمن يسع في طلبه", "المستوى الرابع", "يصل إلى المستوى"],
+      "grammarNote": "Mabruk! Anda menuntaskan 12 soal Checkpoint 6, meraih lencana Menengah B1, dan membuka akses ke Section 4 (Level B2)!"
+    }
+  ]
+}

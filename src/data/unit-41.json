@@ -1,0 +1,715 @@
+{
+  "unitId": "u41",
+  "unitNumber": 41,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "قَصَصٌ مِنَ الْقُرْآنِ",
+  "indonesianTitle": "Kisah-Kisah Al-Qur'an",
+  "guidebook": {
+    "unitId": "u41",
+    "arabicTitle": "قَصَصٌ مِنَ الْقُرْآنِ",
+    "indonesianTitle": "Panduan Unit 41 · Kisah-Kisah Al-Qur'an (Level B1)",
+    "overview": "Unit 41 mengajak Anda bertadabbur pada ibrah kisah para Nabi (Nabi Yusuf AS dan Nabi Musa AS) sambil menguasai salah satu puncak Nahwu tingkat menengah sebelum B2: I'rab al-Jumlah — mengenali bagaimana satu KLAUSA utuh dapat menempati jabatan Khabar, Na'at, atau Hal di dalam kalimat majemuk!",
+    "phrases": [
+      {
+        "arabic": "الصَّبْرُ الْجَمِيلُ يَفْتَحُ أَبْوَابَ الْفَرَجِ وَالنَّصْرِ",
+        "transliteration": "Aṣ-ṣabrul-jamīlu yaftaḥu abwābal-faraji wan-naṣri",
+        "indonesian": "Kesabaran yang indah membuka pintu-pintu kelapangan dan pertolongan",
+        "usage": "يَفْتَحُ أَبْوَابَ الْفَرَجِ = Jumlah Fi'liyyah berkedudukan KHABAR (فِي مَحَلِّ رَفْعٍ خَبَرٌ)"
+      },
+      {
+        "arabic": "قَرَأْتُ قِصَّةً تَشْرَحُ الصَّدْرَ وَتَزِيدُ الْإِيمَانَ",
+        "transliteration": "Qara'tu qiṣṣatan tasyraḥuṣ-ṣadra wa tazīdul-īmāna",
+        "indonesian": "Saya membaca sebuah kisah yang melapangkan dada dan menambah keimanan",
+        "usage": "قِصَّةً (NAKIRAH) → تَشْرَحُ الصَّدْرَ = Jumlah Fi'liyyah berkedudukan NA'AT (فِي مَحَلِّ نَصْبٍ نَعْتٌ)"
+      },
+      {
+        "arabic": "خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ",
+        "transliteration": "Kharaja Mūsā minal-madīnati wa huwa yataraqqabu",
+        "indonesian": "Musa keluar dari kota dalam keadaan waspada",
+        "usage": "مُوسَى (MA'RIFAH) + وَاوُ الْحَالِ → وَهُوَ يَتَرَقَّبُ = Jumlah Ismiyyah berkedudukan HAL (فِي مَحَلِّ نَصْبٍ حَالٌ)!"
+      },
+      {
+        "arabic": "سُورَةُ يُوسُفَ عِبْرَتُهَا عَظِيمَةٌ لِكُلِّ مُؤْمِنٍ",
+        "transliteration": "Sūratu Yūsufa 'ibratuhā 'aẓīmatun likulli mu'minin",
+        "indonesian": "Surah Yusuf pelajarannya sangat agung bagi setiap mukmin",
+        "usage": "عِبْرَتُهَا عَظِيمَةٌ = Jumlah Ismiyyah berkedudukan KHABAR (فِي مَحَلِّ رَفْعٍ خَبَرٌ)"
+      },
+      {
+        "arabic": "عَفَا يُوسُفُ عَنْ إِخْوَتِهِ وَهُوَ يَقُولُ: لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ",
+        "transliteration": "'Afā Yūsufu 'an ikhwatihi wa huwa yaqūlu: lā tatsrība 'alaikumul-yauma",
+        "indonesian": "Yusuf memaafkan saudara-saudaranya sambil berkata: 'Tidak ada celaan atas kalian hari ini'",
+        "usage": "وَهُوَ يَقُولُ = Jumlah Hal (menjelaskan keadaan Yusuf saat memaafkan)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: I'rab al-Jumlah (Khabar · Na'at · Hal)",
+      "explanation": "Dalam paragraf Arab panjang (B1–B2), satu klausa lengkap (Fi'il+Fa'il atau Mubtada'+Khabar) sering menduduki posisi satu kata! Tiga posisi paling vital: (1) JUMAL KHABAR: melengkapi Mubtada' / Isim Inna / Isim Kana (الصَّبْرُ [يَفْتَحُ الْفَرَجَ] = فِي مَحَلِّ رَفْعٍ خَبَرٌ); (2) JUMAL NA'AT: datang setelah ISIM NAKIRAH — «الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ» (قِصَّةً [تَشْرَحُ الصَّدْرَ] = فِي مَحَلِّ نَصْبٍ نَعْتٌ); (3) JUMAL HAL: datang setelah ISIM MA'RIFAH — «وَبَعْدَ الْمَعَارِفِ أَحْوَالٌ» (خَرَجَ مُوسَى [وَهُوَ يَتَرَقَّبُ] = فِي مَحَلِّ نَصْبٍ حَالٌ)!",
+      "colLeftHeader": "Kaidah Pengenal Posisi",
+      "colRightHeader": "Contoh & Kedudukan I'rab (فِي مَحَلِّ ...)",
+      "rows": [
+        {
+          "label": "Jumlah Khabar",
+          "masculine": "Melengkapi Mubtada' (Subjek)",
+          "masculineMeaning": "tanpa klausa ini kalimat belum utuh",
+          "feminine": "الصَّبْرُ [يَجْلِبُ الْفَرَجَ]",
+          "feminineMeaning": "فِي مَحَلِّ رَفْعٍ خَبَرٌ"
+        },
+        {
+          "label": "Jumlah Na'at",
+          "masculine": "Datang setelah Isim NAKIRAH",
+          "masculineMeaning": "الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ",
+          "feminine": "قَرَأْتُ قِصَّةً [تَزِيدُ الْإِيمَانَ]",
+          "feminineMeaning": "فِي مَحَلِّ نَصْبٍ نَعْتٌ (ikut قِصَّةً)"
+        },
+        {
+          "label": "Jumlah Hal",
+          "masculine": "Datang setelah Isim MA'RIFAH",
+          "masculineMeaning": "sering diawali وَاوُ الْحَالِ (وَهُوَ ...)",
+          "feminine": "خَرَجَ مُوسَى [وَهُوَ يَتَرَقَّبُ]",
+          "feminineMeaning": "فِي مَحَلِّ نَصْبٍ حَالٌ (selalu nashab)"
+        },
+        {
+          "label": "Bandingkan Cepat!",
+          "masculine": "رَأَيْتُ نَبِيًّا يَدْعُو قَوْمَهُ (Nakirah → Na'at)",
+          "masculineMeaning": "seorang nabi YANG menyeru kaumnya",
+          "feminine": "رَأَيْتُ النَّبِيَّ يَدْعُو قَوْمَهُ (Ma'rifah → Hal)",
+          "feminineMeaning": "nabi itu DALAM KEADAAN menyeru"
+        }
+      ],
+      "memoryTip": "Hafalkan kaidah emas paling termasyhur dalam Nahwu: «الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ، وَبَعْدَ الْمَعَارِفِ أَحْوَالٌ» (Klausa setelah Nakirah = Na'at; setelah Ma'rifah = Hal)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 41 (Ta'bir B1 · Ringkasan Ibrah Kisah 5 Kalimat)",
+      "letters": ["خَبَرٌ", "نَعْتٌ", "حَالٌ", "وَهُوَ"],
+      "joinExample": "قَرَأْتُ قِصَّةً تَزِيدُ الْإِيمَانَ؛ فَالصَّبْرُ يَفْتَحُ الْفَرَجَ، وَعَفَا يُوسُفُ وَهُوَ يَبْتَسِمُ.",
+      "note": "Aktifkan «Mode Analisis Kalimat» di Node 6 untuk melihat sorotan Khabar, Na'at, dan Hal, lalu tulis ringkasan ibrah 5 kalimat di TabirEditor."
+    },
+    "culturalNote": "Al-Qur'an menyebut kisah Nabi Yusuf AS sebagai «أَحْسَنَ الْقَصَصِ» (kisah terbaik) karena memadukan kesabaran, keteguhan amanah, hingga kelapangan jiwa memaafkan saat berkuasa."
+  },
+  "nodes": [
+    {
+      "id": "u41-n1",
+      "unitId": "u41",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Tadabbur #1 · Hikmah Kisah Nabi Yusuf & Musa",
+      "arabicTitle": "الِاسْتِمَاعُ: تَدَبُّرٌ فِي قَصَصِ الْأَنْبِيَاءِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak tadabbur kisah para nabi yang kaya klausa Khabar, Na'at, dan Hal + 2 soal pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u41-n1-s1",
+          "badge": "Adegan Tadabbur #1 · Istima' B1",
+          "title": "Memetik Ibrah dari Kisah Para Nabi dalam Al-Qur'an",
+          "subtitle": "Perhatikan klausa Khabar (تُثَبِّتُ الْقُلُوبَ), klausa Na'at (تَشْرَحُ الصَّدْرَ), dan klausa Hal (وَهُوَ يَتَرَقَّبُ / وَهُوَ يَعْفُو).",
+          "posterImage": "/images/unit41-qashash.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u41d1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "قَصَصُ الْقُرْآنِ تُثَبِّتُ الْقُلُوبَ وَتَهْدِي الْعُقُولَ إِلَى سُنَنِ اللهِ فِي الْكَوْنِ.",
+              "transliteration": "Qaṣaṣul-Qur'āni tutsabbitul-qulūba wa tahdil-'uqūla ilā sunanillāhi fil-kauni.",
+              "indonesian": "Kisah-kisah Al-Qur'an meneguhkan hati dan membimbing akal menuju sunnatullah di alam semesta.",
+              "durationSec": 6,
+              "highlightToken": "تُثَبِّتُ الْقُلُوبَ"
+            },
+            {
+              "id": "u41d2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "فِي سُورَةِ يُوسُفَ نَقْرَأُ قِصَّةً تَشْرَحُ الصَّدْرَ، فَقَدْ صَبَرَ يُوسُفُ عَلَى الْبَلَاءِ حَتَّى مَكَّنَ اللهُ لَهُ.",
+              "transliteration": "Fī sūrati Yūsufa naqra'u qiṣṣatan tasyraḥuṣ-ṣadra, faqad ṣabara Yūsufu 'alal-balā'i ḥattā makkanallāhu lahu.",
+              "indonesian": "Dalam Surah Yusuf kita membaca sebuah kisah yang melapangkan dada; Yusuf bersabar menghadapi ujian hingga Allah memberinya kedudukan.",
+              "durationSec": 7,
+              "highlightToken": "تَشْرَحُ الصَّدْرَ"
+            },
+            {
+              "id": "u41d3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَعِنْدَمَا التَقَى إِخْوَتَهُ، عَفَا عَنْهُمْ وَهُوَ يَقُولُ: لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ.",
+              "transliteration": "Wa 'indamal-taqā ikhwatahu, 'afā 'anhum wa huwa yaqūlu: lā tatsrība 'alaikumul-yauma.",
+              "indonesian": "Dan ketika bertemu saudara-saudaranya, beliau memaafkan mereka sambil berkata: 'Tidak ada celaan atas kalian hari ini.'",
+              "durationSec": 6,
+              "highlightToken": "وَهُوَ يَقُولُ"
+            },
+            {
+              "id": "u41d4",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَفِي قِصَّةِ مُوسَى، خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ، ثُمَّ سَاعَدَ الْمَرْأَتَيْنِ فِي مَدْيَنَ بِمُرُوءَةٍ وَعَفَافٍ.",
+              "transliteration": "Wa fī qiṣṣati Mūsā, kharaja Mūsā minal-madīnati wa huwa yataraqqabu, tsumma sā'adal-mar'ataini fī Madyana bimurū'atin.",
+              "indonesian": "Dalam kisah Musa, Musa keluar dari kota dalam keadaan waspada, lalu menolong dua perempuan di Madyan dengan penuh kehormatan dan menjaga diri.",
+              "durationSec": 7,
+              "highlightToken": "وَهُوَ يَتَرَقَّبُ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa kedudukan klausa «وَهُوَ يَتَرَقَّبُ» dalam kalimat «خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ»?",
+          "arabicPrompt": "خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ",
+          "audioText": "خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jumlah Hal (فِي مَحَلِّ نَصْبٍ حَالٌ) — menjelaskan keadaan Musa (Ma'rifah) saat keluar" },
+            { "id": "b", "label": "Jumlah Na'at karena didahului kata nakirah" },
+            { "id": "c", "label": "Jumlah Khabar dari Mubtada'" },
+            { "id": "d", "label": "Maf'ul li-Ajlih" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مُوسَى adalah nama diri (Ma'rifah) + وَاوُ الْحَالِ → وَهُوَ يَتَرَقَّبُ = Jumlah Hal (فِي مَحَلِّ نَصْبٍ)!",
+          "weakWordRef": {
+            "id": "ww-u41-ibrah",
+            "unitId": "u41",
+            "arabic": "الْعِبْرَةُ وَالتَّدَبُّرُ وَالْفَرَجُ",
+            "transliteration": "al-'ibratu wat-tadabburu wal-faraju",
+            "meaning": "pelajaran/hikmah, perenungan mendalam, dan kelapangan",
+            "grammarNote": "تَدَبُّرُ الْقُرْآنِ = merenungi makna Al-Qur'an; الْفَرَجُ بَعْدَ الشِّدَّةِ = kelapangan setelah kesulitan.",
+            "distractorMeanings": [
+              "akad, riba, dan timbangan",
+              "bahasa, kamus, dan derivasi",
+              "bantuan, relawan, dan tenda"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Apa kedudukan klausa «تَشْرَحُ الصَّدْرَ» setelah kata nakirah «قِصَّةً»?",
+          "arabicPrompt": "نَقْرَأُ قِصَّةً تَشْرَحُ الصَّدْرَ",
+          "audioText": "نَقْرَأُ قِصَّةً تَشْرَحُ الصَّدْرَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jumlah Na'at (فِي مَحَلِّ نَصْبٍ نَعْتٌ) karena terletak setelah isim Nakirah «قِصَّةً»" },
+            { "id": "b", "label": "Jumlah Hal" },
+            { "id": "c", "label": "Jumlah Khabar" },
+            { "id": "d", "label": "Jawab Syarth" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kaidah emas: الْجُمَلُ بَعْدَ النَّكِرَاتِ صِفَاتٌ (setelah nakirah قِصَّةً → Na'at!)."
+        }
+      ]
+    },
+    {
+      "id": "u41-n2",
+      "unitId": "u41",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Tadabbur & Susun Kalimat Majemuk",
+      "arabicTitle": "الْمُفْرَدَاتُ وَإِعْرَابُ الْجُمَلِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata kisah Qur'ani (صَبْر، عَفْو، فَرَج، تَوَكُّل) lalu susun kalimat berklausa Khabar & Hal.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan kalimat hikmah berikut lalu pilih artinya:",
+          "arabicPrompt": "الْمُؤْمِنُ الصَّادِقُ يَتَوَكَّلُ عَلَى اللهِ وَيَصْبِرُ عِنْدَ الشِّدَّةِ",
+          "audioText": "الْمُؤْمِنُ الصَّادِقُ يَتَوَكَّلُ عَلَى اللهِ وَيَصْبِرُ عِنْدَ الشِّدَّةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Orang mukmin yang jujur bertawakkal kepada Allah dan bersabar saat menghadapi kesulitan" },
+            { "id": "b", "label": "Pedagang yang amanah membandingkan harga di dua pasar kota" },
+            { "id": "c", "label": "Siswa yang rajin menyalin kamus Bahasa Arab setiap malam" },
+            { "id": "d", "label": "Kepala sekolah memimpin rapat koordinasi relawan sosial" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَتَوَكَّلُ عَلَى اللهِ = Jumlah Fi'liyyah berkedudukan Khabar dari الْمُؤْمِنُ!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu identifikasi kedudukan klausa «عِبْرَتُهَا عَظِيمَةٌ»:",
+          "arabicPrompt": "قِصَّةُ يُوسُفَ عِبْرَتُهَا عَظِيمَةٌ لِأُولِي الْأَلْبَابِ",
+          "audioText": "قِصَّةُ يُوسُفَ عِبْرَتُهَا عَظِيمَةٌ لِأُولِي الْأَلْبَابِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Jumlah Ismiyyah berkedudukan Khabar (فِي مَحَلِّ رَفْعٍ خَبَرٌ) bagi Mubtada' «قِصَّةُ»" },
+            { "id": "b", "label": "Jumlah Hal manshub" },
+            { "id": "c", "label": "Jumlah Na'at majrur" },
+            { "id": "d", "label": "Badal Muthabiq" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قِصَّةُ (Mubtada' 1) + [عِبْرَتُهَا عَظِيمَةٌ] (Mubtada' 2 + Khabar 2 = Jumlah Ismiyyah Khabar bagi قِصَّةُ)!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u41-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Jumlah Hal",
+          "prompt": "Susun kalimat kisah Qur'ani dengan Jumlah Hal berikut:",
+          "sourceSentence": "Yusuf memaafkan saudara-saudaranya sambil tersenyum.",
+          "audioText": "عَفَا يُوسُفُ عَنْ إِخْوَتِهِ وَهُوَ يَبْتَسِمُ",
+          "correctTokens": ["عَفَا", "يُوسُفُ", "عَنْ", "إِخْوَتِهِ", "وَهُوَ", "يَبْتَسِمُ"],
+          "distractorTokens": ["يَبْتَسِمَ", "الْمُبْتَسِمُ"],
+          "grammarNote": "وَهُوَ يَبْتَسِمُ = Jumlah Ismiyyah berkedudukan Hal (فِي مَحَلِّ نَصْبٍ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u41-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Jumlah Khabar",
+          "prompt": "Susun kalimat ibrah dengan Jumlah Khabar berikut:",
+          "sourceSentence": "Kesabaran yang indah membuka pintu-pintu kelapangan.",
+          "audioText": "الصَّبْرُ الْجَمِيلُ يَفْتَحُ أَبْوَابَ الْفَرَجِ",
+          "correctTokens": ["الصَّبْرُ", "الْجَمِيلُ", "يَفْتَحُ", "أَبْوَابَ", "الْفَرَجِ"],
+          "distractorTokens": ["فَاتِحٌ", "الْفَرَجُ"],
+          "grammarNote": "يَفْتَحُ أَبْوَابَ الْفَرَجِ = Jumlah Fi'liyyah Khabar (فِي مَحَلِّ رَفْعٍ)."
+        }
+      ]
+    },
+    {
+      "id": "u41-n3",
+      "unitId": "u41",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · I'rab al-Jumlah (Khabar, Na'at, Hal)",
+      "arabicTitle": "الْقَوَاعِدُ: إِعْرَابُ الْجُمْلَةِ (خَبَرٌ · نَعْتٌ · حَالٌ)",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Bedah kunci membedakan kedudukan klausa Khabar, Na'at, dan Hal dalam ayat & narasi panjang.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u41-n3-s1",
+          "badge": "Kaidah Mikro #41 · Nahwu B1 → B2",
+          "title": "I'rab al-Jumlah: Khabar · Na'at · Hal",
+          "arabicTitle": "الْجُمَلُ الَّتِي لَهَا مَحَلٌّ مِنَ الْإِعْرَابِ",
+          "posterImage": "/images/unit41-qashash.svg",
+          "videoLines": [
+            {
+              "id": "u41g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَوَّلًا: الْجُمْلَةُ فِي مَحَلِّ رَفْعٍ خَبَرٌ — تَأْتِي لِتُتِمَّ مَعْنَى الْمُبْتَدَإِ، مِثْلَ: «الصَّبْرُ [يَفْتَحُ الْفَرَجَ]» وَ«الْقِصَّةُ [عِبْرَتُهَا عَظِيمَةٌ]».",
+              "transliteration": "Awwalan: al-jumlatu fī maḥalli raf'in khabarun — ta'tī litutimma ma'nal-mubtada'i.",
+              "indonesian": "Pertama: Klausa Khabar (فِي مَحَلِّ رَفْعٍ خَبَرٌ) — melengkapi makna Mubtada', seperti «الصَّبْرُ [يَفْتَحُ الْفَرَجَ]» dan «الْقِصَّةُ [عِبْرَتُهَا عَظِيمَةٌ]».",
+              "durationSec": 7
+            },
+            {
+              "id": "u41g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "ثَانِيًا: الْجُمْلَةُ النَّعْتِيَّةُ — تَأْتِي بَعْدَ اسْمٍ نَكِرَةٍ وَتَتْبَعُهُ فِي مَحَلِّهِ: «قَرَأْتُ قِصَّةً [تَشْرَحُ الصَّدْرَ]» (فِي مَحَلِّ نَصْبٍ نَعْتٌ).",
+              "transliteration": "Tsāniyan: al-jumlatun-na'tiyyatu — ta'tī ba'dasmin nakiratin wa tatba'uhu fī maḥallihi.",
+              "indonesian": "Kedua: Klausa Na'at — datang setelah isim NAKIRAH dan mengikuti i'rabnya: «قَرَأْتُ قِصَّةً [تَشْرَحُ الصَّدْرَ]» (فِي مَحَلِّ نَصْبٍ نَعْتٌ).",
+              "durationSec": 7
+            },
+            {
+              "id": "u41g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "ثَالِثًا: الْجُمْلَةُ الْحَالِيَّةُ — تَأْتِي بَعْدَ اسْمٍ مَعْرِفَةٍ وَتَكُونُ دَائِمًا فِي مَحَلِّ نَصْبٍ حَالٌ: «خَرَجَ مُوسَى [وَهُوَ يَتَرَقَّبُ]».",
+              "transliteration": "Tsālitsan: al-jumlatul-ḥāliyyatu — ta'tī ba'dasmin ma'rifatin wa takūnu dā'iman fī maḥalli naṣbin ḥālun.",
+              "indonesian": "Ketiga: Klausa Hal — datang setelah isim MA'RIFAH dan selalu فِي مَحَلِّ نَصْبٍ حَالٌ: «خَرَجَ مُوسَى [وَهُوَ يَتَرَقَّبُ]».",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Alur Diagnosa I'rab al-Jumlah dalam 3 Langkah",
+          "ruleSummary": "Tanya 3 hal saat menemukan klausa di dalam kalimat: (1) Melengkapi Mubtada'? → KHABAR; (2) Setelah isim Nakirah? → NA'AT; (3) Setelah isim Ma'rifah / diawali وَاوُ الْحَالِ? → HAL!",
+          "colLeftHeader": "Kedudukan Klausa",
+          "colRightHeader": "Tanda & Contoh Kalimat",
+          "comparisons": [
+            {
+              "label": "Khabar (فِي مَحَلِّ رَفْعٍ)",
+              "masculine": "Mubtada' + Klausa Penjelas Utama",
+              "masculineMeaning": "kalimat tidak lengkap tanpa klausa ini",
+              "feminine": "قَصَصُ الْقُرْآنِ [تُثَبِّتُ الْقُلُوبَ]",
+              "feminineMeaning": "Khabar berupa Jumlah Fi'liyyah"
+            },
+            {
+              "label": "Na'at (Ikut Nakirah)",
+              "masculine": "Isim Nakirah + Klausa Sifat",
+              "masculineMeaning": "رَفْع / نَصْب / جَرّ ikut Man'ut",
+              "feminine": "مَرَرْتُ بِآيَةٍ [تَهْدِي الْقَلْبَ]",
+              "feminineMeaning": "فِي مَحَلِّ جَرٍّ نَعْتٌ (ikut بِآيَةٍ)"
+            },
+            {
+              "label": "Hal (فِي مَحَلِّ نَصْبٍ)",
+              "masculine": "Isim Ma'rifah + (وَ) + Klausa Kondisi",
+              "masculineMeaning": "menjawab كَيْفَ؟ dan selalu Nashab",
+              "feminine": "دَعَا النَّبِيُّ رَبَّهُ [وَهُوَ مُوقِنٌ]",
+              "feminineMeaning": "فِي مَحَلِّ نَصْبٍ حَالٌ"
+            },
+            {
+              "label": "Beda 1 Huruf «ال»",
+              "masculine": "سَمِعْتُ قَارِئًا [يَتْلُو الْقُرْآنَ]",
+              "masculineMeaning": "قَارِئًا nakirah → NA'AT",
+              "feminine": "سَمِعْتُ الْقَارِئَ [يَتْلُو الْقُرْآنَ]",
+              "feminineMeaning": "الْقَارِئَ ma'rifah → HAL"
+            }
+          ],
+          "keyTakeaway": "Jangan lewatkan «Mode Analisis Kalimat» di Node 6 Unit 41: klik setiap klausa berwarna pada teks tafsir untuk melatih insting I'rab al-Jumlah Anda!"
+        }
+      ]
+    },
+    {
+      "id": "u41-n4",
+      "unitId": "u41",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Identifikasi I'rab al-Jumlah",
+      "arabicTitle": "تَدْرِيبَاتُ إِعْرَابِ الْجُمَلِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Tentukan apakah klausa yang disorot berkedudukan Khabar, Na'at, atau Hal secara akurat.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4 · Jumlah Khabar",
+          "prompt": "Apa kedudukan klausa «يَنْصُرُ الصَّابِرِينَ» pada kalimat «اللهُ تَعَالَى يَنْصُرُ الصَّابِرِينَ»?",
+          "arabicPrompt": "اللهُ تَعَالَى [يَنْصُرُ الصَّابِرِينَ]",
+          "options": [
+            { "id": "a", "label": "Jumlah Fi'liyyah فِي مَحَلِّ رَفْعٍ خَبَرٌ (Khabar bagi Lafzhul Jalalah)" },
+            { "id": "b", "label": "Jumlah Na'at majrur" },
+            { "id": "c", "label": "Jumlah Hal manshub" },
+            { "id": "d", "label": "Maf'ul Muthlaq" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Klausa «يَنْصُرُ الصَّابِرِينَ» melengkapi Mubtada' sehingga berkedudukan Khabar (فِي مَحَلِّ رَفْعٍ)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4 · Na'at vs Hal",
+          "prompt": "Bandingkan dua kalimat berikut: (1) «تَأَمَّلْتُ فِي قِصَّةٍ تُعَلِّمُ الصَّبْرَ» dan (2) «عَادَ يُوسُفُ وَهُوَ يَحْمَدُ اللهَ». Manakah analisis yang 100% BENAR?",
+          "options": [
+            { "id": "a", "label": "(1) تُعَلِّمُ الصَّبْرَ = Jumlah NA'AT (setelah nakirah قِصَّةٍ) · (2) وَهُوَ يَحْمَدُ اللهَ = Jumlah HAL (setelah ma'rifah يُوسُفُ)" },
+            { "id": "b", "label": "(1) Jumlah HAL · (2) Jumlah NA'AT" },
+            { "id": "c", "label": "Keduanya adalah Jumlah Khabar" },
+            { "id": "d", "label": "Keduanya adalah Badal Muthabiq" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Setalah nakirah (قِصَّةٍ) → Na'at (فِي مَحَلِّ جَرٍّ); setelah ma'rifah (يُوسُفُ) → Hal (فِي مَحَلِّ نَصْبٍ)!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4 · Mahall I'rab Na'at",
+          "prompt": "Pada kalimat «فِي الْقُرْآنِ قِصَصٌ تَهْدِي النَّاسَ إِلَى الْحَقِّ», apa posisi i'rab klausa «تَهْدِي النَّاسَ»?",
+          "arabicPrompt": "فِي الْقُرْآنِ قِصَصٌ [تَهْدِي النَّاسَ]",
+          "options": [
+            { "id": "a", "label": "فِي مَحَلِّ رَفْعٍ نَعْتٌ (ikut قِصَصٌ yang marfu' sebagai Mubtada' Mu'akhkhar)" },
+            { "id": "b", "label": "فِي مَحَلِّ جَرٍّ نَعْتٌ" },
+            { "id": "c", "label": "فِي مَحَلِّ نَصْبٍ حَالٌ" },
+            { "id": "d", "label": "فِي مَحَلِّ جَزْمٍ جَوَابُ شَرْطٍ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "قِصَصٌ adalah isim nakirah MARFU', maka klausa Na'at setelahnya berkedudukan فِي مَحَلِّ رَفْعٍ!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u41-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat Hal",
+          "prompt": "Susun kalimat kisah Nabi Musa dengan Jumlah Hal berikut:",
+          "sourceSentence": "Musa keluar dari kota dalam keadaan waspada sambil berdoa kepada Tuhannya.",
+          "audioText": "خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ وَيَدْعُو رَبَّهُ",
+          "correctTokens": ["خَرَجَ", "مُوسَى", "مِنَ", "الْمَدِينَةِ", "وَهُوَ", "يَتَرَقَّبُ", "وَيَدْعُو", "رَبَّهُ"],
+          "distractorTokens": ["يَتَرَقَّبْ", "رَبُّهُ"],
+          "grammarNote": "وَهُوَ يَتَرَقَّبُ = Jumlah Ismiyyah Hal (فِي مَحَلِّ نَصْبٍ)."
+        }
+      ]
+    },
+    {
+      "id": "u41-n5",
+      "unitId": "u41",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Ringkasan Ibrah Kisah (5 Kalimat)",
+      "arabicTitle": "الْكِتَابَةُ: تَلْخِيصُ عِبْرَةٍ مِنْ قَصَصِ الْقُرْآنِ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis ringkasan ibrah kisah Al-Qur'an 5 kalimat dengan memadukan klausa Khabar, Na'at, dan Hal via TabirEditor.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u41-n5-s1",
+          "badge": "Kitabah B1 · Ringkasan Ibrah Kisah 5 Kalimat (Unit 41)",
+          "level": "B1",
+          "prompt": "Tulislah ringkasan ibrah (pelajaran hikmah) dari kisah Nabi Yusuf AS atau Nabi Musa AS dalam 5 kalimat berbahasa Arab Fusha dengan menerapkan klausa Khabar, klausa Na'at (setelah nakirah seperti قِصَّةً تَشْرَحُ), dan klausa Hal (وَهُوَ يَصْبِرُ / وَهُوَ يَعْفُو / وَهُوَ يَدْعُو)!",
+          "topicArabic": "الْعِبْرَةُ مِنْ قِصَّةِ نَبِيِّ اللهِ يُوسُفَ عَلَيْهِ السَّلَامُ",
+          "guidelines": [
+            "Tulis minimal 5 kalimat padu (≥22 kata Arab) tentang ibrah kisah Al-Qur'an.",
+            "Sertakan minimal 1 Jumlah Khabar (mis. الصَّبْرُ يَفْتَحُ / قَصَصُ الْقُرْآنِ تُثَبِّتُ), 1 Jumlah Na'at setelah nakirah (قِصَّةً تَشْرَحُ / دُرُوسًا تَهْدِي), dan 1 Jumlah Hal (وَهُوَ يَقُولُ / وَهُوَ يَبْتَسِمُ / وَهُوَ مُؤْمِنٌ).",
+            "Klik «Koreksi Tulisan (AI)» dan pastikan seluruh checklist terpenuhi."
+          ],
+          "minWords": 22,
+          "minSentences": 5,
+          "grammarChecklist": [
+            {
+              "id": "jumlah-khabar",
+              "label": "Jumlah Khabar (قَصَصُ الْقُرْآنِ تُثَبِّتُ / الصَّبْرُ يَفْتَحُ / عِبْرَتُهَا عَظِيمَةٌ)",
+              "description": "Gunakan minimal 1 Mubtada' diikuti klausa Fi'liyyah/Ismiyyah sebagai Khabar",
+              "patterns": ["تثبت", "يفتح", "عبرتها", "ينصر", "يتوكل", "تهدي"]
+            },
+            {
+              "id": "jumlah-naat",
+              "label": "Jumlah Na'at setelah Nakirah (قِصَّةً تَشْرَحُ / قِصَّةً تَزِيدُ / عِبْرَةً تُعَلِّمُ)",
+              "description": "Gunakan isim nakirah diikuti kata kerja/klausa sifat",
+              "patterns": ["قصة تشرح", "قصة تزيد", "قصة تعلم", "قصص تهدي", "عبرة تعلم", "درسا يعلم"]
+            },
+            {
+              "id": "jumlah-hal",
+              "label": "Jumlah Hal (وَهُوَ يَقُولُ / وَهُوَ يَبْتَسِمُ / وَهُوَ يَتَرَقَّبُ / وَهُوَ يَدْعُو / وَهُوَ صَابِرٌ)",
+              "description": "Gunakan klausa Hal dengan وَاوُ الْحَالِ (وَهُوَ ...)",
+              "patterns": ["وهو يقول", "وهو يبتسم", "وهو يترقب", "وهو يدعو", "وهو صابر", "وهو موقن", "وهو يحمد"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "قَصَصُ الْقُرْآنِ تُثَبِّتُ الْقُلُوبَ وَتَهْدِي الْمُؤْمِنِينَ", "meaning": "kisah Al-Qur'an meneguhkan hati (Jumlah Khabar)" },
+            { "arabic": "قَرَأْتُ فِي سُورَةِ يُوسُفَ قِصَّةً تَشْرَحُ الصَّدْرَ", "meaning": "saya baca di Surah Yusuf kisah yang melapangkan dada (Jumlah Na'at)" },
+            { "arabic": "عَفَا يُوسُفُ عَنْ إِخْوَتِهِ وَهُوَ يَقُولُ لَا تَثْرِيبَ عَلَيْكُمْ", "meaning": "Yusuf memaafkan saudaranya sambil berkata... (Jumlah Hal)" },
+            { "arabic": "الصَّبْرُ الْجَمِيلُ يَفْتَحُ أَبْوَابَ الْفَرَجِ بَعْدَ الشِّدَّةِ", "meaning": "kesabaran indah membuka pintu kelapangan (Jumlah Khabar)" }
+          ],
+          "targetKeywords": ["قصص", "القران", "يوسف", "الصبر", "قصة", "وهو", "العبرة"],
+          "sampleReference": "قَصَصُ الْقُرْآنِ تُثَبِّتُ الْقُلُوبَ وَتَزِيدُ الْإِيمَانَ فِي نُفُوسِ الْمُؤْمِنِينَ. قَرَأْتُ فِي سُورَةِ يُوسُفَ قِصَّةً تَشْرَحُ الصَّدْرَ وَتُعَلِّمُنَا مَعْنَى الصَّبْرِ وَالْعَفَافِ. لَقَدْ صَبَرَ يُوسُفُ عَلَى الْبَلَاءِ وَهُوَ مُوقِنٌ بِنَصْرِ اللهِ، فَمَكَّنَ اللهُ لَهُ فِي الْأَرْضِ. وَعِنْدَمَا جَاءَهُ إِخْوَتُهُ عَفَا عَنْهُمْ وَهُوَ يَقُولُ: لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ. وَالْعِبْرَةُ الْكُبْرَى أَنَّ الصَّبْرَ الْجَمِيلَ يَفْتَحُ أَبْوَابَ الْفَرَجِ وَالنَّصْرِ.",
+          "grammarNote": "Mumtaz! Ringkasan ibrah 5 kalimat Anda memadukan Jumlah Khabar, Na'at, dan Hal secara harmonis."
+        }
+      ]
+    },
+    {
+      "id": "u41-n6",
+      "unitId": "u41",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Ayat & Tafsir Ringkas (Mode Analisis Kalimat) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: عِبَرٌ مِنْ سُورَةِ يُوسُفَ وَالْقَصَصِ",
+      "maharahLabel": "Qira'ah B1 · Analisis Kalimat",
+      "shortDescription": "Aktifkan «Mode Analisis Kalimat» untuk menyorot klausa Khabar, Na'at, dan Hal pada teks tafsir ringkas, lalu ceritakan ulang ibrahnya.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u41-n6-s1",
+          "title": "Tafsir Ringkas & Analisis Kedudukan Kalimat (I'rab al-Jumlah)",
+          "arabicTitle": "من عبرِ سورةِ يوسفَ وسورةِ القصصِ",
+          "posterImage": "/images/unit41-qashash.svg",
+          "contextNote": "Klik «Mode Analisis Kalimat» untuk menyorot klausa Khabar, Na'at, & Hal, atau klik kata untuk Akar + Wazan.",
+          "partialHarakatNote": "Fitur Transisi B1 → B2: Tekan tombol «Mode Analisis Kalimat» di kanan atas kartu untuk melihat sorotan warna Khabar, Na'at, dan Hal langsung di dalam teks!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u41p1",
+              "speaker": "Tafsir Ringkas · Paragraf 1 (Klausa Khabar)",
+              "fullArabic": "الْقُرْآنُ الْكَرِيمُ يَحْكِي لَنَا قِصَصَ الْأَنْبِيَاءِ لِلْعِبْرَةِ، وَسُورَةُ يُوسُفَ عِبْرَتُهَا عَظِيمَةٌ لِكُلِّ صَابِرٍ.",
+              "textPartial": "القرآنُ الكريمُ يحكي لنا قصصَ الأنبياءِ للعبرةِ، وسورةُ يوسفَ عبرتُها عظيمةٌ لكلِّ صابرٍ.",
+              "textFull": "الْقُرْآنُ الْكَرِيمُ يَحْكِي لَنَا قِصَصَ الْأَنْبِيَاءِ لِلْعِبْرَةِ، وَسُورَةُ يُوسُفَ عِبْرَتُهَا عَظِيمَةٌ لِكُلِّ صَابِرٍ.",
+              "fullIndonesian": "Al-Qur'an yang mulia mengisahkan kepada kita kisah para nabi sebagai pelajaran, dan Surah Yusuf hikmahnya sangat agung bagi setiap orang yang sabar.",
+              "clauses": [
+                {
+                  "text": "يَحْكِي لَنَا قِصَصَ الْأَنْبِيَاءِ",
+                  "textPartial": "يحكي لنا قصصَ الأنبياءِ",
+                  "role": "Khabar (فِي مَحَلِّ رَفْعٍ)",
+                  "roleType": "khabar",
+                  "explanation": "Jumlah Fi'liyyah «يَحْكِي لَنَا قِصَصَ الْأَنْبِيَاءِ» melengkapi Mubtada' «الْقُرْآنُ الْكَرِيمُ», sehingga berkedudukan Khabar فِي مَحَلِّ رَفْعٍ."
+                },
+                {
+                  "text": "عِبْرَتُهَا عَظِيمَةٌ",
+                  "textPartial": "عبرتُها عظيمةٌ",
+                  "role": "Khabar (فِي مَحَلِّ رَفْعٍ)",
+                  "roleType": "khabar",
+                  "explanation": "Jumlah Ismiyyah «عِبْرَتُهَا عَظِيمَةٌ» (Mubtada' ke-2 + Khabar ke-2 dengan dhamir penghubung هَا) berkedudukan Khabar bagi «سُورَةُ يُوسُفَ»."
+                }
+              ],
+              "words": [
+                { "arabic": "يحكي", "arabicFull": "يَحْكِي", "transliteration": "yaḥkī", "meaning": "mengisahkan", "grammarTag": "Fi'il Naqish (Khabar)", "root": "ح-ك-ي", "wazan": "يَفْعِي", "pos": "Fi'il Mudhari'" },
+                { "arabic": "للعبرةِ،", "arabicFull": "لِلْعِبْرَةِ،", "transliteration": "lil-'ibrati", "meaning": "sebagai pelajaran", "grammarTag": "Jarr-Majrur", "root": "ع-ب-ر", "wazan": "فِعْلَةٌ", "pos": "Isim" },
+                { "arabic": "عبرتُها عظيمةٌ", "arabicFull": "عِبْرَتُهَا عَظِيمَةٌ", "transliteration": "'ibratuhā 'aẓīmatun", "meaning": "hikmahnya agung", "grammarTag": "Jumlah Khabar", "root": "ع-ب-ر / ع-ظ-م", "wazan": "فِعْلَةٌ + فَعِيلَةٌ", "pos": "Jumlah Ismiyyah" }
+              ]
+            },
+            {
+              "id": "u41p2",
+              "speaker": "Tafsir Ringkas · Paragraf 2 (Klausa Na'at)",
+              "fullArabic": "لَقَدْ مَرَّ يُوسُفُ بِمِحْنَةٍ تَخْتَبِرُ الصَّبْرَ وَالْأَمَانَةَ، فَأَعْطَاهُ اللهُ حِكْمَةً تَهْدِي النَّاسَ فِي سِنِي الْقَحْطِ.",
+              "textPartial": "لقد مرَّ يوسفُ بمحنةٍ تختبرُ الصبرَ والأمانةَ، فأعطاه اللهُ حكمةً تهدي الناسَ في سني القحطِ.",
+              "textFull": "لَقَدْ مَرَّ يُوسُفُ بِمِحْنَةٍ تَخْتَبِرُ الصَّبْرَ وَالْأَمَانَةَ، فَأَعْطَاهُ اللهُ حِكْمَةً تَهْدِي النَّاسَ فِي سِنِي الْقَحْطِ.",
+              "fullIndonesian": "Sungguh Yusuf melewati sebuah ujian yang menguji kesabaran dan amanah, lalu Allah mengaruniainya hikmah yang membimbing manusia pada tahun-tahun paceklik.",
+              "clauses": [
+                {
+                  "text": "تَخْتَبِرُ الصَّبْرَ وَالْأَمَانَةَ",
+                  "textPartial": "تختبرُ الصبرَ والأمانةَ",
+                  "role": "Na'at (فِي مَحَلِّ جَرٍّ)",
+                  "roleType": "naat",
+                  "explanation": "Datang setelah isim NAKIRAH majrur «بِمِحْنَةٍ» (sebuah ujian), sehingga klausa «تَخْتَبِرُ الصَّبْرَ وَالْأَمَانَةَ» berkedudukan Na'at فِي مَحَلِّ جَرٍّ!"
+                },
+                {
+                  "text": "تَهْدِي النَّاسَ",
+                  "textPartial": "تهدي الناسَ",
+                  "role": "Na'at (فِي مَحَلِّ نَصْبٍ)",
+                  "roleType": "naat",
+                  "explanation": "Datang setelah isim NAKIRAH manshub «حِكْمَةً» (sebuah hikmah), maka klausa «تَهْدِي النَّاسَ» berkedudukan Na'at فِي مَحَلِّ نَصْبٍ!"
+                }
+              ],
+              "words": [
+                { "arabic": "بمحنةٍ", "arabicFull": "بِمِحْنَةٍ", "transliteration": "bimiḥnatin", "meaning": "dengan sebuah ujian berat", "grammarTag": "Nakirah (Man'ut)", "root": "م-ح-ن", "wazan": "فِعْلَةٌ", "pos": "Isim Nakirah" },
+                { "arabic": "تختبرُ", "arabicFull": "تَخْتَبِرُ", "transliteration": "takhtabiru", "meaning": "yang menguji", "grammarTag": "Jumlah Na'at", "root": "خ-ب-ر", "wazan": "اِفْتَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "حكمةً", "arabicFull": "حِكْمَةً", "transliteration": "ḥikmatan", "meaning": "kebijaksanaan / hikmah", "grammarTag": "Nakirah (Man'ut)", "root": "ح-ك-م", "wazan": "فِعْلَةٌ", "pos": "Isim Nakirah" },
+                { "arabic": "تهدي", "arabicFull": "تَهْدِي", "transliteration": "tahdī", "meaning": "yang membimbing", "grammarTag": "Jumlah Na'at", "root": "ه-د-ي", "wazan": "تَفْعِي", "pos": "Fi'il Naqish" }
+              ]
+            },
+            {
+              "id": "u41p3",
+              "speaker": "Tafsir Ringkas · Paragraf 3 (Klausa Hal)",
+              "fullArabic": "وَفِي سُورَةِ الْقَصَصِ خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ، ثُمَّ دَعَا رَبَّهُ وَهُوَ يُوقِنُ بِرَحْمَتِهِ فَأَغْنَاهُ اللهُ.",
+              "textPartial": "وفي سورةِ القصصِ خرجَ موسى من المدينةِ وهو يترقبُ، ثم دعا ربَّه وهو يوقنُ برحمتِه فأغناه اللهُ.",
+              "textFull": "وَفِي سُورَةِ الْقَصَصِ خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ، ثُمَّ دَعَا رَبَّهُ وَهُوَ يُوقِنُ بِرَحْمَتِهِ فَأَغْنَاهُ اللهُ.",
+              "fullIndonesian": "Dan dalam Surah Al-Qashash, Musa keluar dari kota dalam keadaan waspada, kemudian berdoa kepada Tuhannya dalam keadaan yakin akan rahmat-Nya, maka Allah mencukupinya.",
+              "clauses": [
+                {
+                  "text": "وَهُوَ يَتَرَقَّبُ",
+                  "textPartial": "وهو يترقبُ",
+                  "role": "Hal (فِي مَحَلِّ نَصْبٍ)",
+                  "roleType": "hal",
+                  "explanation": "Diawali وَاوُ الْحَالِ dan menjelaskan kondisi isim MA'RIFAH «مُوسَى» saat keluar dari kota, maka «وَهُوَ يَتَرَقَّبُ» berkedudukan Hal فِي مَحَلِّ نَصْبٍ!"
+                },
+                {
+                  "text": "وَهُوَ يُوقِنُ بِرَحْمَتِهِ",
+                  "textPartial": "وهو يوقنُ برحمتِه",
+                  "role": "Hal (فِي مَحَلِّ نَصْبٍ)",
+                  "roleType": "hal",
+                  "explanation": "Menjelaskan kondisi batin Nabi Musa saat berdoa kepada Tuhannya (penuh keyakinan), sehingga «وَهُوَ يُوقِنُ بِرَحْمَتِهِ» berkedudukan Hal فِي مَحَلِّ نَصْبٍ."
+                }
+              ],
+              "words": [
+                { "arabic": "وهو يترقبُ،", "arabicFull": "وَهُوَ يَتَرَقَّبُ،", "transliteration": "wa huwa yataraqqabu", "meaning": "dalam keadaan waspada", "grammarTag": "Jumlah Hal", "root": "ر-ق-ب", "wazan": "تَفَعَّلَ", "pos": "Jumlah Ismiyyah Hal" },
+                { "arabic": "دعا", "arabicFull": "دَعَا", "transliteration": "da'ā", "meaning": "berdoa", "grammarTag": "Fi'il Naqish", "root": "د-ع-و", "wazan": "فَعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "يوقنُ", "arabicFull": "يُوقِنُ", "transliteration": "yūqinu", "meaning": "meyakini penuh", "grammarTag": "Mazid 1 Huruf", "root": "ي-ق-ن", "wazan": "أَفْعَلَ", "pos": "Fi'il Mudhari'" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Berdasarkan Mode Analisis Kalimat pada teks di atas, mengapa «تَخْتَبِرُ الصَّبْرَ» adalah Jumlah Na'at, sedangkan «وَهُوَ يَتَرَقَّبُ» adalah Jumlah Hal?",
+            "options": [
+              { "id": "a", "label": "Karena «تَخْتَبِرُ الصَّبْرَ» datang setelah isim NAKIRAH (بِمِحْنَةٍ), sedangkan «وَهُوَ يَتَرَقَّبُ» menjelaskan isim MA'RIFAH (مُوسَى) dengan Wawu Hal" },
+              { "id": "b", "label": "Karena «تَخْتَبِرُ» adalah Fi'il Madhi dan «يَتَرَقَّبُ» adalah Isim Maf'ul" },
+              { "id": "c", "label": "Karena keduanya sama-sama melengkapi Mubtada'" },
+              { "id": "d", "label": "Karena «مُوسَى» adalah kata benda nakirah" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "Al-Jumal ba'dan-nakirat shifat (Na'at), wa ba'dal-ma'arif ahwal (Hal)!"
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u41-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Ceritakan ulang inti ibrah kisah Nabi Yusuf AS memakai Jumlah Khabar & Na'at:",
+          "arabicPhrase": "فِي سُورَةِ يُوسُفَ قِصَّةٌ تَشْرَحُ الصَّدْرَ، فَالصَّبْرُ الْجَمِيلُ يَفْتَحُ أَبْوَابَ الْفَرَجِ",
+          "transliteration": "Fī sūrati Yūsufa qiṣṣatun tasyraḥuṣ-ṣadra, faṣ-ṣabrul-jamīlu yaftaḥu abwābal-faraji",
+          "indonesianMeaning": "Di dalam Surah Yusuf terdapat kisah yang melapangkan dada, karena kesabaran indah membuka pintu kelapangan",
+          "acceptableNormalized": ["في سورة يوسف قصة تشرح الصدر", "فالصبر الجميل يفتح ابواب الفرج", "الصبر الجميل"],
+          "grammarNote": "تَشْرَحُ الصَّدْرَ (Jumlah Na'at) + يَفْتَحُ أَبْوَابَ الْفَرَجِ (Jumlah Khabar)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u41-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ceritakan teladan pemaafan Nabi Yusuf AS memakai Jumlah Hal:",
+          "arabicPhrase": "عَفَا يُوسُفُ عَنْ إِخْوَتِهِ وَهُوَ يَقُولُ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ",
+          "transliteration": "'Afā Yūsufu 'an ikhwatihi wa huwa yaqūlu lā tatsrība 'alaikumul-yauma",
+          "indonesianMeaning": "Yusuf memaafkan saudara-saudaranya sambil berkata: 'Tidak ada celaan atas kalian hari ini'",
+          "acceptableNormalized": ["عفا يوسف عن اخوته", "وهو يقول لا تثريب عليكم", "لا تثريب عليكم اليوم"],
+          "grammarNote": "وَهُوَ يَقُولُ = Jumlah Hal (menjelaskan keadaan pemaafan penuh kemuliaan)."
+        }
+      ]
+    },
+    {
+      "id": "u41-n7",
+      "unitId": "u41",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 41 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٤١",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 41 tanpa hint. Skor ≥80% membuka Unit 42 (Pilihan Sastra & Opini).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio tadabbur kisah nabi tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "خَرَجَ مُوسَى مِنَ الْمَدِينَةِ وَهُوَ يَتَرَقَّبُ، فَدَعَا رَبَّهُ دُعَاءً صَادِقًا فَأَغْنَاهُ اللهُ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Musa keluar dari kota dalam keadaan waspada, lalu berdoa kepada Tuhannya dengan doa tulus maka Allah mencukupinya" },
+            { "id": "b", "label": "Para relawan membagikan bantuan pangan sebelum matahari terbenam" },
+            { "id": "c", "label": "Utsman bertransaksi secara jujur di pasar tradisional Makkah" },
+            { "id": "d", "label": "Para mahasiswa berdiskusi tentang keindahan derivasi Bahasa Arab" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "وَهُوَ يَتَرَقَّبُ (Jumlah Hal) + دُعَاءً صَادِقًا (Maf'ul Muthlaq)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u41-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · I'rab al-Jumlah",
+          "prompt": "Pilih pemetaan kedudukan klausa (Khabar, Na'at, Hal) yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "«قَصَصُ الْقُرْآنِ [تُثَبِّتُ الْقُلُوبَ]» = Khabar · «قِصَّةً [تَشْرَحُ الصَّدْرَ]» = Na'at · «عَفَا يُوسُفُ [وَهُوَ يَبْتَسِمُ]» = Hal" },
+            { "id": "b", "label": "«تُثَبِّتُ الْقُلُوبَ» = Hal · «تَشْرَحُ الصَّدْرَ» = Khabar · «وَهُوَ يَبْتَسِمُ» = Na'at" },
+            { "id": "c", "label": "Ketiganya adalah Jumlah Na'at" },
+            { "id": "d", "label": "Ketiganya tidak memiliki kedudukan i'rab" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Melengkapi Mubtada' → Khabar; setelah Nakirah → Na'at; setelah Ma'rifah → Hal!"
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u41-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Jumlah Khabar",
+          "prompt": "Dengarkan audio lalu ketik kalimat ibrah berikut tanpa petunjuk:",
+          "audioText": "الصَّبْرُ الْجَمِيلُ يَفْتَحُ أَبْوَابَ الْفَرَجِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "الصَّبْرُ الْجَمِيلُ يَفْتَحُ أَبْوَابَ الْفَرَجِ",
+          "acceptableAnswers": ["الصبر الجميل يفتح أبواب الفرج", "الصَّبْرُ الْجَمِيلُ يَفْتَحُ أَبْوَابَ الْفَرَجِ"],
+          "grammarNote": "أَبْوَابَ wajib memakai hamzah qatha' أ; klausa «يَفْتَحُ أَبْوَابَ الْفَرَجِ» berkedudukan Khabar."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u41-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat hikmah tadabbur berikut:",
+          "arabicPhrase": "قَصَصُ الْقُرْآنِ عِبْرَتُهَا عَظِيمَةٌ لِكُلِّ مُؤْمِنٍ يَتَدَبَّرُ آيَاتِهِ",
+          "transliteration": "Qaṣaṣul-Qur'āni 'ibratuhā 'aẓīmatun likulli mu'minin yatadabbaru āyātihi",
+          "indonesianMeaning": "Kisah-kisah Al-Qur'an hikmahnya agung bagi setiap mukmin yang merenungi ayat-ayatnya",
+          "hideHints": true,
+          "acceptableNormalized": ["قصص القران عبرتها عظيمة", "لكل مؤمن يتدبر اياته", "عبرتها عظيمة"],
+          "grammarNote": "Mumtaz! Unit 41 tuntas dan Unit 42 (Pilihan Sastra & Opini — Unit Penutup B1) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

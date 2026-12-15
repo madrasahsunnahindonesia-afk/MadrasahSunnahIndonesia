@@ -39,11 +39,19 @@ import unit32Raw from "@/data/unit-32.json";
 import unit33Raw from "@/data/unit-33.json";
 import unit34Raw from "@/data/unit-34.json";
 import unit35Raw from "@/data/unit-35.json";
+import unit36Raw from "@/data/unit-36.json";
+import unit37Raw from "@/data/unit-37.json";
+import unit38Raw from "@/data/unit-38.json";
+import unit39Raw from "@/data/unit-39.json";
+import unit40Raw from "@/data/unit-40.json";
+import unit41Raw from "@/data/unit-41.json";
+import unit42Raw from "@/data/unit-42.json";
 import checkpoint01Raw from "@/data/checkpoint-01.json";
 import checkpoint02Raw from "@/data/checkpoint-02.json";
 import checkpoint03Raw from "@/data/checkpoint-03.json";
 import checkpoint04Raw from "@/data/checkpoint-04.json";
 import checkpoint05Raw from "@/data/checkpoint-05.json";
+import checkpoint06Raw from "@/data/checkpoint-06.json";
 
 export interface GlossaryEntry {
   id: string;
@@ -61,8 +69,8 @@ export interface GlossaryEntry {
  * Modular Unit & Checkpoint Content Loader.
  * Section 1 (A1): unit-01.json .. unit-14.json + cp01, cp02
  * Section 2 (A2): unit-15.json .. unit-28.json + cp03, cp04
- * Section 3 (B1): unit-29.json .. unit-35.json + cp05 (Paruh 1 aktif; U36–42 siap Tahap 7)
- * Adding Units 36–56 requires only adding `unit-XX.json` and registering it here.
+ * Section 3 (B1): unit-29.json .. unit-42.json + cp05, cp06 (Tuntas Penuh 14 Unit)
+ * Adding Units 43–56 requires only adding `unit-XX.json` and registering it here.
  */
 const UNIT_CONTENT_REGISTRY: Record<string, UnitContent> = {
   u01: unit01Raw as unknown as UnitContent,
@@ -100,6 +108,13 @@ const UNIT_CONTENT_REGISTRY: Record<string, UnitContent> = {
   u33: unit33Raw as unknown as UnitContent,
   u34: unit34Raw as unknown as UnitContent,
   u35: unit35Raw as unknown as UnitContent,
+  u36: unit36Raw as unknown as UnitContent,
+  u37: unit37Raw as unknown as UnitContent,
+  u38: unit38Raw as unknown as UnitContent,
+  u39: unit39Raw as unknown as UnitContent,
+  u40: unit40Raw as unknown as UnitContent,
+  u41: unit41Raw as unknown as UnitContent,
+  u42: unit42Raw as unknown as UnitContent,
 };
 
 const CHECKPOINT_REGISTRY: Record<string, CheckpointExamContent> = {
@@ -108,6 +123,7 @@ const CHECKPOINT_REGISTRY: Record<string, CheckpointExamContent> = {
   cp03: checkpoint03Raw as unknown as CheckpointExamContent,
   cp04: checkpoint04Raw as unknown as CheckpointExamContent,
   cp05: checkpoint05Raw as unknown as CheckpointExamContent,
+  cp06: checkpoint06Raw as unknown as CheckpointExamContent,
 };
 
 export function getUnitContent(unitId: string): UnitContent | null {

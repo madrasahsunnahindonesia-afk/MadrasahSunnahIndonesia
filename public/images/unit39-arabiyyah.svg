@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ilustrasi Editorial Kedudukan Bahasa Arab - Kaligrafi, Pena Qalam, dan Kamus Klasik">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect x="44" y="36" width="872" height="468" rx="20" fill="#f6f1e6" stroke="#d6ccb8" stroke-width="2"/>
+
+  <!-- Geometric medallion backdrop -->
+  <circle cx="480" cy="260" r="168" fill="#efe6d3" stroke="#d6ccb8" stroke-width="2"/>
+  <circle cx="480" cy="260" r="142" fill="#fcfaf5" stroke="#1b4332" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <!-- Unrolled parchment calligraphy scroll -->
+  <rect x="196" y="168" width="568" height="196" rx="12" fill="#ffffff" stroke="#9a4e1c" stroke-width="2.5"/>
+  <rect x="178" y="156" width="26" height="220" rx="10" fill="#9a4e1c" stroke="#6f3611" stroke-width="2"/>
+  <rect x="756" y="156" width="26" height="220" rx="10" fill="#9a4e1c" stroke="#6f3611" stroke-width="2"/>
+
+  <!-- Large Arabic Letter Dhad (لغة الضاد) & calligraphy lines -->
+  <text x="480" y="252" text-anchor="middle" fill="#1b4332" font-family="serif" font-size="68" font-weight="700">لُغَةُ الضَّادِ</text>
+  <line x1="286" y1="284" x2="674" y2="284" stroke="#9a4e1c" stroke-width="2.5"/>
+  <text x="480" y="324" text-anchor="middle" fill="#5c6660" font-family="serif" font-size="22" font-weight="600">فَصَاحَةٌ · بَيَانٌ · حَضَارَةٌ</text>
+
+  <!-- Reed pen & inkpot bottom right -->
+  <rect x="656" y="396" width="52" height="48" rx="8" fill="#1b4332" stroke="#122e22" stroke-width="2"/>
+  <rect x="668" y="384" width="28" height="12" rx="4" fill="#9a4e1c"/>
+  <path d="M684 390 L768 292 L778 298 L692 396 Z" fill="#c79b5b" stroke="#6f3611" stroke-width="1.5"/>
+
+  <!-- Classical Arabic Lexicon volumes bottom left -->
+  <rect x="196" y="408" width="164" height="32" rx="5" fill="#1b4332"/>
+  <line x1="216" y1="424" x2="340" y2="424" stroke="#e2c799" stroke-width="2.5"/>
+  <rect x="210" y="382" width="144" height="26" rx="5" fill="#9a4e1c"/>
+  <line x1="226" y1="395" x2="338" y2="395" stroke="#fcfaf5" stroke-width="2"/>
+
+  <rect x="310" y="48" width="340" height="34" rx="17" fill="#1b4332"/>
+  <text x="480" y="70" text-anchor="middle" fill="#fcfaf5" font-family="serif" font-size="16" font-weight="600">اللُّغَةُ الْعَرَبِيَّةُ وَمَكَانَتُهَا الْعَالَمِيَّةُ</text>
+</svg>

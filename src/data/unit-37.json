@@ -1,0 +1,683 @@
+{
+  "unitId": "u37",
+  "unitNumber": 37,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "الْاِقْتِصَادُ وَالْمَالُ",
+  "indonesianTitle": "Ekonomi & Muamalah",
+  "guidebook": {
+    "unitId": "u37",
+    "arabicTitle": "الْاِقْتِصَادُ وَالْمَالُ",
+    "indonesianTitle": "Panduan Unit 37 · Ekonomi & Muamalah (Level B1)",
+    "overview": "Unit 37 membahas adab jual beli halal, kejujuran timbangan, dan prinsip fiqh muamalah dasar sambil membedah kaidah Nahwu khas yang sangat vital menjelang Level B2 (Teks Gundul): Al-Mamnu' minash-Sharf — kelompok kata benda Arab yang TIDAK bertanwin dan bertanda FATHAH saat majrur!",
+    "phrases": [
+      {
+        "arabic": "تَعَامَلَ عُثْمَانُ مَعَ أَحْمَدَ بِأَمَانَةٍ وَصِدْقٍ",
+        "transliteration": "Ta'āmala 'Utsmānu ma'a Aḥmada bi'amānatin wa ṣidqin",
+        "indonesian": "Utsman bertransaksi dengan Ahmad secara amanah dan jujur",
+        "usage": "عُثْمَانُ (marfu' tanpa tanwin) · أَحْمَدَ (majrur dengan FATHAH karena Mamnu' minash-Sharf!)"
+      },
+      {
+        "arabic": "تَضَعُ الشَّرِكَةُ أَمْوَالَهَا فِي مَصَارِفَ إِسْلَامِيَّةٍ",
+        "transliteration": "Taḍa'usy-syarikatu amwālahā fī maṣārifa islāmiyyatin",
+        "indonesian": "Perusahaan itu menempatkan dananya di bank-bank syariah",
+        "usage": "فِي مَصَارِفَ = Shighah Muntahal-Jumu' (مَفَاعِلُ), majrur dengan FATHAH tanpa tanwin!"
+      },
+      {
+        "arabic": "سَافَرَ التَّاجِرُ مِنْ مَكَّةَ إِلَى جُدَّةَ لِشِرَاءِ الْبِضَاعَةِ",
+        "transliteration": "Sāfarat-tājiru min Makkata ilā Juddata lisyirā'il-biḍā'ati",
+        "indonesian": "Pedagang itu bepergian dari Makkah ke Jeddah untuk membeli barang dagangan",
+        "usage": "مِنْ مَكَّةَ إِلَى جُدَّةَ = nama tempat/mu'annats (Mamnu' minash-Sharf → majrur FATHAH)"
+      },
+      {
+        "arabic": "أَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا وَالْغِشَّ",
+        "transliteration": "Aḥallallāhul-bai'a wa ḥarramar-ribā wal-ghisysya",
+        "indonesian": "Allah menghalalkan jual beli dan mengharamkan riba serta kecurangan",
+        "usage": "الْبَيْعُ (jual beli), الرِّبَا (riba), الْغِشُّ (kecurangan/penipuan)"
+      },
+      {
+        "arabic": "يُصَلِّي التُّجَّارُ فِي الْمَسَاجِدِ الْقَرِيبَةِ مِنَ السُّوقِ",
+        "transliteration": "Yuṣallit-tujjāru fil-masājidil-qarībati minas-sūqi",
+        "indonesian": "Para pedagang shalat di masjid-masjid dekat pasar",
+        "usage": "PENGECUALIAN PENTING: Jika ber-ال (الْمَسَاجِدِ) atau Mudhaf (مَسَاجِدِ السُّوقِ), kembali majrur dengan KASRAH!"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Al-Mamnu' minash-Sharf (Tanpa Tanwin & Majrur Fathah)",
+      "explanation": "Al-Mamnu' minash-Sharf adalah isim yang dilarang menerima TANWIN dan saat posisi MAJRUR (setelah مِنْ، فِي، إِلَى، عَنْ، بِـ) tandanya adalah FATHAH (ـَ), bukan kasrah! Empat kelompok paling sering muncul: (1) Jamak berpola مَفَاعِلُ / مَفَاعِيلُ seperti مَسَاجِدُ، مَصَارِفُ، دَنَانِيرُ، مَشَارِيعُ; (2) Nama perempuan/kota seperti مَكَّةُ، فَاطِمَةُ، جُدَّةُ، بَغْدَادُ; (3) Nama/sifat berpola أَفْعَلُ seperti أَحْمَدُ، أَفْضَلُ، أَكْبَرُ; (4) Nama berakhiran ـَانُ seperti عُثْمَانُ، رَمَضَانُ، سُلَيْمَانُ. Syarat mutlak: kembali majrur dengan KASRAH jika ditempeli ال atau menjadi Mudhaf (فِي الْمَصَارِفِ / فِي مَصَارِفِ الْمَدِينَةِ)!",
+      "colLeftHeader": "Mamnu' minash-Sharf (Majrur FATHAH ـَ)",
+      "colRightHeader": "Bila Ber-ال / Mudhaf (Kembali KASRAH ـِ)",
+      "rows": [
+        {
+          "label": "Pola مَفَاعِلُ",
+          "masculine": "فِي مَسَاجِدَ كَبِيرَةٍ · فِي مَصَارِفَ",
+          "masculineMeaning": "tanpa ال & bukan mudhaf → FATHAH!",
+          "feminine": "فِي الْمَسَاجِدِ · فِي مَصَارِفِ الْبِلَادِ",
+          "feminineMeaning": "ada ال / mudhaf → kembali KASRAH!"
+        },
+        {
+          "label": "Nama Mu'annats / Kota",
+          "masculine": "مِنْ مَكَّةَ · إِلَى فَاطِمَةَ · فِي بَغْدَادَ",
+          "masculineMeaning": "majrur dengan fathah tanpa tanwin",
+          "feminine": "مَكَّةُ الْمُكَرَّمَةُ (Marfu' ـُ)",
+          "feminineMeaning": "dhammah tunggal tanpa tanwin"
+        },
+        {
+          "label": "Pola أَفْعَلُ",
+          "masculine": "سَلَّمْتُ عَلَى أَحْمَدَ · بِأَفْضَلَ مِنْهُ",
+          "masculineMeaning": "أَحْمَدَ / أَفْضَلَ majrur fathah",
+          "feminine": "بِأَفْضَلِ الْأَسْعَارِ (Mudhaf)",
+          "feminineMeaning": "mudhaf → kembali kasrah (أَفْضَلِ)"
+        },
+        {
+          "label": "Akhiran ـَانُ",
+          "masculine": "فِي رَمَضَانَ · عَنْ عُثْمَانَ",
+          "masculineMeaning": "majrur dengan fathah (ـَ)",
+          "feminine": "عُثْمَانُ تَاجِرٌ أَمِينٌ (Marfu' ـُ)",
+          "feminineMeaning": "marfu' dhammah tunggal tanpa tanwin"
+        }
+      ],
+      "memoryTip": "Rumus anti-lupa Mamnu' minash-Sharf: (1) Haram tanwin; (2) Majrur = FATHAH (فِي مَسَاجِدَ، مِنْ مَكَّةَ، عَلَى أَحْمَدَ); (3) Jika ada «ال» atau jadi «Mudhaf», langsung kembali KASRAH (فِي الْمَسَاجِدِ، بِأَفْضَلِ طَرِيقَةٍ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 37 (Harakat Selector & Imla' Mamnu' minash-Sharf)",
+      "letters": ["عُثْمَانُ", "أَحْمَدَ", "مَسَاجِدَ", "مَصَارِفَ"],
+      "joinExample": "تَعَامَلَ عُثْمَانُ مَعَ أَحْمَدَ فِي مَصَارِفَ إِسْلَامِيَّةٍ بِصِدْقٍ.",
+      "note": "Latih penentuan harakat akhir (Harakat Selector) dan ketik kalimat muamalah akurat untuk isim Mamnu' minash-Sharf."
+    },
+    "culturalNote": "Para sahabat seperti Abdurrahman bin Auf dan Utsman bin Affan menjadi teladan wirausaha Muslim yang sukses, dermawan, serta menjauhi riba dan kecurangan (الْغِشّ)."
+  },
+  "nodes": [
+    {
+      "id": "u37-n1",
+      "unitId": "u37",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Penjelasan #1 · Adab Jual Beli Halal",
+      "arabicTitle": "الِاسْتِمَاعُ: آدَابُ الْبَيْعِ وَالشِّرَاءِ الْحَلَالِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak penjelasan adab transaksi halal & etika bisnis amanah bermuatan Al-Mamnu' minash-Sharf + 2 pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u37-n1-s1",
+          "badge": "Adegan Muamalah #1 · Istima' B1",
+          "title": "Prinsip Ekonomi Halal & Keadilan Timbangan",
+          "subtitle": "Perhatikan harakat fathah setelah huruf jarr pada kata Mamnu' minash-Sharf (مِنْ مَكَّةَ، مَعَ أَحْمَدَ، فِي مَصَارِفَ، فِي مَشَارِيعَ).",
+          "posterImage": "/images/unit37-iqtishad.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u37d1",
+              "speaker": "Ustadz Ibrahim (الْأُسْتَاذُ إِبْرَاهِيمُ)",
+              "speakerRole": "male",
+              "arabic": "فِي الْإِسْلَامِ، أَحَلَّ اللهُ الْبَيْعَ الْحَلَالَ وَحَرَّمَ الرِّبَا وَالْغِشَّ وَتَطْفِيفَ الْمِيزَانِ.",
+              "transliteration": "Fil-islāmi, aḥallallāhul-bai'al-ḥalāla wa ḥarramar-ribā wal-ghisysya wa taṭfīfal-mīzāni.",
+              "indonesian": "Dalam Islam, Allah menghalalkan jual beli yang halal dan mengharamkan riba, kecurangan, serta mengurangi timbangan.",
+              "durationSec": 6,
+              "highlightToken": "الْغِشَّ"
+            },
+            {
+              "id": "u37d2",
+              "speaker": "Ustadz Ibrahim (الْأُسْتَاذُ إِبْرَاهِيمُ)",
+              "speakerRole": "male",
+              "arabic": "كَانَ عُثْمَانُ تَاجِرًا أَمِينًا، يَتَعَامَلُ مَعَ أَحْمَدَ وَسُلَيْمَانَ بِصِدْقٍ وَوَفَاءٍ بِالْعُقُودِ.",
+              "transliteration": "Kāna 'Utsmānu tājiran amīnan, yata'āmalu ma'a Aḥmada wa Sulaimāna biṣidqin wa wafā'in bil-'uqūdi.",
+              "indonesian": "Utsman adalah pedagang yang amanah; ia bertransaksi bersama Ahmad dan Sulaiman dengan jujur dan menepati akad.",
+              "durationSec": 6,
+              "highlightToken": "أَحْمَدَ"
+            },
+            {
+              "id": "u37d3",
+              "speaker": "Ustadz Ibrahim (الْأُسْتَاذُ إِبْرَاهِيمُ)",
+              "speakerRole": "male",
+              "arabic": "وَيَحْرِصُ التَّاجِرُ الْمُسْلِمُ عَلَى اسْتِثْمَارِ مَالِهِ فِي مَشَارِيعَ نَافِعَةٍ وَمَصَارِفَ إِسْلَامِيَّةٍ خَالِيَةٍ مِنَ الرِّبَا.",
+              "transliteration": "Wa yaḥriṣut-tājirul-muslimu 'alas-titsmāri mālihi fī masyārī'a nāfi'atin wa maṣārifa islāmiyyatin khāliyatin minar-ribā.",
+              "indonesian": "Pedagang Muslim menjaga agar menginvestasikan hartanya di proyek-proyek bermanfaat dan bank-bank syariah yang bebas dari riba.",
+              "durationSec": 7,
+              "highlightToken": "مَصَارِفَ"
+            },
+            {
+              "id": "u37d4",
+              "speaker": "Ustadz Ibrahim (الْأُسْتَاذُ إِبْرَاهِيمُ)",
+              "speakerRole": "male",
+              "arabic": "فَإِذَا اشْتَرَى بِضَاعَةً مِنْ مَكَّةَ أَوْ جُدَّةَ، بَيَّنَ عَيْبَهَا إِنْ وُجِدَ، فَتَحُلُّ الْبَرَكَةُ فِي مَالِهِ.",
+              "transliteration": "Fa'idzasytarā biḍā'atan min Makkata au Juddata, bayyana 'aibahā in wujida, fataḥullul-barakatu fī mālihi.",
+              "indonesian": "Jika ia membeli barang dari Makkah atau Jeddah, ia menerangkan cacatnya bila ada, maka turunlah keberkahan pada hartanya.",
+              "durationSec": 6,
+              "highlightToken": "مِنْ مَكَّةَ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u37-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa yang dilakukan pedagang Muslim jika ada cacat pada barang dagangannya menurut audio?",
+          "arabicPrompt": "بَيَّنَ عَيْبَهَا إِنْ وُجِدَ، فَتَحُلُّ الْبَرَكَةُ فِي مَالِهِ",
+          "audioText": "بَيَّنَ عَيْبَهَا إِنْ وُجِدَ، فَتَحُلُّ الْبَرَكَةُ فِي مَالِهِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Ia menjelaskan cacatnya secara jujur agar keberkahan turun pada hartanya" },
+            { "id": "b", "label": "Ia menyembunyikan cacatnya agar harganya lebih mahal" },
+            { "id": "c", "label": "Ia mengembalikan barang tanpa membayar akad" },
+            { "id": "d", "label": "Ia menutup tokonya selama satu bulan penuh" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بَيَّنَ (menjelaskan secara terbuka · wazan فَعَّلَ); الْعَيْبُ (cacat barang).",
+          "weakWordRef": {
+            "id": "ww-u37-masarif",
+            "unitId": "u37",
+            "arabic": "مَصَارِفُ / مَشَارِيعُ (مَمْنُوعٌ مِنَ الصَّرْفِ)",
+            "transliteration": "maṣārifu / masyārī'u",
+            "meaning": "bank-bank / proyek-proyek (Mamnu' minash-Sharf)",
+            "grammarNote": "Shighah Muntahal-Jumu' (مَفَاعِلُ/مَفَاعِيلُ) tanpa tanwin dan majrur dengan FATHAH (فِي مَصَارِفَ).",
+            "distractorMeanings": [
+              "perpustakaan dan buku sejarah",
+              "stadion dan alat olahraga",
+              "bantuan pangan dan tenda relawan"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u37-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Mengapa kata «مَكَّةَ» pada «مِنْ مَكَّةَ» dibaca dengan FATHAH meskipun didahului huruf jarr «مِنْ»?",
+          "arabicPrompt": "اشْتَرَى بِضَاعَةً مِنْ مَكَّةَ أَوْ جُدَّةَ",
+          "audioText": "اشْتَرَى بِضَاعَةً مِنْ مَكَّةَ أَوْ جُدَّةَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Karena مَكَّةُ termasuk Al-Mamnu' minash-Sharf (nama tempat mu'annats), sehingga majrur dengan FATHAH" },
+            { "id": "b", "label": "Karena مَكَّةَ adalah Maf'ul Bih langsung" },
+            { "id": "c", "label": "Karena huruf مِنْ selalu menashabkan kata setelahnya" },
+            { "id": "d", "label": "Karena مَكَّةَ berbentuk Al-Hal" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Al-Mamnu' minash-Sharf (seperti مَكَّةَ، جُدَّةَ، أَحْمَدَ، مَصَارِفَ) bertanda FATHAH saat majrur!"
+        }
+      ]
+    },
+    {
+      "id": "u37-n2",
+      "unitId": "u37",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Muamalah & Susun Mamnu' minash-Sharf",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالْمَمْنُوعُ مِنَ الصَّرْفِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata muamalah halal (أَمَانَة، رِبَا، غِشّ، مَصَارِف، عُقُود) lalu susun kalimat.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u37-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih artinya:",
+          "arabicPrompt": "الْوَفَاءُ بِالْعُقُودِ وَتَرْكُ الْغِشِّ مِنْ أَسَاسِ التِّجَارَةِ النَّاجِحَةِ",
+          "audioText": "الْوَفَاءُ بِالْعُقُودِ وَتَرْكُ الْغِشِّ مِنْ أَسَاسِ التِّجَارَةِ النَّاجِحَةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Menepati perjanjian (akad) dan meninggalkan kecurangan termasuk pondasi perdagangan yang sukses" },
+            { "id": "b", "label": "Membagikan separuh bantuan pagi hari termasuk tugas utama relawan" },
+            { "id": "c", "label": "Menghafal biografi ulama termasuk jadwal rutin setiap pekan" },
+            { "id": "d", "label": "Berolahraga pagi hari menjaga kebugaran tubuh dan pikiran" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْوَفَاءُ بِالْعُقُودِ (menepati akad/kontrak); تَرْكُ الْغِشِّ (meninggalkan kecurangan).",
+          "weakWordRef": {
+            "id": "ww-u37-uqud",
+            "unitId": "u37",
+            "arabic": "الْوَفَاءُ بِالْعُقُودِ وَالْغِشُّ",
+            "transliteration": "al-wafā'u bil-'uqūdi wal-ghisysyu",
+            "meaning": "menepati akad/perjanjian dan kecurangan/penipuan",
+            "grammarNote": "عَقْدٌ (jamak عُقُودٌ = akad transaksi); غِشٌّ (kecurangan jual beli).",
+            "distractorMeanings": [
+              "bantuan darurat dan anak yatim",
+              "kalender mingguan dan prioritas",
+              "manuskrip dan astronomi"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u37-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan audio berikut lalu pilih arti yang tepat:",
+          "arabicPrompt": "أَنْفَقَ عُثْمَانُ دَنَانِيرَ كَثِيرَةً فِي مَشَارِيعَ خَيْرِيَّةٍ",
+          "audioText": "أَنْفَقَ عُثْمَانُ دَنَانِيرَ كَثِيرَةً فِي مَشَارِيعَ خَيْرِيَّةٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Utsman menginfakkan banyak dinar pada proyek-proyek kebaikan" },
+            { "id": "b", "label": "Utsman menunda pembayaran sewa apartemen hingga pekan depan" },
+            { "id": "c", "label": "Utsman membeli kamera baru untuk dokumentasi perjalanan" },
+            { "id": "d", "label": "Utsman meminjam kitab tafsir dari perpustakaan universitas" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "عُثْمَانُ، دَنَانِيرَ، مَشَارِيعَ ketiganya Mamnu' minash-Sharf (tanpa tanwin, مَشَارِيعَ majrur dengan fathah)!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u37-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Mamnu' minash-Sharf",
+          "prompt": "Susun kalimat muamalah dengan dua nama Mamnu' minash-Sharf:",
+          "sourceSentence": "Utsman bertransaksi bersama Ahmad dengan jujur.",
+          "audioText": "تَعَامَلَ عُثْمَانُ مَعَ أَحْمَدَ بِصِدْقٍ",
+          "correctTokens": ["تَعَامَلَ", "عُثْمَانُ", "مَعَ", "أَحْمَدَ", "بِصِدْقٍ"],
+          "distractorTokens": ["عُثْمَانٌ", "أَحْمَدِ"],
+          "grammarNote": "عُثْمَانُ (tanpa tanwin) dan مَعَ أَحْمَدَ (mudhaf ilaih majrur dengan fathah!)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u37-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Shighah Muntahal-Jumu'",
+          "prompt": "Susun kalimat ekonomi syariah berikut:",
+          "sourceSentence": "Perusahaan menempatkan hartanya di bank-bank syariah.",
+          "audioText": "تَضَعُ الشَّرِكَةُ مَالَهَا فِي مَصَارِفَ إِسْلَامِيَّةٍ",
+          "correctTokens": ["تَضَعُ", "الشَّرِكَةُ", "مَالَهَا", "فِي", "مَصَارِفَ", "إِسْلَامِيَّةٍ"],
+          "distractorTokens": ["مَصَارِفٍ", "مَصَارِفِ"],
+          "grammarNote": "فِي مَصَارِفَ إِسْلَامِيَّةٍ — مَصَارِفَ majrur fathah, sifatnya إِسْلَامِيَّةٍ tetap kasrah normal!"
+        }
+      ]
+    },
+    {
+      "id": "u37-n3",
+      "unitId": "u37",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Al-Mamnu' minash-Sharf",
+      "arabicTitle": "الْقَوَاعِدُ: الْمَمْنُوعُ مِنَ الصَّرْفِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami kapan kata tidak bertanwin dan majrur dengan fathah, serta 2 syarat kapan ia kembali majrur dengan kasrah.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u37-n3-s1",
+          "badge": "Kaidah Mikro #37 · Nahwu B1 → B2",
+          "title": "Al-Mamnu' minash-Sharf & Pengecualiannya",
+          "arabicTitle": "أَحْكَامُ الْمَمْنُوعِ مِنَ الصَّرْفِ",
+          "posterImage": "/images/unit37-iqtishad.svg",
+          "videoLines": [
+            {
+              "id": "u37g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الْمَمْنُوعُ مِنَ الصَّرْفِ اسْمٌ لَا يُنَوَّنُ، وَيُجَرُّ بِالْفَتْحَةِ نِيَابَةً عَنِ الْكَسْرَةِ: سَافَرَ عُثْمَانُ إِلَى مَكَّةَ وَصَلَّى فِي مَسَاجِدَ كَبِيرَةٍ.",
+              "transliteration": "Al-mamnū'u minaṣ-ṣarfi ismun lā yunawwanu, wa yujarru bil-fatḥati niyābatan 'anil-kasrati.",
+              "indonesian": "Al-Mamnu' minash-Sharf adalah isim tanpa tanwin yang majrur dengan FATHAH sebagai ganti kasrah: سَافَرَ عُثْمَانُ إِلَى مَكَّةَ وَصَلَّى فِي مَسَاجِدَ كَبِيرَةٍ.",
+              "durationSec": 7
+            },
+            {
+              "id": "u37g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَشْهَرُ صُوَرِهِ: صِيغَةُ مُنْتَهَى الْجُمُوعِ (مَسَاجِدُ، مَصَارِفُ، مَشَارِيعُ)، وَالْعَلَمُ الْمُؤَنَّثُ (مَكَّةُ، فَاطِمَةُ)، وَوَزْنُ أَفْعَلَ (أَحْمَدُ، أَفْضَلُ)، وَالْمَخْتُومُ بِـ «ان» (عُثْمَانُ، رَمَضَانُ).",
+              "transliteration": "Asyharu ṣuwarihi: ṣīghatu muntahal-jumū', wal-'alamul-mu'annatsu, wa waznu af'ala, wal-makhtūmu bi 'ān'.",
+              "indonesian": "Bentuk terseringnya: pola jamak مَفَاعِلُ/مَفَاعِيلُ (مَسَاجِدُ، مَصَارِفُ), nama mu'annats/kota (مَكَّةُ), pola أَفْعَلُ (أَحْمَدُ، أَفْضَلُ), dan akhiran ـَانُ (عُثْمَانُ، رَمَضَانُ).",
+              "durationSec": 7
+            },
+            {
+              "id": "u37g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "تَنَبَّهْ! إِذَا دَخَلَتْ عَلَيْهِ «الْ» أَوْ جَاءَ مُضَافًا، عَادَ فَجُرَّ بِالْكَسْرَةِ: فِي الْمَصَارِفِ الْإِسْلَامِيَّةِ · فِي مَصَارِفِ الْمَدِينَةِ.",
+              "transliteration": "Tanabbah! Idzā dakhalat 'alaihi 'al' au jā'a muḍāfan, 'āda fajurra bil-kasrati.",
+              "indonesian": "Perhatikan! Jika dimasuki «ال» atau menjadi Mudhaf, ia kembali majrur dengan KASRAH: فِي الْمَصَارِفِ الْإِسْلَامِيَّةِ · فِي مَصَارِفِ الْمَدِينَةِ.",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Matriks Penguasaan Al-Mamnu' minash-Sharf",
+          "ruleSummary": "Tanda majrur FATHAH hanya berlaku saat kata tersebut polos (tanpa ال dan bukan mudhaf). Latih kepekaan ini melalui fitur Pemilih Harakat Akhir di Node 4!",
+          "colLeftHeader": "Majrur FATHAH (Polos · Tanpa ال/Mudhaf)",
+          "colRightHeader": "Kembali Majrur KASRAH (Ber-ال / Mudhaf)",
+          "comparisons": [
+            {
+              "label": "مَسَاجِدُ",
+              "masculine": "صَلَّيْتُ فِي مَسَاجِدَ كَثِيرَةٍ",
+              "masculineMeaning": "polos → fathah (مَسَاجِدَ)",
+              "feminine": "صَلَّيْتُ فِي الْمَسَاجِدِ / مَسَاجِدِ مَكَّةَ",
+              "feminineMeaning": "ber-ال / mudhaf → kasrah (الْمَسَاجِدِ)"
+            },
+            {
+              "label": "مَصَارِفُ",
+              "masculine": "الْمَالُ فِي مَصَارِفَ إِسْلَامِيَّةٍ",
+              "masculineMeaning": "polos → fathah (مَصَارِفَ)",
+              "feminine": "الْمَالُ فِي الْمَصَارِفِ الْإِسْلَامِيَّةِ",
+              "feminineMeaning": "ber-ال → kasrah (الْمَصَارِفِ)"
+            },
+            {
+              "label": "أَفْضَلُ",
+              "masculine": "تَاجَرَ بِأَفْضَلَ مِنْ غَيْرِهِ",
+              "masculineMeaning": "polos → fathah (بِأَفْضَلَ)",
+              "feminine": "تَاجَرَ بِأَفْضَلِ الْأَسَالِيبِ",
+              "feminineMeaning": "mudhaf → kasrah (بِأَفْضَلِ)"
+            },
+            {
+              "label": "عُثْمَانُ / مَكَّةُ",
+              "masculine": "رُوِيَ عَنْ عُثْمَانَ · مِنْ مَكَّةَ",
+              "masculineMeaning": "nama diri → selalu majrur fathah",
+              "feminine": "جَاءَ عُثْمَانُ · مَكَّةُ مُبَارَكَةٌ",
+              "feminineMeaning": "marfu' dhammah tunggal tanpa tanwin"
+            }
+          ],
+          "keyTakeaway": "Cek cepat sebelum memberi kasrah setelah مِنْ/فِي/إِلَى: Apakah ini pola مَفَاعِلُ/مَفَاعِيلُ/أَفْعَلُ/ـَانُ/nama kota polos? Jika YA → beri FATHAH (ـَ)!"
+        }
+      ]
+    },
+    {
+      "id": "u37-n4",
+      "unitId": "u37",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Harakat Akhir · Mamnu' minash-Sharf",
+      "arabicTitle": "تَدْرِيبَاتُ ضَبْطِ أَوَاخِرِ الْمَمْنُوعِ مِنَ الصَّرْفِ",
+      "maharahLabel": "Pola Kaidah · Harakat",
+      "shortDescription": "Pilih harakat akhir (Harakat Selector) secara presisi pada kata Mamnu' minash-Sharf polos maupun ber-ال.",
+      "xpReward": 35,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "harakat-selector",
+          "id": "u37-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 1/4 · Mamnu' minash-Sharf",
+          "prompt": "Pilih harakat akhir yang TEPAT untuk kata «مصارف» setelah huruf jarr «فِي»:",
+          "sentenceBefore": "تَسْتَثْمِرُ الشَّرِكَةُ أَمْوَالَهَا فِي",
+          "targetWordBare": "مَصَارِف",
+          "sentenceAfter": "إِسْلَامِيَّةٍ",
+          "targetTranslation": "Perusahaan itu menginvestasikan hartanya di bank-bank syariah.",
+          "audioText": "تَسْتَثْمِرُ الشَّرِكَةُ أَمْوَالَهَا فِي مَصَارِفَ إِسْلَامِيَّةٍ",
+          "options": [
+            { "id": "a", "label": "Fathah (ـَ) · Majrur Mamnu' minash-Sharf", "markSymbol": "ـَ", "resultingWord": "مَصَارِفَ" },
+            { "id": "b", "label": "Kasratain (ـٍ) · Majrur bertanwin", "markSymbol": "ـٍ", "resultingWord": "مَصَارِفٍ" },
+            { "id": "c", "label": "Kasrah (ـِ) · Majrur biasa", "markSymbol": "ـِ", "resultingWord": "مَصَارِفِ" },
+            { "id": "d", "label": "Dhammah (ـُ) · Marfu'", "markSymbol": "ـُ", "resultingWord": "مَصَارِفُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَصَارِفَ adalah Shighah Muntahal-Jumu' (مَفَاعِلُ) polos tanpa ال & bukan mudhaf, maka majrur dengan FATHAH (ـَ)!"
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u37-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 2/4 · Pengecualian Ber-ال",
+          "prompt": "Perhatikan kata «المساجد» sekarang memakai «ال»! Pilih harakat akhirnya yang BENAR:",
+          "sentenceBefore": "يُصَلِّي التُّجَّارُ الْأُمَنَاءُ فِي",
+          "targetWordBare": "الْمَسَاجِد",
+          "sentenceAfter": "الْقَرِيبَةِ مِنَ السُّوقِ",
+          "targetTranslation": "Para pedagang amanah itu shalat di masjid-masjid dekat pasar.",
+          "audioText": "يُصَلِّي التُّجَّارُ الْأُمَنَاءُ فِي الْمَسَاجِدِ الْقَرِيبَةِ مِنَ السُّوقِ",
+          "options": [
+            { "id": "a", "label": "Kasrah (ـِ) · Kembali majrur kasrah karena ber-ال", "markSymbol": "ـِ", "resultingWord": "الْمَسَاجِدِ" },
+            { "id": "b", "label": "Fathah (ـَ) · Majrur fathah", "markSymbol": "ـَ", "resultingWord": "الْمَسَاجِدَ" },
+            { "id": "c", "label": "Dhammah (ـُ) · Marfu'", "markSymbol": "ـُ", "resultingWord": "الْمَسَاجِدُ" },
+            { "id": "d", "label": "Sukun (ـْ) · Jazm", "markSymbol": "ـْ", "resultingWord": "الْمَسَاجِدْ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Karena diawali «ال», kata الْمَسَاجِدِ kembali majrur dengan KASRAH (ـِ)!"
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u37-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pemilih Harakat 3/4 · Nama Diri & Kota",
+          "prompt": "Pilih harakat akhir yang tepat untuk nama «أحمد» setelah «مَعَ»:",
+          "sentenceBefore": "عَقَدَ عُثْمَانُ شَرَاكَةً تِجَارِيَّةً مَعَ",
+          "targetWordBare": "أَحْمَد",
+          "sentenceAfter": "بِأَمَانَةٍ",
+          "targetTranslation": "Utsman menjalin kemitraan dagang bersama Ahmad dengan amanah.",
+          "audioText": "عَقَدَ عُثْمَانُ شَرَاكَةً تِجَارِيَّةً مَعَ أَحْمَدَ بِأَمَانَةٍ",
+          "options": [
+            { "id": "a", "label": "Fathah (ـَ) · Majrur pola أَفْعَلُ", "markSymbol": "ـَ", "resultingWord": "أَحْمَدَ" },
+            { "id": "b", "label": "Kasratain (ـٍ) · Majrur bertanwin", "markSymbol": "ـٍ", "resultingWord": "أَحْمَدٍ" },
+            { "id": "c", "label": "Dhammah (ـُ) · Marfu'", "markSymbol": "ـُ", "resultingWord": "أَحْمَدُ" },
+            { "id": "d", "label": "Kasrah (ـِ) · Majrur biasa", "markSymbol": "ـِ", "resultingWord": "أَحْمَدِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "أَحْمَدُ berpola أَفْعَلُ (Mamnu' minash-Sharf), sehingga sebagai Mudhaf Ilaih setelah مَعَ dibaca أَحْمَدَ!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u37-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Verifikasi Kalimat",
+          "prompt": "Pilih kalimat muamalah yang harakat Mamnu' minash-Sharf-nya 100% BENAR:",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "سَافَرَ عُثْمَانُ مِنْ مَكَّةَ وَأَنْفَقَ دَنَانِيرَ فِي مَشَارِيعَ خَيْرِيَّةٍ" },
+            { "id": "b", "label": "Opsi B", "arabic": "سَافَرَ عُثْمَانٌ مِنْ مَكَّةِ وَأَنْفَقَ دَنَانِيرًا فِي مَشَارِيعٍ خَيْرِيَّةٍ" },
+            { "id": "c", "label": "Opsi C", "arabic": "تَعَامَلَ أَحْمَدٌ مَعَ سُلَيْمَانٍ فِي الْمَصَارِفَ" },
+            { "id": "d", "label": "Opsi D", "arabic": "صَلَّى التَّاجِرُ فِي مَسَاجِدٍ وَسَافَرَ إِلَى بَغْدَادِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "عُثْمَانُ (tanpa tanwin), مِنْ مَكَّةَ (fathah), دَنَانِيرَ (tanpa tanwin), فِي مَشَارِيعَ (fathah)!"
+        }
+      ]
+    },
+    {
+      "id": "u37-n5",
+      "unitId": "u37",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Imla' B1 · Kalimat Mamnu' minash-Sharf",
+      "arabicTitle": "الْكِتَابَةُ: إِمْلَاءُ الْمَمْنُوعِ مِنَ الصَّرْفِ",
+      "maharahLabel": "Kitabah (Imla' B1)",
+      "shortDescription": "Ketik 2 kalimat transaksi halal memakai kata Mamnu' minash-Sharf dengan ejaan Hamzah & ة yang presisi.",
+      "xpReward": 45,
+      "estimatedMinutes": 5,
+      "steps": [
+        {
+          "kind": "typing-imla",
+          "id": "u37-n5-s1",
+          "maharah": "kitabah",
+          "badge": "Kitabah B1 · Imla' 1/2 (Nama Mamnu' minash-Sharf)",
+          "prompt": "Dengarkan audio lalu ketik kalimat muamalah berikut (perhatikan hamzah أَحْمَدَ tanpa tanwin!):",
+          "audioText": "تَعَامَلَ عُثْمَانُ مَعَ أَحْمَدَ بِأَمَانَةٍ",
+          "indonesianHint": "Utsman bertransaksi bersama Ahmad dengan amanah.",
+          "strictSpelling": true,
+          "expectedArabic": "تَعَامَلَ عُثْمَانُ مَعَ أَحْمَدَ بِأَمَانَةٍ",
+          "acceptableAnswers": ["تعامل عثمان مع أحمد بأمانة", "تَعَامَلَ عُثْمَانُ مَعَ أَحْمَدَ بِأَمَانَةٍ"],
+          "grammarNote": "عُثْمَانُ (marfu' tanpa tanwin) & أَحْمَدَ (majrur fathah, wajib hamzah أ dan ta' marbuthah pada بِأَمَانَةٍ)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u37-n5-s2",
+          "maharah": "kitabah",
+          "badge": "Kitabah B1 · Imla' 2/2 (Kota & Shighah Muntahal-Jumu')",
+          "prompt": "Dengarkan audio lalu ketik kalimat ekonomi berikut dengan teliti:",
+          "audioText": "اشْتَرَى التَّاجِرُ بِضَاعَةً مِنْ مَكَّةَ",
+          "indonesianHint": "Pedagang itu membeli barang dagangan dari Makkah.",
+          "strictSpelling": true,
+          "expectedArabic": "اشْتَرَى التَّاجِرُ بِضَاعَةً مِنْ مَكَّةَ",
+          "acceptableAnswers": ["اشترى التاجر بضاعة من مكة", "اشْتَرَى التَّاجِرُ بِضَاعَةً مِنْ مَكَّةَ"],
+          "grammarNote": "اشْتَرَى (hamzah washal ا), بِضَاعَةً (ta' marbuthah ة), مِنْ مَكَّةَ (Mamnu' minash-Sharf majrur fathah)."
+        }
+      ]
+    },
+    {
+      "id": "u37-n6",
+      "unitId": "u37",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Fiqh Muamalah Dasar (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: أَسُسُ الْاِقْتِصَادِ الْإِسْلَامِيِّ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca teks fiqh muamalah berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu diskusikan etika bisnis halal.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u37-n6-s1",
+          "title": "Dasar Fiqh Muamalah dan Etika Perniagaan",
+          "arabicTitle": "أسسُ فقهِ المعاملاتِ وأخلاقُ التجارةِ",
+          "posterImage": "/images/unit37-iqtishad.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Cermati bacaan kata Mamnu' minash-Sharf polos (مشاريعَ، مصارفَ، مكةَ) vs yang ber-ال (المصارفِ)!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u37p1",
+              "speaker": "Fiqh Muamalah · Paragraf 1",
+              "fullArabic": "يَقُومُ الْاِقْتِصَادُ الْإِسْلَامِيُّ عَلَى الْعَدْلِ وَالتَّرَاضِي بَيْنَ الْبَائِعِ وَالْمُشْتَرِي، وَيَمْنَعُ الرِّبَا وَالْغِشَّ وَالِاحْتِكَارَ.",
+              "textPartial": "يقومُ الاقتصادُ الإسلاميُّ على العدلِ والتراضي بين البائعِ والمشتري، ويمنعُ الربا والغشَّ والاحتكارَ.",
+              "textFull": "يَقُومُ الْاِقْتِصَادُ الْإِسْلَامِيُّ عَلَى الْعَدْلِ وَالتَّرَاضِي بَيْنَ الْبَائِعِ وَالْمُشْتَرِي، وَيَمْنَعُ الرِّبَا وَالْغِشَّ وَالِاحْتِكَارَ.",
+              "fullIndonesian": "Ekonomi Islam berdiri di atas keadilan dan kerelaan antara penjual dan pembeli, serta melarang riba, kecurangan, dan penimbunan.",
+              "words": [
+                { "arabic": "الاقتصادُ", "arabicFull": "الْاِقْتِصَادُ", "transliteration": "al-iqtiṣādu", "meaning": "ekonomi / keseimbangan", "grammarTag": "Mashdar Mazid", "root": "ق-ص-د", "wazan": "اِفْتِعَالٌ", "pos": "Mashdar" },
+                { "arabic": "التراضي", "arabicFull": "التَّرَاضِي", "transliteration": "at-tarāḍī", "meaning": "saling rela", "grammarTag": "Mashdar Mazid", "root": "ر-ض-ي", "wazan": "تَفَاعُلٌ", "pos": "Mashdar" },
+                { "arabic": "البائعِ", "arabicFull": "الْبَائِعِ", "transliteration": "al-bā'i'i", "meaning": "penjual", "grammarTag": "Isim Fa'il", "root": "ب-ي-ع", "wazan": "فَاعِلٌ", "pos": "Isim Fa'il" },
+                { "arabic": "المشتري،", "arabicFull": "الْمُشْتَرِي،", "transliteration": "al-musytarī", "meaning": "pembeli", "grammarTag": "Isim Fa'il Mazid", "root": "ش-ر-ي", "wazan": "مُفْتَعِلٌ", "pos": "Isim Fa'il" },
+                { "arabic": "الاحتكارَ.", "arabicFull": "الِاحْتِكَارَ.", "transliteration": "al-iḥtikāra", "meaning": "monopoli / penimbunan barang", "grammarTag": "Mashdar Mazid", "root": "ح-ك-ر", "wazan": "اِفْتِعَالٌ", "pos": "Mashdar" }
+              ]
+            },
+            {
+              "id": "u37p2",
+              "speaker": "Fiqh Muamalah · Paragraf 2",
+              "fullArabic": "لِذٰلِكَ يَبْحَثُ التَّاجِرُ الْأَمِينُ عَنْ مَصَارِفَ إِسْلَامِيَّةٍ وَمَشَارِيعَ حَلَالٍ، وَيُخْرِجُ زَكَاةَ مَالِهِ كُلَّ عَامٍ.",
+              "textPartial": "لذلك يبحثُ التاجرُ الأمينُ عن مصارفَ إسلاميةٍ ومشاريعَ حلالٍ، ويخرجُ زكاةَ مالِه كلَّ عامٍ.",
+              "textFull": "لِذٰلِكَ يَبْحَثُ التَّاجِرُ الْأَمِينُ عَنْ مَصَارِفَ إِسْلَامِيَّةٍ وَمَشَارِيعَ حَلَالٍ، وَيُخْرِجُ زَكَاةَ مَالِهِ كُلَّ عَامٍ.",
+              "fullIndonesian": "Oleh karena itu pedagang yang amanah mencari bank-bank syariah dan proyek halal, serta menunaikan zakat hartanya setiap tahun.",
+              "words": [
+                { "arabic": "التاجرُ الأمينُ", "arabicFull": "التَّاجِرُ الْأَمِينُ", "transliteration": "at-tājirul-amīnu", "meaning": "pedagang yang amanah", "grammarTag": "Fa'il + Shifat", "root": "ت-ج-ر / أ-م-ن", "wazan": "فَاعِلٌ / فَعِيلٌ", "pos": "Isim + Shifat" },
+                { "arabic": "مصارفَ", "arabicFull": "مَصَارِفَ", "transliteration": "maṣārifa", "meaning": "bank-bank", "grammarTag": "Mamnu' Majrur Fathah", "root": "ص-ر-ف", "wazan": "مَفَاعِلُ", "pos": "Jamak Taksir" },
+                { "arabic": "ومشاريعَ", "arabicFull": "وَمَشَارِيعَ", "transliteration": "wa masyārī'a", "meaning": "dan proyek-proyek", "grammarTag": "Mamnu' Majrur Fathah", "root": "ش-ر-ع", "wazan": "مَفَاعِيلُ", "pos": "Jamak Taksir" },
+                { "arabic": "زكاةَ مالِه", "arabicFull": "زَكَاةَ مَالِهِ", "transliteration": "zakāta mālihi", "meaning": "zakat hartanya", "grammarTag": "Idhofah Manshub", "root": "ز-ك-و", "wazan": "فَعَالَةٌ", "pos": "Isim" }
+              ]
+            },
+            {
+              "id": "u37p3",
+              "speaker": "Fiqh Muamalah · Paragraf 3",
+              "fullArabic": "وَقَدْ وَرَدَ فِي الْحَدِيثِ أَنَّ الصِّدْقَ وَالْبَيَانَ يَجْلِبَانِ الْبَرَكَةَ فِي الْمَصَارِفِ وَالْأَسْوَاقِ جَمِيعِهَا.",
+              "textPartial": "وقد وردَ في الحديثِ أن الصدقَ والبيانَ يجلبانِ البركةَ في المصارفِ والأسواقِ جميعِها.",
+              "textFull": "وَقَدْ وَرَدَ فِي الْحَدِيثِ أَنَّ الصِّدْقَ وَالْبَيَانَ يَجْلِبَانِ الْبَرَكَةَ فِي الْمَصَارِفِ وَالْأَسْوَاقِ جَمِيعِهَا.",
+              "fullIndonesian": "Dan disebutkan dalam hadits bahwa kejujuran dan keterbukaan membawa keberkahan di seluruh bank dan pasar.",
+              "words": [
+                { "arabic": "الصدقَ والبيانَ", "arabicFull": "الصِّدْقَ وَالْبَيَانَ", "transliteration": "aṣ-ṣidqa wal-bayāna", "meaning": "kejujuran dan keterbukaan", "grammarTag": "Isim أَنَّ", "root": "ص-د-ق / ب-ي-ن", "wazan": "فِعْلٌ / فَعَالٌ", "pos": "Mashdar" },
+                { "arabic": "يجلبانِ", "arabicFull": "يَجْلِبَانِ", "transliteration": "yajlibāni", "meaning": "keduanya mendatangkan", "grammarTag": "Af'al Khamsah", "root": "ج-ل-ب", "wazan": "يَفْعِلَانِ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "المصارفِ", "arabicFull": "الْمَصَارِفِ", "transliteration": "al-maṣārifi", "meaning": "bank-bank itu (ber-ال)", "grammarTag": "Majrur Kasrah (ber-ال)", "root": "ص-ر-ف", "wazan": "الْمَفَاعِلُ", "pos": "Jamak Taksir" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Mengapa kata «مَصَارِفَ» di paragraf 2 berharakat fathah, sedangkan «الْمَصَارِفِ» di paragraf 3 berharakat kasrah?",
+            "options": [
+              { "id": "a", "label": "Karena مَصَارِفَ polos (Mamnu' minash-Sharf majrur fathah), sedangkan الْمَصَارِفِ memakai «ال» sehingga kembali majrur kasrah" },
+              { "id": "b", "label": "Karena مَصَارِفَ adalah Fi'il Madhi dan الْمَصَارِفِ adalah Isim Fa'il" },
+              { "id": "c", "label": "Karena الْمَصَارِفِ berbentuk tunggal (mufrad)" },
+              { "id": "d", "label": "Karena huruf فِي di paragraf 2 menashabkan" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "Perbandingan sempurna: عَنْ مَصَارِفَ (polos → fathah) vs فِي الْمَصَارِفِ (ber-ال → kasrah)!"
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u37-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Sampaikan prinsip etika bisnis halal berikut:",
+          "arabicPhrase": "يَقُومُ الْاِقْتِصَادُ الْإِسْلَامِيُّ عَلَى الْعَدْلِ وَالصِّدْقِ وَيَمْنَعُ الرِّبَا وَالْغِشَّ",
+          "transliteration": "Yaqūmul-iqtiṣādul-islāmiyyu 'alal-'adli waṣ-ṣidqi wa yamna'ur-ribā wal-ghisysya",
+          "indonesianMeaning": "Ekonomi Islam berdiri di atas keadilan dan kejujuran serta melarang riba dan kecurangan",
+          "acceptableNormalized": ["يقوم الاقتصاد الاسلامي على العدل", "ويمنع الربا والغش", "الاقتصاد الاسلامي"],
+          "grammarNote": "Gaya pemaparan ekonomi Fusha yang tegas dan jelas."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u37-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Ucapkan kalimat bermuatan Mamnu' minash-Sharf berikut:",
+          "arabicPhrase": "يَسْتَثْمِرُ التَّاجِرُ الْأَمِينُ مَالَهُ فِي مَصَارِفَ إِسْلَامِيَّةٍ وَمَشَارِيعَ حَلَالٍ",
+          "transliteration": "Yastatsmirut-tājirul-amīnu mālahu fī maṣārifa islāmiyyatin wa masyārī'a ḥalālin",
+          "indonesianMeaning": "Pedagang yang amanah menginvestasikan hartanya di bank-bank syariah dan proyek-proyek halal",
+          "acceptableNormalized": ["يستثمر التاجر الامين ماله", "مصارف اسلامية ومشاريع حلال", "مصارف اسلامية"],
+          "grammarNote": "فِي مَصَارِفَ وَمَشَارِيعَ — keduanya dibaca fathah saat majrur!"
+        }
+      ]
+    },
+    {
+      "id": "u37-n7",
+      "unitId": "u37",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 37 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٧",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 37 termasuk Pemilih Harakat Akhir tanpa hint. Skor ≥80% membuka Unit 38 (Keluarga & Pendidikan Anak).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u37-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio etika transaksi tanpa teks lalu pilih pernyataan yang tepat:",
+          "audioText": "سَافَرَ عُثْمَانُ إِلَى مَكَّةَ وَتَعَامَلَ مَعَ أَحْمَدَ بِصِدْقٍ وَوَفَاءٍ بِالْعُقُودِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Utsman bepergian ke Makkah dan bertransaksi bersama Ahmad dengan jujur serta menepati akad" },
+            { "id": "b", "label": "Utsman membatalkan kontrak sewa apartemen dua kamar di Jeddah" },
+            { "id": "c", "label": "Ahmad membagikan separuh bantuan pangan di kampung halaman" },
+            { "id": "d", "label": "Para mahasiswa mengunjungi observatorium astronomi di Baghdad" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "عُثْمَانُ، مَكَّةَ، أَحْمَدَ ketiganya termasuk Al-Mamnu' minash-Sharf!"
+        },
+        {
+          "kind": "harakat-selector",
+          "id": "u37-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Pemilih Harakat Akhir (Tanpa Hint)",
+          "prompt": "Pilih harakat akhir yang 100% BENAR untuk kata «مشاريع» pada kalimat berikut:",
+          "sentenceBefore": "أَنْفَقَ التَّاجِرُ أَمْوَالًا كَثِيرَةً فِي",
+          "targetWordBare": "مَشَارِيع",
+          "sentenceAfter": "خَيْرِيَّةٍ نَافِعَةٍ",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Fathah (ـَ)", "markSymbol": "ـَ", "resultingWord": "مَشَارِيعَ" },
+            { "id": "b", "label": "Kasratain (ـٍ)", "markSymbol": "ـٍ", "resultingWord": "مَشَارِيعٍ" },
+            { "id": "c", "label": "Kasrah (ـِ)", "markSymbol": "ـِ", "resultingWord": "مَشَارِيعِ" },
+            { "id": "d", "label": "Dhammah (ـُ)", "markSymbol": "ـُ", "resultingWord": "مَشَارِيعُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَشَارِيعَ (pola مَفَاعِيلُ polos tanpa ال/mudhaf) majrur dengan FATHAH (ـَ)!"
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u37-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Muamalah",
+          "prompt": "Dengarkan audio lalu ketik kalimat muamalah berikut tanpa petunjuk:",
+          "audioText": "أَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "أَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا",
+          "acceptableAnswers": ["أحل الله البيع وحرم الربا", "أَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا"],
+          "grammarNote": "أَحَلَّ (wazan أَفْعَلَ wajib hamzah أ) + حَرَّمَ (wazan فَعَّلَ)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u37-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan prinsip kejujuran muamalah berikut:",
+          "arabicPhrase": "الصِّدْقُ وَالْوَفَاءُ بِالْعُقُودِ يَجْلِبَانِ الْبَرَكَةَ فِي الْمَالِ",
+          "transliteration": "Aṣ-ṣidqu wal-wafā'u bil-'uqūdi yajlibānil-barakata fil-māli",
+          "indonesianMeaning": "Kejujuran dan menepati akad mendatangkan keberkahan pada harta",
+          "hideHints": true,
+          "acceptableNormalized": ["الصدق والوفاء بالعقود", "يجلبان البركة في المال", "البركة في المال"],
+          "grammarNote": "Mumtaz! Unit 37 tuntas dan Unit 38 (Keluarga & Pendidikan Anak) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

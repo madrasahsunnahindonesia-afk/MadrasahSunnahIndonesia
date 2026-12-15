@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ilustrasi Editorial Kisah-Kisah Al-Quran - Mushaf, Rehal, dan Lengkung Masjid">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect x="44" y="36" width="872" height="468" rx="20" fill="#f6f1e6" stroke="#d6ccb8" stroke-width="2"/>
+
+  <!-- Warm serene Islamic archway -->
+  <path d="M210 470 V184 Q480 68 750 184 V470 Z" fill="#efe6d3" stroke="#d6ccb8" stroke-width="2"/>
+  <path d="M250 470 V198 Q480 104 710 198 V470 Z" fill="#1b4332"/>
+
+  <!-- Warm night sky crescent & geometric stars inside arch -->
+  <path d="M510 176 A32 32 0 1 0 510 232 A25 25 0 1 1 510 176 Z" fill="#f0cf85"/>
+  <circle cx="380" cy="212" r="4" fill="#f6f1e6"/>
+  <circle cx="424" cy="180" r="3" fill="#e2c799"/>
+  <circle cx="576" cy="204" r="4" fill="#f6f1e6"/>
+  <circle cx="614" cy="242" r="3" fill="#e2c799"/>
+  <circle cx="348" cy="252" r="3" fill="#e2c799"/>
+
+  <!-- Desert dune horizon silhouette inside arch -->
+  <path d="M250 400 Q370 356 490 388 T710 374 V470 H250 Z" fill="#2d6a4f"/>
+  <path d="M250 426 Q400 392 560 420 T710 412 V470 H250 Z" fill="#122e22"/>
+
+  <!-- Foreground Illuminated Mushaf on carved Rehal -->
+  <path d="M366 468 L434 398 L526 398 L594 468" fill="none" stroke="#9a4e1c" stroke-width="12" stroke-linecap="round"/>
+  <path d="M322 390 Q402 362 480 392 L480 302 Q402 276 322 302 Z" fill="#ffffff" stroke="#c79b5b" stroke-width="3"/>
+  <path d="M638 390 Q558 362 480 392 L480 302 Q558 276 638 302 Z" fill="#fcfaf5" stroke="#c79b5b" stroke-width="3"/>
+  <!-- Inner gold borders & manuscript lines -->
+  <rect x="338" y="310" width="126" height="60" rx="4" fill="none" stroke="#c79b5b" stroke-width="1.5"/>
+  <rect x="496" y="310" width="126" height="60" rx="4" fill="none" stroke="#c79b5b" stroke-width="1.5"/>
+  <g stroke="#1b4332" stroke-width="2.2" stroke-linecap="round">
+    <line x1="352" y1="326" x2="450" y2="326"/>
+    <line x1="352" y1="340" x2="444" y2="340"/>
+    <line x1="352" y1="354" x2="436" y2="354"/>
+    <line x1="510" y1="326" x2="608" y2="326"/>
+    <line x1="516" y1="340" x2="608" y2="340"/>
+    <line x1="524" y1="354" x2="608" y2="354"/>
+  </g>
+
+  <rect x="316" y="48" width="328" height="34" rx="17" fill="#1b4332"/>
+  <text x="480" y="70" text-anchor="middle" fill="#fcfaf5" font-family="serif" font-size="16" font-weight="600">قَصَصٌ مِنَ الْقُرْآنِ · تَدَبُّرٌ وَعِبْرَةٌ</text>
+</svg>

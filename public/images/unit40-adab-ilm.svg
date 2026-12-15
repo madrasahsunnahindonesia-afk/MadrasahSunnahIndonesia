@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ilustrasi Editorial Adab Penuntut Ilmu - Halaqah Masjid, Kitab, dan Lampu Minyak">
+  <rect width="960" height="540" fill="#fcfaf5"/>
+  <rect x="44" y="36" width="872" height="468" rx="20" fill="#f6f1e6" stroke="#d6ccb8" stroke-width="2"/>
+
+  <!-- Triple pointed mosque arcade in background -->
+  <g fill="#efe6d3" stroke="#d6ccb8" stroke-width="2">
+    <path d="M110 410 V220 Q180 140 250 220 V410 Z"/>
+    <path d="M320 410 V190 Q480 96 640 190 V410 Z" fill="#fcfaf5"/>
+    <path d="M710 410 V220 Q780 140 850 220 V410 Z"/>
+  </g>
+
+  <!-- Hanging lamp under center arch -->
+  <line x1="480" y1="118" x2="480" y2="176" stroke="#9a4e1c" stroke-width="3"/>
+  <rect x="462" y="176" width="36" height="44" rx="6" fill="#f6e7c1" stroke="#9a4e1c" stroke-width="2.5"/>
+  <circle cx="480" cy="198" r="8" fill="#d98a2b"/>
+
+  <!-- Prayer / study mat floor -->
+  <rect x="144" y="408" width="672" height="58" rx="10" fill="#1b4332" stroke="#122e22" stroke-width="2"/>
+  <rect x="166" y="420" width="628" height="34" rx="6" fill="none" stroke="#c79b5b" stroke-width="2" stroke-dasharray="10 6"/>
+
+  <!-- Low wooden rihal (book stand) with open kitab -->
+  <path d="M404 410 L450 356 L510 356 L556 410" fill="none" stroke="#9a4e1c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M366 350 Q424 328 480 352 L480 284 Q424 264 366 284 Z" fill="#ffffff" stroke="#1b4332" stroke-width="2.5"/>
+  <path d="M594 350 Q536 328 480 352 L480 284 Q536 264 594 284 Z" fill="#fcfaf5" stroke="#1b4332" stroke-width="2.5"/>
+  <g stroke="#5c6660" stroke-width="2.2" stroke-linecap="round">
+    <line x1="386" y1="300" x2="462" y2="300"/>
+    <line x1="386" y1="316" x2="454" y2="316"/>
+    <line x1="386" y1="332" x2="444" y2="332"/>
+    <line x1="498" y1="300" x2="574" y2="300"/>
+    <line x1="506" y1="316" x2="574" y2="316"/>
+    <line x1="516" y1="332" x2="574" y2="332"/>
+  </g>
+
+  <!-- Note scroll & neatly stacked notebooks beside rihal -->
+  <rect x="218" y="382" width="118" height="26" rx="4" fill="#9a4e1c"/>
+  <rect x="228" y="360" width="98" height="22" rx="4" fill="#c79b5b"/>
+  <rect x="630" y="378" width="114" height="30" rx="5" fill="#ffffff" stroke="#1b4332" stroke-width="2"/>
+  <line x1="646" y1="393" x2="728" y2="393" stroke="#1b4332" stroke-width="2.5"/>
+
+  <rect x="326" y="48" width="308" height="34" rx="17" fill="#1b4332"/>
+  <text x="480" y="70" text-anchor="middle" fill="#fcfaf5" font-family="serif" font-size="16" font-weight="600">آدَابُ طَالِبِ الْعِلْمِ · الْإِخْلَاصُ وَالتَّوَاضُعُ</text>
+</svg>

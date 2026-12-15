@@ -1,0 +1,680 @@
+{
+  "unitId": "u39",
+  "unitNumber": 39,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "اللُّغَةُ الْعَرَبِيَّةُ وَمَكَانَتُهَا",
+  "indonesianTitle": "Kedudukan Bahasa Arab",
+  "guidebook": {
+    "unitId": "u39",
+    "arabicTitle": "اللُّغَةُ الْعَرَبِيَّةُ وَمَكَانَتُهَا",
+    "indonesianTitle": "Panduan Unit 39 · Kedudukan Bahasa Arab (Level B1)",
+    "overview": "Unit 39 mengangkat sejarah, keindahan sastra, dan kedudukan global Bahasa Arab (لُغَةُ الضَّادِ) sambil membedah kaidah penting untuk menyusun opini & argumen yang tajam: Uslub al-Istitsna' (pengecualian dan penegasan pembatasan memakai إِلَّا، غَيْرُ، dan سِوَى).",
+    "phrases": [
+      {
+        "arabic": "حَضَرَ الطُّلَّابُ نَدْوَةَ اللُّغَةِ الْعَرَبِيَّةِ إِلَّا وَاحِدًا",
+        "transliteration": "Ḥaḍaraṭ-ṭullābu nadwatal-lughatil-'arabiyyati illā wāḥidan",
+        "indonesian": "Para pelajar menghadiri seminar Bahasa Arab kecuali satu orang",
+        "usage": "Tamm Mutsbat (kalimat positif lengkap) → kata setelah إِلَّا WAJIB MANSHUB (وَاحِدًا)!"
+      },
+      {
+        "arabic": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا مِفْتَاحٌ لِفَهْمِ الْقُرْآنِ وَالتُّرَاثِ",
+        "transliteration": "Mal-lughatul-'arabiyyatu illā miftāḥun lifahmil-Qur'āni wat-turātsi",
+        "indonesian": "Bahasa Arab tiada lain hanyalah kunci memahami Al-Qur'an dan khazanah ilmu",
+        "usage": "Naqish Manfi (Nafi مَا ... إِلَّا = pembatasan 'hanyalah') → مِفْتَاحٌ dibaca sesuai jabatannya (Khabar marfu'!)"
+      },
+      {
+        "arabic": "قَرَأْتُ فُصُولَ الْكِتَابِ غَيْرَ فَصْلٍ وَاحِدٍ",
+        "transliteration": "Qara'tu fuṣūlal-kitābi ghaira faṣlin wāḥidin",
+        "indonesian": "Saya telah membaca bab-bab buku itu kecuali satu bab",
+        "usage": "غَيْرَ mengambil hukum manshub, sedangkan kata SETELAHNYA selalu Mudhaf Ilaih MAJRUR (فَصْلٍ)!"
+      },
+      {
+        "arabic": "لَا يَتَذَوَّقُ جَمَالَ الْبَلَاغَةِ سِوَى الْمُتَأَمِّلِ فِي نُصُوصِهَا",
+        "transliteration": "Lā yatadzawwaqu jamālal-balāghati siwal-muta'ammili fī nuṣūṣihā",
+        "indonesian": "Tidak ada yang bisa mengecap keindahan balaghah selain orang yang merenungi teks-teksnya",
+        "usage": "سِوَى = semakna غَيْرُ (harakatnya muqaddarah di atas alif ى), kata setelahnya selalu MAJRUR (الْمُتَأَمِّلِ)!"
+      },
+      {
+        "arabic": "تُعَدُّ الْعَرَبِيَّةُ إِحْدَى اللُّغَاتِ الرَّسْمِيَّةِ فِي الْأُمَمِ الْمُتَّحِدَةِ",
+        "transliteration": "Tu'addul-'arabiyyatu iḥdal-lughātir-rasmiyyati fil-Umamil-Muttaḥidati",
+        "indonesian": "Bahasa Arab terhitung sebagai salah satu bahasa resmi di Perserikatan Bangsa-Bangsa",
+        "usage": "الْفَصَاحَةُ (kefasihan), الْبَلَاغَةُ (balaghah/keindahan gaya), التُّرَاثُ (khazanah klasik)"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Al-Istitsna' (إِلَّا، غَيْرُ، سِوَى)",
+      "explanation": "Uslub al-Istitsna' mengecualikan bagian dari keseluruhan (atau membatasi makna = 'hanyalah'). Tiga pola terpenting di Level B1: (1) Kalimat POSITIF LENGKAP dengan إِلَّا → Mustatsna WAJIB MANSHUB (حَضَرَ الطُّلَّابُ إِلَّا وَاحِدًا); (2) Kalimat NEGATIF tanpa Mustatsna Minhu (مَا / لَا ... إِلَّا = 'tiada lain hanyalah') → إِلَّا hanya penguat makna, kata setelahnya di-i'rab normal sesuai kalimat (لَا يَفْهَمُهَا إِلَّا الْمُجْتَهِدُ = Fa'il marfu'); (3) Memakai غَيْرُ dan سِوَى → kata SETELAHNYA SELALU MAJRUR (Mudhaf Ilaih: غَيْرَ طَالِبٍ / سِوَى الْعَرَبِيَّةِ)!",
+      "colLeftHeader": "Istitsna' dengan «إِلَّا»",
+      "colRightHeader": "Istitsna' dengan «غَيْرُ / سِوَى» (+ Majrur)",
+      "rows": [
+        {
+          "label": "Positif Lengkap",
+          "masculine": "قَرَأْتُ الْمَقَالَاتِ إِلَّا مَقَالَةً",
+          "masculineMeaning": "مَقَالَةً wajib manshub (ـً)",
+          "feminine": "قَرَأْتُ الْمَقَالَاتِ غَيْرَ مَقَالَةٍ",
+          "feminineMeaning": "غَيْرَ manshub · مَقَالَةٍ MAJRUR!"
+        },
+        {
+          "label": "Pembatasan (Nafi)",
+          "masculine": "مَا نَجَحَ إِلَّا الْمُجْتَهِدُ",
+          "masculineMeaning": "الْمُجْتَهِدُ = Fa'il marfu' (hanyalah)",
+          "feminine": "مَا نَجَحَ غَيْرُ الْمُجْتَهِدِ",
+          "feminineMeaning": "غَيْرُ jadi Fa'il · الْمُجْتَهِدِ MAJRUR!"
+        },
+        {
+          "label": "Memakai سِوَى",
+          "masculine": "لَا أَقْرَأُ إِلَّا الْكُتُبَ النَّافِعَةَ",
+          "masculineMeaning": "الْكُتُبَ = Maf'ul Bih manshub",
+          "feminine": "لَا أَقْرَأُ سِوَى الْكُتُبِ النَّافِعَةِ",
+          "feminineMeaning": "سِوَى + الْكُتُبِ MAJRUR!"
+        },
+        {
+          "label": "Opini B1",
+          "masculine": "مَا اللُّغَةُ إِلَّا هُوِيَّةٌ وَحَضَارَةٌ",
+          "masculineMeaning": "Bahasa tiada lain adalah jati diri",
+          "feminine": "لَا تَرْقَى الْأُمَّةُ بِغَيْرِ الْعِلْمِ",
+          "feminineMeaning": "بِغَيْرِ (majrur) + الْعِلْمِ (mudhaf ilaih)"
+        }
+      ],
+      "memoryTip": "Trik anti-keliru Al-Istitsna': Setelah «غَيْر» dan «سِوَى», kata berikutnya 100% SELALU MAJRUR (Mudhaf Ilaih)! Sedangkan setelah «إِلَّا»: kalimat positif → manshub; kalimat nafi (مَا/لَا...إِلَّا) → tutup مَا & إِلَّا, lalu baca i'rab normalnya!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 39 (Ta'bir B1 · Opini 5 Kalimat Belajar Bahasa Arab)",
+      "letters": ["إِلَّا", "غَيْرَ", "سِوَى", "مَا ... إِلَّا"],
+      "joinExample": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا جِسْرٌ إِلَى فَهْمِ الْوَحْيِ، وَلَا يُتْقِنُهَا سِوَى الْمُثَابِرِ.",
+      "note": "Tulis paragraf opini 5 kalimat tentang keutamaan belajar Bahasa Arab memakai Al-Istitsna' (إِلَّا dan غَيْر/سِوَى) via TabirEditor."
+    },
+    "culturalNote": "Tanggal 18 Desember diperingati sebagai Hari Bahasa Arab Sedunia (الْيَوْمُ الْعَالَمِيُّ لِلُّغَةِ الْعَرَبِيَّةِ), mengenang penetapan Bahasa Arab sebagai bahasa resmi PBB pada 1973."
+  },
+  "nodes": [
+    {
+      "id": "u39-n1",
+      "unitId": "u39",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Ceramah #1 · Keutamaan Bahasa Arab",
+      "arabicTitle": "الِاسْتِمَاعُ: مَكَانَةُ اللُّغَةِ الْعَرَبِيَّةِ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak ceramah singkat keutamaan Bahasa Arab yang kaya ungkapan Al-Istitsna' (إِلَّا، غَيْرُ، سِوَى) + 2 pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u39-n1-s1",
+          "badge": "Adegan Ceramah #1 · Istima' B1",
+          "title": "Keindahan dan Kedudukan Bahasa Arab di Dunia",
+          "subtitle": "Perhatikan pola pengecualian dan pembatasan memakai إِلَّا، غَيْرُ، dan سِوَى.",
+          "posterImage": "/images/unit39-arabiyyah.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u39d1",
+              "speaker": "Pembicara (الْمُحَاضِرُ)",
+              "speakerRole": "male",
+              "arabic": "حَضَرَ الْمُهْتَمُّونَ بِالْأَدَبِ نَدْوَةَ اللُّغَةِ الْعَرَبِيَّةِ إِلَّا قَلِيلًا مِنْهُمْ، فَالْعَرَبِيَّةُ تَجْمَعُ قُلُوبَ الْمُسْلِمِينَ.",
+              "transliteration": "Ḥaḍaral-muhtammūna bil-adabi nadwatal-lughatil-'arabiyyati illā qalīlan minhum.",
+              "indonesian": "Para peminat sastra menghadiri seminar Bahasa Arab kecuali sedikit dari mereka, karena Bahasa Arab menyatukan hati kaum Muslimin.",
+              "durationSec": 6,
+              "highlightToken": "إِلَّا قَلِيلًا"
+            },
+            {
+              "id": "u39d2",
+              "speaker": "Pembicara (الْمُحَاضِرُ)",
+              "speakerRole": "male",
+              "arabic": "وَمَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا وِعَاءُ الْقُرْآنِ الْكَرِيمِ، وَمِفْتَاحُ فَهْمِ السُّنَّةِ وَالتُّرَاثِ الْعِلْمِيِّ الْعَظِيمِ.",
+              "transliteration": "Wa mal-lughatul-'arabiyyatu illā wi'ā'ul-Qur'ānil-karīmi, wa miftāḥu fahmis-sunnati wat-turātsil-'ilmiyyi.",
+              "indonesian": "Bahasa Arab tiada lain adalah wadah Al-Qur'an yang mulia dan kunci memahami Sunnah serta khazanah keilmuan yang agung.",
+              "durationSec": 7,
+              "highlightToken": "مَا ... إِلَّا"
+            },
+            {
+              "id": "u39d3",
+              "speaker": "Pembicara (الْمُحَاضِرُ)",
+              "speakerRole": "male",
+              "arabic": "وَقَدْ أَثَّرَتِ الْعَرَبِيَّةُ فِي عَشَرَاتِ اللُّغَاتِ الْعَالَمِيَّةِ، وَلَا يُدْرِكُ رَوْعَةَ اشْتِقَاقِهَا سِوَى الدَّارِسِ الْمُتَأَمِّلِ.",
+              "transliteration": "Wa qad atstsarati-l-'arabiyyatu fī 'asyarātil-lughātil-'ālamiyyati, wa lā yudriku rau'atasytiqāqihā siwad-dārisil-muta'ammili.",
+              "indonesian": "Bahasa Arab telah memengaruhi puluhan bahasa dunia, dan tiada yang merasakan keindahan derivasi katanya selain pelajar yang merenunginya.",
+              "durationSec": 7,
+              "highlightToken": "سِوَى الدَّارِسِ"
+            },
+            {
+              "id": "u39d4",
+              "speaker": "Pembicara (الْمُحَاضِرُ)",
+              "speakerRole": "male",
+              "arabic": "فَلَا تَتْرُكُوا تَعَلُّمَهَا، فَلَيْسَ لِطَالِبِ الْعِلْمِ الشَّرْعِيِّ غِنًى عَنْهَا، وَلَا يَتَقَدَّمُ بِغَيْرِ الصَّبْرِ وَالْمُمَارَسَةِ.",
+              "transliteration": "Falā tatrukū ta'allumahā, falaisa liṭālibil-'ilmisy-syar'iyyi ghinan 'anhā, wa lā yataqaddamu bighairiṣ-ṣabri wal-mumārasati.",
+              "indonesian": "Jangan tinggalkan mempelajarinya, karena penuntut ilmu syar'i tidak bisa lepas darinya dan tidak akan maju tanpa kesabaran serta latihan.",
+              "durationSec": 7,
+              "highlightToken": "بِغَيْرِ الصَّبْرِ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Apa kedudukan utama Bahasa Arab yang ditekankan pembicara pada kalimat «مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا وِعَاءُ الْقُرْآنِ»?",
+          "arabicPrompt": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا وِعَاءُ الْقُرْآنِ وَمِفْتَاحُ فَهْمِ السُّنَّةِ",
+          "audioText": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا وِعَاءُ الْقُرْآنِ وَمِفْتَاحُ فَهْمِ السُّنَّةِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Bahasa Arab adalah wadah Al-Qur'an dan kunci memahami Sunnah serta khazanah ilmu" },
+            { "id": "b", "label": "Bahasa Arab hanya digunakan untuk berdagang di pelabuhan" },
+            { "id": "c", "label": "Bahasa Arab tidak memengaruhi bahasa-bahasa lain di dunia" },
+            { "id": "d", "label": "Bahasa Arab tidak memerlukan kesabaran dan latihan" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "مَا ... إِلَّا = Uslub Qashr/Istitsna' Mufarragh untuk penegasan kuat ('tiada lain hanyalah').",
+          "weakWordRef": {
+            "id": "ww-u39-balaghah",
+            "unitId": "u39",
+            "arabic": "الْفَصَاحَةُ وَالْبَلَاغَةُ وَالتُّرَاثُ",
+            "transliteration": "al-faṣāḥatu wal-balāghatu wat-turātsu",
+            "meaning": "kefasihan, keindahan bahasa (balaghah), dan khazanah warisan",
+            "grammarNote": "التُّرَاثُ الْعِلْمِيُّ = warisan/khazanah keilmuan klasik.",
+            "distractorMeanings": [
+              "jual beli, riba, dan timbangan",
+              "keteladanan, keluarga, dan dialog",
+              "relawan, paket pangan, dan tenda"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Bagaimana i'rab kata «الدَّارِسِ» setelah kata «سِوَى» pada «لَا يُدْرِكُ رَوْعَتَهَا سِوَى الدَّارِسِ»?",
+          "arabicPrompt": "لَا يُدْرِكُ رَوْعَةَ اشْتِقَاقِهَا سِوَى الدَّارِسِ الْمُتَأَمِّلِ",
+          "audioText": "لَا يُدْرِكُ رَوْعَةَ اشْتِقَاقِهَا سِوَى الدَّارِسِ الْمُتَأَمِّلِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Majrur (kasrah) karena kata setelah سِوَى dan غَيْرُ selalu menjadi Mudhaf Ilaih" },
+            { "id": "b", "label": "Manshub dengan fathah" },
+            { "id": "c", "label": "Marfu' dengan dhammah" },
+            { "id": "d", "label": "Majzum dengan sukun" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kaidah pasti: kata setelah غَيْرُ dan سِوَى SELALU MAJRUR sebagai Mudhaf Ilaih!"
+        }
+      ]
+    },
+    {
+      "id": "u39-n2",
+      "unitId": "u39",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Kebahasaan & Susun Istitsna'",
+      "arabicTitle": "الْمُفْرَدَاتُ وَأُسْلُوبُ الِاسْتِثْنَاءِ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata linguistik Arab (فَصَاحَة، بَلَاغَة، اشْتِقَاق، مُعْجَم) lalu susun kalimat Istitsna'.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio berikut lalu pilih arti yang paling tepat:",
+          "arabicPrompt": "تَتَمَيَّزُ اللُّغَةُ الْعَرَبِيَّةُ بِثَرَاءِ مُفْرَدَاتِهَا وَدِقَّةِ اشْتِقَاقِهَا",
+          "audioText": "تَتَمَيَّزُ اللُّغَةُ الْعَرَبِيَّةُ بِثَرَاءِ مُفْرَدَاتِهَا وَدِقَّةِ اشْتِقَاقِهَا",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Bahasa Arab unggul karena kekayaan kosakatanya dan ketelitian sistem derivasi (isytiqaq)-nya" },
+            { "id": "b", "label": "Pasar kota ramai pengunjung pada pagi hari raya" },
+            { "id": "c", "label": "Keluarga berkumpul setiap akhir pekan untuk membaca bersama" },
+            { "id": "d", "label": "Mahasiswa menyiapkan presentasi teknologi di ruang seminar" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "تَمَيَّزَ بِـ (unggul/berciri khas dengan); ثَرَاءُ الْمُفْرَدَاتِ (kekayaan kosakata); الِاشْتِقَاقُ (derivasi dari akar kata).",
+          "weakWordRef": {
+            "id": "ww-u39-isytiqaq",
+            "unitId": "u39",
+            "arabic": "ثَرَاءُ الْمُفْرَدَاتِ وَالِاشْتِقَاقُ",
+            "transliteration": "tsarā'ul-mufradāti wal-isytiqaqu",
+            "meaning": "kekayaan kosakata dan sistem derivasi kata",
+            "grammarNote": "اشْتَقَّ – يَشْتَقُّ – اشْتِقَاقًا (menurunkan kata dari akar 3 huruf).",
+            "distractorMeanings": [
+              "jadwal kuliah dan fakultas",
+              "harga barang dan timbangan",
+              "paket bantuan dan relawan"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan kalimat pengecualian berikut lalu pilih artinya:",
+          "arabicPrompt": "لَمْ يَتَأَخَّرْ أَحَدٌ عَنْ دَرْسِ الْبَلَاغَةِ غَيْرَ طَالِبٍ وَاحِدٍ",
+          "audioText": "لَمْ يَتَأَخَّرْ أَحَدٌ عَنْ دَرْسِ الْبَلَاغَةِ غَيْرَ طَالِبٍ وَاحِدٍ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Tidak seorang pun terlambat menghadiri pelajaran balaghah selain satu pelajar" },
+            { "id": "b", "label": "Seluruh pelajar tidak hadir pada seminar bahasa Arab" },
+            { "id": "c", "label": "Hanya satu orang yang membawa kamus ke kelas" },
+            { "id": "d", "label": "Semua bab buku balaghah belum selesai dibaca" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غَيْرَ طَالِبٍ وَاحِدٍ (طَالِبٍ majrur sebagai Mudhaf Ilaih setelah غَيْرَ)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u39-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Istitsna' Tamm Mutsbat",
+          "prompt": "Susun kalimat pengecualian positif berikut:",
+          "sourceSentence": "Saya telah membaca seluruh bab buku itu kecuali satu bab.",
+          "audioText": "قَرَأْتُ فُصُولَ الْكِتَابِ إِلَّا فَصْلًا وَاحِدًا",
+          "correctTokens": ["قَرَأْتُ", "فُصُولَ", "الْكِتَابِ", "إِلَّا", "فَصْلًا", "وَاحِدًا"],
+          "distractorTokens": ["فَصْلٌ", "فَصْلٍ"],
+          "grammarNote": "Kalimat positif lengkap + إِلَّا → فَصْلًا wajib manshub!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u39-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Istitsna' dengan سِوَى",
+          "prompt": "Susun kalimat pembatasan dengan سِوَى berikut:",
+          "sourceSentence": "Tidak ada yang menguasai Bahasa Arab selain orang yang tekun berlatih.",
+          "audioText": "لَا يُتْقِنُ الْعَرَبِيَّةَ سِوَى الْمُثَابِرِ",
+          "correctTokens": ["لَا", "يُتْقِنُ", "الْعَرَبِيَّةَ", "سِوَى", "الْمُثَابِرِ"],
+          "distractorTokens": ["الْمُثَابِرُ", "الْمُثَابِرَ"],
+          "grammarNote": "Kata setelah سِوَى selalu majrur → الْمُثَابِرِ!"
+        }
+      ]
+    },
+    {
+      "id": "u39-n3",
+      "unitId": "u39",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Al-Istitsna' (إِلَّا، غَيْرُ، سِوَى)",
+      "arabicTitle": "الْقَوَاعِدُ: أُسْلُوبُ الِاسْتِثْنَاءِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Pahami hukum i'rab setelah إِلَّا (positif vs nafi) serta aturan Mudhaf Ilaih pada غَيْرُ dan سِوَى.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u39-n3-s1",
+          "badge": "Kaidah Mikro #39 · Nahwu B1",
+          "title": "Al-Istitsna' dengan إِلَّا، غَيْرُ، dan سِوَى",
+          "arabicTitle": "أَحْكَامُ الِاسْتِثْنَاءِ بِإِلَّا وَغَيْرَ وَسِوَى",
+          "posterImage": "/images/unit39-arabiyyah.svg",
+          "videoLines": [
+            {
+              "id": "u39g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "إِذَا كَانَ الْكَلَامُ تَامًّا مُثْبَتًا، وَجَبَ نَصْبُ الْمُسْتَثْنَى بَعْدَ «إِلَّا»: حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا.",
+              "transliteration": "Idzā kānal-kalāmu tāmman mutsbatan, wajaba naṣbul-mustatsnā ba'da 'illā': ḥaḍaraṭ-ṭullābu illā Khālidan.",
+              "indonesian": "Jika kalimatnya positif lengkap, wajib menashabkan kata setelah «إِلَّا»: حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا.",
+              "durationSec": 6
+            },
+            {
+              "id": "u39g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَإِذَا كَانَ نَاقِصًا مَنْفِيًّا (مَا / لَا ... إِلَّا)، أُعْرِبَ مَا بَعْدَ «إِلَّا» حَسَبَ مَوْقِعِهِ: مَا اللُّغَةُ إِلَّا نُورٌ (خَبَرٌ مَرْفُوعٌ).",
+              "transliteration": "Wa idzā kāna nāqiṣan manfiyyan, u'riba mā ba'da 'illā' ḥasaba mauqi'ihi: mal-lughatu illā nūrun.",
+              "indonesian": "Jika kalimatnya negatif tanpa induk (مَا/لَا ... إِلَّا = 'hanyalah'), kata setelah «إِلَّا» di-i'rab sesuai jabatannya: مَا اللُّغَةُ إِلَّا نُورٌ (Khabar marfu').",
+              "durationSec": 7
+            },
+            {
+              "id": "u39g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "أَمَّا «غَيْرُ» وَ«سِوَى» فَالِاسْمُ بَعْدَهُمَا مَجْرُورٌ دَائِمًا بِالْإِضَافَةِ: قَرَأْتُ الْكُتُبَ غَيْرَ كِتَابٍ · لَا أُحِبُّ سِوَى الْفَصَاحَةِ.",
+              "transliteration": "Ammā 'ghairu' wa 'siwā' fal-ismu ba'dahumā majrūrun dā'iman bil-iḍāfati.",
+              "indonesian": "Adapun «غَيْرُ» dan «سِوَى», isim setelah keduanya SELALU majrur sebagai Mudhaf Ilaih: غَيْرَ كِتَابٍ · سِوَى الْفَصَاحَةِ.",
+              "durationSec": 6
+            }
+          ],
+          "ruleTitle": "Ringkasan 3 Aturan Emas Al-Istitsna'",
+          "ruleSummary": "Bedakan kalimat positif lengkap (manshub) vs nafi pembatasan (sesuai jabatan), dan ingat bahwa setelah غَيْر / سِوَى selalu kasrah/majrur!",
+          "colLeftHeader": "Pola & Struktur",
+          "colRightHeader": "Contoh Kalimat Tepat",
+          "comparisons": [
+            {
+              "label": "إِلَّا (Positif Lengkap)",
+              "masculine": "Mustatsna WAJIB MANSHUB",
+              "masculineMeaning": "harakat fathah/tanwin fathah",
+              "feminine": "حَفِظْتُ الْأَبْيَاتَ إِلَّا بَيْتًا",
+              "feminineMeaning": "Saya hafal bait-bait itu kecuali satu bait"
+            },
+            {
+              "label": "مَا/لَا ... إِلَّا (Pembatasan)",
+              "masculine": "Sesuai jabatan kalimat",
+              "masculineMeaning": "tutup مَا & إِلَّا untuk cek i'rab!",
+              "feminine": "لَا يُتْقِنُ الْعَرَبِيَّةَ إِلَّا الصَّابِرُ",
+              "feminineMeaning": "الصَّابِرُ = Fa'il marfu' (hanyalah)"
+            },
+            {
+              "label": "غَيْرُ / غَيْرَ",
+              "masculine": "Kata setelahnya SELALU MAJRUR",
+              "masculineMeaning": "غَيْر sendiri menyandang hukum إِلَّا",
+              "feminine": "حَضَرَ الضُّيُوفُ غَيْرَ وَاحِدٍ",
+              "feminineMeaning": "غَيْرَ manshub · وَاحِدٍ majrur!"
+            },
+            {
+              "label": "سِوَى",
+              "masculine": "Kata setelahnya SELALU MAJRUR",
+              "masculineMeaning": "bentuk سِوَى tetap tak berubah",
+              "feminine": "مَا اخْتَرْتُ سِوَى اللُّغَةِ الْعَرَبِيَّةِ",
+              "feminineMeaning": "اللُّغَةِ majrur setelah سِوَى"
+            }
+          ],
+          "keyTakeaway": "Kunci cepat: setelah «غَيْر» & «سِوَى» → selalu KASRAH/MAJRUR! Untuk «مَا/لَا ... إِلَّا» → hapus sementara kedua huruf itu untuk melihat jabatan kata aslinya!"
+        }
+      ]
+    },
+    {
+      "id": "u39-n4",
+      "unitId": "u39",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Al-Istitsna'",
+      "arabicTitle": "تَدْرِيبَاتُ الِاسْتِثْنَاءِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Terapkan hukum i'rab إِلَّا (positif vs nafi) serta Mudhaf Ilaih setelah غَيْرُ & سِوَى.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4 · Tamm Mutsbat",
+          "prompt": "Pilih bentuk Mustatsna yang tepat untuk kalimat positif lengkap berikut:",
+          "arabicPrompt": "قَرَأَ الطَّالِبُ دُرُوسَ النَّحْوِ كُلَّهَا إِلَّا ___",
+          "options": [
+            { "id": "a", "label": "Opsi A (Wajib manshub)", "arabic": "دَرْسًا" },
+            { "id": "b", "label": "Opsi B (Marfu')", "arabic": "دَرْسٌ" },
+            { "id": "c", "label": "Opsi C (Majrur)", "arabic": "دَرْسٍ" },
+            { "id": "d", "label": "Opsi D (Fi'il)", "arabic": "يَدْرُسُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kalimat positif lengkap (Tamm Mutsbat) mewajibkan kata setelah إِلَّا dibaca manshub → دَرْسًا."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4 · Istitsna' Mufarragh",
+          "prompt": "Tentukan harakat tepat pada kalimat pembatasan «مَا ... إِلَّا» berikut:",
+          "arabicPrompt": "لَا يَفْهَمُ جَمَالَ الْقُرْآنِ إِلَّا ___ بِاللُّغَةِ الْعَرَبِيَّةِ",
+          "options": [
+            { "id": "a", "label": "Opsi A (Fa'il marfu')", "arabic": "الْعَالِمُ" },
+            { "id": "b", "label": "Opsi B (Manshub)", "arabic": "الْعَالِمَ" },
+            { "id": "c", "label": "Opsi C (Majrur)", "arabic": "الْعَالِمِ" },
+            { "id": "d", "label": "Opsi D (Maf'ul)", "arabic": "عَالِمًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Tutup لَا dan إِلَّا: «يَفْهَمُ جَمَالَ الْقُرْآنِ الْعَالِمُ» → الْعَالِمُ adalah Fa'il marfu'!"
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4 · غَيْرُ & سِوَى",
+          "prompt": "Pilih pasangan kata yang 100% BENAR setelah «غَيْرَ»:",
+          "arabicPrompt": "زَارَ الْوَفْدُ مَكْتَبَاتِ الْجَامِعَةِ غَيْرَ ___",
+          "options": [
+            { "id": "a", "label": "Opsi A (Majrur Mudhaf Ilaih)", "arabic": "مَكْتَبَةٍ وَاحِدَةٍ" },
+            { "id": "b", "label": "Opsi B (Manshub)", "arabic": "مَكْتَبَةً وَاحِدَةً" },
+            { "id": "c", "label": "Opsi C (Marfu')", "arabic": "مَكْتَبَةٌ وَاحِدَةٌ" },
+            { "id": "d", "label": "Opsi D (Jamak marfu')", "arabic": "مَكْتَبَاتٌ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kata setelah غَيْر dan سِوَى selalu MAJRUR (Mudhaf Ilaih) → غَيْرَ مَكْتَبَةٍ وَاحِدَةٍ!"
+        },
+        {
+          "kind": "word_bank",
+          "id": "u39-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat opini kebahasaan memakai مَا ... إِلَّا berikut:",
+          "sourceSentence": "Bahasa Arab tiada lain hanyalah kunci memahami Al-Qur'an dan peradaban.",
+          "audioText": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا مِفْتَاحٌ لِفَهْمِ الْقُرْآنِ وَالْحَضَارَةِ",
+          "correctTokens": ["مَا", "اللُّغَةُ", "الْعَرَبِيَّةُ", "إِلَّا", "مِفْتَاحٌ", "لِفَهْمِ", "الْقُرْآنِ", "وَالْحَضَارَةِ"],
+          "distractorTokens": ["مِفْتَاحًا", "غَيْرَ"],
+          "grammarNote": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا مِفْتَاحٌ (Khabar marfu')."
+        }
+      ]
+    },
+    {
+      "id": "u39-n5",
+      "unitId": "u39",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Opini 5 Kalimat Bahasa Arab",
+      "arabicTitle": "الْكِتَابَةُ: مَقَالُ رَأْيٍ عَنْ تَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis paragraf opini 5 kalimat tentang pentingnya belajar Bahasa Arab memakai Al-Istitsna' via TabirEditor.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u39-n5-s1",
+          "badge": "Kitabah B1 · Paragraf Opini 5 Kalimat (Unit 39)",
+          "level": "B1",
+          "prompt": "Tulislah paragraf opini 5 kalimat tentang kedudukan dan manfaat belajar Bahasa Arab dengan menerapkan Al-Istitsna' (إِلَّا serta غَيْر atau سِوَى)!",
+          "topicArabic": "لِمَاذَا نَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ؟",
+          "guidelines": [
+            "Tulis minimal 5 kalimat opini yang terstruktur (≥22 kata Arab).",
+            "Gunakan minimal 1 pola «إِلَّا» (pengecualian atau pembatasan مَا/لَا ... إِلَّا) dan 1 pola «غَيْر» atau «سِوَى».",
+            "Sertakan kosakata kebahasaan (اللُّغَةُ الْعَرَبِيَّةُ، الْقُرْآنُ، الْفَصَاحَةُ، الْبَلَاغَةُ، التُّرَاثُ)."
+          ],
+          "minWords": 22,
+          "minSentences": 5,
+          "grammarChecklist": [
+            {
+              "id": "istitsna-illa",
+              "label": "Pola Al-Istitsna' dengan «إِلَّا» (مَا ... إِلَّا / لَا ... إِلَّا)",
+              "description": "Gunakan minimal 1 kalimat pengecualian atau pembatasan memakai إِلَّا",
+              "patterns": ["الا"]
+            },
+            {
+              "id": "istitsna-ghair-siwa",
+              "label": "Pola Al-Istitsna' dengan «غَيْر» atau «سِوَى»",
+              "description": "Gunakan غَيْرَ / غَيْرُ / بِغَيْرِ atau سِوَى diikuti Mudhaf Ilaih",
+              "patterns": ["غير", "بغير", "سوى"]
+            },
+            {
+              "id": "vocab-arabiyyah",
+              "label": "Kosakata Bahasa Arab (اللُّغَةُ الْعَرَبِيَّةُ / الْقُرْآنُ / الْبَلَاغَةُ / التُّرَاثُ / الْفَصَاحَةُ)",
+              "description": "Sertakan kosakata tema kedudukan Bahasa Arab",
+              "patterns": ["العربية", "اللغة", "القران", "البلاغة", "الفصاحة", "التراث"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا مِفْتَاحٌ لِفَهْمِ الْقُرْآنِ وَالسُّنَّةِ", "meaning": "Bahasa Arab tiada lain kunci memahami Al-Qur'an & Sunnah" },
+            { "arabic": "تَتَمَيَّزُ الْعَرَبِيَّةُ بِالْفَصَاحَةِ وَالْبَلَاغَةِ وَثَرَاءِ الْمُفْرَدَاتِ", "meaning": "Bahasa Arab unggul dalam kefasihan, balaghah & kaya kosakata" },
+            { "arabic": "لَا يَتَذَوَّقُ جَمَالَ التُّرَاثِ الْإِسْلَامِيِّ سِوَى دَارِسِ الْعَرَبِيَّةِ", "meaning": "tak ada yang mengecap keindahan khazanah selain pelajar Bahasa Arab" },
+            { "arabic": "وَلَا يَتَقَدَّمُ الطَّالِبُ فِي اللُّغَةِ بِغَيْرِ الْمُمَارَسَةِ الْيَوْمِيَّةِ", "meaning": "pelajar tidak maju dalam bahasa tanpa latihan harian" }
+          ],
+          "targetKeywords": ["العربية", "الا", "غير", "سوى", "القران", "البلاغة", "التراث"],
+          "sampleReference": "اللُّغَةُ الْعَرَبِيَّةُ مِنْ أَعْرَقِ اللُّغَاتِ الْعَالَمِيَّةِ وَأَجْمَلِهَا. وَمَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا مِفْتَاحٌ أَسَاسِيٌّ لِفَهْمِ الْقُرْآنِ الْكَرِيمِ وَالسُّنَّةِ النَّبَوِيَّةِ. إِنَّهَا تَتَمَيَّزُ بِثَرَاءِ الْمُفْرَدَاتِ وَدِقَّةِ الِاشْتِقَاقِ وَرَوْعَةِ الْبَلَاغَةِ. وَلَا يَتَذَوَّقُ جَمَالَ التُّرَاثِ الْإِسْلَامِيِّ سِوَى الدَّارِسِ الْمُتَأَمِّلِ فِي نُصُوصِهَا. لِذٰلِكَ أَتَعَلَّمُهَا كُلَّ يَوْمٍ، فَلَا يَتَقَدَّمُ الْإِنْسَانُ فِي أَيِّ عِلْمٍ بِغَيْرِ الصَّبْرِ وَالْمُمَارَسَةِ.",
+          "grammarNote": "Mumtaz! Esai opini 5 kalimat Anda menggunakan إِلَّا dan سِوَى/غَيْر dengan sangat tajam dan meyakinkan."
+        }
+      ]
+    },
+    {
+      "id": "u39-n6",
+      "unitId": "u39",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Esai Keindahan Bahasa Arab (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: لُغَةُ الضَّادِ عَبْرَ التَّارِيخِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca esai sejarah & keindahan Bahasa Arab berharakat parsial lalu sampaikan opini pengecualian memakai إِلَّا & سِوَى.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u39-n6-s1",
+          "title": "Bahasa Dhad Sepanjang Sejarah Peradaban",
+          "arabicTitle": "لغةُ الضادِ عبرَ التاريخِ والحضارةِ",
+          "posterImage": "/images/unit39-arabiyyah.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Perhatikan variasi gaya Istitsna' (إلا، غير، سوى) dalam esai kebahasaan ini!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u39p1",
+              "speaker": "Esai Bahasa · Paragraf 1",
+              "fullArabic": "لَمْ تَحْتَفِظْ كَثِيرٌ مِنَ اللُّغَاتِ الْقَدِيمَةِ بِبِنَائِهَا الْأَصْلِيِّ إِلَّا قَلِيلًا، بَيْنَمَا ظَلَّتِ الْعَرَبِيَّةُ حَيَّةً بِحِفْظِ الْقُرْآنِ لَهَا.",
+              "textPartial": "لم تحتفظْ كثيرٌ من اللغاتِ القديمةِ ببنائِها الأصليِّ إلا قليلًا، بينما ظلتِ العربيةُ حيةً بحفظِ القرآنِ لها.",
+              "textFull": "لَمْ تَحْتَفِظْ كَثِيرٌ مِنَ اللُّغَاتِ الْقَدِيمَةِ بِبِنَائِهَا الْأَصْلِيِّ إِلَّا قَلِيلًا، بَيْنَمَا ظَلَّتِ الْعَرَبِيَّةُ حَيَّةً بِحِفْظِ الْقُرْآنِ لَهَا.",
+              "fullIndonesian": "Banyak bahasa kuno tidak mampu mempertahankan struktur aslinya kecuali sedikit saja, sementara Bahasa Arab tetap hidup karena penjagaan Al-Qur'an terhadapnya.",
+              "words": [
+                { "arabic": "تحتفظْ", "arabicFull": "تَحْتَفِظْ", "transliteration": "taḥtafiẓ", "meaning": "mempertahankan", "grammarTag": "Mazid 2 Huruf (Majzum)", "root": "ح-ف-ظ", "wazan": "اِفْتَعَلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "إلا قليلًا،", "arabicFull": "إِلَّا قَلِيلًا،", "transliteration": "illā qalīlan", "meaning": "kecuali sedikit", "grammarTag": "Istitsna' Manshub", "root": "ق-ل-ل", "wazan": "فَعِيلٌ", "pos": "Mustatsna" },
+                { "arabic": "حيةً", "arabicFull": "حَيَّةً", "transliteration": "ḥayyatan", "meaning": "tetap hidup", "grammarTag": "Khabar ظَلَّ", "root": "ح-ي-ي", "wazan": "فَعْلَةٌ", "pos": "Shifat" }
+              ]
+            },
+            {
+              "id": "u39p2",
+              "speaker": "Esai Bahasa · Paragraf 2",
+              "fullArabic": "وَفِي عَصْرِ النَّهْضَةِ الْعِلْمِيَّةِ لَمْ يَكْتُبِ الْأَطِبَّاءُ وَالْفَلَكِيُّونَ مُؤَلَّفَاتِهِمْ بِغَيْرِ اللُّغَةِ الْعَرَبِيَّةِ، فَصَارَتْ لُغَةَ الْعِلْمِ الْعَالَمِيِّ.",
+              "textPartial": "وفي عصرِ النهضةِ العلميةِ لم يكتبِ الأطباءُ والفلكيون مؤلفاتِهم بغيرِ اللغةِ العربيةِ، فصارت لغةَ العلمِ العالميِّ.",
+              "textFull": "وَفِي عَصْرِ النَّهْضَةِ الْعِلْمِيَّةِ لَمْ يَكْتُبِ الْأَطِبَّاءُ وَالْفَلَكِيُّونَ مُؤَلَّفَاتِهِمْ بِغَيْرِ اللُّغَةِ الْعَرَبِيَّةِ، فَصَارَتْ لُغَةَ الْعِلْمِ الْعَالَمِيِّ.",
+              "fullIndonesian": "Pada era kebangkitan ilmiah, para dokter dan astronom tidak menulis karya mereka selain dengan Bahasa Arab, sehingga ia menjadi bahasa sains global.",
+              "words": [
+                { "arabic": "النهضةِ العلميةِ", "arabicFull": "النَّهْضَةِ الْعِلْمِيَّةِ", "transliteration": "an-nahḍatil-'ilmiyyati", "meaning": "kebangkitan ilmiah", "grammarTag": "Mudhaf Ilaih + Na'at", "root": "ن-ه-ض", "wazan": "فَعْلَةٌ", "pos": "Mashdar" },
+                { "arabic": "مؤلفاتِهم", "arabicFull": "مُؤَلَّفَاتِهِمْ", "transliteration": "mu'allafātihim", "meaning": "karya-karya tulis mereka", "grammarTag": "Isim Maf'ul Jamak", "root": "أ-ل-ف", "wazan": "مُفَعَّلَاتٌ", "pos": "Isim Maf'ul" },
+                { "arabic": "بغيرِ اللغةِ", "arabicFull": "بِغَيْرِ اللُّغَةِ", "transliteration": "bighairil-lughati", "meaning": "selain bahasa (Arab)", "grammarTag": "Istitsna' + Majrur", "root": "غ-ي-ر", "wazan": "فَعْلٌ", "pos": "Adat Istitsna'" }
+              ]
+            },
+            {
+              "id": "u39p3",
+              "speaker": "Esai Bahasa · Paragraf 3",
+              "fullArabic": "وَالْيَوْمَ يَتَحَدَّثُ بِهَا مِئَاتُ الْمَلَايِينِ، وَلَا يَزْدَادُ الْمُتَعَلِّمُ لَهَا سِوَى شَغَفٍ بِبَلَاغَتِهَا وَمَرُونَتِهَا.",
+              "textPartial": "واليومَ يتحدثُ بها مئاتُ الملايينِ، ولا يزدادُ المتعلمُ لها سوى شغفٍ ببلاغتِها ومرونتِها.",
+              "textFull": "وَالْيَوْمَ يَتَحَدَّثُ بِهَا مِئَاتُ الْمَلَايِينِ، وَلَا يَزْدَادُ الْمُتَعَلِّمُ لَهَا سِوَى شَغَفٍ بِبَلَاغَتِهَا وَمَرُونَتِهَا.",
+              "fullIndonesian": "Hari ini ratusan juta orang menuturkannya, dan pelajarnya tiada bertambah kecuali rasa cinta terhadap balaghah dan keluwesannya.",
+              "words": [
+                { "arabic": "يتحدثُ", "arabicFull": "يَتَحَدَّثُ", "transliteration": "yataḥaddatsu", "meaning": "berbicara / menuturkan", "grammarTag": "Mazid 2 Huruf", "root": "ح-د-ث", "wazan": "تَفَعَّلَ", "pos": "Fi'il Mudhari'" },
+                { "arabic": "سوى شغفٍ", "arabicFull": "سِوَى شَغَفٍ", "transliteration": "siwā syaghafin", "meaning": "selain rasa cinta/antusiasme", "grammarTag": "Istitsna' + Majrur", "root": "ش-غ-ف", "wazan": "فَعَلٌ", "pos": "Mudhaf Ilaih" },
+                { "arabic": "ومرونتِها.", "arabicFull": "وَمَرُونَتِهَا.", "transliteration": "wa murūnatihā", "meaning": "dan keluwesannya", "grammarTag": "Athaf Majrur", "root": "م-ر-ن", "wazan": "فُعُولَةٌ", "pos": "Mashdar" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Mengapa Bahasa Arab tetap hidup dan menjaga struktur aslinya dibanding banyak bahasa kuno lain menurut esai?",
+            "options": [
+              { "id": "a", "label": "Karena penjagaan Al-Qur'an terhadapnya serta perannya sebagai bahasa ilmu dan peradaban" },
+              { "id": "b", "label": "Karena tidak pernah memiliki sistem derivasi kata (isytiqaq)" },
+              { "id": "c", "label": "Karena hanya dituturkan di satu pulau kecil" },
+              { "id": "d", "label": "Karena tidak pernah dipakai oleh dokter dan astronom" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "ظَلَّتِ الْعَرَبِيَّةُ حَيَّةً بِحِفْظِ الْقُرْآنِ لَهَا، فَصَارَتْ لُغَةَ الْعِلْمِ الْعَالَمِيِّ."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u39-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Sampaikan pembatasan bermakna kuat memakai مَا ... إِلَّا:",
+          "arabicPhrase": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا مِفْتَاحٌ لِفَهْمِ الْقُرْآنِ وَالتُّرَاثِ",
+          "transliteration": "Mal-lughatul-'arabiyyatu illā miftāḥun lifahmil-Qur'āni wat-turātsi",
+          "indonesianMeaning": "Bahasa Arab tiada lain hanyalah kunci memahami Al-Qur'an dan khazanah ilmu",
+          "acceptableNormalized": ["ما اللغة العربية الا مفتاح", "لفهم القران والتراث", "اللغة العربية الا مفتاح"],
+          "grammarNote": "Uslub مَا ... إِلَّا membuat pernyataan opini terdengar sangat elegan dalam pidato Arab."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u39-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Sampaikan pengecualian memakai سِوَى:",
+          "arabicPhrase": "لَا يَتَذَوَّقُ جَمَالَ الْبَلَاغَةِ سِوَى الدَّارِسِ الْمُتَأَمِّلِ",
+          "transliteration": "Lā yatadzawwaqu jamālal-balāghati siwad-dārisil-muta'ammili",
+          "indonesianMeaning": "Tidak ada yang mengecap keindahan balaghah selain pelajar yang merenunginya",
+          "acceptableNormalized": ["لا يتذوق جمال البلاغة", "سوى الدارس المتامل", "جمال البلاغة"],
+          "grammarNote": "سِوَى الدَّارِسِ (الدَّارِسِ majrur dengan kasrah)."
+        }
+      ]
+    },
+    {
+      "id": "u39-n7",
+      "unitId": "u39",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 39 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٩",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 39 tanpa hint. Skor ≥80% membuka Unit 40 (Adab Penuntut Ilmu).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio kebahasaan tanpa teks lalu pilih pernyataan yang tepat:",
+          "audioText": "قَرَأَ الطَّالِبُ مَقَالَاتِ الْمَجَلَّةِ كُلَّهَا غَيْرَ مَقَالَةٍ وَاحِدَةٍ، فَلَا يَتَقَدَّمُ الْقَارِئُ إِلَّا بِالْمُطَالَعَةِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Pelajar itu membaca seluruh artikel majalah kecuali satu artikel, karena pembaca tidak akan maju kecuali dengan banyak membaca" },
+            { "id": "b", "label": "Pedagang itu menjual seluruh dagangannya kecuali satu karung gandum" },
+            { "id": "c", "label": "Para relawan membagikan bantuan kecuali di desa utara" },
+            { "id": "d", "label": "Para atlet menyelesaikan latihan kecuali satu putaran lari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "غَيْرَ مَقَالَةٍ (majrur) + لَا يَتَقَدَّمُ إِلَّا بِالْمُطَالَعَةِ (Istitsna' Mufarragh)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u39-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · I'rab Al-Istitsna'",
+          "prompt": "Pilih kalimat dengan kaidah Al-Istitsna' (إِلَّا، غَيْرُ، سِوَى) yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا، وَلَا يُتْقِنُ الْعَرَبِيَّةَ سِوَى الْمُجْتَهِدِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "حَضَرَ الطُّلَّابُ إِلَّا خَالِدٌ، وَلَا يُتْقِنُ الْعَرَبِيَّةَ سِوَى الْمُجْتَهِدَ" },
+            { "id": "c", "label": "Opsi C", "arabic": "قَرَأْتُ الْكُتُبَ غَيْرَ كِتَابًا وَمَا اللُّغَةُ إِلَّا نُورًا" },
+            { "id": "d", "label": "Opsi D", "arabic": "لَا يَفْهَمُ الْبَلَاغَةَ إِلَّا الْمُتَأَمِّلَ وَبِغَيْرِ الصَّبْرُ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "حَضَرَ الطُّلَّابُ إِلَّا خَالِدًا (positif → manshub) + سِوَى الْمُجْتَهِدِ (setelah سِوَى selalu majrur)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u39-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Istitsna'",
+          "prompt": "Dengarkan audio lalu ketik kalimat Al-Istitsna' berikut tanpa petunjuk:",
+          "audioText": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا نُورٌ وَبَيَانٌ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا نُورٌ وَبَيَانٌ",
+          "acceptableAnswers": ["ما اللغة العربية إلا نور وبيان", "مَا اللُّغَةُ الْعَرَبِيَّةُ إِلَّا نُورٌ وَبَيَانٌ"],
+          "grammarNote": "إِلَّا wajib memakai hamzah bawah (إ); اللُّغَةُ dan الْعَرَبِيَّةُ diakhiri ta' marbuthah (ة)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u39-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat keutamaan Bahasa Arab berikut:",
+          "arabicPhrase": "تَتَمَيَّزُ اللُّغَةُ الْعَرَبِيَّةُ بِالْفَصَاحَةِ وَلَا يُتْقِنُهَا بِغَيْرِ الصَّبْرِ",
+          "transliteration": "Tatamayyazul-lughatul-'arabiyyatu bil-faṣāḥati wa lā yutqinuhā bighairiṣ-ṣabri",
+          "indonesianMeaning": "Bahasa Arab unggul dengan kefasihannya dan tidak dikuasai tanpa kesabaran",
+          "hideHints": true,
+          "acceptableNormalized": ["تتميز اللغة العربية بالفصاحة", "ولا يتقنها بغير الصبر", "بغير الصبر"],
+          "grammarNote": "Mumtaz! Unit 39 tuntas dan Unit 40 (Adab Penuntut Ilmu) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

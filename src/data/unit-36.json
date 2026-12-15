@@ -1,0 +1,682 @@
+{
+  "unitId": "u36",
+  "unitNumber": 36,
+  "sectionId": 3,
+  "level": "B1",
+  "arabicTitle": "الْعَمَلُ التَّطَوُّعِيُّ",
+  "indonesianTitle": "Kerja Sosial & Kepedulian",
+  "guidebook": {
+    "unitId": "u36",
+    "arabicTitle": "الْعَمَلُ التَّطَوُّعِيُّ",
+    "indonesianTitle": "Panduan Unit 36 · Kerja Sosial & Kepedulian (Level B1)",
+    "overview": "Unit 36 membuka paruh kedua Section 3 (Level B1) dengan tema kerja sosial, relawan kemanusiaan, dan kepedulian masyarakat melalui dua kaidah penting dalam surat & ajakan Fusha: Tawabi' 2 (Al-Badal — kata pengganti/penjelas yang menyalin i'rab) serta Uslub Nida' (seruan/sapaan resmi dengan يَا / أَيُّهَا).",
+    "phrases": [
+      {
+        "arabic": "اشْتَهَرَ الْخَلِيفَةُ عُمَرُ بِرِعَايَةِ الْفُقَرَاءِ وَالْمُحْتَاجِينَ",
+        "transliteration": "Isytaharal-khalīfatu 'Umaru biri'āyatil-fuqarā'i wal-muḥtājīna",
+        "indonesian": "Khalifah Umar terkenal karena kepeduliannya terhadap fakir miskin dan orang yang membutuhkan",
+        "usage": "عُمَرُ = Badal Muthabiq (pengganti utuh dari الْخَلِيفَةُ, sama-sama marfu')"
+      },
+      {
+        "arabic": "يَا طَالِبَ الْعِلْمِ، شَارِكْ فِي حَمْلَةِ التَّطَوُّعِ وَالتَّكَافُلِ",
+        "transliteration": "Yā ṭālibal-'ilmi, syārik fī ḥamlatit-taṭawwu'i wat-takāfuli",
+        "indonesian": "Wahai penuntut ilmu, ikutlah dalam kampanye relawan dan kepedulian sosial",
+        "usage": "يَا طَالِبَ الْعِلْمِ = Munada Mudhaf (wajib MANSHUB fathah: طَالِبَ!)"
+      },
+      {
+        "arabic": "وَزَّعَ الْمُتَطَوِّعُونَ الْمُسَاعَدَاتِ نِصْفَهَا صَبَاحًا",
+        "transliteration": "Wazza'al-mutaṭawwi'ūnal-musā'adāti niṣfahā ṣabāḥan",
+        "indonesian": "Para relawan membagikan separuh bantuan pada pagi hari",
+        "usage": "نِصْفَهَا = Badal Ba'dh min Kull (sebagian dari keseluruhan, manshub ikut الْمُسَاعَدَاتِ)"
+      },
+      {
+        "arabic": "أَعْجَبَنِي الْمُتَطَوِّعُ إِخْلَاصُهُ وَحَمَاسُهُ فِي الْخَيْرِ",
+        "transliteration": "A'jabanil-mutaṭawwi'u ikhlāṣuhu wa ḥamāsuhu fil-khairi",
+        "indonesian": "Relawan itu membuatku kagum dengan keikhlasan dan semangatnya dalam kebaikan",
+        "usage": "إِخْلَاصُهُ = Badal Isytimal (sifat/makna yang dikandung, marfu' ikut الْمُتَطَوِّعُ)"
+      },
+      {
+        "arabic": "يَا أَيُّهَا الشَّبَابُ، كُونُوا عَوْنًا لِلْمُحْتَاجِينَ وَالْأَيْتَامِ",
+        "transliteration": "Yā ayyuhasy-syabābu, kūnū 'aunan lil-muḥtājīna wal-aitāmi",
+        "indonesian": "Wahai para pemuda, jadilah penolong bagi kaum dhuafa dan anak yatim",
+        "usage": "يَا أَيُّهَا + isim ber-ال (الشَّبَابُ marfu') — pola seruan formal untuk kata beralif-lam"
+      }
+    ],
+    "grammarSpotlight": {
+      "title": "Kaidah Mikro: Tawabi' 2 (Al-Badal) & Uslub Nida'",
+      "explanation": "(1) AL-BADAL adalah kata pengikut i'rab yang menggantikan atau merinci kata sebelumnya (Mubdal Minhu): Badal Muthabiq (gelar + nama: الْخَلِيفَةُ عُمَرُ، الْأُسْتَاذُ خَالِدٌ), Badal Ba'dh (bagian fisik + dhamir: نِصْفَهُ، أَكْثَرَهَا), dan Badal Isytimal (sifat non-fisik + dhamir: إِخْلَاصُهُ، أَخْلَاقُهُ). (2) USLUB NIDA' (يَا): jika Munada berupa Idhofah (يَا طَالِبَ الْعِلْمِ، يَا أَهْلَ الْخَيْرِ) hukumnya MANSHUB (fathah); jika berupa nama tunggal/nakirah maqshudah (يَا خَالِدُ، يَا مُتَطَوِّعُ) hukumnya mabni dhammah tanpa tanwin; jika kata ber-ال harus memakai أَيُّهَا / أَيَّتُهَا (يَا أَيُّهَا الشَّبَابُ)!",
+      "colLeftHeader": "Al-Badal (3 Jenis · Ikut I'rab)",
+      "colRightHeader": "Uslub Nida' (يَا · 3 Pola Inti)",
+      "rows": [
+        {
+          "label": "Jenis 1",
+          "masculine": "الْخَلِيفَةُ عُمَرُ (Muthabiq)",
+          "masculineMeaning": "gelar + nama → sama-sama marfu'",
+          "feminine": "يَا طَالِبَ الْعِلْمِ (Mudhaf)",
+          "feminineMeaning": "idhofah → wajib manshub (ـَ)"
+        },
+        {
+          "label": "Jenis 2",
+          "masculine": "قَرَأْتُ التَّقْرِيرَ نِصْفَهُ (Ba'dh)",
+          "masculineMeaning": "separuhnya → manshub ikut التَّقْرِيرَ",
+          "feminine": "يَا خَالِدُ · يَا مُتَطَوِّعُ (Mufrad)",
+          "feminineMeaning": "tunggal → dhammah tanpa tanwin"
+        },
+        {
+          "label": "Jenis 3",
+          "masculine": "أَعْجَبَنِي الشَّيْخُ عِلْمُهُ (Isytimal)",
+          "masculineMeaning": "ilmunya → sifat abstrak + dhamir",
+          "feminine": "يَا أَيُّهَا الشَّبَابُ (Ber-ال)",
+          "feminineMeaning": "wajib sisipkan أَيُّهَا / أَيَّتُهَا"
+        },
+        {
+          "label": "Uji Cepat",
+          "masculine": "مَرَرْتُ بِالْأُسْتَاذِ سَالِمٍ (Majrur)",
+          "masculineMeaning": "سَالِمٍ ikut majrur seperti الْأُسْتَاذِ",
+          "feminine": "يَا أَبْنَاءَ الْأُمَّةِ (Mudhaf Jamak)",
+          "feminineMeaning": "أَبْنَاءَ manshub karena mudhaf"
+        }
+      ],
+      "memoryTip": "Ingat dua rumus cepat: (1) Gelar + Nama = Badal Muthabiq (الْخَلِيفَةُ عُمَرُ), salin harakatnya! (2) Setelah يَا: kalau 2 kata idhofah → FATHAH (يَا طَالِبَ الْعِلْمِ); kalau pakai ال → wajib يَا أَيُّهَا (يَا أَيُّهَا الشَّبَابُ)!"
+    },
+    "kitabahFocus": {
+      "title": "Target Maharah Kitabah Unit 36 (Ta'bir B1 · Surat Ajakan Kerja Sosial)",
+      "letters": ["يَا طَالِبَ الْعِلْمِ", "يَا أَيُّهَا", "الْخَلِيفَةُ عُمَرُ", "نِصْفَهَا"],
+      "joinExample": "يَا أَيُّهَا الشَّبَابُ، شَارِكُوا فِي حَمْلَةِ التَّطَوُّعِ الَّتِي أَطْلَقَهَا الْأُسْتَاذُ سَالِمٌ.",
+      "note": "Tulis surat ajakan kegiatan sosial 4 kalimat memakai Badal dan Uslub Nida' via TabirEditor."
+    },
+    "culturalNote": "Kerja sukarela (الْعَمَلُ التَّطَوُّعِيُّ) dan solidaritas sosial (التَّكَافُلُ الِاجْتِمَاعِيُّ) berakar kuat dalam peradaban Islam, di antaranya keteladanan Khalifah Umar bin Al-Khaththab yang meninjau langsung kondisi warga di malam hari."
+  },
+  "nodes": [
+    {
+      "id": "u36-n1",
+      "unitId": "u36",
+      "nodeNumber": 1,
+      "type": "video_istima",
+      "title": "Slide Dialog #1 · Relawan Kemanusiaan",
+      "arabicTitle": "الِاسْتِمَاعُ: حَمْلَةُ الْعَمَلِ التَّطَوُّعِيِّ",
+      "maharahLabel": "Istima' (Menyimak)",
+      "shortDescription": "Simak dialog relawan yang menyiapkan paket bantuan kemanusiaan dengan pola Badal & Nida' + 2 pemanasan.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "video_dialog",
+          "id": "u36-n1-s1",
+          "badge": "Adegan Sosial #1 · Istima' B1",
+          "title": "Koordinasi Relawan Menyiapkan Paket Bantuan",
+          "subtitle": "Perhatikan bentuk Nida' (يَا طَالِبَ الْعِلْمِ، يَا أَيُّهَا الْمُتَطَوِّعُونَ) dan Badal (الْأُسْتَاذُ طَارِقٌ، نِصْفَهَا، إِخْلَاصُهُ).",
+          "posterImage": "/images/unit36-tatawwu.svg",
+          "durationLabel": "1:10",
+          "dialogLines": [
+            {
+              "id": "u36d1",
+              "speaker": "Ustadz Thariq (الْأُسْتَاذُ طَارِقٌ)",
+              "speakerRole": "male",
+              "arabic": "يَا أَيُّهَا الشَّبَابُ، نُطْلِقُ الْيَوْمَ حَمْلَةَ التَّكَافُلِ لِمُسَاعَدَةِ الْأُسَرِ الْمُحْتَاجَةِ وَالْأَيْتَامِ.",
+              "transliteration": "Yā ayyuhasy-syabābu, nuṭliqul-yauma ḥamlatat-takāfuli limusā'adatil-usaril-muḥtājati wal-aitāmi.",
+              "indonesian": "Wahai para pemuda, hari ini kita meluncurkan kampanye solidaritas untuk membantu keluarga yang membutuhkan dan anak-anak yatim.",
+              "durationSec": 6,
+              "highlightToken": "يَا أَيُّهَا الشَّبَابُ"
+            },
+            {
+              "id": "u36d2",
+              "speaker": "Nabil (نَبِيلٌ)",
+              "speakerRole": "male",
+              "arabic": "أَعْجَبَنِي الْأُسْتَاذُ طَارِقٌ حِرْصُهُ عَلَى الْخَيْرِ! كَيْفَ سَنُوَزِّعُ الطُّرُودَ الْغِذَائِيَّةَ؟",
+              "transliteration": "A'jabanil-ustādzu Ṭāriqun ḥirṣuhu 'alal-khairi! Kaifa sanuwazzi'uṭ-ṭurūdal-ghidzā'iyyata?",
+              "indonesian": "Saya kagum pada Ustadz Thariq akan kesungguhannya dalam kebaikan! Bagaimana kita akan membagikan paket pangan itu?",
+              "durationSec": 6,
+              "highlightToken": "طَارِقٌ"
+            },
+            {
+              "id": "u36d3",
+              "speaker": "Salma (سَلْمَى)",
+              "speakerRole": "female",
+              "arabic": "سَنُوَزِّعُ الطُّرُودَ نِصْفَهَا فِي الصَّبَاحِ، وَنُكْمِلُ الْبَاقِيَ بَعْدَ الظُّهْرِ تَأَسِّيًا بِالْخَلِيفَةِ عُمَرَ.",
+              "transliteration": "Sanuwazzi'uṭ-ṭurūda niṣfahā fiṣ-ṣabāḥi, wa nukmilul-bāqiya ba'daẓ-ẓuhri ta'assiyan bil-khalīfati 'Umara.",
+              "indonesian": "Kita akan membagikan separuh paketnya di pagi hari, dan menuntaskan sisanya setelah Zuhur sambil meneladani Khalifah Umar.",
+              "durationSec": 6,
+              "highlightToken": "نِصْفَهَا"
+            },
+            {
+              "id": "u36d4",
+              "speaker": "Ustadz Thariq (الْأُسْتَاذُ طَارِقٌ)",
+              "speakerRole": "male",
+              "arabic": "يَا طَالِبَ الْعِلْمِ وَيَا صَاحِبَ الْخَيْرِ، إِنَّ الْعَمَلَ التَّطَوُّعِيَّ يَغْرِسُ الرَّحْمَةَ فِي الْمُجْتَمَعِ.",
+              "transliteration": "Yā ṭālibal-'ilmi wa yā ṣāḥibal-khairi, innal-'amalat-taṭawwu'iyya yaghrisur-raḥmata fil-mujtama'i.",
+              "indonesian": "Wahai penuntut ilmu dan wahai pencinta kebaikan, sesungguhnya kerja sukarela menanamkan kasih sayang di tengah masyarakat.",
+              "durationSec": 6,
+              "highlightToken": "يَا طَالِبَ الْعِلْمِ"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n1-s2",
+          "maharah": "istima",
+          "badge": "Pemanasan 1/2 · Istima'",
+          "prompt": "Kapan para relawan membagikan separuh paket pangan menurut dialog?",
+          "arabicPrompt": "سَنُوَزِّعُ الطُّرُودَ نِصْفَهَا فِي الصَّبَاحِ",
+          "audioText": "سَنُوَزِّعُ الطُّرُودَ نِصْفَهَا فِي الصَّبَاحِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Separuhnya pada pagi hari (نِصْفَهَا فِي الصَّبَاحِ), dan sisanya setelah Zuhur" },
+            { "id": "b", "label": "Seluruhnya ditunda hingga akhir bulan depan" },
+            { "id": "c", "label": "Dibagikan hanya di dalam perpustakaan kampus" },
+            { "id": "d", "label": "Dijual di pasar dengan potongan harga" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "نِصْفَهَا = Badal Ba'dh min Kull manshub mengikuti الطُّرُودَ.",
+          "weakWordRef": {
+            "id": "ww-u36-tatawwu",
+            "unitId": "u36",
+            "arabic": "الْعَمَلُ التَّطَوُّعِيُّ وَالتَّكَافُلُ",
+            "transliteration": "al-'amalut-taṭawwu'iyyu wat-takāfulu",
+            "meaning": "kerja sukarela dan solidaritas sosial",
+            "grammarNote": "التَّطَوُّعُ (kesukarelaan · wazan تَفَعُّلٌ) · التَّكَافُلُ (saling menanggung · wazan تَفَاعُلٌ).",
+            "distractorMeanings": [
+              "jual beli dan anggaran belanja",
+              "olahraga dan kompetisi lari",
+              "wisata sejarah dan museum"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n1-s3",
+          "maharah": "istima",
+          "badge": "Pemanasan 2/2 · Istima'",
+          "prompt": "Mengapa kata «طَالِبَ» pada seruan «يَا طَالِبَ الْعِلْمِ» berharakat fathah (manshub)?",
+          "arabicPrompt": "يَا طَالِبَ الْعِلْمِ، شَارِكْ فِي الْعَمَلِ التَّطَوُّعِيِّ",
+          "audioText": "يَا طَالِبَ الْعِلْمِ، شَارِكْ فِي الْعَمَلِ التَّطَوُّعِيِّ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Karena Munada berbentuk Mudhaf (طَالِبَ الْعِلْمِ), sehingga wajib manshub" },
+            { "id": "b", "label": "Karena menjadi Na'ibul Fa'il" },
+            { "id": "c", "label": "Karena didahului huruf jarr" },
+            { "id": "d", "label": "Karena berupa Shifat Musyabbahah" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Munada Mudhaf (2 kata bersandar seperti يَا طَالِبَ الْعِلْمِ) selalu berstatus MANSHUB (fathah)!"
+        }
+      ]
+    },
+    {
+      "id": "u36-n2",
+      "unitId": "u36",
+      "nodeNumber": 2,
+      "type": "vocab_wordbank",
+      "title": "Kosakata Relawan & Susun Badal/Nida'",
+      "arabicTitle": "الْمُفْرَدَاتُ وَالْبَدَلُ وَالنِّدَاءُ",
+      "maharahLabel": "Istima' & Kosakata",
+      "shortDescription": "Latih kosakata kemanusiaan (مُتَطَوِّع، تَكَافُل، إِغَاثَة، طُرُود) lalu susun kalimat Badal & Nida'.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n2-s1",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 1/2",
+          "prompt": "Dengarkan audio lalu pilih arti yang paling tepat:",
+          "arabicPrompt": "أَشْرَفَ الْمُدِيرُ خَالِدٌ عَلَى تَوْزِيعِ الْمُسَاعَدَاتِ عَلَى الْأَيْتَامِ",
+          "audioText": "أَشْرَفَ الْمُدِيرُ خَالِدٌ عَلَى تَوْزِيعِ الْمُسَاعَدَاتِ عَلَى الْأَيْتَامِ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Direktur Khalid mengawasi penyaluran bantuan kepada anak-anak yatim" },
+            { "id": "b", "label": "Kepala perpustakaan meminjamkan kitab sejarah kepada mahasiswa" },
+            { "id": "c", "label": "Pelatih mengumumkan pemenang lomba lari di stadion" },
+            { "id": "d", "label": "Pedagang menghitung keuntungan harian di pasar tradisional" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "الْمُدِيرُ خَالِدٌ = Badal Muthabiq (sama-sama marfu'); أَشْرَفَ عَلَى = mengawasi/membimbing.",
+          "weakWordRef": {
+            "id": "ww-u36-mutatawwi",
+            "unitId": "u36",
+            "arabic": "الْمُتَطَوِّعُ وَالْإِغَاثَةُ",
+            "transliteration": "al-mutaṭawwi'u wal-ighātsatu",
+            "meaning": "relawan dan pertolongan darurat/kemanusiaan",
+            "grammarNote": "مُتَطَوِّعٌ (Isim Fa'il dari تَطَوَّعَ) · إِغَاثَةٌ (bantuan darurat).",
+            "distractorMeanings": [
+              "pemandu wisata dan tiket",
+              "ilmuwan dan observatorium",
+              "penyair dan buku sastra"
+            ]
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n2-s2",
+          "maharah": "istima",
+          "badge": "Audio Kosakata 2/2",
+          "prompt": "Dengarkan seruan kemanusiaan berikut lalu pilih terjemahannya:",
+          "arabicPrompt": "يَا أَهْلَ الْخَيْرِ، سَاهِمُوا فِي إِغَاثَةِ الْمَنْكُوبِينَ وَالْمُحْتَاجِينَ",
+          "audioText": "يَا أَهْلَ الْخَيْرِ، سَاهِمُوا فِي إِغَاثَةِ الْمَنْكُوبِينَ وَالْمُحْتَاجِينَ",
+          "showAudioControls": true,
+          "options": [
+            { "id": "a", "label": "Wahai para dermawan (pencinta kebaikan), berkontribusilah dalam membantu korban bencana dan kaum dhuafa" },
+            { "id": "b", "label": "Wahai para siswa, kumpulkan tugas sejarah sebelum hari Kamis" },
+            { "id": "c", "label": "Wahai para turis, berfotolah di depan gerbang benteng tua" },
+            { "id": "d", "label": "Wahai para dokter, periksa jadwal piket di ruang rawat inap" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَا أَهْلَ الْخَيْرِ = Munada Mudhaf manshub (أَهْلَ); سَاهِمُوا = Fi'il Amr jamak ('berkontribusilah')."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u36-n2-s3",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 1/2 · Badal Muthabiq",
+          "prompt": "Susun kalimat keteladanan dengan Badal Muthabiq berikut:",
+          "sourceSentence": "Khalifah Umar terkenal dengan keadilan dan kepeduliannya terhadap fakir miskin.",
+          "audioText": "اشْتَهَرَ الْخَلِيفَةُ عُمَرُ بِالْعَدْلِ وَرِعَايَةِ الْفُقَرَاءِ",
+          "correctTokens": ["اشْتَهَرَ", "الْخَلِيفَةُ", "عُمَرُ", "بِالْعَدْلِ", "وَرِعَايَةِ", "الْفُقَرَاءِ"],
+          "distractorTokens": ["عُمَرَ", "الْعُمَرُ"],
+          "grammarNote": "الْخَلِيفَةُ عُمَرُ (Badal Muthabiq marfu' tanpa tanwin karena عُمَرُ mamnu' minash-sharf)."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u36-n2-s4",
+          "maharah": "kitabah",
+          "badge": "Susun Kalimat 2/2 · Uslub Nida'",
+          "prompt": "Susun kalimat ajakan sosial memakai Uslub Nida' berikut:",
+          "sourceSentence": "Wahai penuntut ilmu, jadilah penolong bagi orang-orang yang membutuhkan.",
+          "audioText": "يَا طَالِبَ الْعِلْمِ، كُنْ عَوْنًا لِلْمُحْتَاجِينَ",
+          "correctTokens": ["يَا", "طَالِبَ", "الْعِلْمِ،", "كُنْ", "عَوْنًا", "لِلْمُحْتَاجِينَ"],
+          "distractorTokens": ["طَالِبُ", "الْمُحْتَاجُونَ"],
+          "grammarNote": "يَا طَالِبَ الْعِلْمِ (Munada Mudhaf wajib manshub fathah)."
+        }
+      ]
+    },
+    {
+      "id": "u36-n3",
+      "unitId": "u36",
+      "nodeNumber": 3,
+      "type": "video_kaidah_guidebook",
+      "title": "Bedah Kaidah · Badal & Uslub Nida'",
+      "arabicTitle": "الْقَوَاعِدُ: الْبَدَلُ وَأُسْلُوبُ النِّدَاءِ",
+      "maharahLabel": "Kaidah & Guidebook",
+      "shortDescription": "Bedah 3 jenis Al-Badal (Muthabiq, Ba'dh, Isytimal) dan 3 pola utama Uslub Nida' untuk surat/pidato Fusha.",
+      "xpReward": 25,
+      "estimatedMinutes": 3,
+      "steps": [
+        {
+          "kind": "grammar_guidebook",
+          "id": "u36-n3-s1",
+          "badge": "Kaidah Mikro #36 · Nahwu B1",
+          "title": "Tawabi' 2 (Al-Badal) & Uslub Nida'",
+          "arabicTitle": "الْبَدَلُ بِأَنْوَاعِهِ وَأُسْلُوبُ النِّدَاءِ",
+          "posterImage": "/images/unit36-tatawwu.svg",
+          "videoLines": [
+            {
+              "id": "u36g1",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "الْبَدَلُ تَابِعٌ يُمَهِّدُ لَهُ اسْمٌ قَبْلَهُ وَيَتْبَعُهُ فِي الْإِعْرَابِ: أَشْهَرُهُ الْبَدَلُ الْمُطَابِقُ مِثْلَ «الْخَلِيفَةُ عُمَرُ» وَ«هٰذَا الْعَمَلُ».",
+              "transliteration": "Al-badalu tābi'un yumahhidu lahusmun qablahu wa yatba'uhu fil-i'rābi: asyharuhul-badalul-muṭābiqu mitsla al-khalīfatu 'Umaru.",
+              "indonesian": "Al-Badal adalah kata pengikut i'rab yang didahului kata pengantar: paling populer Badal Muthabiq seperti «الْخَلِيفَةُ عُمَرُ» dan «هٰذَا الْعَمَلُ».",
+              "durationSec": 6
+            },
+            {
+              "id": "u36g2",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَيَأْتِي الْبَدَلُ بَعْضًا مِنْ كُلٍّ (وَزَّعْنَا الطُّرُودَ نِصْفَهَا) أَوِ اشْتِمَالًا (أَعْجَبَنِي الْمُتَطَوِّعُ إِخْلَاصُهُ) مَعَ ضَمِيرٍ رَابِطٍ.",
+              "transliteration": "Wa ya'til-badalu ba'ḍan min kullin (wazza'naṭ-ṭurūda niṣfahā) awisytimālan (a'jabanil-mutaṭawwi'u ikhlāṣuhu) ma'a ḍamīrin rābiṭin.",
+              "indonesian": "Badal juga hadir sebagai sebagian (نِصْفَهَا) atau kandungan makna (إِخْلَاصُهُ) yang wajib memiliki dhamir penghubung.",
+              "durationSec": 6
+            },
+            {
+              "id": "u36g3",
+              "speaker": "Ustadz (الْأُسْتَاذُ)",
+              "speakerRole": "male",
+              "arabic": "وَعِنْدَ النِّدَاءِ بِـ «يَا»: يُنْصَبُ الْمُضَافُ (يَا طَالِبَ الْعِلْمِ)، وَيُبْنَى الْمُفْرَدُ عَلَى الضَّمِّ (يَا مُتَطَوِّعُ)، وَيُسْبَقُ الْمُعَرَّفُ بِـ «أَيُّهَا» (يَا أَيُّهَا الشَّبَابُ).",
+              "transliteration": "Wa 'indan-nidā'i bi 'yā': yunṣabul-muḍāfu (yā ṭālibal-'ilmi), wa yubnal-mufradu 'alaḍ-ḍammi, wa yusbaqul-mu'arrafu bi 'ayyuhā'.",
+              "indonesian": "Saat menyeru dengan «يَا»: Munada Mudhaf manshub (يَا طَالِبَ الْعِلْمِ), tunggal mabni dhammah (يَا مُتَطَوِّعُ), dan kata ber-ال wajib diawali «أَيُّهَا» (يَا أَيُّهَا الشَّبَابُ).",
+              "durationSec": 7
+            }
+          ],
+          "ruleTitle": "Ringkasan Praktis Al-Badal & Uslub Nida'",
+          "ruleSummary": "Samakan i'rab Badal dengan kata sebelumnya, dan tentukan bentuk Munada setelah يَا berdasarkan apakah ia Mudhaf (manshub), tunggal (dhammah tanpa tanwin), atau ber-ال (pakai أَيُّهَا).",
+          "colLeftHeader": "Pola Al-Badal",
+          "colRightHeader": "Pola Uslub Nida'",
+          "comparisons": [
+            {
+              "label": "Muthabiq / Mudhaf",
+              "masculine": "حَضَرَ الْقَائِدُ سَالِمٌ (Marfu')",
+              "masculineMeaning": "Pemimpin Salim telah hadir",
+              "feminine": "يَا طَالِبَ الْعِلْمِ · يَا أَهْلَ الْخَيْرِ",
+              "feminineMeaning": "Mudhaf → fathah (manshub)"
+            },
+            {
+              "label": "Isim Isyarah + ال",
+              "masculine": "شَارَكْتُ فِي هٰذَا الْعَمَلِ (Majrur)",
+              "masculineMeaning": "الْعَمَلِ = Badal majrur ikut هٰذَا",
+              "feminine": "يَا خَالِدُ · يَا مُتَطَوِّعُ",
+              "feminineMeaning": "Tunggal → dhammah tanpa tanwin"
+            },
+            {
+              "label": "Ba'dh min Kull",
+              "masculine": "وَزَّعْنَا الطُّرُودَ نِصْفَهَا (Manshub)",
+              "masculineMeaning": "نِصْفَهَا = bagian fisik + dhamir",
+              "feminine": "يَا أَيُّهَا الشَّبَابُ (Lk)",
+              "feminineMeaning": "الشَّبَابُ marfu' setelah أَيُّهَا"
+            },
+            {
+              "label": "Badal Isytimal",
+              "masculine": "أَعْجَبَنِي الصَّدِيقُ كَرَمُهُ (Marfu')",
+              "masculineMeaning": "كَرَمُهُ = sifat abstrak + dhamir",
+              "feminine": "يَا أَيَّتُهَا الْفَتَيَاتُ (Pr)",
+              "feminineMeaning": "أَيَّتُهَا untuk jamak/tunggal mu'annats ber-ال"
+            }
+          ],
+          "keyTakeaway": "Tiga kaidah paling sering keluar: الْخَلِيفَةُ عُمَرُ (Badal Muthabiq), يَا طَالِبَ الْعِلْمِ (Munada Mudhaf manshub), dan يَا أَيُّهَا الشَّبَابُ (seruan untuk kata ber-ال)!"
+        }
+      ]
+    },
+    {
+      "id": "u36-n4",
+      "unitId": "u36",
+      "nodeNumber": 4,
+      "type": "grammar_pattern",
+      "title": "Latihan Pola · Badal & Uslub Nida'",
+      "arabicTitle": "تَدْرِيبَاتُ الْبَدَلِ وَالنِّدَاءِ",
+      "maharahLabel": "Pola Kaidah",
+      "shortDescription": "Pilih bentuk Badal dan harakat Munada yang 100% sesuai kaidah dalam konteks kerja sosial.",
+      "xpReward": 30,
+      "estimatedMinutes": 4,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n4-s1",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 1/4 · Munada Mudhaf",
+          "prompt": "Pilih bentuk seruan (Uslub Nida') yang TEPAT untuk «Wahai penuntut ilmu»:",
+          "arabicPrompt": "___، لَا تَنْسَ مُسَاعَدَةَ الْفُقَرَاءِ وَالْمُحْتَاجِينَ!",
+          "options": [
+            { "id": "a", "label": "Opsi A (Manshub fathah)", "arabic": "يَا طَالِبَ الْعِلْمِ" },
+            { "id": "b", "label": "Opsi B (Marfu' dhammah)", "arabic": "يَا طَالِبُ الْعِلْمِ" },
+            { "id": "c", "label": "Opsi C (Majrur kasrah)", "arabic": "يَا طَالِبِ الْعِلْمِ" },
+            { "id": "d", "label": "Opsi D (Bertanwin)", "arabic": "يَا طَالِبٌ الْعِلْمَ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Munada Mudhaf (طَالِبَ الْعِلْمِ) wajib MANSHUB dengan fathah tanpa tanwin."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n4-s2",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 2/4 · Munada Ber-ال",
+          "prompt": "Manakah cara menyeru kata ber-ال «الْمُتَطَوِّعُونَ» yang BENAR menurut kaidah Fusha?",
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "يَا أَيُّهَا الْمُتَطَوِّعُونَ، جَزَاكُمُ اللهُ خَيْرًا" },
+            { "id": "b", "label": "Opsi B", "arabic": "يَا الْمُتَطَوِّعُونَ، جَزَاكُمُ اللهُ خَيْرًا" },
+            { "id": "c", "label": "Opsi C", "arabic": "يَا أَيُّهَا الْمُتَطَوِّعِينَ، جَزَاكُمُ اللهُ خَيْرًا" },
+            { "id": "d", "label": "Opsi D", "arabic": "يَا أَيَّتُهَا الْمُتَطَوِّعُونَ، جَزَاكُمُ اللهُ خَيْرًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "Kata ber-ال wajib diawali أَيُّهَا (mudzakkar) + isim setelahnya MARFU' → يَا أَيُّهَا الْمُتَطَوِّعُونَ."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n4-s3",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 3/4 · I'rab Badal",
+          "prompt": "Pilih bentuk Badal Isytimal yang i'rab-nya tepat untuk kalimat berikut:",
+          "arabicPrompt": "سُرِرْتُ بِالْمُتَطَوِّعِ ___ فِي خِدْمَةِ النَّاسِ",
+          "options": [
+            { "id": "a", "label": "Opsi A (Majrur kasrah ikut بِالْمُتَطَوِّعِ)", "arabic": "إِخْلَاصِهِ" },
+            { "id": "b", "label": "Opsi B (Marfu' dhammah)", "arabic": "إِخْلَاصُهُ" },
+            { "id": "c", "label": "Opsi C (Manshub fathah)", "arabic": "إِخْلَاصَهُ" },
+            { "id": "d", "label": "Opsi D (Tanpa dhamir)", "arabic": "إِخْلَاصًا" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "بِالْمُتَطَوِّعِ berstatus MAJRUR, sehingga Badal Isytimal-nya ikut majrur + dhamir → إِخْلَاصِهِ."
+        },
+        {
+          "kind": "word_bank",
+          "id": "u36-n4-s4",
+          "maharah": "kaidah",
+          "badge": "Pola Kaidah 4/4 · Susun Kalimat",
+          "prompt": "Susun kalimat Badal Ba'dh min Kull berikut:",
+          "sourceSentence": "Para relawan membagikan separuh bantuan di desa itu.",
+          "audioText": "وَزَّعَ الْمُتَطَوِّعُونَ الْمُسَاعَدَاتِ نِصْفَهَا فِي الْقَرْيَةِ",
+          "correctTokens": ["وَزَّعَ", "الْمُتَطَوِّعُونَ", "الْمُسَاعَدَاتِ", "نِصْفَهَا", "فِي", "الْقَرْيَةِ"],
+          "distractorTokens": ["نِصْفُهَا", "نِصْفِهَا"],
+          "grammarNote": "الْمُسَاعَدَاتِ (Maf'ul Bih manshub) → نِصْفَهَا (Badal Ba'dh ikut manshub)."
+        }
+      ]
+    },
+    {
+      "id": "u36-n5",
+      "unitId": "u36",
+      "nodeNumber": 5,
+      "type": "kitabah",
+      "title": "Kitabah Ta'bir B1 · Surat Ajakan Sosial",
+      "arabicTitle": "الْكِتَابَةُ: رِسَالَةُ دَعْوَةٍ لِلْعَمَلِ التَّطَوُّعِيِّ",
+      "maharahLabel": "Kitabah (Ta'bir B1)",
+      "shortDescription": "Tulis surat ajakan kerja sosial 4 kalimat memakai Al-Badal dan Uslub Nida' melalui TabirEditor.",
+      "xpReward": 45,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "tabir_editor",
+          "id": "u36-n5-s1",
+          "badge": "Kitabah B1 · Surat Ajakan Sosial (Unit 36)",
+          "level": "B1",
+          "prompt": "Tulislah surat ajakan kegiatan sosial minimal 4 kalimat berbahasa Arab Fusha dengan memadukan Uslub Nida' (يَا طَالِبَ الْعِلْمِ / يَا أَيُّهَا الشَّبَابُ / يَا أَهْلَ الْخَيْرِ) dan Al-Badal (الْخَلِيفَةُ عُمَرُ / الْأُسْتَاذُ ... / نِصْفَهَا / إِخْلَاصُهُ)!",
+          "topicArabic": "دَعْوَةٌ إِلَى الْمُشَارَكَةِ فِي حَمْلَةِ التَّطَوُّعِ",
+          "guidelines": [
+            "Tulis minimal 4 kalimat padu (≥18 kata Arab) bernuansa ajakan kegiatan sosial.",
+            "Gunakan minimal 1 Uslub Nida' (يَا طَالِبَ الْعِلْمِ / يَا أَيُّهَا الشَّبَابُ / يَا أَهْلَ الْخَيْرِ) dan 1 pola Al-Badal (gelar+nama, هٰذَا الْعَمَلِ, نِصْفَهَا, atau إِخْلَاصُهُ).",
+            "Sertakan kosakata kerja sosial (التَّطَوُّع، الْمُسَاعَدَات، الْفُقَرَاء، الْأَيْتَام، التَّكَافُل)."
+          ],
+          "minWords": 18,
+          "minSentences": 4,
+          "grammarChecklist": [
+            {
+              "id": "uslub-nida",
+              "label": "Uslub Nida' (يَا طَالِبَ الْعِلْمِ / يَا أَيُّهَا الشَّبَابُ / يَا أَهْلَ الْخَيْرِ)",
+              "description": "Gunakan minimal 1 seruan resmi dengan يَا",
+              "patterns": ["يا طالب العلم", "يا ايها", "يا اهل الخير", "يا شباب", "يا ايتها", "يا متطوع"]
+            },
+            {
+              "id": "al-badal",
+              "label": "Al-Badal (الْخَلِيفَةُ عُمَرُ / هٰذَا الْعَمَلِ / نِصْفَهَا / إِخْلَاصُهُ / الْأُسْتَاذُ)",
+              "description": "Gunakan minimal 1 pola Badal (Muthabiq, Ba'dh, atau Isytimal)",
+              "patterns": ["الخليفة عمر", "نصفها", "نصفه", "اخلاصه", "هذا العمل", "الاستاذ", "المدير"]
+            },
+            {
+              "id": "vocab-sosial",
+              "label": "Kosakata Sosial (التَّطَوُّع / الْمُسَاعَدَات / الْفُقَرَاء / الْمُحْتَاجِينَ / الْأَيْتَام)",
+              "description": "Sertakan tema bantuan kemanusiaan dan solidaritas",
+              "patterns": ["التطوع", "التطوعي", "المساعدات", "الفقراء", "المحتاجين", "الايتام", "التكافل"]
+            }
+          ],
+          "promptHints": [
+            { "arabic": "يَا أَيُّهَا الشَّبَابُ وَيَا طَالِبَ الْعِلْمِ، شَارِكُوا فِي الْخَيْرِ", "meaning": "wahai para pemuda dan penuntut ilmu, ikutlah dalam kebaikan (Nida')" },
+            { "arabic": "أَطْلَقَ الْأُسْتَاذُ طَارِقٌ هٰذَا الْعَمَلَ التَّطَوُّعِيَّ لِلْأَيْتَامِ", "meaning": "Ustadz Thariq meluncurkan kerja sukarela ini bagi anak yatim (Badal)" },
+            { "arabic": "سَنُوَزِّعُ الْمُسَاعَدَاتِ نِصْفَهَا صَبَاحًا عَلَى الْفُقَرَاءِ", "meaning": "kita akan membagikan separuh bantuan pagi hari (Badal Ba'dh)" },
+            { "arabic": "فَلْنَقْتَدِ بِالْخَلِيفَةِ عُمَرَ فِي الرَّحْمَةِ وَالتَّكَافُلِ", "meaning": "mari meneladani Khalifah Umar dalam kasih sayang (Badal Muthabiq)" }
+          ],
+          "targetKeywords": ["يا ايها", "يا طالب العلم", "التطوعي", "المساعدات", "نصفها", "الفقراء", "عمر"],
+          "sampleReference": "يَا أَيُّهَا الشَّبَابُ وَيَا طَالِبَ الْعِلْمِ، نَدْعُوكُمْ إِلَى الْمُشَارَكَةِ فِي حَمْلَةِ الْعَمَلِ التَّطَوُّعِيِّ هٰذَا الْأُسْبُوعَ. لَقَدْ أَطْلَقَ الْأُسْتَاذُ طَارِقٌ هٰذَا الْعَمَلَ الْخَيْرِيَّ لِمُسَاعَدَةِ الْفُقَرَاءِ وَالْأَيْتَامِ. وَسَنُوَزِّعُ الْمُسَاعَدَاتِ نِصْفَهَا فِي الصَّبَاحِ وَنِصْفَهَا الْآخَرَ فِي الْمَسَاءِ. فَلْنَقْتَدِ بِالْخَلِيفَةِ عُمَرَ فِي التَّكَافُلِ وَالْإِخْلَاصِ لِخِدْمَةِ الْمُجْتَمَعِ.",
+          "grammarNote": "Mumtaz! Surat ajakan sosial Anda memadukan Uslub Nida' dan Al-Badal dengan sangat fasih."
+        }
+      ]
+    },
+    {
+      "id": "u36-n6",
+      "unitId": "u36",
+      "nodeNumber": 6,
+      "type": "story_kalam",
+      "title": "Berita Kegiatan Sosial (Harakat Parsial) & Kalam",
+      "arabicTitle": "الْقِرَاءَةُ وَالْكَلَامُ: نَجَاحُ حَمْلَةِ التَّكَافُلِ الشَّبَابِيَّةِ",
+      "maharahLabel": "Qira'ah B1 & Kalam",
+      "shortDescription": "Baca berita kegiatan sosial berharakat parsial (toggle Harakat Penuh + popover Wazan) lalu sampaikan ajakan sosial memakai Nida'.",
+      "xpReward": 40,
+      "estimatedMinutes": 6,
+      "steps": [
+        {
+          "kind": "interactive_story",
+          "id": "u36-n6-s1",
+          "title": "Keberhasilan Kampanye Solidaritas Pemuda",
+          "arabicTitle": "نجاحُ حملةِ التكافلِ الشبابيةِ في المدينةِ",
+          "posterImage": "/images/unit36-tatawwu.svg",
+          "contextNote": "Default harakat parsial B1. Klik kata untuk Akar + Wazan, atau tekan «Bantuan Harakat Penuh».",
+          "partialHarakatNote": "Mode Baca Level B1: Kenali bentuk Badal (الشيخُ يوسفُ، معظمَها، تعاونُهم) dan Uslub Nida' (يا شبابَ الأمةِ) pada berita ini!",
+          "defaultPartialHarakat": true,
+          "paragraphs": [
+            {
+              "id": "u36p1",
+              "speaker": "Berita Sosial · Paragraf 1",
+              "fullArabic": "أَطْلَقَ الشَّيْخُ يُوسُفُ وَفَرِيقٌ مِنَ الشَّبَابِ حَمْلَةً تَطَوُّعِيَّةً لِإِغَاثَةِ الْأُسَرِ الْمُحْتَاجَةِ فِي الْأَحْيَاءِ الْقَرِيبَةِ.",
+              "textPartial": "أطلقَ الشيخُ يوسفُ وفريقٌ من الشبابِ حملةً تطوعيةً لإغاثةِ الأسرِ المحتاجةِ في الأحياءِ القريبةِ.",
+              "textFull": "أَطْلَقَ الشَّيْخُ يُوسُفُ وَفَرِيقٌ مِنَ الشَّبَابِ حَمْلَةً تَطَوُّعِيَّةً لِإِغَاثَةِ الْأُسَرِ الْمُحْتَاجَةِ فِي الْأَحْيَاءِ الْقَرِيبَةِ.",
+              "fullIndonesian": "Syaikh Yusuf dan sekelompok pemuda meluncurkan kampanye sukarela untuk membantu keluarga membutuhkan di lingkungan sekitar.",
+              "words": [
+                { "arabic": "أطلقَ", "arabicFull": "أَطْلَقَ", "transliteration": "aṭlaqa", "meaning": "meluncurkan", "grammarTag": "Mazid 1 Huruf", "root": "ط-ل-ق", "wazan": "أَفْعَلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "الشيخُ يوسفُ", "arabicFull": "الشَّيْخُ يُوسُفُ", "transliteration": "asy-syaikhu Yūsufu", "meaning": "Syaikh Yusuf", "grammarTag": "Badal Muthabiq", "root": "ش-ي-خ", "wazan": "فَعْلٌ + علم", "pos": "Fa'il + Badal" },
+                { "arabic": "تطوعيةً", "arabicFull": "تَطَوُّعِيَّةً", "transliteration": "taṭawwu'iyyatan", "meaning": "bersifat sukarela", "grammarTag": "Na'at Nisbah", "root": "ط-و-ع", "wazan": "تَفَعُّلِيَّةٌ", "pos": "Isim Mansub" },
+                { "arabic": "لإغاثةِ", "arabicFull": "لِإِغَاثَةِ", "transliteration": "li'ighātsati", "meaning": "untuk menolong darurat", "grammarTag": "Mashdar Mazid", "root": "غ-و-ث", "wazan": "إِفَالَةٌ", "pos": "Mashdar" }
+              ]
+            },
+            {
+              "id": "u36p2",
+              "speaker": "Berita Sosial · Paragraf 2",
+              "fullArabic": "وَزَّعَ الْمُتَطَوِّعُونَ السِّلَالَ الْغِذَائِيَّةَ مُعْظَمَهَا قَبْلَ الظُّهْرِ، وَأَعْجَبَ الْأَهَالِيَ الشَّبَابُ تَعَاوُنُهُمْ وَأَدَبُهُمْ.",
+              "textPartial": "وزعَ المتطوعون السلالَ الغذائيةَ معظمَها قبلَ الظهرِ، وأعجبَ الأهاليَ الشبابُ تعاونُهم وأدبُهم.",
+              "textFull": "وَزَّعَ الْمُتَطَوِّعُونَ السِّلَالَ الْغِذَائِيَّةَ مُعْظَمَهَا قَبْلَ الظُّهْرِ، وَأَعْجَبَ الْأَهَالِيَ الشَّبَابُ تَعَاوُنُهُمْ وَأَدَبُهُمْ.",
+              "fullIndonesian": "Para relawan membagikan sebagian besar keranjang pangan sebelum Zuhur, dan warga kagum kepada para pemuda akan kerja sama dan adab mereka.",
+              "words": [
+                { "arabic": "وزعَ", "arabicFull": "وَزَّعَ", "transliteration": "wazza'a", "meaning": "membagikan", "grammarTag": "Mazid 1 Huruf", "root": "و-ز-ع", "wazan": "فَعَّلَ", "pos": "Fi'il Madhi" },
+                { "arabic": "المتطوعون", "arabicFull": "الْمُتَطَوِّعُونَ", "transliteration": "al-mutaṭawwi'ūna", "meaning": "para relawan", "grammarTag": "Isim Fa'il Jamak", "root": "ط-و-ع", "wazan": "مُتَفَعِّلُونَ", "pos": "Isim Fa'il" },
+                { "arabic": "معظمَها", "arabicFull": "مُعْظَمَهَا", "transliteration": "mu'ẓamahā", "meaning": "sebagian besarnya", "grammarTag": "Badal Ba'dh", "root": "ع-ظ-م", "wazan": "مُفْعَلٌ + هَا", "pos": "Badal Manshub" },
+                { "arabic": "تعاونُهم", "arabicFull": "تَعَاوُنُهُمْ", "transliteration": "ta'āwunuhum", "meaning": "kerja sama mereka", "grammarTag": "Badal Isytimal", "root": "ع-و-ن", "wazan": "تَفَاعُلٌ + هُمْ", "pos": "Badal Marfu'" }
+              ]
+            },
+            {
+              "id": "u36p3",
+              "speaker": "Berita Sosial · Paragraf 3",
+              "fullArabic": "وَخَتَمَ الشَّيْخُ اللِّقَاءَ قَائِلًا: «يَا شَبَابَ الْأُمَّةِ وَيَا أَيُّهَا الْمُتَطَوِّعُونَ، دَاوِمُوا عَلَى هٰذَا الْعَطَاءِ النَّبِيلِ».",
+              "textPartial": "وختمَ الشيخُ اللقاءَ قائلًا: «يا شبابَ الأمةِ ويا أيها المتطوعون، داوموا على هذا العطاءِ النبيلِ».",
+              "textFull": "وَخَتَمَ الشَّيْخُ اللِّقَاءَ قَائِلًا: «يَا شَبَابَ الْأُمَّةِ وَيَا أَيُّهَا الْمُتَطَوِّعُونَ، دَاوِمُوا عَلَى هٰذَا الْعَطَاءِ النَّبِيلِ».",
+              "fullIndonesian": "Syaikh menutup pertemuan sambil berkata: 'Wahai pemuda umat dan wahai para relawan, teruskanlah kedermawanan yang mulia ini.'",
+              "words": [
+                { "arabic": "يا شبابَ الأمةِ", "arabicFull": "يَا شَبَابَ الْأُمَّةِ", "transliteration": "yā syabābal-ummati", "meaning": "wahai pemuda umat", "grammarTag": "Munada Mudhaf", "root": "ش-ب-ب", "wazan": "فَعَالٌ", "pos": "Nida' Manshub" },
+                { "arabic": "يا أيها المتطوعون،", "arabicFull": "يَا أَيُّهَا الْمُتَطَوِّعُونَ،", "transliteration": "yā ayyuhal-mutaṭawwi'ūna", "meaning": "wahai para relawan", "grammarTag": "Nida' Ber-ال", "root": "ط-و-ع", "wazan": "مُتَفَعِّلُونَ", "pos": "Nida' Marfu'" },
+                { "arabic": "داوموا", "arabicFull": "دَاوِمُوا", "transliteration": "dāwimū", "meaning": "teruslah / konsistenlah", "grammarTag": "Fi'il Amr Mazid", "root": "د-و-م", "wazan": "فَاعِلُوا", "pos": "Fi'il Amr" },
+                { "arabic": "هذا العطاءِ", "arabicFull": "هٰذَا الْعَطَاءِ", "transliteration": "hādzal-'aṭā'i", "meaning": "pemberian ini", "grammarTag": "Badal Isyarah", "root": "ع-ط-و", "wazan": "فَعَالٌ", "pos": "Badal Majrur" }
+              ]
+            }
+          ],
+          "comprehensionQuestion": {
+            "prompt": "Apa yang membuat warga (الْأَهَالِي) kagum kepada para pemuda menurut paragraf kedua?",
+            "options": [
+              { "id": "a", "label": "Kerja sama dan adab mereka (تَعَاوُنُهُمْ وَأَدَبُهُمْ — Badal Isytimal)" },
+              { "id": "b", "label": "Kecepatan mereka berlari di stadion" },
+              { "id": "c", "label": "Kemampuan mereka membuat astrolab" },
+              { "id": "d", "label": "Koleksi buku langka yang mereka jual" }
+            ],
+            "correctOptionId": "a",
+            "grammarNote": "وَأَعْجَبَ الْأَهَالِيَ الشَّبَابُ تَعَاوُنُهُمْ وَأَدَبُهُمْ (تَعَاوُنُهُمْ = Badal Isytimal marfu')."
+          }
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u36-n6-s2",
+          "prompt": "Tantangan Kalam 1/2: Ajak rekan Anda mengikuti kerja sosial memakai Munada Mudhaf:",
+          "arabicPhrase": "يَا طَالِبَ الْعِلْمِ، شَارِكْ مَعَنَا فِي حَمْلَةِ التَّطَوُّعِ وَالتَّكَافُلِ",
+          "transliteration": "Yā ṭālibal-'ilmi, syārik ma'anā fī ḥamlatit-taṭawwu'i wat-takāfuli",
+          "indonesianMeaning": "Wahai penuntut ilmu, ikutlah bersama kami dalam kampanye relawan dan kepedulian sosial",
+          "acceptableNormalized": ["يا طالب العلم شارك معنا", "حملة التطوع والتكافل", "يا طالب العلم"],
+          "grammarNote": "يَا طَالِبَ الْعِلْمِ (Munada Mudhaf manshub) sangat tepat untuk seruan sopan."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u36-n6-s3",
+          "prompt": "Tantangan Kalam 2/2: Sampaikan apresiasi memakai يَا أَيُّهَا dan Badal:",
+          "arabicPhrase": "يَا أَيُّهَا الْمُتَطَوِّعُونَ، أَعْجَبَنِي هٰذَا الْعَمَلُ الْخَيْرِيُّ",
+          "transliteration": "Yā ayyuhal-mutaṭawwi'ūna, a'jabanī hādzal-'amalul-khairiyyu",
+          "indonesianMeaning": "Wahai para relawan, kerja sosial yang mulia ini membuatku kagum",
+          "acceptableNormalized": ["يا ايها المتطوعون", "اعجبني هذا العمل الخيري", "هذا العمل الخيري"],
+          "grammarNote": "يَا أَيُّهَا الْمُتَطَوِّعُونَ (Nida' ber-ال) + هٰذَا الْعَمَلُ (Badal Muthabiq)."
+        }
+      ]
+    },
+    {
+      "id": "u36-n7",
+      "unitId": "u36",
+      "nodeNumber": 7,
+      "type": "spiral_unit_test",
+      "title": "Ujian Unit 36 · 4 Maharah (B1)",
+      "arabicTitle": "اخْتِبَارُ الْوَحْدَةِ ٣٦",
+      "maharahLabel": "Unit Test (≥80%)",
+      "shortDescription": "Ujian 4 maharah Unit 36 tanpa hint. Skor ≥80% membuka Unit 37 (Ekonomi & Muamalah).",
+      "xpReward": 55,
+      "estimatedMinutes": 5,
+      "passThresholdPercent": 80,
+      "steps": [
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n7-s1",
+          "maharah": "istima",
+          "badge": "Ujian 1/4 · Istima'",
+          "prompt": "Dengarkan audio ajakan sosial tanpa teks lalu pilih arti yang tepat:",
+          "audioText": "يَا أَهْلَ الْخَيْرِ، سَاهِمُوا فِي هٰذِهِ الْحَمْلَةِ الَّتِي أَطْلَقَهَا الْأُسْتَاذُ سَالِمٌ لِمُسَاعَدَةِ الْأَيْتَامِ",
+          "showAudioControls": true,
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Wahai para dermawan, berkontribusilah dalam kampanye ini yang diluncurkan Ustadz Salim untuk membantu anak yatim" },
+            { "id": "b", "label": "Wahai para penumpang, kereta menuju kota akan berangkat dalam lima menit" },
+            { "id": "c", "label": "Wahai para mahasiswa, brosur fakultas kedokteran sudah tersedia di lobi" },
+            { "id": "d", "label": "Wahai para siswa, matikan notifikasi ponsel saat belajar di malam hari" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَا أَهْلَ الْخَيْرِ (Nida' mudhaf) + هٰذِهِ الْحَمْلَةِ & الْأُسْتَاذُ سَالِمٌ (Badal Muthabiq)."
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "u36-n7-s2",
+          "maharah": "kaidah",
+          "badge": "Ujian 2/4 · Badal & Nida'",
+          "prompt": "Pilih kalimat dengan i'rab Badal dan Uslub Nida' yang 100% BENAR:",
+          "hideHints": true,
+          "options": [
+            { "id": "a", "label": "Opsi A", "arabic": "يَا طَالِبَ الْعِلْمِ، اقْتَدِ بِالْخَلِيفَةِ عُمَرَ وَسَاهِمْ فِي هٰذَا الْعَمَلِ" },
+            { "id": "b", "label": "Opsi B", "arabic": "يَا طَالِبُ الْعِلْمِ، اقْتَدِ بِالْخَلِيفَةِ عُمَرُ وَسَاهِمْ فِي هٰذَا الْعَمَلُ" },
+            { "id": "c", "label": "Opsi C", "arabic": "يَا الشَّبَابُ، وَزَّعْنَا الطُّرُودَ نِصْفُهَا صَبَاحًا" },
+            { "id": "d", "label": "Opsi D", "arabic": "أَعْجَبَنِي الْمُتَطَوِّعُ إِخْلَاصِهِ فِي الْخَيْرِ" }
+          ],
+          "correctOptionId": "a",
+          "grammarNote": "يَا طَالِبَ الْعِلْمِ (manshub) + بِالْخَلِيفَةِ عُمَرَ (majrur) + هٰذَا الْعَمَلِ (Badal majrur)."
+        },
+        {
+          "kind": "typing-imla",
+          "id": "u36-n7-s3",
+          "maharah": "kitabah",
+          "badge": "Ujian 3/4 · Imla' Nida' & Badal",
+          "prompt": "Dengarkan audio lalu ketik kalimat seruan dan Badal berikut tanpa petunjuk:",
+          "audioText": "يَا طَالِبَ الْعِلْمِ، شَارِكْ فِي هٰذَا الْعَمَلِ",
+          "hideHints": true,
+          "strictSpelling": true,
+          "expectedArabic": "يَا طَالِبَ الْعِلْمِ، شَارِكْ فِي هٰذَا الْعَمَلِ",
+          "acceptableAnswers": ["يا طالب العلم شارك في هذا العمل", "يا طالب العلم، شارك في هذا العمل", "يَا طَالِبَ الْعِلْمِ، شَارِكْ فِي هٰذَا الْعَمَلِ"],
+          "grammarNote": "يَا طَالِبَ الْعِلْمِ (Munada mudhaf) + هٰذَا الْعَمَلِ (Badal)."
+        },
+        {
+          "kind": "voice_shadowing",
+          "id": "u36-n7-s4",
+          "prompt": "Ujian 4/4 · Kalam: Ucapkan kalimat keteladanan sosial berikut:",
+          "arabicPhrase": "اشْتَهَرَ الْخَلِيفَةُ عُمَرُ بِرِعَايَةِ الْفُقَرَاءِ وَالْمُحْتَاجِينَ",
+          "transliteration": "Isytaharal-khalīfatu 'Umaru biri'āyatil-fuqarā'i wal-muḥtājīna",
+          "indonesianMeaning": "Khalifah Umar terkenal dengan kepeduliannya terhadap fakir miskin dan orang membutuhkan",
+          "hideHints": true,
+          "acceptableNormalized": ["اشتهر الخليفة عمر", "برعاية الفقراء والمحتاجين", "الخليفة عمر"],
+          "grammarNote": "Mumtaz! Unit 36 tuntas dan Unit 37 (Ekonomi & Muamalah) kini terbuka!"
+        }
+      ]
+    }
+  ]
+}

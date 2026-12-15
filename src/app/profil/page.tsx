@@ -232,12 +232,12 @@ export default function ProfilPage() {
 
   const scopeTitle =
     sectionScope === "all"
-      ? "Semua Section Aktif (A1–B1 · Unit 1–35)"
+      ? "Semua Section Aktif (A1–B1 · Unit 1–42)"
       : sectionScope === 1
         ? "Section 1 · Level A1 (Unit 1–14)"
         : sectionScope === 2
           ? "Section 2 · Level A2 Lengkap (Unit 15–28)"
-          : "Section 3 · Level B1 Paruh 1 (Unit 29–35)";
+          : "Section 3 · Level B1 Lengkap (Unit 29–42)";
 
   const cp1Badge = progress.earnedBadges.find(
     (b) => b.id === "fondasi-paruh-1"
@@ -250,8 +250,10 @@ export default function ProfilPage() {
   const cp5Badge = progress.earnedBadges.find(
     (b) => b.id === "menengah-b1-paruh-1"
   );
+  const cp6Badge = progress.earnedBadges.find((b) => b.id === "menengah-b1");
   const section2Unlocked = isSectionUnlocked(2);
   const section3Unlocked = isSectionUnlocked(3);
+  const section4Unlocked = isSectionUnlocked(4);
 
   const handleExportProgress = () => {
     try {
@@ -259,7 +261,7 @@ export default function ProfilPage() {
         {
           app: "lisan-arab-mandiri",
           exportedAt: new Date().toISOString(),
-          version: 6,
+          version: 7,
           progress,
         },
         null,
@@ -350,10 +352,10 @@ export default function ProfilPage() {
         {/* Multi-Section Scope Selector */}
         <div className="no-print flex flex-wrap items-center gap-2">
           {[
-            { id: "all" as const, label: "Semua (A1–B1 · 35 Unit)" },
+            { id: "all" as const, label: "Semua (A1–B1 · 42 Unit)" },
             { id: 1 as const, label: "Section 1 · A1 (Unit 1–14)" },
             { id: 2 as const, label: "Section 2 · A2 (Unit 15–28)" },
-            { id: 3 as const, label: "Section 3 · B1 (Unit 29–35)" },
+            { id: 3 as const, label: "Section 3 · B1 (Unit 29–42)" },
           ].map((tab) => {
             const active = sectionScope === tab.id;
             return (
@@ -436,11 +438,11 @@ export default function ProfilPage() {
                 {section1Stats.unitsDone +
                   section2Stats.unitsDone +
                   section3Stats.unitsDone}{" "}
-                / 35 Unit Aktif Tuntas ·{" "}
+                / 42 Unit Aktif Tuntas ·{" "}
                 {section1Stats.nodesDone +
                   section2Stats.nodesDone +
                   section3Stats.nodesDone}{" "}
-                / 245 Node
+                / 294 Node
               </h2>
             </div>
             <div className="flex flex-wrap items-center gap-2">
@@ -453,10 +455,19 @@ export default function ProfilPage() {
               {section3Unlocked && (
                 <span
                   id="profil-section3-unlocked-pill"
+                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#eaf3ee] border border-[#1b4332] text-xs font-bold text-[#1b4332]"
+                >
+                  <Unlock className="w-3.5 h-3.5" />
+                  Section 3 (B1) Aktif
+                </span>
+              )}
+              {section4Unlocked && (
+                <span
+                  id="profil-section4-unlocked-pill"
                   className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold"
                 >
                   <Award className="w-3.5 h-3.5" />
-                  Section 3 (B1) Aktif
+                  Section 4 (B2) Siap Dimulai
                 </span>
               )}
             </div>
@@ -535,7 +546,7 @@ export default function ProfilPage() {
                   </span>
                   <p className="text-sm font-bold text-[#1f2421] mt-0.5 tabular-nums">
                     {section3Stats.unitsDone} / {section3Stats.totalUnits} Unit
-                    · {section3Stats.nodesDone}/{section3Stats.activeNodes} Node
+                    · {section3Stats.nodesDone}/{section3Stats.totalNodes} Node
                   </p>
                 </div>
                 <span className="px-2 py-0.5 rounded-full bg-[#1b4332] text-[#fcfaf5] text-xs font-bold tabular-nums shrink-0">
@@ -549,8 +560,12 @@ export default function ProfilPage() {
                 />
               </div>
               <p className="text-[11px] text-[#5c6660]">
-                Unit 29–35 Aktif ·{" "}
-                {cp5Badge ? "Lulus B1 Paruh 1 ✓" : "Target: Checkpoint 5"}
+                Unit 29–42 ·{" "}
+                {cp6Badge
+                  ? "Lulus Menengah B1 ✓"
+                  : cp5Badge
+                    ? "Lulus B1 P1 · Target: CP 6"
+                    : "Target: Checkpoint 6"}
               </p>
             </div>
           </div>
@@ -558,9 +573,9 @@ export default function ProfilPage() {
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#5c6660] pt-1 border-t border-[#e6dfd0]">
             <span>
               Total kurikulum penuh: {TOTAL_CURRICULUM_STATS.totalUnits} Unit (4
-              Section A1–B2) · Aktif sekarang: 35 Unit (245 Node)
+              Section A1–B2) · Aktif sekarang: 42 Unit (294 Node)
             </span>
-            {(cp2Badge || cp4Badge || cp5Badge) && (
+            {(cp2Badge || cp4Badge || cp5Badge || cp6Badge) && (
               <button
                 type="button"
                 onClick={() => window.print()}
@@ -650,14 +665,14 @@ export default function ProfilPage() {
           </div>
         </section>
 
-        {/* Lencana Pencapaian Checkpoint (CP1–CP5 Aktif Penuh + CP6 Pratinjau) */}
+        {/* Lencana Pencapaian Checkpoint (CP1–CP6 Aktif Penuh) */}
         <section className="editorial-card p-5 space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-bold text-[#1f2421]">
               Lencana Pencapaian Checkpoint (A1, A2 &amp; B1)
             </h2>
             <span className="text-xs font-bold text-[#9a4e1c]">
-              {progress.earnedBadges.length} / 5 Aktif Diraih
+              {progress.earnedBadges.length} / 6 Aktif Diraih
             </span>
           </div>
           <div className="grid sm:grid-cols-2 gap-3">
@@ -861,26 +876,42 @@ export default function ProfilPage() {
               </div>
             </div>
 
-            {/* CP6 Preview */}
+            {/* CP6 Active Graduation Badge */}
             <div
               id="badge-card-cp6"
-              className="p-4 rounded-2xl border-[1.5px] border-dashed border-[#d6ccb8] bg-[#f6f1e6]/60 flex items-center gap-3.5"
+              className={`p-4 rounded-2xl border-[1.5px] flex items-center gap-3.5 ${
+                hasBadge("menengah-b1")
+                  ? "bg-[#eaf3ee] border-[#1b4332]"
+                  : "bg-[#fcfaf5] border-[#d6ccb8]"
+              }`}
             >
-              <div className="w-12 h-12 rounded-xl bg-[#ffffff] border border-[#d6ccb8] text-[#7c857f] flex items-center justify-center shrink-0">
-                <Lock className="w-5 h-5" />
+              <div
+                className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${
+                  hasBadge("menengah-b1")
+                    ? "bg-[#1b4332] text-[#fcfaf5]"
+                    : "bg-[#f6f1e6] text-[#7c857f]"
+                }`}
+              >
+                {hasBadge("menengah-b1") ? (
+                  <Award className="w-6 h-6" />
+                ) : (
+                  <Lock className="w-5 h-5" />
+                )}
               </div>
               <div className="min-w-0">
-                <p className="text-sm font-bold text-[#5c6660]">
-                  Menengah B1 (CP 6 · Tahap 7)
+                <p className="text-sm font-bold text-[#1f2421]">
+                  Menengah B1 (CP 6)
                 </p>
                 <p
-                  className="font-arabic-compact text-sm font-bold text-[#5c6660]"
+                  className="font-arabic-compact text-sm font-bold text-[#1b4332]"
                   dir="rtl"
                 >
                   إِتْقَانُ الْمُسْتَوَى الثَّالِثِ (B1)
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5">
-                  Tersedia setelah Unit 36–42 hadir pada Tahap 7
+                  {cp6Badge
+                    ? `Lulus Checkpoint 6 (${cp6Badge.scorePercent}%) · Section 4 (B2) Siap Dimulai!`
+                    : "Lulus Checkpoint 6 (≥80%) setelah Unit 42"}
                 </p>
               </div>
             </div>
@@ -947,8 +978,8 @@ export default function ProfilPage() {
                   Mode Pratinjau Admin
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Membuka seluruh Section 1–3 (Unit 1–35 · 245 Node), Checkpoint
-                  1–5, serta nyawa tak terbatas untuk pengujian langsung.
+                  Membuka seluruh Section 1–3 (Unit 1–42 · 294 Node), Checkpoint
+                  1–6, serta nyawa tak terbatas untuk pengujian langsung.
                 </p>
               </div>
             </div>
@@ -983,9 +1014,9 @@ export default function ProfilPage() {
                   Backup &amp; Pulihkan Progres (JSON)
                 </p>
                 <p className="text-xs text-[#5c6660] mt-0.5 leading-relaxed">
-                  Unduh seluruh XP, streak, 245 Node A1–B1, lencana, dan Weak
+                  Unduh seluruh XP, streak, 294 Node A1–B1, lencana, dan Weak
                   Words ke file JSON (tetap 100% kompatibel dengan backup
-                  Section 1–2 sebelumnya).
+                  Section 1–3 sebelumnya).
                 </p>
               </div>
             </div>

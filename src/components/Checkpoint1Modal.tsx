@@ -35,6 +35,7 @@ import {
 } from "@/lib/arabic-validator";
 import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { TabirEditor } from "@/components/lesson/TabirEditor";
+import { HarakatSelector } from "@/components/lesson/HarakatSelector";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
 
 const ALL_UNITS = [...SECTION_1_UNITS, ...SECTION_2_UNITS, ...SECTION_3_UNITS];
@@ -56,6 +57,7 @@ interface CheckpointExamModalProps {
   onClose: () => void;
   onOpenSection2?: () => void;
   onOpenSection3?: () => void;
+  onOpenSection4?: () => void;
 }
 
 function deterministicShuffle<T>(items: T[], seedStr: string): T[] {
@@ -79,6 +81,7 @@ export function CheckpointExamModal({
   onClose,
   onOpenSection2,
   onOpenSection3,
+  onOpenSection4,
 }: CheckpointExamModalProps) {
   const { progress, isUnitCompleted, completeCheckpoint, recordMistake } =
     useProgress();
@@ -128,6 +131,11 @@ export function CheckpointExamModal({
     [isUnitCompleted]
   );
 
+  const completedSection3Units = useMemo(
+    () => SECTION_3_UNITS.filter((u) => isUnitCompleted(u.id)).length,
+    [isUnitCompleted]
+  );
+
   const unlockedUnitMeta = useMemo(
     () =>
       exam.unlocksUnitId
@@ -154,6 +162,7 @@ export function CheckpointExamModal({
     switch (currentStep.kind) {
       case "multiple_choice":
       case "letter_joining":
+      case "harakat-selector":
         return Boolean(selectedOptionId);
       case "word_bank":
         return selectedWordIndices.length > 0;
@@ -199,6 +208,21 @@ export function CheckpointExamModal({
         }
         break;
       }
+      case "harakat-selector": {
+        isCorrect = selectedOptionId === currentStep.correctOptionId;
+        note = currentStep.grammarNote;
+        const right = currentStep.options.find(
+          (o) => o.id === currentStep.correctOptionId
+        );
+        correctDisplay = right
+          ? `${right.resultingWord} (${right.label})`
+          : undefined;
+        isArabic = true;
+        if (!isCorrect && currentStep.weakWordRef) {
+          recordMistake(currentStep.weakWordRef);
+        }
+        break;
+      }
       case "letter_joining": {
         const right = currentStep.options.find((o) => o.isCorrect);
         isCorrect = selectedOptionId === right?.id;
@@ -237,7 +261,7 @@ export function CheckpointExamModal({
         isCorrect = tabirPassed;
         note = tabirPassed
           ? `Skor Ta'bir: ${tabirScore}/100 (Lulus ≥70). ${currentStep.grammarNote}`
-          : `Skor Ta'bir Anda ${tabirScore}/100 (belum mencapai 70). Perkaya kalimat Arab sesuai kaidah Section 2.`;
+          : `Skor Ta'bir Anda ${tabirScore}/100 (belum mencapai 70). Perkaya kalimat Arab sesuai kaidah level target.`;
         break;
       }
       case "voice_shadowing": {
@@ -317,13 +341,25 @@ export function CheckpointExamModal({
       );
 
   const isGraduationCelebration = Boolean(exam.isSectionGraduation && passed);
+  const isB1Graduation =
+    exam.graduationLevel === "B1" || exam.unlocksSectionId === 4;
   const isA2Graduation =
-    exam.graduationLevel === "A2" || exam.unlocksSectionId === 3;
+    !isB1Graduation &&
+    (exam.graduationLevel === "A2" || exam.unlocksSectionId === 3);
 
-  const displayUnitsMastered = isA2Graduation
-    ? Math.max(completedSection1Units + completedSection2Units, 28)
-    : Math.max(completedSection1Units, 14);
-  const displayUnitsDenominator = isA2Graduation ? 28 : 14;
+  const displayUnitsMastered = isB1Graduation
+    ? Math.max(
+        completedSection1Units + completedSection2Units + completedSection3Units,
+        42
+      )
+    : isA2Graduation
+      ? Math.max(completedSection1Units + completedSection2Units, 28)
+      : Math.max(completedSection1Units, 14);
+  const displayUnitsDenominator = isB1Graduation
+    ? 42
+    : isA2Graduation
+      ? 28
+      : 14;
   const displayVocabText =
     exam.estimatedVocabLabel ?? `~${exam.estimatedVocabMastered ?? 210}+`;
 
@@ -377,13 +413,15 @@ export function CheckpointExamModal({
         <div className="flex-1 overflow-y-auto p-4 sm:p-6">
           {finished ? (
             isGraduationCelebration ? (
-              /* SECTION 1 (A1) OR SECTION 2 (A2) GRADUATION CELEBRATION & PRINTABLE SUMMARY */
+              /* SECTION 1 (A1), SECTION 2 (A2), OR SECTION 3 (B1) GRADUATION CELEBRATION */
               <div className="py-2 max-w-xl mx-auto space-y-5 animate-editorial-enter">
                 <div
                   id={
-                    isA2Graduation
-                      ? "section-2-graduation-sheet"
-                      : "section-1-graduation-sheet"
+                    isB1Graduation
+                      ? "section-3-graduation-sheet"
+                      : isA2Graduation
+                        ? "section-2-graduation-sheet"
+                        : "section-1-graduation-sheet"
                   }
                   className="print-certificate-sheet editorial-card p-6 sm:p-8 bg-[#ffffff] border-2 border-[#1b4332] text-center space-y-5"
                 >
@@ -397,9 +435,11 @@ export function CheckpointExamModal({
                           Lisan · Pembelajaran Arab Mandiri
                         </p>
                         <p className="text-[10px] text-[#5c6660] uppercase tracking-wider">
-                          {isA2Graduation
-                            ? "Ringkasan Kelulusan Level A2"
-                            : "Ringkasan Kelulusan Level A1"}
+                          {isB1Graduation
+                            ? "Ringkasan Kelulusan Level B1"
+                            : isA2Graduation
+                              ? "Ringkasan Kelulusan Level A2"
+                              : "Ringkasan Kelulusan Level A1"}
                         </p>
                       </div>
                     </div>
@@ -417,17 +457,33 @@ export function CheckpointExamModal({
                       className="font-arabic-compact text-3xl sm:text-4xl font-bold text-[#1b4332]"
                       dir="rtl"
                     >
-                      {isA2Graduation
-                        ? "مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الثَّانِي"
-                        : "مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الْأَوَّلَ"}
+                      {isB1Graduation
+                        ? "مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الثَّالِثَ"
+                        : isA2Graduation
+                          ? "مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الثَّانِي"
+                          : "مَبْرُوكٌ! أَتْمَمْتَ الْمُسْتَوَى الْأَوَّلَ"}
                     </p>
                     <h2 className="text-2xl sm:text-3xl font-bold text-[#1f2421] mt-2">
-                      {isA2Graduation
-                        ? "Lulus Section 2 (Level A2)!"
-                        : "Lulus Section 1 (Level A1)!"}
+                      {isB1Graduation
+                        ? "Lulus Section 3 (Level B1)!"
+                        : isA2Graduation
+                          ? "Lulus Section 2 (Level A2)!"
+                          : "Lulus Section 1 (Level A1)!"}
                     </h2>
                     <p className="text-xs sm:text-sm text-[#5c6660] mt-1.5 leading-relaxed">
-                      {isA2Graduation ? (
+                      {isB1Graduation ? (
+                        <>
+                          Anda telah menuntaskan seluruh 42 Unit A1–B1 (Istima&apos;,
+                          Qira&apos;ah Harakat Parsial &amp; Analisis Kalimat,
+                          Pemilih Harakat Akhir, Esai Pendek Fusha, serta Kalam)
+                          lintas Unit 29 hingga Unit 42 dengan hasil{" "}
+                          <strong>
+                            {correctCount}/{exam.steps.length} benar ({scorePct}
+                            %)
+                          </strong>
+                          .
+                        </>
+                      ) : isA2Graduation ? (
                         <>
                           Anda telah menuntaskan seluruh 28 Unit A1–A2 (Istima&apos;,
                           Qira&apos;ah ber-Jadzr, Kitabah Imla&apos; &amp;
@@ -493,7 +549,11 @@ export function CheckpointExamModal({
                       <div className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-[#1b4332]">
                         <CheckCircle2 className="w-3 h-3" />
                         <span>
-                          {isA2Graduation ? "Unit A1–A2" : "Unit Tuntas"}
+                          {isB1Graduation
+                            ? "Unit A1–B1"
+                            : isA2Graduation
+                              ? "Unit A1–A2"
+                              : "Unit Tuntas"}
                         </span>
                       </div>
                       <p className="text-xl font-bold text-[#1b4332] mt-1 tabular-nums">
@@ -521,9 +581,11 @@ export function CheckpointExamModal({
                         Kenaikan Level Terbuka Otomatis
                       </p>
                       <p className="text-sm font-bold">
-                        {isA2Graduation
-                          ? 'Section 3 (Level B1 · Narasi) kini berstatus "Terbuka · Siap Dimulai"!'
-                          : 'Section 2 (Level A2 · Harian) kini berstatus "Terbuka · Siap Dimulai"!'}
+                        {isB1Graduation
+                          ? 'Section 4 (Level B2 · Kemahiran & Teks Gundul) kini berstatus "Terbuka · Siap Dimulai"!'
+                          : isA2Graduation
+                            ? 'Section 3 (Level B1 · Narasi) kini berstatus "Terbuka · Siap Dimulai"!'
+                            : 'Section 2 (Level A2 · Harian) kini berstatus "Terbuka · Siap Dimulai"!'}
                       </p>
                     </div>
                   </div>
@@ -543,9 +605,11 @@ export function CheckpointExamModal({
                 <div className="no-print flex flex-col sm:flex-row gap-2.5">
                   <button
                     id={
-                      isA2Graduation
-                        ? "print-a2-certificate-btn"
-                        : "print-a1-certificate-btn"
+                      isB1Graduation
+                        ? "print-b1-certificate-btn"
+                        : isA2Graduation
+                          ? "print-a2-certificate-btn"
+                          : "print-a1-certificate-btn"
                     }
                     type="button"
                     onClick={handlePrintSummary}
@@ -554,7 +618,19 @@ export function CheckpointExamModal({
                     <Printer className="w-4 h-4 text-[#1b4332]" />
                     <span>Cetak / Simpan Ringkasan</span>
                   </button>
-                  {isA2Graduation && onOpenSection3 ? (
+                  {isB1Graduation && onOpenSection4 ? (
+                    <button
+                      id="graduation-open-section4-btn"
+                      type="button"
+                      onClick={() => {
+                        onClose();
+                        onOpenSection4();
+                      }}
+                      className="flex-1 btn-primary py-3 text-sm"
+                    >
+                      Lihat Section 4 (Level B2)
+                    </button>
+                  ) : isA2Graduation && onOpenSection3 ? (
                     <button
                       id="graduation-open-section3-btn"
                       type="button"
@@ -566,7 +642,7 @@ export function CheckpointExamModal({
                     >
                       Lihat Section 3 (Level B1)
                     </button>
-                  ) : !isA2Graduation && onOpenSection2 ? (
+                  ) : !isA2Graduation && !isB1Graduation && onOpenSection2 ? (
                     <button
                       id="graduation-open-section2-btn"
                       type="button"
@@ -807,6 +883,18 @@ export function CheckpointExamModal({
                       })}
                     </div>
                   </>
+                )}
+
+                {/* Harakat Selector (Final Harakat / I'rab Selection — B1 → B2) */}
+                {currentStep.kind === "harakat-selector" && (
+                  <HarakatSelector
+                    step={currentStep}
+                    selectedOptionId={selectedOptionId}
+                    checkedState={feedback.status}
+                    audioMuted={progress.audioMuted}
+                    idPrefix="cp-harakat"
+                    onSelectOption={setSelectedOptionId}
+                  />
                 )}
 
                 {/* Letter Joining */}

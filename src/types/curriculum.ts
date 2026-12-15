@@ -259,6 +259,39 @@ export interface TabirEditorStep {
   grammarNote: string;
 }
 
+export interface HarakatOption {
+  id: string;
+  /** Short grammatical label shown on the tile, e.g. "Fathah (ـَ) · Majrur" */
+  label: string;
+  /** Prominent Arabic diacritic / i'rab marker symbol, e.g. "ـَ", "ـُ", "ـِ", "ـْ", "حَذْفُ الْعِلَّةِ" */
+  markSymbol: string;
+  /** Resulting Arabic word once this harakat/i'rab is applied */
+  resultingWord: string;
+}
+
+export interface HarakatSelectorStep {
+  kind: "harakat-selector";
+  id: string;
+  maharah: Maharah;
+  badge?: string;
+  prompt: string;
+  /** Arabic words preceding the target word (RTL) */
+  sentenceBefore: string;
+  /** Target word displayed WITHOUT its final harakat / bare form */
+  targetWordBare: string;
+  /** Arabic words following the target word (RTL) */
+  sentenceAfter: string;
+  /** Optional Indonesian translation shown when not in strict exam mode */
+  targetTranslation?: string;
+  /** Optional full vocalized sentence audio */
+  audioText?: string;
+  hideHints?: boolean;
+  options: HarakatOption[];
+  correctOptionId: string;
+  grammarNote: string;
+  weakWordRef?: WeakWordSeed;
+}
+
 export interface StoryWordToken {
   arabic: string;
   /** Optional fully vowelized form shown when "Bantuan Harakat Penuh" is toggled on */
@@ -274,6 +307,19 @@ export interface StoryWordToken {
   pos?: string;
 }
 
+export interface StoryClauseAnalysis {
+  /** Exact Arabic clause text (full or partial harakat) */
+  text: string;
+  /** Optional partial-harakat variant matching textPartial */
+  textPartial?: string;
+  /** Grammatical position label, e.g. "Khabar (فِي مَحَلِّ رَفْعٍ)", "Na'at (فِي مَحَلِّ نَصْبٍ)", "Hal (فِي مَحَلِّ نَصْبٍ)" */
+  role: string;
+  /** Optional semantic color key for editorial clause highlight */
+  roleType?: "khabar" | "naat" | "hal" | "other";
+  /** Concise explanation of why the clause holds this i'rab position */
+  explanation: string;
+}
+
 export interface StoryParagraph {
   id: string;
   speaker?: string;
@@ -284,6 +330,8 @@ export interface StoryParagraph {
   textFull?: string;
   fullIndonesian: string;
   words: StoryWordToken[];
+  /** Optional clause-level i'rab analysis (I'rab al-Jumlah: Khabar, Na'at, Hal — Unit 41 & B2) */
+  clauses?: StoryClauseAnalysis[];
 }
 
 export interface InteractiveStoryStep {
@@ -329,6 +377,7 @@ export type LessonStep =
   | LetterJoiningStep
   | TypingImlaStep
   | TabirEditorStep
+  | HarakatSelectorStep
   | InteractiveStoryStep
   | VoiceShadowingStep;
 

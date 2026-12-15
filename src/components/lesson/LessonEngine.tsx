@@ -44,6 +44,7 @@ import { GrammarGuidebookView } from "@/components/lesson/GrammarGuidebookView";
 import { LetterTracingCanvas } from "@/components/lesson/LetterTracingCanvas";
 import { ArabicKeyboard } from "@/components/lesson/ArabicKeyboard";
 import { TabirEditor } from "@/components/lesson/TabirEditor";
+import { HarakatSelector } from "@/components/lesson/HarakatSelector";
 import { InteractiveStoryView } from "@/components/lesson/InteractiveStoryView";
 import { VoiceShadowingView } from "@/components/lesson/VoiceShadowingView";
 
@@ -223,6 +224,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
         return true;
       case "multiple_choice":
       case "letter_joining":
+      case "harakat-selector":
       case "interactive_story":
         return Boolean(selectedOptionId);
       case "word_bank":
@@ -279,6 +281,23 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
         }
         if (isCorrect && weakWordStepMap[currentStep.id]) {
           markWeakWordMastered(weakWordStepMap[currentStep.id]);
+        }
+        break;
+      }
+
+      case "harakat-selector": {
+        isCorrect = selectedOptionId === currentStep.correctOptionId;
+        grammarNote = currentStep.grammarNote;
+        const rightOpt = currentStep.options.find(
+          (o) => o.id === currentStep.correctOptionId
+        );
+        correctAnswerDisplay = rightOpt
+          ? `${rightOpt.resultingWord} (${rightOpt.label})`
+          : undefined;
+        correctAnswerIsArabic = true;
+        xpGain = 15;
+        if (!isCorrect && currentStep.weakWordRef) {
+          recordMistake(currentStep.weakWordRef);
         }
         break;
       }
@@ -396,7 +415,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
   // Next unit metadata when passing Unit Test:
   // Unit 1..6 -> Unit 2..7; Unit 7 -> CP1; Unit 8..13 -> Unit 9..14; Unit 14 -> CP2;
   // Unit 15..20 -> Unit 16..21; Unit 21 -> CP3; Unit 22..27 -> Unit 23..28; Unit 28 -> CP4;
-  // Unit 29..34 -> Unit 30..35; Unit 35 -> CP5 (which unlocks Unit 36).
+  // Unit 29..34 -> Unit 30..35; Unit 35 -> CP5; Unit 36..41 -> Unit 37..42; Unit 42 -> CP6.
   const isCheckpointGateUnit =
     unit.unitNumber === 7 ||
     unit.unitNumber === 14 ||
@@ -405,7 +424,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     unit.unitNumber === 35 ||
     unit.unitNumber === 42;
   const nextUnitMeta =
-    unit.unitNumber >= 1 && unit.unitNumber <= 34 && !isCheckpointGateUnit
+    unit.unitNumber >= 1 && unit.unitNumber <= 41 && !isCheckpointGateUnit
       ? ALL_CURRICULUM_UNITS.find((u) => u.unitNumber === unit.unitNumber + 1) ??
         null
       : null;
@@ -517,6 +536,7 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
     const unlocksCheckpoint3 = isUnitTest && unit.unitNumber === 21;
     const unlocksCheckpoint4 = isUnitTest && unit.unitNumber === 28;
     const unlocksCheckpoint5 = isUnitTest && unit.unitNumber === 35;
+    const unlocksCheckpoint6 = isUnitTest && unit.unitNumber === 42;
 
     return (
       <div className="min-h-screen bg-[#fcfaf5] flex items-center justify-center p-5">
@@ -674,6 +694,24 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 <p className="text-sm font-bold mt-0.5">
                   Checkpoint 5 (Ujian Paruh Section 3 · 10 Soal + Paragraf Mini)
                   kini terbuka di Peta Jalur Belajar!
+                </p>
+              </div>
+            </div>
+          )}
+
+          {testPassed && unlocksCheckpoint6 && (
+            <div className="p-4 rounded-xl bg-[#9a4e1c] text-[#fcfaf5] text-left flex items-center gap-3.5">
+              <div className="w-11 h-11 rounded-xl bg-[#723813] flex items-center justify-center shrink-0">
+                <Flag className="w-5 h-5 text-[#fcfaf5]" />
+              </div>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-[#f9efe6]">
+                  Seluruh 14 Unit Section 3 (B1) Tuntas!
+                </p>
+                <p className="text-sm font-bold mt-0.5">
+                  Checkpoint 6 (Ujian Kenaikan ke Section 4 Level B2 · 12 Soal +
+                  Harakat Selector &amp; Esai Pendek) kini terbuka di Peta Jalur
+                  Belajar!
                 </p>
               </div>
             </div>
@@ -1195,6 +1233,18 @@ export function LessonEngine({ unit, node }: LessonEngineProps) {
                 sampleReference={currentStep.sampleReference}
                 audioMuted={progress.audioMuted}
                 onReviewed={(_score, passed) => setTabirReady(passed)}
+              />
+            )}
+
+            {/* 8.5. HARAKAT SELECTOR (Final Harakat / I'rab Selection — B1 → B2) */}
+            {currentStep.kind === "harakat-selector" && (
+              <HarakatSelector
+                step={currentStep}
+                selectedOptionId={selectedOptionId}
+                checkedState={feedback.status}
+                audioMuted={progress.audioMuted}
+                idPrefix="harakat"
+                onSelectOption={setSelectedOptionId}
               />
             )}
 
